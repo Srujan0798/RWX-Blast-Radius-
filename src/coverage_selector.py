@@ -59,7 +59,7 @@ class CoverageSelector:
             for index in item["file"]
         }
         self.unmapped_numbers = [test.number for test in tests if test.id not in covered_ids]
-        self.special_rules = SpecialRules(self)
+        self.special_rules = None
 
     def select_tests(self, changeset: ChangeSet) -> SelectionDecision:
         decision = SelectionDecision(commit_id=changeset.commit_id)
@@ -127,11 +127,7 @@ class CoverageSelector:
         selected: set[int] = set()
         direct_numbers: set[int] = set()
         for path in sorted(paths):
-            if path in equivalent_paths:
-                self._select_ast_identical_source(path, selected)
-            elif path in ast_identical_paths and path in self.files:
-                self._select_ast_identical_source(path, selected)
-            elif path.startswith("tests/") and path.endswith(".py"):
+            if path.startswith("tests/") and path.endswith(".py"):
                 direct_numbers.update(self.tests_by_file.get(path, []))
                 if path not in self.tests_by_file and path not in self.files:
                     return self._full(decision, "unknown_test_module")
@@ -160,7 +156,7 @@ class CoverageSelector:
         return decision
 
     def _select_source(self, path: str, changeset: ChangeSet, selected: set[int], analysis=None) -> None:
-        if self.special_rules.enabled:
+        if self.special_rules is not None and self.special_rules.enabled:
             special = self.special_rules.scope_for(path, changeset, analysis)
             if special is not None:
                 selected.update(special)
