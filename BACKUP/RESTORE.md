@@ -15,8 +15,9 @@ git clone https://github.com/Srujan0798/RWX-Blast-Radius-.git
 cd RWX-Blast-Radius-
 ```
 
-This gives you `main` (commit `1f79df3`, the full working tree) and its complete
-history: `700955a` (final verified 99.094s selector) → `aa70ec4` (v26).
+This gives you `main` (the full working tree) and its complete history:
+`5f9f247` (backup commit) → `1f79df3` (working-tree push) → `700955a` (final
+verified 99.094s selector) → `aa70ec4` (v26).
 
 The alternative conservative variant:
 
@@ -43,6 +44,13 @@ tar --zstd -xf SQLGLOT-WORKTREE-PACKS.tar.zst -C /path/to/restore/
 
 ```bash
 zstd -d -c RWX-Blast-Radius-FULL-BACKUP.tar.zst | tar -xf - -C /path/to/restore/
+```
+
+Expected asset checksums (`BACKUP/RELEASE-ASSETS.sha256`):
+
+```
+79b334640302b67eeb1ba0178c74a1024cdc8dedfe256f720582607731a61006  RWX-Blast-Radius-FULL-BACKUP.tar.zst
+d5b77b5722f52d903b00b889ad791da4d25fc1d5d6dd675352c9446c98a9a2c2  SQLGLOT-WORKTREE-PACKS.tar.zst
 ```
 
 ## 3. Verify the restore
