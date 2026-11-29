@@ -1,0 +1,452 @@
+{
+ "scoring_events": [
+  {
+   "at": "2026-11-21T09:39:57.846283+00:00",
+   "stage": "building",
+   "track": "blast-radius",
+   "status": "scoring",
+   "receipt": "BB-746E1FC3",
+   "total_ms": null,
+   "queue_wait_ms": 66
+  },
+  {
+   "at": "2026-11-21T09:39:57.940202+00:00",
+   "stage": "done",
+   "track": "builders",
+   "status": "scored",
+   "receipt": "BB-8656811B",
+   "total_ms": 87450,
+   "queue_wait_ms": 63
+  },
+  {
+   "at": "2026-11-21T09:40:02.631904+00:00",
+   "stage": "done",
+   "track": "shopping-sessions",
+   "status": "scored",
+   "receipt": "BB-04F4D86A",
+   "total_ms": 67710,
+   "queue_wait_ms": 68
+  },
+  {
+   "at": "2026-11-21T09:40:04.176852+00:00",
+   "stage": "done",
+   "track": "builders",
+   "status": "scored",
+   "receipt": "BB-D329F356",
+   "total_ms": 117286,
+   "queue_wait_ms": 72
+  },
+  {
+   "at": "2026-11-21T09:40:17.853295+00:00",
+   "stage": "done",
+   "track": "blast-radius",
+   "status": "scored",
+   "receipt": "BB-83C2AEA4",
+   "total_ms": 339613,
+   "queue_wait_ms": 26
+  },
+  {
+   "at": "2026-11-21T09:40:18.382389+00:00",
+   "stage": "done",
+   "track": "builders",
+   "status": "scored",
+   "receipt": "BB-98FF1C79",
+   "total_ms": 118713,
+   "queue_wait_ms": 334
+  },
+  {
+   "at": "2026-11-21T09:40:21.375654+00:00",
+   "stage": "done",
+   "track": "builders",
+   "status": "scored",
+   "receipt": "BB-47DC52EA",
+   "total_ms": 88418,
+   "queue_wait_ms": 1
+  },
+  {
+   "at": "2026-11-21T09:40:22.397529+00:00",
+   "stage": "done",
+   "track": "shopping-sessions",
+   "status": "scored",
+   "receipt": "BB-03981BDF",
+   "total_ms": 51913,
+   "queue_wait_ms": 142
+  },
+  {
+   "at": "2026-11-21T09:40:28.616601+00:00",
+   "stage": "done",
+   "track": "blast-radius",
+   "status": "scored",
+   "receipt": "BB-78BA648C",
+   "total_ms": 99715,
+   "queue_wait_ms": 85
+  },
+  {
+   "at": "2026-11-21T09:40:35.70666+00:00",
+   "stage": "done",
+   "track": "builders",
+   "status": "scored",
+   "receipt": "BB-3003C870",
+   "total_ms": 203493,
+   "queue_wait_ms": 39
+  },
+  {
+   "at": "2026-11-21T09:40:35.771967+00:00",
+   "stage": "done",
+   "track": "shopping-sessions",
+   "status": "scored",
+   "receipt": "BB-5330D67F",
+   "total_ms": 80487,
+   "queue_wait_ms": 35
+  },
+  {
+   "at": "2026-11-21T09:40:41.663631+00:00",
+   "stage": "done",
+   "track": "builders",
+   "status": "scored",
+   "receipt": "BB-F70275BA",
+   "total_ms": 139676,
+   "queue_wait_ms": 334
+  },
+  {
+   "at": "2026-11-21T09:40:41.666569+00:00",
+   "stage": "done",
+   "track": "builders",
+   "status": "rejected",
+   "receipt": "BB-BF925562",
+   "total_ms": 815,
+   "queue_wait_ms": 4
+  },
+  {
+   "at": "2026-11-21T09:40:53.514716+00:00",
+   "stage": "done",
+   "track": "machina-deid",
+   "status": "scored",
+   "receipt": "BB-C4F2EDC0",
+   "total_ms": 891067,
+   "queue_wait_ms": 211
+  },
+  {
+   "at": "2026-11-21T09:40:55.151031+00:00",
+   "stage": "done",
+   "track": "builders",
+   "status": "scored",
+   "receipt": "BB-0B89A341",
+   "total_ms": 77296,
+   "queue_wait_ms": 82
+  },
+  {
+   "at": "2026-11-21T09:40:56.869936+00:00",
+   "stage": "done",
+   "track": "builders",
+   "status": "scored",
+   "receipt": "BB-86DF601E",
+   "total_ms": 115623,
+   "queue_wait_ms": 127
+  },
+  {
+   "at": "2026-11-21T09:40:59.112532+00:00",
+   "stage": "fetching",
+   "track": "builders",
+   "status": "scoring",
+   "receipt": "BB-6A65CCE8",
+   "total_ms": null,
+   "queue_wait_ms": 82
+  },
+  {
+   "at": "2026-11-21T09:40:59.720503+00:00",
+   "stage": "done",
+   "track": "builders",
+   "status": "scored",
+   "receipt": "BB-A3DF8C47",
+   "total_ms": 97637,
+   "queue_wait_ms": 95
+  },
+  {
+   "at": "2026-11-21T09:41:19.339045+00:00",
+   "stage": "fetching",
+   "track": "shopping-sessions",
+   "status": "scoring",
+   "receipt": "BB-23F9F59C",
+   "total_ms": null,
+   "queue_wait_ms": 88
+  },
+  {
+   "at": "2026-11-21T09:41:23.656492+00:00",
+   "stage": "fetching",
+   "track": "builders",
+   "status": "scoring",
+   "receipt": "BB-77583EA4",
+   "total_ms": null,
+   "queue_wait_ms": 122
+  },
+  {
+   "at": "2026-11-21T09:41:27.214407+00:00",
+   "stage": "fetching",
+   "track": "shopping-sessions",
+   "status": "scoring",
+   "receipt": "BB-E74D91C7",
+   "total_ms": null,
+   "queue_wait_ms": 27
+  },
+  {
+   "at": "2026-11-21T09:41:34.645862+00:00",
+   "stage": "done",
+   "track": "shopping-sessions",
+   "status": "scored",
+   "receipt": "BB-BF47F40E",
+   "total_ms": 95706,
+   "queue_wait_ms": 21
+  },
+  {
+   "at": "2026-11-21T09:41:39.973331+00:00",
+   "stage": "done",
+   "track": "blast-radius",
+   "status": "scored",
+   "receipt": "BB-C65F573F",
+   "total_ms": 67196,
+   "queue_wait_ms": 237
+  },
+  {
+   "at": "2026-11-21T09:41:42.150198+00:00",
+   "stage": "done",
+   "track": "builders",
+   "status": "scored",
+   "receipt": "BB-E996B0AE",
+   "total_ms": 89933,
+   "queue_wait_ms": 130
+  },
+  {
+   "at": "2026-11-21T09:41:45.180437+00:00",
+   "stage": "building",
+   "track": "blast-radius",
+   "status": "scoring",
+   "receipt": "BB-55A76398",
+   "total_ms": null,
+   "queue_wait_ms": 286
+  },
+  {
+   "at": "2026-11-21T09:41:46.742715+00:00",
+   "stage": "fetching",
+   "track": "builders",
+   "status": "scoring",
+   "receipt": "BB-A8187B4F",
+   "total_ms": null,
+   "queue_wait_ms": 37
+  },
+  {
+   "at": "2026-11-21T09:41:49.600972+00:00",
+   "stage": "fetching",
+   "track": "shopping-sessions",
+   "status": "scoring",
+   "receipt": "BB-7A05083A",
+   "total_ms": null,
+   "queue_wait_ms": 643
+  },
+  {
+   "at": "2026-11-21T09:41:52.608957+00:00",
+   "stage": "fetching",
+   "track": "builders",
+   "status": "scoring",
+   "receipt": "BB-80D20692",
+   "total_ms": null,
+   "queue_wait_ms": 98
+  },
+  {
+   "at": "2026-11-21T09:42:05.573039+00:00",
+   "stage": "fetching",
+   "track": "builders",
+   "status": "scoring",
+   "receipt": "BB-E586B0EA",
+   "total_ms": null,
+   "queue_wait_ms": 67
+  },
+  {
+   "at": "2026-11-21T09:42:12.39289+00:00",
+   "stage": "done",
+   "track": "machina-deid",
+   "status": "scored",
+   "receipt": "BB-8A588092",
+   "total_ms": 874434,
+   "queue_wait_ms": 31
+  }
+ ],
+ "n_track_op_records": 0,
+ "track_ops": {},
+ "n_host_records": 2573,
+ "hosts_sample": [
+  {
+   "host": "host-1",
+   "slots": 2,
+   "cpu_pct": 0,
+   "load_1m": 0.87,
+   "runtime": "runc",
+   "seen_at": "2026-11-21T09:42:12.946736+00:00",
+   "busy_slots": 0,
+   "mem_used_mb": 11038,
+   "disk_free_gb": 146,
+   "mem_total_mb": 128896,
+   "disk_total_gb": 192.7,
+   "active_containers": 4
+  },
+  {
+   "host": "host-10",
+   "slots": 2,
+   "cpu_pct": 4.2,
+   "load_1m": 1.41,
+   "runtime": "runc",
+   "seen_at": "2026-11-21T09:42:13.134432+00:00",
+   "busy_slots": 1,
+   "mem_used_mb": 11622,
+   "disk_free_gb": 146,
+   "mem_total_mb": 128896,
+   "disk_total_gb": 192.7,
+   "active_containers": 4
+  },
+  {
+   "host": "host-11",
+   "slots": 4,
+   "cpu_pct": 6.1,
+   "load_1m": 5.16,
+   "runtime": "runc",
+   "seen_at": "2026-11-21T09:42:13.278638+00:00",
+   "busy_slots": 2,
+   "mem_used_mb": 12560,
+   "disk_free_gb": 136.9,
+   "mem_total_mb": 128896,
+   "disk_total_gb": 192.7,
+   "active_containers": 12
+  },
+  {
+   "host": "host-12",
+   "slots": 2,
+   "cpu_pct": 0.1,
+   "load_1m": 0,
+   "runtime": "runc",
+   "seen_at": "2026-11-21T09:42:11.99573+00:00",
+   "busy_slots": 0,
+   "mem_used_mb": 2440,
+   "disk_free_gb": 132,
+   "mem_total_mb": 64293,
+   "disk_total_gb": 144.3,
+   "active_containers": 2
+  },
+  {
+   "host": "host-13",
+   "slots": 4,
+   "cpu_pct": 0.1,
+   "load_1m": 0.65,
+   "runtime": "runc",
+   "seen_at": "2026-11-21T09:42:13.834702+00:00",
+   "busy_slots": 1,
+   "mem_used_mb": 11548,
+   "disk_free_gb": 143.3,
+   "mem_total_mb": 128896,
+   "disk_total_gb": 192.7,
+   "active_containers": 12
+  }
+ ],
+ "n_worker_records": 197,
+ "workers_sample": [
+  {
+   "p50_ms": 82922,
+   "p95_ms": 411953,
+   "queued": 0,
+   "runs_1h": 445,
+   "scoring": 17,
+   "viewers": 267,
+   "failed_1h": 0,
+   "failed_5m": 0,
+   "scored_1h": 427,
+   "scored_5m": 31,
+   "submits_5m": 35,
+   "avg_wait_ms": 178,
+   "rejected_1h": 18,
+   "rejected_5m": 1,
+   "avg_total_ms": 134638,
+   "busy_workers": 18,
+   "scored_total": 3465,
+   "active_workers": 62
+  },
+  {
+   "p50_ms": 82922,
+   "p95_ms": 601271,
+   "queued": 0,
+   "runs_1h": 445,
+   "scoring": 20,
+   "viewers": 265,
+   "failed_1h": 0,
+   "failed_5m": 0,
+   "scored_1h": 427,
+   "scored_5m": 31,
+   "submits_5m": 35,
+   "avg_wait_ms": 178,
+   "rejected_1h": 18,
+   "rejected_5m": 1,
+   "avg_total_ms": 142689,
+   "busy_workers": 21,
+   "scored_total": 3467,
+   "active_workers": 62
+  },
+  {
+   "p50_ms": 82922,
+   "p95_ms": 414081,
+   "queued": 0,
+   "runs_1h": 443,
+   "scoring": 23,
+   "viewers": 279,
+   "failed_1h": 0,
+   "failed_5m": 0,
+   "scored_1h": 425,
+   "scored_5m": 27,
+   "submits_5m": 35,
+   "avg_wait_ms": 179,
+   "rejected_1h": 18,
+   "rejected_5m": 1,
+   "avg_total_ms": 137010,
+   "busy_workers": 26,
+   "scored_total": 3469,
+   "active_workers": 62
+  },
+  {
+   "p50_ms": 82478,
+   "p95_ms": 411953,
+   "queued": 0,
+   "runs_1h": 445,
+   "scoring": 22,
+   "viewers": 291,
+   "failed_1h": 0,
+   "failed_5m": 0,
+   "scored_1h": 427,
+   "scored_5m": 29,
+   "submits_5m": 38,
+   "avg_wait_ms": 179,
+   "rejected_1h": 18,
+   "rejected_5m": 1,
+   "avg_total_ms": 136460,
+   "busy_workers": 25,
+   "scored_total": 3474,
+   "active_workers": 62
+  },
+  {
+   "p50_ms": 82478,
+   "p95_ms": 411953,
+   "queued": 0,
+   "runs_1h": 445,
+   "scoring": 22,
+   "viewers": 291,
+   "failed_1h": 0,
+   "failed_5m": 0,
+   "scored_1h": 427,
+   "scored_5m": 29,
+   "submits_5m": 38,
+   "avg_wait_ms": 179,
+   "rejected_1h": 18,
+   "rejected_5m": 1,
+   "avg_total_ms": 136460,
+   "busy_workers": 24,
+   "scored_total": 3474,
+   "active_workers": 62
+  }
+ ]
+}

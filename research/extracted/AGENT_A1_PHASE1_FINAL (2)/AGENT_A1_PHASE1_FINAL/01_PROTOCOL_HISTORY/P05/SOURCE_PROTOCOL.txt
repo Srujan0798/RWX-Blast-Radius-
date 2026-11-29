@@ -1,0 +1,764 @@
+# BUILDERS BUILDATHON 2026
+# P05 — RESEARCH PAPER INTELLIGENCE, ALGORITHM DISCOVERY & SCIENTIFIC INTEGRATION
+
+PROTOCOL ID: P05
+VERSION: 1.0
+PHASE: Phase 1 — Online Intelligence Collection
+TARGET: RWX — BLAST RADIUS
+AGENTS: A1–A7
+EXECUTION: Seven independent research investigations
+AUTHORITY: Central Protocol Orchestrator
+OUTPUT: Scientific Research & Algorithm Intelligence Dossier
+
+---
+
+# 1. MISSION
+
+Our objective is to investigate the scientific foundations and state of the art behind efficient and safe regression-test selection.
+
+We are not interested in collecting papers merely to increase the number of research references.
+
+We want to discover methods that could provide a genuine technical advantage in the RWX competition.
+
+Your responsibility is to investigate research, understand original algorithms, evaluate experimental evidence, identify limitations and extract implementable ideas.
+
+For every promising method, establish:
+
+1. What problem does it solve?
+2. What is the underlying mathematical or computational principle?
+3. What makes it different from existing approaches?
+4. What information does it require?
+5. What assumptions does it make?
+6. What are its safety and accuracy properties?
+7. What computational overhead does it introduce?
+8. What does the original evaluation demonstrate?
+9. What limitations remain?
+10. Can it be applied to RWX under the official rules?
+11. How would we improve or adapt it?
+12. How could we verify its value in Phase 2?
+
+Our objective is to transform research into competitive engineering intelligence.
+
+Do not build the product during P05.
+
+---
+
+# 2. RESEARCH SOURCE HIERARCHY
+
+Investigate sources in this order:
+
+1. Original academic papers.
+2. Conference and journal publications.
+3. arXiv preprints.
+4. Author-maintained research repositories.
+5. Replication packages.
+6. Official algorithm documentation.
+7. Established technical implementations.
+8. Reputable secondary literature reviews.
+
+Prioritize ACM, IEEE, Springer, Elsevier, USENIX, ISSTA, ICSE, FSE, ASE and original university research repositories where relevant.
+
+For every paper record:
+
+- Full title.
+- Authors.
+- Publication date.
+- Venue.
+- DOI or arXiv identifier.
+- Original publication URL.
+- Author repository.
+- Replication package.
+- Dataset availability.
+- Code availability.
+- License.
+- Reproducibility status.
+
+Read the actual paper or full available technical text.
+
+Do not rely exclusively on search-result abstracts or another AI's summary.
+
+---
+
+# 3. RESEARCH AREA A — REGRESSION-TEST SELECTION FOUNDATIONS
+
+Investigate the foundational research.
+
+Required starting references:
+
+A. Rothermel and Harrold (1997):
+A Safe, Efficient Regression Test Selection Technique.
+
+DOI:
+https://doi.org/10.1145/248233.248262
+
+B. Rothermel and Harrold (1996):
+Analyzing Regression Test Selection Techniques.
+
+Investigate the formal properties and evaluation criteria of safe regression-test selection.
+
+C. Yoo and Harman (2012):
+Regression Testing Minimization, Selection and Prioritization: A Survey.
+
+DOI:
+https://doi.org/10.1002/stvr.430
+
+D. Engström, Runeson and Skoglund:
+A Systematic Review on Regression Test Selection Techniques.
+
+DOI:
+https://doi.org/10.1016/j.infsof.2009.07.001
+
+Investigate:
+
+- Safe versus unsafe selection.
+- Test suite minimization.
+- Regression-test selection.
+- Test prioritization.
+- Modification identification.
+- Test adequacy.
+- Precision.
+- Recall.
+- Inclusiveness.
+- Computational cost.
+- Test execution savings.
+
+Explain the conceptual differences between these problem categories.
+
+Determine which research concepts are directly relevant to the official RWX scoring objective.
+
+---
+
+# 4. RESEARCH AREA B — PYTHON-SPECIFIC REGRESSION TEST SELECTION
+
+This is a high-priority area.
+
+Investigate the difficulties of regression-test selection in dynamically typed Python projects.
+
+Examine:
+
+- Dynamic typing.
+- Attribute resolution.
+- Method dispatch.
+- Inheritance.
+- Decorators.
+- Reflection.
+- Monkey patching.
+- Callbacks.
+- Dynamic imports.
+- Import-time execution.
+- Global variables.
+- Shared state.
+- Runtime name resolution.
+
+Determine why file-level analysis can select too many tests and why incomplete call graphs can miss relevant tests.
+
+## Mandatory paper: NameRTS
+
+Names Are All You Need: Effective and Safe Regression Test Selection for Python.
+
+Authors:
+You Wang, Michael Pradel, Zhongxin Liu.
+
+arXiv:
+https://arxiv.org/abs/2605.25356
+
+Research implementation:
+https://github.com/ZJU-CTAG/NameRTS
+
+Read the entire accessible paper and inspect the public research repository.
+
+Investigate these elements:
+
+1. Code-element extraction.
+2. Module nodes.
+3. Class nodes.
+4. Function nodes.
+5. Shared-variable nodes.
+6. Name nodes.
+7. Definition edges.
+8. Usage edges.
+9. Test-accessed names.
+10. Import graph.
+11. Dependency propagation.
+12. Reachability.
+13. Critical-function pruning.
+14. Context-aware pruning.
+15. Bytecode analysis.
+16. Incremental metadata.
+17. Safety and effectiveness.
+18. Experimental limitations.
+
+Understand the actual structure of its bipartite graph.
+
+Determine how the method reduces dependency over-expansion while preserving safety.
+
+Investigate its reported evaluation:
+
+- 500 commits.
+- 10 Python projects.
+- 69.90% average test-file skipping.
+- 45.59% end-to-end testing time reduction.
+- 99.6% affected-test safety.
+
+These are paper-reported results. Do not present them as RWX results.
+
+## Replication package investigation
+
+Study:
+- `parser.py`
+- `namebdp.py`
+- `bytecode.py`
+- `import_collector.py`
+- `instrumentor/`
+- `checksum.py`
+- `framework.py`
+- `evaluate.py`
+- `config.py`
+
+Understand the architecture and research implementation.
+
+Do not copy the complete implementation blindly.
+
+Inspect the repository's Apache 2.0 license, copyright notices, third-party dependencies and data licenses before proposing any reuse.
+
+The Buildathon's MIT-release requirement must be considered separately. Do not remove upstream attribution or assume that third-party code can simply be relicensed as MIT.
+
+## RWX-specific applicability questions
+
+Determine:
+
+- Does the pinned sqlglot version exhibit the relevant Python characteristics?
+- Can NameRTS-style name dependencies be extracted at build time?
+- Are its metadata requirements compatible with the competition?
+- Are runtime traces required?
+- Is baseline instrumentation allowed?
+- Are its pruning rules suitable for our permitted information?
+- Does the 20 MB repository constraint affect this approach?
+- What is the expected preprocessing cost?
+- Can a lightweight approximation provide similar structural benefits?
+
+Produce an applicability and limitation report.
+
+Do not assume NameRTS is our final algorithm.
+
+---
+
+# 5. RESEARCH AREA C — DYNAMIC DEPENDENCY ANALYSIS
+
+Investigate dynamic regression-test selection.
+
+Required starting point:
+
+Gligoric, Eloussi and Marinov (2015):
+Practical Regression Test Selection with Dynamic File Dependencies.
+
+Research approach: Ekstazi.
+
+Investigate:
+- Test execution dependencies.
+- File dependency tracking.
+- Dependency caching.
+- Incremental execution.
+- Cache invalidation.
+- Build and runtime overhead.
+- Safety guarantees.
+- Trade-offs between file-level and finer-grained dependencies.
+
+Understand the original experimental context.
+
+Do not assume results from Java/JUnit automatically transfer to Python/pytest.
+
+Identify which principles can be adapted to the RWX environment without violating its baseline-only and no-lookup restrictions.
+
+Explore other relevant studies of dynamic and hybrid regression-test selection.
+
+---
+
+# 6. RESEARCH AREA D — STATIC PROGRAM ANALYSIS
+
+Investigate:
+
+- Python AST parsing.
+- Bytecode analysis.
+- Control-flow graphs.
+- Data-flow graphs.
+- Call graphs.
+- Import graphs.
+- Symbol tables.
+- Name binding.
+- Scope resolution.
+- Inheritance.
+- Function and method dependencies.
+- Global-variable dependencies.
+- Forward and backward slicing.
+
+Evaluate the relative strengths and weaknesses of:
+
+1. File-level dependency analysis.
+2. Symbol-level dependency analysis.
+3. Function-level analysis.
+4. Call-graph analysis.
+5. Bytecode-based analysis.
+6. AST-based analysis.
+7. Hybrid static analysis.
+
+For each method, identify:
+- Required information.
+- Missing information.
+- False-positive sources.
+- False-negative sources.
+- Computational complexity.
+- Suitable application conditions.
+
+Investigate PyCG, DynaPyt or other research tools where relevant.
+
+Identify which ideas can be used to create general baseline dependency maps.
+
+---
+
+# 7. RESEARCH AREA E — GRAPH ALGORITHMS AND PROGRAM SLICING
+
+Investigate research and algorithms for representing code relationships.
+
+Potential graph designs:
+
+A. File dependency graph.
+
+B. Import graph.
+
+C. Symbol-definition graph.
+
+D. Symbol-usage graph.
+
+E. Bipartite code-element/name graph.
+
+F. Test/code coverage graph.
+
+G. Test/fixture relationship graph.
+
+H. Combined dependency graph.
+
+I. Program slicing graph.
+
+J. Incremental change-impact graph.
+
+For each representation specify:
+
+- Node types.
+- Edge types.
+- Directed or undirected relationships.
+- Edge semantics.
+- Construction process.
+- Reachability procedure.
+- Memory complexity.
+- Processing complexity.
+- Incremental-update characteristics.
+- Accuracy implications.
+
+Investigate:
+
+- Breadth-first search.
+- Depth-first search.
+- Strongly connected components.
+- Transitive reachability.
+- Graph pruning.
+- Reverse dependency indexes.
+- Bitset-based graph representations.
+- Incremental graph updates.
+- Program slicing.
+
+Identify where graph-based analysis adds value and where simple indexes or adjacency lists may be superior.
+
+---
+
+# 8. RESEARCH AREA F — COVERAGE-BASED TEST SELECTION
+
+Investigate:
+
+- Statement coverage.
+- Branch coverage.
+- Function coverage.
+- Class coverage.
+- File coverage.
+- Line coverage.
+- Test-to-code mappings.
+- Coverage matrix representation.
+- Coverage granularity.
+- Coverage-guided selection.
+- Coverage-based safe selection.
+- Coverage-based limitations.
+
+Investigate how baseline coverage can support change-impact analysis.
+
+Compare coarse file-level coverage with fine-grained function-level and line-level approaches.
+
+Identify whether hybrid static and coverage approaches offer better precision.
+
+Do not assume that high coverage automatically demonstrates semantic dependency.
+
+The actual relationship between a changed code element and a test must be examined carefully.
+
+---
+
+# 9. RESEARCH AREA G — TEST SELECTION, SAFETY AND UNCERTAINTY
+
+This area directly affects our scoring.
+
+The RWX rules impose a 300-second penalty whenever any failing test is missed for a commit.
+
+Therefore, investigate the relationship between:
+
+- Selection aggressiveness.
+- False positives.
+- False negatives.
+- Safety.
+- Precision.
+- Test execution cost.
+- Miss probability.
+- Conservative fallback.
+
+Develop mathematical models for expected score.
+
+Investigate:
+
+- Risk-aware selection.
+- Confidence-based dependency analysis.
+- Conservative static analysis.
+- Hybrid dependency propagation.
+- Uncertainty-aware selection.
+- Change-impact confidence.
+- Fallback selection.
+- Safe over-approximation.
+
+Identify possible strategies where uncertainty results in broader test selection.
+
+Do not invent probability estimates.
+
+Distinguish formal guarantees from statistical estimates.
+
+Every proposed uncertainty model must explain how it would be calibrated and validated.
+
+---
+
+# 10. RESEARCH AREA H — TEST SCHEDULING AND PARALLEL OPTIMIZATION
+
+Investigate the scheduling problem created by the RWX scoring function.
+
+Relevant constraints:
+
+- Up to eight workers.
+- Two seconds of cost per nonempty worker.
+- Worker execution load determines the busiest-worker component.
+- CPU consumption also contributes to the score.
+- Runtime has a limited CPU budget.
+
+Research:
+
+- Identical parallel-machine scheduling.
+- Makespan minimization.
+- Longest-processing-time-first.
+- Greedy load balancing.
+- Multiprocess overhead.
+- Worker startup overhead.
+- Communication overhead.
+- CPU contention.
+- Adaptive worker count.
+- Test duration prediction.
+- Bin packing approximations.
+
+Compare approaches mathematically.
+
+Determine whether using all eight workers is always optimal.
+
+It must not be assumed.
+
+Understand the difference between:
+- Selecting a test.
+- Prioritizing a test.
+- Assigning a test to a worker.
+- Ordering tests within a worker.
+
+These are different optimization decisions.
+
+---
+
+# 11. RESEARCH AREA I — TEST PRIORITIZATION VERSUS SELECTION
+
+Investigate modern test prioritization literature.
+
+Required starting paper:
+
+Revisiting Test-Case Prioritization on Long-Running Test Suites (ISSTA 2024).
+
+DOI:
+https://doi.org/10.1145/3650212.3680307
+
+This study examines 59 test-case prioritization techniques and reports that prioritizing faster tests that recently failed performed particularly well in its long-running CI dataset.
+
+Determine:
+
+1. What prioritization optimizes.
+2. What selection optimizes.
+3. Whether execution order can affect RWX's score.
+4. Whether the challenge provides relevant historical failure data.
+5. Whether the research assumptions transfer.
+6. Whether worker allocation makes prioritization useful.
+7. Which methods should be rejected as irrelevant.
+
+Do not import research findings just because they sound promising.
+
+---
+
+# 12. RESEARCH AREA J — EMPIRICAL STUDIES AND REPRODUCIBILITY
+
+Investigate papers and datasets that provide reproducible experimental results.
+
+Prioritize studies reporting:
+
+- Real-world projects.
+- Multiple revisions.
+- Multiple commits.
+- Ground-truth affected tests.
+- Complete test suites.
+- Runtime measurements.
+- CPU overhead.
+- Memory overhead.
+- Safety metrics.
+- Effectiveness metrics.
+- Ablation studies.
+- Statistical variation.
+
+For each important paper determine:
+
+- Is the dataset available?
+- Is the code available?
+- Can the results be reproduced?
+- Does the paper evaluate Python?
+- Does it evaluate a comparable project size?
+- Is its test execution environment comparable?
+- What are the threats to validity?
+
+A result from a different programming language, dataset or runtime is not automatically transferable.
+
+---
+
+# 13. SCIENTIFIC COMPARISON FRAMEWORK
+
+For each candidate method, create a research comparison table.
+
+| Criterion | Required analysis |
+|---|---|
+| Method | Algorithm name |
+| Granularity | File, function, symbol, line or graph node |
+| Analysis | Static, dynamic or hybrid |
+| Input | Required metadata |
+| Safety | Formal, empirical or unverified |
+| Precision | Unnecessary-test reduction |
+| Overhead | Preprocessing and execution cost |
+| Scalability | Behaviour as project size increases |
+| Reproducibility | Available code and dataset |
+| Python applicability | Direct, adapted or unsuitable |
+| RWX compliance | Allowed, prohibited or uncertain |
+| Integration effort | Low, medium or high |
+| Expected value | Hypothesized scoring benefit |
+
+Use a consistent evidence standard.
+
+---
+
+# 14. RESEARCH-TO-ENGINEERING TRANSLATION
+
+This is the most important deliverable.
+
+Every promising paper or algorithm must be converted into an engineering hypothesis.
+
+For each candidate:
+
+1. Research finding.
+2. Underlying mechanism.
+3. Relevant RWX requirement.
+4. Proposed adaptation.
+5. Required input data.
+6. Required precomputed artifacts.
+7. Official compliance check.
+8. Computational cost.
+9. Expected benefit.
+10. Potential failure.
+11. Phase 2 experiment.
+12. Objective pass/fail condition.
+
+Example investigation directions:
+
+- A lightweight Python name-dependency graph.
+- Coverage-supported dependency propagation.
+- Conservative static impact analysis.
+- Context-aware dependency pruning.
+- Incremental reachability.
+- Hybrid file-level and symbol-level analysis.
+- Uncertainty-aware full-test fallback.
+- Score-aware test worker scheduling.
+
+These are research hypotheses, not predetermined design decisions.
+
+Do not build anything in P05.
+
+---
+
+# 15. PAPER QUALITY AND PRIORITIZATION
+
+Classify research sources:
+
+TIER 1 — Directly relevant:
+Python regression-test selection and closely related research.
+
+TIER 2 — Strong technical relevance:
+Safe regression-test selection, dependency analysis and test impact analysis.
+
+TIER 3 — Supporting algorithms:
+Program slicing, graph reachability, static analysis and scheduling.
+
+TIER 4 — Adjacent research:
+Machine learning, test prioritization and broader intelligent software engineering.
+
+For every tier distinguish:
+
+- Original work.
+- Survey.
+- Peer-reviewed research.
+- Preprint.
+- Implementation report.
+- Industry case study.
+
+Do not equate popularity or publication recency with technical superiority.
+
+---
+
+# 16. COMPLIANCE AND INTELLECTUAL PROPERTY AUDIT
+
+For every implementation repository examine:
+
+- License.
+- Copyright.
+- Attribution requirements.
+- Third-party dependencies.
+- Data licenses.
+- Distribution requirements.
+
+The Buildathon requires MIT licensing of competition work.
+
+Investigate whether proposed reuse or modification of external code can satisfy that requirement.
+
+Do not assume Apache 2.0, MIT or other licenses are interchangeable.
+
+Prefer understanding and independently implementing algorithms where that is safer and faster.
+
+Respect the competition's prohibition on patch-to-failure-test lookup.
+
+A paper proposing historical failure-to-test mappings does not automatically establish that such mappings are permitted in RWX.
+
+Flag unresolved legal or competition-rule issues.
+
+---
+
+# 17. DOSSIER UPDATE
+
+Continue the cumulative P01–P04 research workspace.
+
+Add:
+
+11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/
+│
+├── 00_EXECUTIVE_RESEARCH_SUMMARY.md
+├── 01_RESEARCH_BIBLIOGRAPHY.csv
+├── 02_REGRESSION_TEST_SELECTION_FOUNDATIONS.md
+├── 03_PYTHON_REGRESSION_SELECTION.md
+├── 04_NAMERTS_DEEP_ANALYSIS.md
+├── 05_DYNAMIC_DEPENDENCY_RESEARCH.md
+├── 06_STATIC_ANALYSIS_RESEARCH.md
+├── 07_GRAPH_AND_PROGRAM_SLICING_RESEARCH.md
+├── 08_COVERAGE_BASED_SELECTION.md
+├── 09_RISK_AND_SAFETY_MODELS.md
+├── 10_TEST_SCHEDULING_RESEARCH.md
+├── 11_PRIORITIZATION_VS_SELECTION.md
+├── 12_EMPIRICAL_EVIDENCE_MATRIX.md
+├── 13_REPRODUCIBILITY_AND_LICENSE_AUDIT.md
+├── 14_RW​X_RESEARCH_TRANSFER_MATRIX.csv
+├── 15_ENGINEERING_HYPOTHESES.md
+├── 16_PHASE2_EXPERIMENT_QUEUE.md
+└── 17_UNRESOLVED_RESEARCH_QUESTIONS.md
+
+Update:
+- README.md
+- SOURCE_REGISTER.csv
+- DECISIONS.md
+- RISKS.md
+- EXECUTION_HISTORY.md
+- MANIFEST.json
+
+Preserve all earlier protocols.
+
+---
+
+# 18. REQUIRED DELIVERABLES
+
+Submit:
+
+1. Executive research summary.
+2. Prioritized research bibliography.
+3. Full analysis of the most relevant papers.
+4. NameRTS technical investigation.
+5. Python-specific analysis.
+6. Graph and static-analysis methods.
+7. Dynamic and hybrid analysis methods.
+8. Safety and uncertainty models.
+9. Scheduling and optimization research.
+10. Empirical evidence matrix.
+11. License and reproducibility audit.
+12. Research-to-RWX transfer matrix.
+13. Engineering hypotheses.
+14. Phase 2 experiment queue.
+15. Updated cumulative dossier.
+16. Updated manifest.
+
+---
+
+# 19. ACCEPTANCE GATE
+
+P05 is complete only when:
+
+- Primary research sources have been examined.
+- The foundational RTS literature has been investigated.
+- Python-specific techniques have been researched.
+- NameRTS has received a dedicated technical analysis.
+- Static, dynamic and hybrid approaches are compared.
+- Graph-based methods are evaluated.
+- Selection and prioritization are distinguished.
+- Scheduling and scoring implications are studied.
+- Research evidence and limitations are documented.
+- Licensing and reproducibility are considered.
+- Proposed ideas are translated into measurable Phase 2 experiments.
+- All important claims have traceable references.
+
+---
+
+# FINAL DIRECTIVE
+
+We are using scientific research as an engineering advantage.
+
+Do not collect papers just to fill a folder.
+
+Understand the mathematics.
+
+Understand the algorithms.
+
+Understand the assumptions.
+
+Understand the experimental evidence.
+
+Identify what is genuinely transferable to our exact Python regression-testing problem.
+
+Then discover where the existing methods can be combined, simplified or improved.
+
+Every research finding must move us closer to a faster, safer and more competitive RWX submission.
+
+P05 begins now.

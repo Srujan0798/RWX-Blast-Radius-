@@ -1,0 +1,3035 @@
+{
+ "retrieved_utc": "2026-11-21T10:19:44+00:00",
+ "results": [
+  {
+   "full_name": "13-pieces-teen/rwx-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/13-pieces-teen/rwx-blast-radius/main/README.md",
+   "readme_bytes": 8384,
+   "readme_sha256": "a1a79f300fec46afb35b13aa75a45d1ad13d7a219975b29c67bd044b9b8e26b4",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 6,
+    "D_ast": 2,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 7,
+    "I_historical_tia": 1,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 7,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "commit `5887d18e48f424245eec2d5527d15ef1d2242d79`, was scored on 2026-11-21: **471.7 seconds**. All three runs missed one commit, adding 300 seconds",
+    "to each run. Each displayed simulated total was 468.45 seconds; CPU was 3.29, 3.31 and 3.28 seconds."
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "13shreyansh/builders-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/13shreyansh/builders-blast-radius/main/README.md",
+   "readme_bytes": 3795,
+   "readme_sha256": "12ec1d0bf6a18b877543084aa97468dd384f6a76a65882b9fe3bef4e1e1c83a1",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 2,
+    "C_coverage": 8,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 2,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 4,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "AbhirajTiwari12/blast-radius-selector",
+   "readme_url": "https://raw.githubusercontent.com/AbhirajTiwari12/blast-radius-selector/main/README.md",
+   "readme_bytes": 7158,
+   "readme_sha256": "2de94b17fb8361ceec0a412794cef0f50af814ec44532ca0f0fe8e45b6fb0895",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 6,
+    "C_coverage": 1,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 3,
+    "X_ml_model": 1
+   },
+   "score_excerpts": [
+    "`TestExecutor::test_execute_tpcds` / `test_execute_tpch` (21 s / 4 s, one unit per fixture",
+    "`TestExecutor::test_execute_tpcds` (21 s) and `test_execute_tpch` (4 s) replay whole TPC"
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "aghanem007/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/aghanem007/blast-radius/main/README.md",
+   "readme_bytes": 3957,
+   "readme_sha256": "6d27534293b254861ed20973f3bfe137350ae90d4300d9d07cf7e86023f23285",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 3,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "Lower simulated CI seconds wins. A missed failing test costs 300 s.",
+    "| sub-01 | | Run everything, best worker count (4) | 1104.5 s (0) | |"
+   ],
+   "team_excerpts": [
+    "# Blast Radius: Team 2696"
+   ]
+  },
+  {
+   "full_name": "akshayagg18/builders-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/akshayagg18/builders-blast-radius/main/README.md",
+   "readme_bytes": 4242,
+   "readme_sha256": "da37f23c5f33c3ea679476e724eaf2997c9a8d91ff5be17cb9032075c84854ba",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 11,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 3,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 12,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "| All tests, cost-optimal worker count | 1104.510 s | 0 |",
+    "| Coverage-guided optimized selector | **153.396 s** | **0** |"
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "Aman-Goswami2510/rwx-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/Aman-Goswami2510/rwx-blast-radius/main/README.md",
+   "readme_bytes": 5259,
+   "readme_sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "andrew-zhouu/builders-rwx-blast-radius-2026",
+   "readme_url": "https://raw.githubusercontent.com/andrew-zhouu/builders-rwx-blast-radius-2026/main/README.md",
+   "readme_bytes": 6071,
+   "readme_sha256": "839b002e2b477282a89792117e956a418f3b27051e632805558d9c3256ba9fc8",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 3,
+    "L_parallel_worker": 3,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "ankraj1234/blast-radius-selector",
+   "readme_url": "https://raw.githubusercontent.com/ankraj1234/blast-radius-selector/main/README.md",
+   "readme_bytes": 5259,
+   "readme_sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "anthonyteti/buildathon-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/anthonyteti/buildathon-blast-radius/main/README.md",
+   "readme_bytes": 7013,
+   "readme_sha256": "0a65638a44fdf39644b7c3c7509aa8790a3836bc130192fc14eef91271fe389b",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 7,
+    "C_coverage": 9,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 0,
+    "J_hybrid": 1,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 4,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "aqeelabpro/blast-radius-fast",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "aqeelabpro/rwx-blast-radius-fast",
+   "readme_url": "https://raw.githubusercontent.com/aqeelabpro/rwx-blast-radius-fast/main/README.md",
+   "readme_bytes": 436,
+   "readme_sha256": "caecda0321bee861c38e959a5ba7eb8d3905818ddcb19127e41aa0acf0f4f40f",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 4,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- Zero external dependencies (< 0.05s CPU runtime)"
+   ],
+   "team_excerpts": [
+    "# RWX - Blast Radius (Team FAST)"
+   ]
+  },
+  {
+   "full_name": "arnabxero/xero-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/arnabxero/xero-blast-radius/master/README.md",
+   "readme_bytes": 2897,
+   "readme_sha256": "85c03a4e5951794f46f04ce8ce544596411e553aa13ae59b48a217d4ba8590b8",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 3,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 2,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": [
+    "# Team-Xero: Blast Radius selector"
+   ]
+  },
+  {
+   "full_name": "arnav-goel05/rwx-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/arnav-goel05/rwx-blast-radius/main/README.md",
+   "readme_bytes": 2528,
+   "readme_sha256": "37b5b1c943dd5df6cd550ca47f326f51cd05bad636803c831eac902bf0753e8a",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 5,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "AsymmetricalPBJ/Build26-Asymmetrical-RWX",
+   "readme_url": "https://raw.githubusercontent.com/AsymmetricalPBJ/Build26-Asymmetrical-RWX/main/README.md",
+   "readme_bytes": 5259,
+   "readme_sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "BarsbekU/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/BarsbekU/blast-radius/main/README.md",
+   "readme_bytes": 3488,
+   "readme_sha256": "b51e96377a7851bccd552788400be6ae83abe1aff4a2c0cae744d0db0585083c",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "Borovail/rwx-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/Borovail/rwx-blast-radius/main/README.md",
+   "readme_bytes": 4973,
+   "readme_sha256": "7f4b2cd8257737e4a558ba21b8ab86211fd874a937b7d231e0bdcea97d14644c",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 3,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 1,
+    "J_hybrid": 1,
+    "K_runtime_aware": 2,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "BSV22/RWX-Blast-Radius",
+   "readme_url": "https://raw.githubusercontent.com/BSV22/RWX-Blast-Radius/main/README.md",
+   "readme_bytes": 5259,
+   "readme_sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "buidangnguyen05/builders-buildathon-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/buidangnguyen05/builders-buildathon-blast-radius/main/README.md",
+   "readme_bytes": 5496,
+   "readme_sha256": "c18cd2158a74abb0532df740992957d6a401ad6eb5825ba21559b2813635afed",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 2,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 2,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "across up to 8 workers. Run less and you win; miss a failing test and it costs 300 s.",
+    "| Starter baseline (run everything on 3 workers) | **1210.470 s** on the 30 sample commits, 0 misses, CPU about 0.09 s |",
+    "| Board | **v2.3 (`b16c622`): 206.1 s**; v2.2 (`3ffec2e`): **205.8 s, rank 19 of 91** on the practice board (hidden pretests; th",
+    "e final is rejudged on a complete set). Baseline there is 1614.1 s, best 168.9 s |",
+    "| Our selector | **v2: 191.257 s, 0 misses** on the sample (starter 1210.470), CPU about 0.4",
+    "rate, which is about 25 s per commit of unmeasured risk (a miss costs 300 s). `tools/eval.py` therefore prints a"
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "ByteForge1729/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/ByteForge1729/blast-radius/main/README.md",
+   "readme_bytes": 4830,
+   "readme_sha256": "da066313e23ae154ce831851a39afdbd90a46ba5417753df1b76a95fdb2aa355",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 2,
+    "C_coverage": 7,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 9,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "n and how to split them across up to 8 workers. Every missed failing test costs 300 s, and every selected test costs its runtime, so the goal is",
+    "| v1 `c46568b` | 497.0 s | 495.6 s | 1.4 s | 1 |",
+    "| v4 `b085d47` | 196.9 s | 195.0 s | 1.9 s | 0 |",
+    "| v6 `298a323` | 192.7 s | 184.8 s | 7.9 s | 0 |",
+    "| v7 `9831f14` | 187.3 s | 184.8 s | 2.5 s | 0 |"
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "CalvinChristofan/blast-radius-selector",
+   "readme_url": "https://raw.githubusercontent.com/CalvinChristofan/blast-radius-selector/main/README.md",
+   "readme_bytes": 5329,
+   "readme_sha256": "67ae5552327b82be4d2e49c502fc7e89ec0d2b58bb1e329470aaf15641d28ae9",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "CandyOre/Buildathon-RWX-Blast-Radius",
+   "readme_url": "https://raw.githubusercontent.com/CandyOre/Buildathon-RWX-Blast-Radius/main/README.md",
+   "readme_bytes": 13016,
+   "readme_sha256": "263c2be2761e82c7716b0e97e9f3b31c57a0b10623a803a843fdc3e5debcc6fa",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 5,
+    "C_coverage": 19,
+    "D_ast": 0,
+    "E_symbol_level": 1,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 0,
+    "J_hybrid": 2,
+    "K_runtime_aware": 3,
+    "L_parallel_worker": 20,
+    "X_ml_model": 1
+   },
+   "score_excerpts": [
+    "dependently frozen mixed patches, the three-run local median including CPU is **170.711 seconds**, down from 303.137 seconds in a clean-build compariso",
+    "The full-suite comparison uses four workers and reaches the lower bound of 36.817 seconds per patch. Run it with `--all-tests`.",
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "cet3res/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/cet3res/blast-radius/main/README.md",
+   "readme_bytes": 7287,
+   "readme_sha256": "fa0891853931506d07cf267ef56c196b2dff3bb775653aa6b5da5e0a77a4fbf2",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 8,
+    "D_ast": 0,
+    "E_symbol_level": 1,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 0,
+    "J_hybrid": 1,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 12,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "imulated CI seconds, lower is better: busiest worker seconds + 2 s per worker + 300 s per missed failing commit + CPU seconds. Baseline (every te",
+    "st on 3 workers) is 1614.1 s.",
+    "- v0: starter selector, runs every test on 3 workers (1210.5 s on the 30 sample commits)",
+    "- v1: function-level coverage map (556.0 s)",
+    "f, statement-level coverage, import-state fingerprints, operand-type profile: **115.6 s, 0 misses** on the sample; 0 misses on 364 synthetic change"
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "chenmingxiao938-boop/rwx-blast-radius-2026",
+   "readme_url": "https://raw.githubusercontent.com/chenmingxiao938-boop/rwx-blast-radius-2026/main/README.md",
+   "readme_bytes": 5259,
+   "readme_sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "colinbenaissa/blast-radius-selector",
+   "readme_url": "https://raw.githubusercontent.com/colinbenaissa/blast-radius-selector/main/README.md",
+   "readme_bytes": 15169,
+   "readme_sha256": "11f00a7a942bd4a7aa26a5f65c0c2ddc51495bfcbfe4ea87a3776f32777ada7e",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 4,
+    "C_coverage": 3,
+    "D_ast": 2,
+    "E_symbol_level": 1,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 3,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 5,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "dennis711/Buildathon",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "dennis711us/Buildathon",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "EkagraAgarwal/boilerbuild-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/EkagraAgarwal/boilerbuild-blast-radius/main/README.md",
+   "readme_bytes": 2598,
+   "readme_sha256": "11ed9f35a7d6e77a66177493744a8dac949d1dac9ad84621523688e64ff58087",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 3,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 1,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 3,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "ela57/RWX",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "ElMehdi02/rwx-blast-radius",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "ErikUmble/buildathon-blast-radius",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "explorer-skp/buildathon-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/explorer-skp/buildathon-blast-radius/main/README.md",
+   "readme_bytes": 2919,
+   "readme_sha256": "1fe214c11b91ccedc9d40a8b107a1742754bad7d6574746db7320748f0f6c1c7",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 4,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 4,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": [
+    "# Blast Radius entry (team explorer-skp)"
+   ]
+  },
+  {
+   "full_name": "f20230006-sketch/rwx-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/f20230006-sketch/rwx-blast-radius/main/README.md",
+   "readme_bytes": 2130,
+   "readme_sha256": "de70c4e67591098a1d048b1d7b9f06b524ba93d1bb293e57a2156ee16f73b80c",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 5,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 7,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "FatihBerkeInan/pulselogic-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/FatihBerkeInan/pulselogic-blast-radius/main/README.md",
+   "readme_bytes": 695,
+   "readme_sha256": "efd051735b20666bf4462121549457dc4522fd1ca9ccb5679f5fddd45ba0cc6e",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 1,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "fernando-ace/Buildathon_RWX_Blast_Radius",
+   "readme_url": "https://raw.githubusercontent.com/fernando-ace/Buildathon_RWX_Blast_Radius/master/README.md",
+   "readme_bytes": 7492,
+   "readme_sha256": "cd28cfd793a51277839f77b5a2403159f9558c7adc7c5d846bd1834b517af02e",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 4,
+    "C_coverage": 7,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 1,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 11,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "gatlegames97/Blast-Radius",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "h-ardy/buildathon-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/h-ardy/buildathon-blast-radius/main/README.md",
+   "readme_bytes": 3839,
+   "readme_sha256": "6de72083cc10767f61af391742217a2f08195061a9613368872032553808a70c",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 1,
+    "C_coverage": 2,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 5,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "Hermes-25/builders-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/Hermes-25/builders-blast-radius/main/README.md",
+   "readme_bytes": 21382,
+   "readme_sha256": "56dfcf2db19b4eb4edf6347704e3546d67b376e1f195a85083c810a028591c83",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 4,
+    "C_coverage": 8,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 5,
+    "I_historical_tia": 0,
+    "J_hybrid": 10,
+    "K_runtime_aware": 3,
+    "L_parallel_worker": 55,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "An earlier official practice revision scored 288.0 seconds with zero missed commits on three runs. The public samp",
+    "Three local runs under the official two-CPU limits each scheduled 98.011 seconds and missed zero of the 30 public commits. Median total",
+    "time including selector CPU was 106.234 seconds. Running the same scheduler on only the public failing",
+    "all 248 failures from complete suite runs. The six multi-file edits above cost 152.132 seconds for the preceding official revision and 98.388 seconds",
+    "ged caller and callee remained the costliest selection there. Its schedule cost 36.817 seconds against 6.633 seconds using only its known failures.",
+    "e 72-patch mixed workload, median total time including CPU fell from 647.120 to 615.686 seconds. Median scheduled time fell from 617.921 to 590.096. On"
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "himagna16/blast-radius-selector",
+   "readme_url": "https://raw.githubusercontent.com/himagna16/blast-radius-selector/main/README.md",
+   "readme_bytes": 3061,
+   "readme_sha256": "9c43ad7ee1d776031f188d749883d79f99bba8395900ea270b5433b4af5c893f",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 1,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 1,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 5,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "himanshu-thalor/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/himanshu-thalor/blast-radius/main/README.md",
+   "readme_bytes": 5264,
+   "readme_sha256": "4a2b8cba67af4724ca48208db37190a081c0fae86628148e14778781a4255114",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 3,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "Hiresh2007/buildathon-rwx-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/Hiresh2007/buildathon-rwx-blast-radius/main/README.md",
+   "readme_bytes": 7327,
+   "readme_sha256": "ac315407b1502592073723bcac9f973efb5f55c8d900ce4af7fe39b1c56dd8d7",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 2,
+    "C_coverage": 3,
+    "D_ast": 0,
+    "E_symbol_level": 5,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 3,
+    "I_historical_tia": 0,
+    "J_hybrid": 2,
+    "K_runtime_aware": 2,
+    "L_parallel_worker": 14,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "s that failed to import, in 79.431 simulated seconds. The previous version took 251.008 seconds on the same changes.",
+    "ck values and function defaults produced 39 failing pairs. One matched run took 93.792 seconds including selector CPU, compared with 264.686. Both bat"
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "hrishitaa-p/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/hrishitaa-p/blast-radius/main/README.md",
+   "readme_bytes": 2742,
+   "readme_sha256": "41cc977a60f6353a753753187d99b9b0869b859abf3076b4eb96729af3c03bf5",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 9,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 1,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 9,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "jacobcorbett/buildathon-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/jacobcorbett/buildathon-blast-radius/main/README.md",
+   "readme_bytes": 2560,
+   "readme_sha256": "8a20c059d05e97c77d10f4cfa193ea4c150f29e96f965a1ee79c17ac2d630de6",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 5,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 1,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 3,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "Jaelucard/joinbuilders-mech-royale",
+   "readme_url": "https://raw.githubusercontent.com/Jaelucard/joinbuilders-mech-royale/master/README.md",
+   "readme_bytes": 2748,
+   "readme_sha256": "3fdbc4e6941adea6c5cd23843d2af9b056b108d2a31fef4b80e21d37110bad2a",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 1,
+    "G_slicing": 2,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- [`src/world.rs`](src/world.rs) \u2014 Persistent enemy tracking (18 s memory, laser charge/cooldown tracking, rear-damage trackin"
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "jklein07/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/jklein07/blast-radius/master/README.md",
+   "readme_bytes": 8415,
+   "readme_sha256": "ddf1d69e344d51ba2ec639c6d7f7ab415ac2323261696f6a1cb8ed3d29a88bc0",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 4,
+    "C_coverage": 5,
+    "D_ast": 2,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 6,
+    "X_ml_model": 1
+   },
+   "score_excerpts": [
+    "margin; 15 s for class setup); a test that runs out of time is kept,"
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "joshuamuellenbach25/RWX---Blast-Radius",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "JuanQuenga/buildathon-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/JuanQuenga/buildathon-blast-radius/main/README.md",
+   "readme_bytes": 3652,
+   "readme_sha256": "37018fbb518ca21c7057390c66618aa5c4295f33a29d4938628827da99af0aa7",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 0,
+    "C_coverage": 3,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 0,
+    "J_hybrid": 1,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 9,
+    "X_ml_model": 1
+   },
+   "score_excerpts": [
+    "The full-suite fallback on the official catalog is 4 workers at 36.817 s per",
+    "patch, which is the lower bound: the longest test, 28.817 s, plus 4 \u00d7 2 s."
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "jvenkumahanthi-coder/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/jvenkumahanthi-coder/blast-radius/main/README.md",
+   "readme_bytes": 2515,
+   "readme_sha256": "fc0490d801d93d3547b7f55aa37fb242ebf50490465762fc4a26119c2df02e65",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 2,
+    "C_coverage": 5,
+    "D_ast": 1,
+    "E_symbol_level": 1,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 4,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "JWHaan/shrapnel",
+   "readme_url": "https://raw.githubusercontent.com/JWHaan/shrapnel/main/README.md",
+   "readme_bytes": 2537,
+   "readme_sha256": "b9dd05c6d74311941872a304c23734774796aaed7ca5ce54df3dcc1314dcc646",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 4,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "Kalyan-Lankireddy/buildathon-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/Kalyan-Lankireddy/buildathon-blast-radius/main/README.md",
+   "readme_bytes": 3090,
+   "readme_sha256": "c5f681ba1b39e6f14c77b85f26af3c855ac2ddde663f90b9fa8e38afe782b09e",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 3,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "A commit costs its busiest worker's recorded seconds plus 2 s per worker, plus 300 s when a"
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "kcv1379/blast-radius-rwx",
+   "readme_url": "https://raw.githubusercontent.com/kcv1379/blast-radius-rwx/main/README.md",
+   "readme_bytes": 2782,
+   "readme_sha256": "60decd2e66433de678da18373a3d36eb0f1cdce06d31430fca3294ed6ca11d46",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 4,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 2,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 7,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "to split them over at most 8 workers (cost = busiest worker + 2 s per worker, +300 s"
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "KennethLei1492/RWX---Blast-Radius",
+   "readme_url": "https://raw.githubusercontent.com/KennethLei1492/RWX---Blast-Radius/main/README.md",
+   "readme_bytes": 5363,
+   "readme_sha256": "c5495f8bb53a49a673ba86c0ca46e9eced41597bfd849be0c33cb7ae85b752dc",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 5,
+    "C_coverage": 1,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 0,
+    "J_hybrid": 1,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 5,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "kieranbrennan1/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/kieranbrennan1/blast-radius/main/README.md",
+   "readme_bytes": 4425,
+   "readme_sha256": "529538b1178b4682287f89a4866b64ec6c407197d4a3ce4d1c83558b45b17067",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 1,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 1,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "kkilborn25/RWX-BlastRadius",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "koillea/rwx-blast-radius-v1",
+   "readme_url": "https://raw.githubusercontent.com/koillea/rwx-blast-radius-v1/main/README.md",
+   "readme_bytes": 8586,
+   "readme_sha256": "93fff48c49ca43c7f48890fa55a7bebfe4d0c6ff2d38e6615dbf89cb9446b0c9",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 9,
+    "C_coverage": 3,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 7,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "o 8 workers, minimising simulated CI seconds (busiest worker + 2 s per worker + 300 s per missed failing commit + CPU time).",
+    "pyproject.toml, setup.cfg, unknown files) runs every test, because a run-all (~37 s) is far cheaper than a miss (300 s)."
+   ],
+   "team_excerpts": [
+    "st Radius \u2014 test selection for sqlglot (team Goonies)"
+   ]
+  },
+  {
+   "full_name": "kundansai-138/ec63ea9762c1f05a5815fe38c2b79b39",
+   "readme_url": "https://raw.githubusercontent.com/kundansai-138/ec63ea9762c1f05a5815fe38c2b79b39/main/README.md",
+   "readme_bytes": 24853,
+   "readme_sha256": "61686347cd9b2b0fc90fdb17b3bd52aedabf370726d9474b75334390b4b02b43",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 23,
+    "D_ast": 1,
+    "E_symbol_level": 2,
+    "F_dependency_graph": 1,
+    "G_slicing": 0,
+    "H_dynamic_execution": 2,
+    "I_historical_tia": 1,
+    "J_hybrid": 7,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 16,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "official practice result supplied by the user, for `d7cc934`, was 328.4 seconds",
+    "`test_execute_tpcds` (21.5 s) is the most expensive test that patches reach,",
+    "test it never judged stays selected. Verification stops 150 seconds after"
+   ],
+   "team_excerpts": [
+    "Publish this repository under your own team's public GitHub account, keeping the"
+   ]
+  },
+  {
+   "full_name": "Kushal343/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/Kushal343/blast-radius/main/README.md",
+   "readme_bytes": 3216,
+   "readme_sha256": "684f68e812eb0920584f861855a52ba78950025c13450dbd0eda7813720aff96",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 4,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 1,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 4,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "LAPR17/rwx-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/LAPR17/rwx-blast-radius/main/README.md",
+   "readme_bytes": 5259,
+   "readme_sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "loveconnor/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/loveconnor/blast-radius/main/README.md",
+   "readme_bytes": 6675,
+   "readme_sha256": "8f9f37ca1a13d2e63968ef695bf571765751cd5e99a5528310cf349b321db599",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 5,
+    "C_coverage": 6,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 9,
+    "X_ml_model": 1
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "MahnoorKhan-1/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/MahnoorKhan-1/blast-radius/main/README.md",
+   "readme_bytes": 5259,
+   "readme_sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "Masudali23/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/Masudali23/blast-radius/main/README.md",
+   "readme_bytes": 6094,
+   "readme_sha256": "4f3ac44f51932611abc5e5e527fdae0513c3e08f77bb263fad8fe93cd7458941",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 3,
+    "C_coverage": 5,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 2,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 10,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "MeeksonJr/rwx-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/MeeksonJr/rwx-blast-radius/master/README.md",
+   "readme_bytes": 137,
+   "readme_sha256": "07baac553095863e35ab8ea07b27fb0e2af0eb6867b9e1b862caa816c64e9e07",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "michal-matusik/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/michal-matusik/blast-radius/claude/README.md",
+   "readme_bytes": 5963,
+   "readme_sha256": "ae9532a5ad1cea0a949bf936a6a3a539eb61553fe20150905fb238cc38d35daf",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 2,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "mike200004/blast-radius-sel",
+   "readme_url": "https://raw.githubusercontent.com/mike200004/blast-radius-sel/main/README.md",
+   "readme_bytes": 1798,
+   "readme_sha256": "6ce81f5da34d0e48b8a3081f7d6c648b4956dab1e147ba117227c211945cdb78",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 1,
+    "D_ast": 0,
+    "E_symbol_level": 1,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 3,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "MilkteaMon/rwx-blast-radius",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "muha-0/rwx-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/muha-0/rwx-blast-radius/master/README.md",
+   "readme_bytes": 2966,
+   "readme_sha256": "b9d7e80be3f1b744bf75794f86c840ed5dc647fea2c8b9e28b49d3e89af9c1ff",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 2,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 3,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": [
+    "# Blast Radius entry (team HIL)"
+   ]
+  },
+  {
+   "full_name": "nave-neptunus/databricksTrack-Joinbuilders",
+   "readme_url": "https://raw.githubusercontent.com/nave-neptunus/databricksTrack-Joinbuilders/main/README.md",
+   "readme_bytes": 5051,
+   "readme_sha256": "5cba2cbf6bd9823e5c2ab5e88e0cfb686792556eb9566cfa68e6e5503103eb8e",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "NecritsSoup/blast-radius-buildathon-2026",
+   "readme_url": "https://raw.githubusercontent.com/NecritsSoup/blast-radius-buildathon-2026/main/README.md",
+   "readme_bytes": 6448,
+   "readme_sha256": "b95c82d090a0be255efc0d044f253285ba40490467edd0efb87ac30b01ad5432",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 1,
+    "C_coverage": 7,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 3,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 3,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "| Above plus operand-domain equivalence (practice submission, 225.4 s on the board) | 128.496 | 0 |",
+    "40 s and run three times with the scorer's exact `docker run` flags: 109.749 s",
+    "comparison the practice submission's image used 0.69 s on the sample in the same",
+    "setup (1.23 s on the board's hidden batch).",
+    "interpreter are never dropped. A 95 s wall budget keeps the batch within the"
+   ],
+   "team_excerpts": [
+    "No testmon source or another team's implementation was copied."
+   ]
+  },
+  {
+   "full_name": "NhatUndeath/blast-radius-rwx",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "niranjankumarnk/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/niranjankumarnk/blast-radius/main/README.md",
+   "readme_bytes": 4085,
+   "readme_sha256": "77b144506bf5a7bb3ac1d4e2adfbd78b7c514915d3401aa22f735ad213f80734",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 3,
+    "C_coverage": 4,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 1,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 1,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "NotACheeto/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/NotACheeto/blast-radius/main/README.md",
+   "readme_bytes": 5259,
+   "readme_sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "orbitautomation/buildathon-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/orbitautomation/buildathon-blast-radius/main/README.md",
+   "readme_bytes": 11219,
+   "readme_sha256": "8941a440bcc6be9070ff263d6b7a75aa9eccdf5dd9606036aaae47f6879bcaba",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 4,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 3,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 7,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "300 s, so every shortcut here has to be justified by evidence, no",
+    "three TPC executor tests cost 21.5 s, 3.9 s and 3.5 s. Instead of running"
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "osunmo/blast-radius-candidate",
+   "readme_url": "https://raw.githubusercontent.com/osunmo/blast-radius-candidate/main/README.md",
+   "readme_bytes": 5715,
+   "readme_sha256": "61bb6f5e5242935baeb81f6669ad2d05135c2515958c104957c871d940ea7cdf",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 1,
+    "J_hybrid": 1,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 5,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": [
+    "he chosen commit and its history to the team's public GitHub repository, then enter the repository URL a"
+   ]
+  },
+  {
+   "full_name": "ourux/RWX-Blast-Radius",
+   "readme_url": "https://raw.githubusercontent.com/ourux/RWX-Blast-Radius/main/README.md",
+   "readme_bytes": 2102,
+   "readme_sha256": "ddffb8475b14415f34306d90934b0a1268c134718e6289e213dbb6be1a18b858",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 5,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 4,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "5. Anything unknown falls back to running more, up to everything. A miss costs 300 s."
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "Peezy0/blast-radius-buildathon",
+   "readme_url": "https://raw.githubusercontent.com/Peezy0/blast-radius-buildathon/claude/bootstrap-coverage/README.md",
+   "readme_bytes": 3443,
+   "readme_sha256": "2c99b7b41f9902600fb97bb125c5a773a49d6f9b6b7466ce5bcd1819ac5813fa",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 12,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "PhoebeY05/blast-radius-selector",
+   "readme_url": "https://raw.githubusercontent.com/PhoebeY05/blast-radius-selector/main/README.md",
+   "readme_bytes": 8610,
+   "readme_sha256": "32b508c32376a12198d665ddde371f823303941cf2de4a1be4e59a767643b91a",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 5,
+    "C_coverage": 5,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 1,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 11,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "| Starter (all tests) | 1210.5 s | 0 |",
+    "| File-level | 412.8 s | 0 |",
+    "| + no-op detection | 321.3 s | 0 |",
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "the pinned commit. Nothing comes from a team-controlled address, so the",
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one."
+   ]
+  },
+  {
+   "full_name": "Prakprogrammer/blast-radius-apk",
+   "readme_url": "https://raw.githubusercontent.com/Prakprogrammer/blast-radius-apk/main/README.md",
+   "readme_bytes": 1831,
+   "readme_sha256": "946a4fc796075798fe355977c6aa2bc44ab03b3ed0c5e4f9e1bf95ac6f6ca7ed",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 3,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": [
+    "# Blast Radius entry (team APK)"
+   ]
+  },
+  {
+   "full_name": "PRANAW2004/RWX---Blast-Radius---Team-Worst-Case",
+   "readme_url": "https://raw.githubusercontent.com/PRANAW2004/RWX---Blast-Radius---Team-Worst-Case/master/README.md",
+   "readme_bytes": 6338,
+   "readme_sha256": "bbce499defc1677800ed8551d78658eb06fc90a485d48efba7f9c27876dfe2f3",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 4,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "# Team Worst Case \u2014 Blast Radius",
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one."
+   ]
+  },
+  {
+   "full_name": "Qua5eyeNimbl/rwx-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/Qua5eyeNimbl/rwx-blast-radius/main/README.md",
+   "readme_bytes": 5429,
+   "readme_sha256": "c2cb1737d9be48486ab1e3ea05e597ed3144da603212463d65c2194f7375a815",
+   "category_hits": {
+    "A_file_based": 2,
+    "B_test_import_mapping": 1,
+    "C_coverage": 2,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 0,
+    "J_hybrid": 1,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 2,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- Prioritize reducing **misses** (300 seconds each), not just reducing the number of selected tests."
+   ],
+   "team_excerpts": [
+    "# RWX Blast Radius \u2014 Team Starter (v0.1)",
+    "sandbox run remain to be tested by the team.",
+    "## Team setup \u2014 Windows 11"
+   ]
+  },
+  {
+   "full_name": "rafigmammadov/rwx-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/rafigmammadov/rwx-blast-radius/main/README.md",
+   "readme_bytes": 6327,
+   "readme_sha256": "92c4c5739617ba1efb5be23f67ca8a65698cb2f724fa83347e3abc19bd466f89",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 2,
+    "C_coverage": 14,
+    "D_ast": 1,
+    "E_symbol_level": 3,
+    "F_dependency_graph": 1,
+    "G_slicing": 0,
+    "H_dynamic_execution": 3,
+    "I_historical_tia": 2,
+    "J_hybrid": 6,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 4,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "RagsNPaul/RWX-BlastRadius",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "Raiaaa17/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/Raiaaa17/blast-radius/main/README.md",
+   "readme_bytes": 5259,
+   "readme_sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "ramsha-codes/rwx-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/ramsha-codes/rwx-blast-radius/main/README.md",
+   "readme_bytes": 5259,
+   "readme_sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "Rebecca922/rwx-blast-radius",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "Rishi2005cs/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/Rishi2005cs/blast-radius/main/README.md",
+   "readme_bytes": 5259,
+   "readme_sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "Rizwanzaman70/Bizz01-BlastRadius",
+   "readme_url": "https://raw.githubusercontent.com/Rizwanzaman70/Bizz01-BlastRadius/main/README.md",
+   "readme_bytes": 11947,
+   "readme_sha256": "3235f6eefcb1001a713e03dbba623c74756792de6566f26a1177a75ae87a44bc",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 0,
+    "C_coverage": 17,
+    "D_ast": 1,
+    "E_symbol_level": 3,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 0,
+    "J_hybrid": 10,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 8,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "N=0` and collects per-test Python function-call coverage, with a time budget of 330 seconds.",
+    "Target: **100 s total on the official 30-commit sample**, including CPU tim",
+    "300 seconds, so minimizing tests without adequate coverage is count",
+    "cases. The build-time coverage collection limit is 330 seconds to leave room",
+    "submitting. The prior Docker score was 1609.320s with 5 misses.",
+    "approximately 94 seconds before CPU time, so this target leaves almost no"
+   ],
+   "team_excerpts": [
+    "ate a **public repository owned by your team** and place **the contents of this folder at the repository"
+   ]
+  },
+  {
+   "full_name": "roro2006/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/roro2006/blast-radius/feat/coverage-selector/README.md",
+   "readme_bytes": 1835,
+   "readme_sha256": "189a93e88bce86b2419d6ad82614b3928252580f164c1fc763fb49088db123ca",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 3,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 4,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "russel-gandhi/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/russel-gandhi/blast-radius/main/README.md",
+   "readme_bytes": 4011,
+   "readme_sha256": "9137a0911e4ebff12bf23b5902010488ecf41a73b373ac57ad4f358e765202f5",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 4,
+    "C_coverage": 3,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 3,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "SachinBudania781/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/SachinBudania781/blast-radius/main/README.md",
+   "readme_bytes": 1337,
+   "readme_sha256": "a0d5b826c973bbffe34e19fae30874fbb9d980fbf8bd11d905227b18d7e48d16",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 1,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 2,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "sandeepan-bora/rwx-blast-radius-solution",
+   "readme_url": "https://raw.githubusercontent.com/sandeepan-bora/rwx-blast-radius-solution/main/README.md",
+   "readme_bytes": 6714,
+   "readme_sha256": "6ad28c4ded12fe51f60c436bdcf4cee7d7abaf923cfb6435834adb7022e076c9",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 2,
+    "C_coverage": 16,
+    "D_ast": 0,
+    "E_symbol_level": 2,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 3,
+    "I_historical_tia": 0,
+    "J_hybrid": 3,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 12,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "96.21 s**. The separate class-ownership run also passed all 1,620 t",
+    "submission (`fa44e83`) exposed hidden-set blind spots and scored **1620.7 s**:",
+    "- Revised v2 practice score: **480.2 seconds**, with one missed commit."
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "shanmukha-here/eagle-eye-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/shanmukha-here/eagle-eye-blast-radius/main/README.md",
+   "readme_bytes": 12428,
+   "readme_sha256": "401d792796511a9b4e04cea71348ed9cf3fa232cb8994927b5cf52fc322a3dfb",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 2,
+    "C_coverage": 5,
+    "D_ast": 0,
+    "E_symbol_level": 1,
+    "F_dependency_graph": 3,
+    "G_slicing": 1,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 4,
+    "J_hybrid": 2,
+    "K_runtime_aware": 2,
+    "L_parallel_worker": 3,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "ShayonDhar/blast-radius-buildathon",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "shobhit1kapoor/blast-radius-impact-selector",
+   "readme_url": "https://raw.githubusercontent.com/shobhit1kapoor/blast-radius-impact-selector/main/README.md",
+   "readme_bytes": 7094,
+   "readme_sha256": "16ddf828225ecc87ba7597a6e71be8072346b4d243b65e305aabd205dc8d008b",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 4,
+    "D_ast": 1,
+    "E_symbol_level": 1,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 0,
+    "J_hybrid": 2,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 11,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "the 30 public practice patches. The selector used **0.407 CPU seconds**, for **141.976 seconds total** in that run. The live board's leader was at **1",
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "shravan-del/pinpoint-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/shravan-del/pinpoint-blast-radius/main/README.md",
+   "readme_bytes": 3677,
+   "readme_sha256": "12b56e3845512cc0dc6433d6953c44636b68e450ddcb63a87c1671372218d858",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 4,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 2,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "shubham-jadhav-FiatLux/blast-radius-selector",
+   "readme_url": "https://raw.githubusercontent.com/shubham-jadhav-FiatLux/blast-radius-selector/main/README.md",
+   "readme_bytes": 10729,
+   "readme_sha256": "288a6d7aa0ec56c29547ba9c0f796b111bf4c348635b60a55dd9484914f9dc1b",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 5,
+    "C_coverage": 1,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 2,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "`test_execute_tpcds` (21.5 s, most of the cost whenever it is selected) runs about a hun",
+    "On the kit's 30 sample commits: **102.1 s simulated, 0 misses**, using well under 1 s of CPU",
+    "for the whole batch. For comparison, running everything costs 1,104 s, and an oracle that knows the",
+    "failing tests costs 94.4 s."
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "ShukunZhang/blast-radius",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "skbgp/buildathon-rwx",
+   "readme_url": "https://raw.githubusercontent.com/skbgp/buildathon-rwx/main/README.md",
+   "readme_bytes": 6026,
+   "readme_sha256": "95dad817cb87ddafc47d05aa847107add0c5656a92b7555e8c555a4f254fdbbe",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 14,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 0,
+    "J_hybrid": 1,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 8,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "branch selection and companion file edits, simulated time fell from 342.715 to 123.997 seconds. Four additional seeded mutations scored 12.505 seconds"
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "solace4me/RWX_Blast_Radius",
+   "readme_url": "https://raw.githubusercontent.com/solace4me/RWX_Blast_Radius/master/README.md",
+   "readme_bytes": 5259,
+   "readme_sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "sophiayuanproj/RWX---Blast-Radius",
+   "readme_url": "https://raw.githubusercontent.com/sophiayuanproj/RWX---Blast-Radius/main/README.md",
+   "readme_bytes": 5556,
+   "readme_sha256": "68b7dadd470c3a47be0913bdcd24f3247ae327646b4c036fcb178c0d14de56ef",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 1,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 2,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 2,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "split them across CI workers. A missed failure costs 300 s, so the selector is built",
+    "28 s of CPU to about 3 s.",
+    "- Sample set, 30 commits: about 132 s simulated plus about 9 s CPU, with 0 misses. The",
+    "starter scores 1,614 s; an oracle that selects exactly the failing tests scores 94",
+    "On 70 such commits: 0 misses, 470 s simulated against an oracle of about 300 s.",
+    "Any change the maps cannot reason about selects everything. That costs about 37 s,"
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "Srujan0798/RWX-Blast-Radius-",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "SsjRaz/rwx-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/SsjRaz/rwx-blast-radius/main/README.md",
+   "readme_bytes": 1804,
+   "readme_sha256": "8dcfd77be675609e91637b48ebaa0dd2e57a7a33e438e0861a50cdf0555140d3",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 4,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "SteveWilsonK/blast-radius-selector",
+   "readme_url": "https://raw.githubusercontent.com/SteveWilsonK/blast-radius-selector/main/README.md",
+   "readme_bytes": 3318,
+   "readme_sha256": "3f5e73646f92ae119ac8d36039eec0655b96ea1ce9bf28313830f0440b225181",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 5,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "sumtingrong/rwx-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/sumtingrong/rwx-blast-radius/main/README.md",
+   "readme_bytes": 5259,
+   "readme_sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "tfeng12753/shrapnel",
+   "readme_url": "https://raw.githubusercontent.com/tfeng12753/shrapnel/main/README.md",
+   "readme_bytes": 10667,
+   "readme_sha256": "21d31846e4b37727d3172241b749ad656f4881063f9ed71453fbfa5cb0debb34",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 3,
+    "D_ast": 2,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 1,
+    "I_historical_tia": 2,
+    "J_hybrid": 2,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 8,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "ubmission project for the sqlglot test-selection challenge. The target is below 100 seconds.",
+    "| Public sample score | 166.316 s simulated, 0 misses, median total 168.0 s with CPU (container, 3 runs, commit 4c6b976, CPU 1.86/1.65/",
+    "1.64 s) |",
+    "suite the optimal count is 4, because the slowest individual test is 28.817 s."
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "Vahkhach/blast-radius-selector",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "vid19/blast-radius-selector",
+   "readme_url": "https://raw.githubusercontent.com/vid19/blast-radius-selector/main/README.md",
+   "readme_bytes": 5168,
+   "readme_sha256": "8e78fa335b4e727c66cd368bece585e3709b1aa1e6daedf310724e87f6cedfd9",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 2,
+    "C_coverage": 2,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 1,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "workers to minimise `busiest worker + 2 s/worker`. Sample set: **118.2 s simulated, 0 misses** (v2: 127.4 s; v1: 165.6 s; starter: 1",
+    "oracle: 94.4 s). CPU is mostly the local test runs, about 1 s each.",
+    "test_max_nodes (28.8 s): a scaled-down copy of the test (`maxnodes_small.py`, 100"
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "viktor-lorentz/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/viktor-lorentz/blast-radius/main/README.md",
+   "readme_bytes": 869,
+   "readme_sha256": "f21c96c11fd993c7f1f7d05392dc96310cfea2180914aadbe59c148f86eaa4cb",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 2,
+    "D_ast": 2,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 2,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "vineetsista/rwx-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/vineetsista/rwx-blast-radius/main/README.md",
+   "readme_bytes": 5259,
+   "readme_sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "vs-githjk/fog-of-war",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "Warrior-hound/blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/Warrior-hound/blast-radius/main/README.md",
+   "readme_bytes": 4657,
+   "readme_sha256": "22b596cbbca8f2010f418a5c3f3faeb3bba81feee2357e366b47392f6263239b",
+   "category_hits": {
+    "A_file_based": 2,
+    "B_test_import_mapping": 3,
+    "C_coverage": 1,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 1,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 5,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "whyMiso/buildathon-blast-radius",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "yahya3867/buildathon-blast-radius",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "yakbas3/blast-radius",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "yashchoudhary14/blast-radius-selector",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "youngestbillionaire/billions",
+   "readme_url": "https://raw.githubusercontent.com/youngestbillionaire/billions/mech-royale/README.md",
+   "readme_bytes": 1421,
+   "readme_sha256": "6e798fd8aae0959693d33dcb74771be5327560309bbe4b268cb00a30f66d3327",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 1
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "yuji128/RWX-Blast_Radius",
+   "readme_url": "https://raw.githubusercontent.com/yuji128/RWX-Blast_Radius/main/README.md",
+   "readme_bytes": 8494,
+   "readme_sha256": "4d6c8e20452be99a5ff360a81b6b4b7889dbc02c8b57c9b8fa748c4d4899fcb0",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 1,
+    "C_coverage": 8,
+    "D_ast": 1,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 1,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 2,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 9,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "30.759 s faster than the committed selector (\u221215.3%), 69.580 s faster than the starting point (\u221229.0%). Selector CPU is 0.",
+    "406 s per run (median of three local process-CPU measurements: 0.",
+    "391 / 0.406 / 0.406, the map load dominating), so the scored total is about 171.0 s. The 150 s entry on the board is on a different, unseen com",
+    "mit set; on the 30 supplied commits the sound floor is 94.351 s, discussed below.",
+    "Cost per commit is `busiest worker + 2 s \u00d7 workers + 300 s \u00d7 missed commits`.",
+    "| Constraint | Share of 170.598 s | Why it cannot be removed |"
+   ],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "zaehuncho/argus-blast-radius",
+   "readme_url": "https://raw.githubusercontent.com/zaehuncho/argus-blast-radius/main/README.md",
+   "readme_bytes": 2498,
+   "readme_sha256": "1d9bbf9d5de3115f8cb6483d52f2c6d31fdcec810a015ccfa0e40c8b43ce185c",
+   "category_hits": {
+    "A_file_based": 1,
+    "B_test_import_mapping": 2,
+    "C_coverage": 6,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 7,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": [
+    "# Team Argus \u2014 Blast Radius"
+   ]
+  },
+  {
+   "full_name": "zahiruk2/blast-radius-sqlglot",
+   "readme_url": "https://raw.githubusercontent.com/zahiruk2/blast-radius-sqlglot/main/README.md",
+   "readme_bytes": 5259,
+   "readme_sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  },
+  {
+   "full_name": "zayantauseef786/Builders-Buildathon---RWX_Blast-Radius",
+   "readme_url": null,
+   "readme_bytes": 0,
+   "readme_sha256": null,
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 0,
+    "C_coverage": 0,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 0,
+    "L_parallel_worker": 0,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [],
+   "team_excerpts": []
+  },
+  {
+   "full_name": "zonia7867/zonomaly_RWX---Blast-Radius",
+   "readme_url": "https://raw.githubusercontent.com/zonia7867/zonomaly_RWX---Blast-Radius/main/README.md",
+   "readme_bytes": 5259,
+   "readme_sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "category_hits": {
+    "A_file_based": 0,
+    "B_test_import_mapping": 3,
+    "C_coverage": 2,
+    "D_ast": 0,
+    "E_symbol_level": 0,
+    "F_dependency_graph": 0,
+    "G_slicing": 0,
+    "H_dynamic_execution": 0,
+    "I_historical_tia": 0,
+    "J_hybrid": 0,
+    "K_runtime_aware": 1,
+    "L_parallel_worker": 6,
+    "X_ml_model": 0
+   },
+   "score_excerpts": [
+    "- A commit where you left out a test that fails adds 300 seconds."
+   ],
+   "team_excerpts": [
+    "- Submit your own team's repository. A submission with the same repository, commit",
+    "or archive as another team's is disqualified, the later one.",
+    "ed commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff,"
+   ]
+  }
+ ]
+}

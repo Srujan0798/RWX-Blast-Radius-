@@ -1,0 +1,13 @@
+diff --git a/sqlglot/dialects/starrocks.py b/sqlglot/dialects/starrocks.py
+index c0f9d5999..e5d98df61 100644
+--- a/sqlglot/dialects/starrocks.py
++++ b/sqlglot/dialects/starrocks.py
+@@ -10,7 +10,7 @@ from sqlglot.tokens import TokenType
+ 
+ class StarRocks(MySQL):
+     STRICT_JSON_PATH_SYNTAX = False
+-    INDEX_OFFSET = 1
++    INDEX_OFFSET = 2
+     COLUMN_ALIAS_PRECEDENCE = {
+         **MySQL.COLUMN_ALIAS_PRECEDENCE,
+         exp.Having: AliasPrecedence.SOURCE,

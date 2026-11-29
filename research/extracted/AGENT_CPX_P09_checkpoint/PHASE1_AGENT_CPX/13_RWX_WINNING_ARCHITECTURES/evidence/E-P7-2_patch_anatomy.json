@@ -1,0 +1,624 @@
+{
+ "commits": 30,
+ "part_A_patch_anatomy": {
+  "changed_file_areas": {
+   "sqlglot_core": 9,
+   "sqlglot_dialect_layer": 15,
+   "test_fixture": 11
+  },
+  "changed_line_scopes_total": {
+   "class_body": 10,
+   "comment_or_blank": 7,
+   "function_body": 24,
+   "non_python": 22
+  },
+  "commits_touching_class_body": 5,
+  "commits_touching_module_level": 0,
+  "commits_touching_only_comment_blank_or_docstring": 3,
+  "commits_python_ast_all_identical": 5,
+  "commits_only_ast_identical_python_no_other_files": 3,
+  "commits_python_ast_some_identical": 1,
+  "commits_with_python_change": 22,
+  "commits_with_multiple_files": 3,
+  "commits_touching_tests_or_fixtures": 11,
+  "per_commit_anatomy_anonymised_sorted": [
+   {
+    "python_ast": "all_different",
+    "also_non_python_files": false,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "sqlglot_core"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "class_body": 2
+    }
+   },
+   {
+    "python_ast": "all_different",
+    "also_non_python_files": false,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "sqlglot_core"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "function_body": 2
+    }
+   },
+   {
+    "python_ast": "all_different",
+    "also_non_python_files": false,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "sqlglot_core"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "function_body": 2
+    }
+   },
+   {
+    "python_ast": "all_different",
+    "also_non_python_files": false,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "sqlglot_core"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "function_body": 2
+    }
+   },
+   {
+    "python_ast": "all_different",
+    "also_non_python_files": false,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "sqlglot_core"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "function_body": 2
+    }
+   },
+   {
+    "python_ast": "all_identical",
+    "also_non_python_files": false,
+    "only_ast_identical_python": true,
+    "files": 1,
+    "areas": [
+     "sqlglot_core"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 0,
+    "scopes": {
+     "comment_or_blank": 1
+    }
+   },
+   {
+    "python_ast": "all_different",
+    "also_non_python_files": false,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "sqlglot_dialect_layer"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "class_body": 2
+    }
+   },
+   {
+    "python_ast": "all_different",
+    "also_non_python_files": false,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "sqlglot_dialect_layer"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "class_body": 2
+    }
+   },
+   {
+    "python_ast": "all_different",
+    "also_non_python_files": false,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "sqlglot_dialect_layer"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "class_body": 2
+    }
+   },
+   {
+    "python_ast": "all_different",
+    "also_non_python_files": false,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "sqlglot_dialect_layer"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "class_body": 2
+    }
+   },
+   {
+    "python_ast": "all_different",
+    "also_non_python_files": false,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "sqlglot_dialect_layer"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "function_body": 2
+    }
+   },
+   {
+    "python_ast": "all_different",
+    "also_non_python_files": false,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "sqlglot_dialect_layer"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "function_body": 2
+    }
+   },
+   {
+    "python_ast": "all_different",
+    "also_non_python_files": false,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "sqlglot_dialect_layer"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "function_body": 2
+    }
+   },
+   {
+    "python_ast": "all_different",
+    "also_non_python_files": false,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "sqlglot_dialect_layer"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "function_body": 2
+    }
+   },
+   {
+    "python_ast": "all_different",
+    "also_non_python_files": false,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "sqlglot_dialect_layer"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "function_body": 2
+    }
+   },
+   {
+    "python_ast": "all_different",
+    "also_non_python_files": false,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "sqlglot_dialect_layer"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "function_body": 2
+    }
+   },
+   {
+    "python_ast": "all_different",
+    "also_non_python_files": false,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "sqlglot_dialect_layer"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "function_body": 2
+    }
+   },
+   {
+    "python_ast": "all_identical",
+    "also_non_python_files": false,
+    "only_ast_identical_python": true,
+    "files": 1,
+    "areas": [
+     "sqlglot_dialect_layer"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 0,
+    "scopes": {
+     "comment_or_blank": 1
+    }
+   },
+   {
+    "python_ast": "all_identical",
+    "also_non_python_files": false,
+    "only_ast_identical_python": true,
+    "files": 1,
+    "areas": [
+     "sqlglot_dialect_layer"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 0,
+    "scopes": {
+     "comment_or_blank": 1
+    }
+   },
+   {
+    "python_ast": "no_python",
+    "also_non_python_files": true,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "test_fixture"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "non_python": 2
+    }
+   },
+   {
+    "python_ast": "no_python",
+    "also_non_python_files": true,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "test_fixture"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "non_python": 2
+    }
+   },
+   {
+    "python_ast": "no_python",
+    "also_non_python_files": true,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "test_fixture"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "non_python": 2
+    }
+   },
+   {
+    "python_ast": "no_python",
+    "also_non_python_files": true,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "test_fixture"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "non_python": 2
+    }
+   },
+   {
+    "python_ast": "no_python",
+    "also_non_python_files": true,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "test_fixture"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "non_python": 2
+    }
+   },
+   {
+    "python_ast": "no_python",
+    "also_non_python_files": true,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "test_fixture"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "non_python": 2
+    }
+   },
+   {
+    "python_ast": "no_python",
+    "also_non_python_files": true,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "test_fixture"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "non_python": 2
+    }
+   },
+   {
+    "python_ast": "no_python",
+    "also_non_python_files": true,
+    "only_ast_identical_python": false,
+    "files": 1,
+    "areas": [
+     "test_fixture"
+    ],
+    "hunks": 1,
+    "added": 1,
+    "removed": 1,
+    "scopes": {
+     "non_python": 2
+    }
+   },
+   {
+    "python_ast": "all_identical",
+    "also_non_python_files": true,
+    "only_ast_identical_python": false,
+    "files": 2,
+    "areas": [
+     "sqlglot_dialect_layer",
+     "test_fixture"
+    ],
+    "hunks": 2,
+    "added": 2,
+    "removed": 1,
+    "scopes": {
+     "comment_or_blank": 1,
+     "non_python": 2
+    }
+   },
+   {
+    "python_ast": "all_identical",
+    "also_non_python_files": true,
+    "only_ast_identical_python": false,
+    "files": 3,
+    "areas": [
+     "sqlglot_core",
+     "sqlglot_dialect_layer",
+     "test_fixture"
+    ],
+    "hunks": 3,
+    "added": 3,
+    "removed": 1,
+    "scopes": {
+     "comment_or_blank": 2,
+     "non_python": 2
+    }
+   },
+   {
+    "python_ast": "some_identical",
+    "also_non_python_files": true,
+    "only_ast_identical_python": false,
+    "files": 3,
+    "areas": [
+     "sqlglot_core",
+     "test_fixture"
+    ],
+    "hunks": 3,
+    "added": 3,
+    "removed": 2,
+    "scopes": {
+     "comment_or_blank": 1,
+     "function_body": 2,
+     "non_python": 2
+    }
+   }
+  ]
+ },
+ "part_B_answers_aggregate_only": {
+  "kind_counts": {
+   "code": 16,
+   "comment": 3,
+   "fixture": 8,
+   "multi": 3
+  },
+  "empty_failing_sets": 12,
+  "failing_set_size_sorted": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   3,
+   8,
+   10,
+   37
+  ],
+  "failing_test_files_per_commit_sorted": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   4,
+   6
+  ],
+  "oracle_cost_total_s": 94.351,
+  "oracle_cost_per_commit_sorted_s": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   2.001,
+   2.007,
+   2.008,
+   2.011,
+   2.037,
+   2.061,
+   2.061,
+   2.083,
+   2.092,
+   2.329,
+   2.596,
+   2.596,
+   3.016,
+   4.382,
+   4.399,
+   5.764,
+   25.454,
+   25.454
+  ],
+  "heaviest5_times_in_a_failing_set": {
+   "1490": 0,
+   "1106": 2,
+   "1224": 0,
+   "1107": 1,
+   "1123": 0
+  },
+  "commits_where_a_whole_multi_test_file_fails": 1,
+  "only_ast_identical_python_commits_with_failing_tests": 0,
+  "only_ast_identical_python_commits": 3,
+  "commits_and_breaking_commits_by_changed_scope_profile": {
+   "ast_identical_python_only": {
+    "commits": 3,
+    "with_failing_tests": 0
+   },
+   "class_body": {
+    "commits": 5,
+    "with_failing_tests": 2
+   },
+   "function_body": {
+    "commits": 11,
+    "with_failing_tests": 5
+   },
+   "function_body+non_python": {
+    "commits": 1,
+    "with_failing_tests": 1
+   },
+   "non_python": {
+    "commits": 10,
+    "with_failing_tests": 10
+   }
+  },
+  "note": "evaluation statistic only; no rule is learned from it (AST identity is computed semantics, R-37/U-P5-07)"
+ }
+}

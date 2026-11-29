@@ -1,0 +1,104 @@
+{
+ "constants": {
+  "worker_s": 2.0,
+  "miss_s": 300.0
+ },
+ "include_threshold_p": {
+  "tests/test_parser.py::TestParser::test_max_nodes": 0.09606,
+  "tests/test_executor.py::TestExecutor::test_execute_tpcds": 0.07151,
+  "tests/test_generator.py::TestGenerator::test_generator_memory": 0.02229,
+  "tests/test_executor.py::TestExecutor::test_execute_tpch": 0.01288,
+  "tests/test_executor.py::TestExecutor::test_optimized_tpch": 0.01179,
+  "tests/test_optimizer.py::TestOptimizer::test_scope": 0.00844,
+  "tests/test_optimizer.py::TestOptimizer::test_tpcds": 0.00744,
+  "tests/test_optimizer.py::TestOptimizer::test_annotate_funcs": 0.00654,
+  "any 5 ms test raising the max": 1.67e-05
+ },
+ "empty_vs_one_worker_threshold_p": {
+  "L=0.0s": 0.00667,
+  "L=0.05s": 0.00683,
+  "L=0.5s": 0.00833,
+  "L=2.0s": 0.01333
+ },
+ "run_all_fallback_threshold_p": {
+  "c=2.0s": 0.11606,
+  "c=5.0s": 0.10606,
+  "c=10.0s": 0.08939,
+  "c=20.0s": 0.05606
+ },
+ "xc_overhead_cpu_s_sandbox": {
+  "fork+unittest": 0.1733,
+  "fork+pytest.main": 0.3069,
+  "fresh pytest process": 0.4822
+ },
+ "xc_net_gain_scenarios": {
+  "assumptions": "XC applied to EVERY commit; candidate set cheap (run CPU 0.05 s, L(S) 0.05 s, L(F) 0.02 s); overheads from E-P7-3 sandbox medians; positive = score improves. Scenario arithmetic, not a prediction.",
+  "rows": [
+   {
+    "runner": "fork+unittest",
+    "share_nonbreaking": 0.2,
+    "net_gain_s_per_60_commits": 12.64
+   },
+   {
+    "runner": "fork+unittest",
+    "share_nonbreaking": 0.4,
+    "net_gain_s_per_60_commits": 36.88
+   },
+   {
+    "runner": "fork+unittest",
+    "share_nonbreaking": 0.6,
+    "net_gain_s_per_60_commits": 61.12
+   },
+   {
+    "runner": "fork+pytest.main",
+    "share_nonbreaking": 0.2,
+    "net_gain_s_per_60_commits": 4.63
+   },
+   {
+    "runner": "fork+pytest.main",
+    "share_nonbreaking": 0.4,
+    "net_gain_s_per_60_commits": 28.87
+   },
+   {
+    "runner": "fork+pytest.main",
+    "share_nonbreaking": 0.6,
+    "net_gain_s_per_60_commits": 53.11
+   },
+   {
+    "runner": "fresh pytest process",
+    "share_nonbreaking": 0.2,
+    "net_gain_s_per_60_commits": -5.89
+   },
+   {
+    "runner": "fresh pytest process",
+    "share_nonbreaking": 0.4,
+    "net_gain_s_per_60_commits": 18.35
+   },
+   {
+    "runner": "fresh pytest process",
+    "share_nonbreaking": 0.6,
+    "net_gain_s_per_60_commits": 42.59
+   }
+  ],
+  "break_even_share_nonbreaking": {
+   "fork+unittest": 0.0957,
+   "fork+pytest.main": 0.1618,
+   "fresh pytest process": 0.2486
+  }
+ },
+ "cpu_equivalences": {
+  "1 s of CPU": "= 1 s of score (same units)",
+  "50 ms per commit x 60 commits": 3.0,
+  "one unnecessary worker x 60 commits": 120.0,
+  "tie band (final)": "1.0 s; = 0.0033 of one miss"
+ },
+ "worker_break_even_T_s": {
+  "1": 4,
+  "2": 12,
+  "3": 24,
+  "4": 40,
+  "5": 60,
+  "6": 84,
+  "7": 112
+ }
+}

@@ -1,0 +1,62 @@
+EVIDENCE SNAPSHOT — S001
+URL: https://www.joinbuilders.org/buildathon
+CAPTURED: 2026-11-21 (UTC access window 07:25-07:35)
+METHOD: automated fetch; nav chrome removed; numbers verbatim.
+NOTE: page contains a live countdown rendered at fetch time: "Scoring closes in 33:44:56"
+
+=== COMPETITION IDENTITY ===
+Official name: "The Buildathon"
+Organizer: Builders (joinbuilders.org)
+Venue/dates: Nov 20 to 22, 2026, Ohio State.
+- Kickoff: Nov 20 at 6:00 PM ET, Evans Lab 1008
+- Submissions close: Nov 22 at 11:00 AM ET
+- Closing ceremony: Nov 22 at 12:00 PM ET, Hitchcock Hall 131
+Contact: hi@joinbuilders.org
+
+=== PRIZE STRUCTURE ===
+- Total prize pool: $20,000
+- The best final score in each track wins $5,000
+- Second place gets nothing (winner takes all per track)
+- Side prize: $100 for the best video about your weekend
+- Teams anywhere in the world can win; winners paid online
+- Teams can win more than one track
+
+=== ELIGIBILITY / TEAMS ===
+- Any current student, at any school in any country
+- Registration with school email
+- Up to two people per team, or enter solo
+- Each person is on one team only
+- Enter as many tracks as you like
+- Open-source libraries and pre-event code allowed; if the track takes a repository, name them in its README
+
+=== GENERAL RULES (homepage "rules" section) ===
+- Every track opens online at 6:00 PM Eastern on Nov 20; no team sees a problem before then
+- Tools: any tools, AI included, unless a track page says otherwise
+- Scoring: automatic; live leaderboard shows each team's best practice score; each track page gives metric, tie rule, hourly practice-run limits
+- The final: submissions close Nov 22 at 11 AM ET; final entry = the submission you pick, or your best-scoring one if you don't pick; organizers verify top results before announcing
+- License: anything built must be released under the MIT License
+- Builders may use team name, demo, screenshots, project description for promotion
+
+=== FOUR TRACKS (submission formats) ===
+1. Mech Royale by Builders — GitHub repo, Dockerfile at top; 4 submissions/hour; final: top 32 qualify (16 matches), top 16 play 64-match final series
+2. Shopping Sessions by Databricks — GitHub repo, Dockerfile at top; 2 submissions/hour; final: chosen commit rebuilt and timed 3 times on 60 million new events
+3. CAD De-ID by Machina — S3 folder of one attempt; 2 submissions/hour, 20 scored attempts total; final: board at cutoff is final [EXCLUDED from our candidate set per orchestrator]
+4. Blast Radius by RWX — GitHub repo, Dockerfile at top; 1 submission/hour; final: chosen commit scored on unseen changes
+
+=== PAGE SECTION HEADINGS (verbatim) ===
+Most hackathons are LARP. / Start here. / Make a team / Pick a track / Submit your work /
+See your result / Read the leaderboard / Ask for help / Finish on Sunday / You know how this goes. /
+Start months early. / Post it on LinkedIn. / Win a Nintendo Switch. / This is a non-LARPathon. /
+LARPing as a 'builder' / Building at the Buildathon / No judging panel. A scoreboard. /
+Find what broke the build / Not a Nintendo Switch. / Real people. Real builds. / Build from anywhere /
+Four problems. Pick yours. / The rules. / The Buildathon / Builders
+
+=== ANCHOR LINKS ===
+Leaderboard: https://www.joinbuilders.org/buildathon#leaderboard
+Rules: https://www.joinbuilders.org/buildathon#rules
+Status page: https://www.joinbuilders.org/buildathon#status
+Guide: https://www.joinbuilders.org/buildathon#start-here
+
+=== CROSS-CONFIRMATION (web search, same day) ===
+- LinkedIn post by "joinbuilders", dated November 17, 2026: "$20,000 in cash. of four tracks, each track takes $5,000. Winner takes all. Register at joinbuilders.org"
+- Search snippet (register page): "Register for the Builders Buildathon, Nov 20 to 22, 2026 at Ohio State."

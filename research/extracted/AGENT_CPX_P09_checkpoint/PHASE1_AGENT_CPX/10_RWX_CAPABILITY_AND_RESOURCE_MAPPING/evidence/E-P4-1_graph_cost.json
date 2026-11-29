@@ -1,0 +1,25 @@
+{
+  "modules": 250,
+  "import_edges": 1155,
+  "symbols": 2201,
+  "runs": [
+    {
+      "run": 1,
+      "wall_s": 1.509,
+      "cpu_s": 1.348,
+      "json_bytes": 74561,
+      "sha256": "e83c875867b3166aee13ca058a50d9b387e5ca08989a5b4d175fca4b2561188a"
+    },
+    {
+      "run": 2,
+      "wall_s": 1.503,
+      "cpu_s": 1.331,
+      "json_bytes": 74561,
+      "sha256": "e83c875867b3166aee13ca058a50d9b387e5ca08989a5b4d175fca4b2561188a"
+    }
+  ],
+  "deterministic": true,
+  "python": "3.14.8",
+  "platform": "linux",
+  "machine": "x86_64"
+}

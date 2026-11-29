@@ -1,0 +1,29 @@
+flowchart TD
+  subgraph BUILD[Build-time baseline]
+    SRC[Pinned sqlglot source + allowed tests]
+    COV[Per-test coverage map]
+    IMP[Import / fixture / file maps]
+    AST[AST elements + optional static name graph]
+    SRC --> COV
+    SRC --> IMP
+    SRC --> AST
+    COV --> IDX[Compact integer indexes + manifest]
+    IMP --> IDX
+    AST --> IDX
+  end
+  subgraph RUN[Offline runtime]
+    PATCH[Patch] --> NORMALIZE[Normalize diff]
+    NORMALIZE --> MAP[Changed element mapping]
+    IDX --> QUERY[Query coverage / graph / import / fixture postings]
+    MAP --> QUERY
+    QUERY --> UNION[Union evidence]
+    UNION --> UNC{Uncertainty tier}
+    UNC -- T3 --> WIDE[Package widening]
+    UNC -- T4 --> FULL[Full suite]
+    UNC -- T1/T2 --> SET[Selected set]
+    WIDE --> SET
+    FULL --> SET
+    SET --> VALID[Deduplicate + ID validation]
+    VALID --> SCHED[Worker sweep / chosen policy]
+    SCHED --> JSON[One exact JSON line per commit]
+  end

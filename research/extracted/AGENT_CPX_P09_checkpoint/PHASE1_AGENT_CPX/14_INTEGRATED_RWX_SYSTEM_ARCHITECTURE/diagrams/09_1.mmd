@@ -1,0 +1,13 @@
+flowchart TD
+  A[ChangeAnalysis] --> B{T1 proof?}
+  B -- yes --> E[EMPTY: workers = empty list]
+  B -- no --> C{any L3 request or R8 issue?}
+  C -- yes --> R[RUN_ALL]
+  C -- no --> D[S = union of direct and transitive evidence + unmapped tests]
+  D --> W{L1/L2 requests?}
+  W -- yes --> X[S := S + file/package users of the affected paths]
+  W -- no --> P
+  X --> P[pack S]
+  P --> G{"cost(S) >= cost(ALL)?"}
+  G -- yes --> R
+  G -- no --> O[SELECT S, with fill pool = next level minus S]

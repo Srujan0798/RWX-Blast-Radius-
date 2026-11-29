@@ -1,0 +1,746 @@
+# BUILDERS BUILDATHON 2026
+# P11 — FINAL INTELLIGENCE CONSOLIDATION, ARCHITECTURE APPROVAL & PHASE 2 HANDOFF
+
+PROTOCOL ID: P11
+VERSION: 1.0
+PHASE: Phase 1 — Final Consolidation
+TARGET: RWX — BLAST RADIUS
+EXECUTION: Seven independent agents
+AUTHORITY: Central Protocol Orchestrator
+OUTPUT: Seven Complete Phase 1 ZIP Archives
+
+---
+
+# 1. MISSION
+
+This is the final protocol in our eleven-protocol intelligence sequence.
+
+You have been responsible for an independent RWX engineering investigation through P01–P10.
+
+Now your responsibility is to consolidate that work into one complete, structured, reproducible and implementation-ready intelligence package.
+
+Your package must enable a separate local engineering environment to understand:
+
+- The official competition.
+- The scoring system.
+- Competitive intelligence.
+- Available capabilities.
+- Research findings.
+- Relevant algorithms.
+- Agentic development architecture.
+- Candidate product architectures.
+- Integrated system design.
+- Experimental methodology.
+- Red-team findings.
+- Final technical decisions.
+- Phase 2 implementation instructions.
+
+Do not merely summarize your previous reports.
+
+Preserve the underlying evidence, detailed analysis, diagrams, technical specifications, research references, risks and implementation hypotheses.
+
+The final archive should be independently understandable without requiring access to your conversation history.
+
+---
+
+# 2. FINAL COMPETITION SCOPE
+
+Our selected competition is exclusively:
+
+RWX — BLAST RADIUS
+
+Official challenge:
+https://www.joinbuilders.org/buildathon/tracks/blast-radius
+
+Official scoring specification:
+https://www.joinbuilders.org/buildathon/tracks/blast-radius/files/SCORING.md?inline=1
+
+The objective is to select the most appropriate regression tests for each code change and schedule the selected tests to minimize the official aggregate score.
+
+Do not reopen track selection.
+
+Do not include Databricks or Mech Royale as competing project alternatives.
+
+---
+
+# 3. COMPLETE THE P01–P10 AUDIT
+
+Before packaging anything, review your own cumulative dossier.
+
+Check the status of every protocol.
+
+P01 — Agent initialization and research charter.
+
+P02 — Official competition intelligence.
+
+P03 — Competitive intelligence and leaderboard analysis.
+
+P04 — Capability, resource and skill mapping.
+
+P05 — Research paper and algorithm investigation.
+
+P06 — Agentic ecosystem and harness engineering.
+
+P07 — Winning technical hypotheses and algorithm architectures.
+
+P08 — Integrated system architecture.
+
+P09 — Experimental validation and benchmark methodology.
+
+P10 — Adversarial council and red-team evaluation.
+
+For each protocol classify:
+
+COMPLETED:
+All required deliverables exist and satisfy acceptance criteria.
+
+PARTIALLY COMPLETED:
+Some deliverables exist, but important information is missing.
+
+UNVERIFIED:
+The work exists but the underlying claims or sources have not been independently verified.
+
+NOT COMPLETED:
+Required work is absent.
+
+Do not mark an incomplete protocol as complete for presentation.
+
+Record missing material and remaining uncertainty.
+
+---
+
+# 4. SOURCE AND EVIDENCE RECONCILIATION
+
+Inspect every significant finding.
+
+Check:
+
+1. Official competition facts.
+2. Scoring mathematics.
+3. Runtime constraints.
+4. Input/output contracts.
+5. Research papers.
+6. Technical algorithms.
+7. Public implementations.
+8. Skill capabilities.
+9. Agent framework capabilities.
+10. Licensing and compliance.
+11. Competitive leaderboard observations.
+12. Experimental hypotheses.
+
+Every important claim must be categorized:
+
+VERIFIED FACT:
+Directly supported by a trustworthy source.
+
+CROSS-VERIFIED:
+Confirmed independently through multiple sources.
+
+RESEARCH-SUPPORTED:
+Established in published scientific work, with transfer limitations identified.
+
+INFERENCE:
+Derived through technical reasoning.
+
+HYPOTHESIS:
+Proposed but not experimentally established.
+
+UNRESOLVED:
+Insufficient evidence.
+
+REJECTED:
+Invalidated or unsuitable.
+
+Preserve source URLs and retrieval dates.
+
+Resolve contradictory statements wherever possible.
+
+When a contradiction cannot be resolved, retain both claims and explain why.
+
+Do not silently correct historical reports.
+
+---
+
+# 5. FINAL ARCHITECTURE CONSOLIDATION
+
+Review all P07 candidate architectures and the P08 integrated design.
+
+Produce one recommended primary architecture and one backup architecture.
+
+The primary architecture must account for:
+
+A. Build-time metadata generation.
+
+B. Patch parsing.
+
+C. Python static analysis.
+
+D. AST and symbol extraction.
+
+E. Import relationships.
+
+F. Baseline coverage.
+
+G. Dependency and graph construction.
+
+H. Impact propagation.
+
+I. Test selection.
+
+J. Uncertainty and safety fallback.
+
+K. Worker-count selection.
+
+L. Test-to-worker scheduling.
+
+M. Output validation.
+
+N. Runtime and CPU optimization.
+
+O. Packaging and compliance.
+
+For every component document:
+
+- Responsibility.
+- Inputs.
+- Outputs.
+- Dependencies.
+- Algorithm.
+- Data structures.
+- Computational complexity.
+- Potential weaknesses.
+- Acceptance criteria.
+
+Do not claim the architecture has passed experiments unless actual results exist.
+
+---
+
+# 6. FINAL NINE-PART OPERATING ARCHITECTURE
+
+Consolidate our complete development-time operating environment.
+
+Seven core modes:
+
+1. Council of Kangs — independent multi-model intelligence.
+
+2. Hierarchical multi-agent orchestration — senior planning and specialist execution.
+
+3. Research-paper integration — research converted into engineering methods.
+
+4. Specialized skills, plugins and tools — selective activation of relevant capabilities.
+
+5. Harness and loop engineering — autonomous execution, evaluation and continuous improvement.
+
+6. Graph engineering — dependency and task relationship modelling.
+
+7. Dual-layer integration — development-time intelligence and product-time architecture.
+
+Two foundations:
+
+8. Memory and state engineering — persistent project knowledge, decisions and context.
+
+9. Deterministic orchestration and control — task graphs, event systems, state machines and execution authority.
+
+Document the integration of the seven core modes and two foundations.
+
+Maintain the strict distinction between development infrastructure and submitted product runtime.
+
+---
+
+# 7. FINAL SKILL AND TOOL INVENTORY
+
+Preserve the user's entire supplied 30-repository catalogue.
+
+Audit the relevant tools and integrations.
+
+For every included capability record:
+
+- Source URL.
+- Actual purpose.
+- Verified availability status.
+- Compatibility.
+- Required environment.
+- License.
+- Intended use.
+- Engineering responsibility.
+- Whether it is recommended, deferred or rejected.
+
+Do not claim all thirty repositories are installed.
+
+Do not embed irrelevant tools merely to demonstrate that the catalogue was used.
+
+Provide a selected skill activation list for Phase 2.
+
+---
+
+# 8. FINAL RESEARCH AND ALGORITHM LIBRARY
+
+Consolidate the research from P05.
+
+For every retained paper provide:
+
+- Full citation.
+- DOI or arXiv identifier.
+- Original paper link.
+- Original algorithm.
+- Key mathematical idea.
+- Experimental findings.
+- Research limitations.
+- Python applicability.
+- RWX applicability.
+- Possible adaptation.
+- Required validation.
+
+Preserve particularly valuable research such as:
+
+- Safe regression-test selection.
+- Python-specific regression-test selection.
+- NameRTS.
+- Static program analysis.
+- Dynamic dependencies.
+- Coverage-based selection.
+- Dependency graphs.
+- Program slicing.
+- Risk-aware selection.
+- Worker scheduling.
+
+Distinguish scientific evidence from architecture hypotheses.
+
+Include a shortlist of the most useful papers rather than an unfiltered bibliography.
+
+---
+
+# 9. FINAL ADVERSARIAL CORRECTIONS
+
+Incorporate the P10 red-team investigation.
+
+For each major issue:
+
+- Original architecture assumption.
+- Adversarial criticism.
+- Supporting evidence.
+- Final assessment.
+- Required correction.
+- Validation requirement.
+
+Classify every issue:
+
+RESOLVED.
+
+ACCEPTED RISK.
+
+REQUIRES PHASE 2 TESTING.
+
+REJECTED DESIGN.
+
+UNRESOLVED.
+
+Do not hide serious uncertainties.
+
+Preserve the complete FMEA and disagreement register.
+
+---
+
+# 10. PHASE 2 IMPLEMENTATION HANDOFF
+
+This section is especially important.
+
+We will now move the work to our MacBook Pro M4 Pro and local IDE.
+
+The actual competition starter archive, provided data, scorer and official environment will be introduced in Phase 2.
+
+You must not pretend to have executed or inspected files that were unavailable during Phase 1.
+
+Provide precise instructions for Phase 2.
+
+## A. Initial environment preparation
+
+Specify:
+
+- Required software.
+- Required Python version as established by official materials.
+- Container requirements.
+- Repository structure.
+- Dependency management.
+- Environment variables.
+- Build commands, if officially documented.
+- Runtime commands.
+- Validation commands.
+
+Mark commands as verified, documented or proposed.
+
+## B. Official file inspection
+
+Specify what the local engineering environment must inspect when the official starter material becomes available.
+
+Include:
+
+- README files.
+- SCORING.md.
+- Docker configuration.
+- Starter code.
+- Test metadata.
+- Input samples.
+- Official evaluator.
+- Example outputs.
+- Dependency files.
+
+## C. Baseline reproduction
+
+Provide the first exact experiment to establish the official baseline.
+
+Define:
+
+- Inputs.
+- Execution environment.
+- Expected output.
+- Required measurements.
+- Comparison with official reference.
+- Failure conditions.
+
+## D. Primary architecture implementation
+
+Provide the recommended module order.
+
+Specify which components must be implemented first and their dependencies.
+
+## E. Agent execution plan
+
+Assign responsibilities across the local implementation operation.
+
+Specify:
+
+- Chief architect.
+- Static-analysis engineer.
+- Graph engineer.
+- Selection algorithm engineer.
+- Scheduler engineer.
+- Testing engineer.
+- Red-team reviewer.
+
+Map each module to its owner.
+
+## F. Initial acceptance gates
+
+Define the first milestones needed to progress from a working baseline to a competitive submission.
+
+## G. Submission readiness
+
+Document:
+
+- Public repository.
+- MIT license.
+- Attribution.
+- Build reproducibility.
+- Output validation.
+- Runtime compliance.
+- Official scoring.
+- Final submission verification.
+
+Do not fabricate commands for inaccessible materials.
+
+---
+
+# 11. FINAL TASK EXECUTION DAG
+
+Provide one complete Phase 2 task dependency graph.
+
+Each task requires:
+
+- Task ID.
+- Title.
+- Responsibility.
+- Inputs.
+- Outputs.
+- Dependencies.
+- Required model tier.
+- Required skills.
+- Acceptance conditions.
+- Validation procedure.
+- Risk.
+- Priority.
+
+Classify:
+
+P0 — Essential.
+
+P1 — Competitive advantage.
+
+P2 — Optimization.
+
+P3 — Optional enhancements.
+
+Identify the critical path and parallelizable tasks.
+
+---
+
+# 12. FINAL RESOURCE AND RISK PLAN
+
+Provide:
+
+- Local hardware allocation.
+- Cloud/model allocation.
+- Agent concurrency plan.
+- Skill activation plan.
+- Research resources.
+- Storage budget.
+- Runtime budget.
+- Build budget.
+- Performance budget.
+- Licensing risks.
+- Compliance risks.
+- Technical risks.
+- Operational risks.
+
+Clearly separate verified limits from proposed engineering budgets.
+
+---
+
+# 13. FINAL DIRECTORY STRUCTURE
+
+Create a self-contained package:
+
+AGENT_[ID]_PHASE1_FINAL/
+│
+├── README.md
+├── EXECUTIVE_SUMMARY.md
+│
+├── 00_AGENT_PROFILE/
+│   ├── IDENTITY.md
+│   ├── RESPONSIBILITIES.md
+│   └── COMPLETION_STATUS.md
+│
+├── 01_PROTOCOL_HISTORY/
+│   ├── P01/
+│   ├── P02/
+│   ├── P03/
+│   ├── P04/
+│   ├── P05/
+│   ├── P06/
+│   ├── P07/
+│   ├── P08/
+│   ├── P09/
+│   ├── P10/
+│   └── P11/
+│
+├── 02_OFFICIAL_COMPETITION_INTELLIGENCE/
+│
+├── 03_COMPETITIVE_INTELLIGENCE/
+│
+├── 04_CAPABILITY_AND_RESOURCE_MAPPING/
+│
+├── 05_RESEARCH_AND_ALGORITHMS/
+│
+├── 06_AGENTIC_HARNESS_ARCHITECTURE/
+│
+├── 07_WINNING_TECHNICAL_ARCHITECTURE/
+│
+├── 08_INTEGRATED_SYSTEM_DESIGN/
+│
+├── 09_EXPERIMENTAL_VALIDATION/
+│
+├── 10_ADVERSARIAL_AUDIT/
+│
+├── 11_PHASE2_ENGINEERING_HANDOFF/
+│   ├── ENVIRONMENT_SETUP.md
+│   ├── STARTER_INSPECTION_PLAN.md
+│   ├── BASELINE_REPRODUCTION.md
+│   ├── IMPLEMENTATION_SEQUENCE.md
+│   ├── AGENT_ALLOCATION.md
+│   ├── VALIDATION_GATES.md
+│   ├── TASK_DAG.md
+│   └── SUBMISSION_CHECKLIST.md
+│
+├── 12_SOURCE_AND_EVIDENCE/
+│   ├── SOURCE_REGISTER.csv
+│   ├── EVIDENCE_REGISTER.csv
+│   └── LICENSE_AUDIT.md
+│
+├── 13_DECISIONS_AND_RISKS/
+│   ├── DECISIONS.md
+│   ├── RISKS.md
+│   ├── FMEA.csv
+│   └── DISAGREEMENTS.md
+│
+├── MANIFEST.json
+└── SHA256SUMS.txt
+
+You may add files where necessary.
+
+Preserve all meaningful P01–P10 outputs.
+
+Do not replace detailed reports with short summaries.
+
+---
+
+# 14. ZIP PACKAGING REQUIREMENTS
+
+Generate one complete ZIP archive.
+
+Exact naming:
+
+AGENT_A1_PHASE1_FINAL.zip
+
+AGENT_A2_PHASE1_FINAL.zip
+
+AGENT_A3_PHASE1_FINAL.zip
+
+AGENT_A4_PHASE1_FINAL.zip
+
+AGENT_A5_PHASE1_FINAL.zip
+
+AGENT_A6_PHASE1_FINAL.zip
+
+AGENT_A7_PHASE1_FINAL.zip
+
+Use your own assigned ID.
+
+Each ZIP must contain the complete cumulative dossier.
+
+Check:
+
+1. Archive opens successfully.
+2. Directory structure is preserved.
+3. All expected files are present.
+4. Manifest matches actual file contents.
+5. Checksums are generated.
+6. No empty placeholder files masquerade as completed research.
+7. No credentials or secret API keys are included.
+8. No unnecessary huge third-party repositories are included.
+9. Third-party attribution and license notices are retained.
+10. Documentation and relative links remain usable.
+
+Keep original research files inside the archive.
+
+Never overwrite another agent's archive.
+
+---
+
+# 15. INDEPENDENT AGENT VERDICT
+
+Each agent must provide its own final recommendations.
+
+Include:
+
+- Strongest technical finding.
+- Strongest rejected approach.
+- Highest-priority remaining uncertainty.
+- Most important Phase 2 experiment.
+- Recommended architecture.
+- Backup approach.
+- Critical risks.
+- Confidence assessment.
+
+Do not copy another agent's final recommendation without independent verification.
+
+---
+
+# 16. CENTRAL COUNCIL HANDOFF
+
+Your archive will be received by the Chief Protocol Orchestrator.
+
+The orchestrator will examine all seven archives.
+
+The orchestrator will:
+
+- Verify package completeness.
+- Cross-reference evidence.
+- Identify contradictions.
+- Resolve architectural conflicts.
+- Compare recommendations.
+- Establish the master decision register.
+- Produce the consolidated Phase 2 execution blueprint.
+
+Do not assume your recommendation automatically becomes the final selected design.
+
+Preserve your independent findings.
+
+---
+
+# 17. REQUIRED FINAL DELIVERABLES
+
+Submit:
+
+1. Complete P01–P11 cumulative dossier.
+2. Executive report.
+3. Official competition sourcebook.
+4. Competitive intelligence.
+5. Capability and resource map.
+6. Research library.
+7. Agentic ecosystem architecture.
+8. Technical architecture.
+9. Experiment and benchmark plan.
+10. Red-team audit.
+11. Phase 2 engineering handoff.
+12. Decision register.
+13. Risk register.
+14. Evidence and source registers.
+15. MANIFEST.json.
+16. SHA256SUMS.txt.
+17. Verified downloadable ZIP archive.
+
+Provide a separate completion report indicating which deliverables are verified and which remain incomplete.
+
+Do not claim a completed ZIP if archive creation or validation failed.
+
+---
+
+# 18. ACCEPTANCE GATE
+
+P11 is complete only when:
+
+- All preceding protocol statuses are audited.
+- Major sources are traceable.
+- Research findings are consolidated.
+- Primary and backup architecture are documented.
+- All major P10 corrections are considered.
+- Development and product architectures are separate.
+- The 30-skill catalogue is preserved and classified.
+- Phase 2 has an actionable implementation sequence.
+- The task DAG is complete.
+- Risks and unresolved issues are visible.
+- All files are packaged.
+- The ZIP archive is verified.
+- The manifest and checksums match.
+
+---
+
+# FINAL DIRECTIVE
+
+This is the final intelligence handoff.
+
+Do not produce another open-ended research report.
+
+Turn your accumulated work into a complete, structured engineering knowledge package.
+
+The local engineering environment must be able to inspect your ZIP and immediately understand:
+
+WHAT WE KNOW.
+
+WHAT WE HAVE VERIFIED.
+
+WHAT WE PROPOSE TO BUILD.
+
+WHY WE PROPOSE IT.
+
+WHAT COULD FAIL.
+
+HOW TO IMPLEMENT IT.
+
+HOW TO TEST IT.
+
+HOW TO IMPROVE IT.
+
+HOW TO SUBMIT IT.
+
+Preserve independent intelligence.
+
+Preserve technical detail.
+
+Preserve source provenance.
+
+Do not invent completed work.
+
+Your final package must make Phase 2 executable without depending on undocumented conversation history.
+
+P11 begins now.

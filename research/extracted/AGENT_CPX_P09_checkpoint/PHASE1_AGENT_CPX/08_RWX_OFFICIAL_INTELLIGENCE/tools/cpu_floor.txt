@@ -1,0 +1,9 @@
+CPU floor measurement — EXPERIMENTALLY VALIDATED in sandbox only (env tag: sandbox-py3.14.8, linux x86_64, 2 vCPU; NOT the official python:3.13-slim image)
+Method: 5 subprocess runs each, user+sys from RUSAGE_CHILDREN, median reported; PYTHONPATH=/tmp/br/sq (sqlglot @ eb11aec)
+'pass'                     : median 12 ms (min 11, max 14)
+'import json'              : median 20 ms (min 19, max 32)
+'import sqlglot'           : median 112 ms (min 110, max 125)
+'import sqlglot.optimizer' : median 135 ms (min 117, max 140)
+'import pytest'            : median 143 ms (min 142, max 156)
+Side observation: importing sqlglot from a bare checkout prints "Unable to set __version__ ..." to STDERR (harmless for stdout validity, but proves libraries write to std streams).
+Pre-P01 artefact sizes: coverage DB (line contexts, full suite) 7.4 MB (/tmp/br/cov.db, not committed).

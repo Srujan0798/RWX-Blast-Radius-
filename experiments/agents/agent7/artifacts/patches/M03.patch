@@ -1,0 +1,13 @@
+diff --git a/sqlglot/optimizer/scope.py b/sqlglot/optimizer/scope.py
+index 0d2c8fa4b..39ed6c1a3 100644
+--- a/sqlglot/optimizer/scope.py
++++ b/sqlglot/optimizer/scope.py
+@@ -19,7 +19,7 @@ if t.TYPE_CHECKING:
+ 
+ TRAVERSABLES = (exp.Query, exp.DDL, exp.DML)
+ 
+-ROW_LEVEL_AGG_FUNCS = (exp.Count,)
++ROW_LEVEL_AGG_FUNCS = ()
+ 
+ # The node types `Scope._collect` classifies, roughly ordered by frequency. `exp.Query`
+ # covers subqueries, and `exp.UDTF` covers laterals.

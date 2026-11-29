@@ -1,0 +1,2 @@
+benchmark_id,source_revision,architecture_version,configuration,dataset,worker_count,selected_test_count,missed_failing_tests,base_ci_seconds,simulated_ci_seconds,cpu_seconds,wall_clock_seconds,peak_memory_mb,result_status,notes
+B-H01,root_v17,unpromoted_root_candidate,one_command_harness_constrained_amd64,sample_30_commits,adaptive,6186,0,166.318,166.318,1.442,1.874,166.3,VERIFIED_ZERO_MISS,sha256=82ace0e9c869033a49169efa547aad88877e527ee21b895cb231b1894c0ec21a;tests=88;seeds=1-31337-90210;stdout_bytes=29090;mutation=not_run

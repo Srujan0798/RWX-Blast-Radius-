@@ -1,0 +1,22 @@
+{
+ "blast-radius": {
+  "key": "blast-radius",
+  "open": true,
+  "title": "RWX - Blast Radius",
+  "closed": false,
+  "p50_ms": 51904,
+  "p95_ms": 301145,
+  "paused": false,
+  "queued": 0,
+  "scoring": 2,
+  "failed_1h": 0,
+  "scored_1h": 75,
+  "sort_order": 6,
+  "avg_wait_ms": 393,
+  "rejected_1h": 2,
+  "busy_workers": 3,
+  "active_workers": 8,
+  "practice_limit": 1,
+  "max_queue_depth": 1000
+ }
+}

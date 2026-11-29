@@ -1,0 +1,987 @@
+{
+ "freeze_utc": "2026-11-22T10:00:00Z",
+ "cutoff_utc": "2026-11-22T16:00:00Z",
+ "roster": [
+  "A1",
+  "A2",
+  "A3",
+  "A4",
+  "A5",
+  "A6",
+  "A7"
+ ],
+ "tasks": [
+  {
+   "id": "K00",
+   "name": "harness verification (P06 T0)",
+   "owner": "A1",
+   "objective": "harness verification (P06 T0)",
+   "deps": [],
+   "tier": "T1",
+   "skills": [],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "P06 T0 table"
+   ],
+   "outputs": [
+    "ops/t0_report.md"
+   ],
+   "acceptance": "all T0 checks pass or a fallback is recorded",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 0.5,
+   "source": "P08",
+   "optional": false,
+   "module": "dev",
+   "validation": "script checklist",
+   "integration": "gates every task"
+  },
+  {
+   "id": "K01",
+   "name": "control plane: taskgraph, hooks, CLAUDE.md (P06 N0)",
+   "owner": "A1",
+   "objective": "control plane: taskgraph, hooks, CLAUDE.md (P06 N0)",
+   "deps": [
+    "K00"
+   ],
+   "tier": "T1",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "12/10",
+    "12/07"
+   ],
+   "outputs": [
+    "ops/taskgraph.json",
+    "ops/events.jsonl",
+    ".claude/"
+   ],
+   "acceptance": "taskgraph.py exit 0 on ops/taskgraph.json",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 1.0,
+   "source": "P08",
+   "optional": false,
+   "module": "dev",
+   "validation": "taskgraph.py F1-F8",
+   "integration": "all agents read ops/"
+  },
+  {
+   "id": "K02",
+   "name": "repo scaffold + submission export allowlist + Dockerfile skeleton",
+   "owner": "A7",
+   "objective": "repo scaffold + submission export allowlist + Dockerfile skeleton",
+   "deps": [
+    "K01"
+   ],
+   "tier": "T3",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "kit Dockerfile (as data)",
+    "14/15"
+   ],
+   "outputs": [
+    "product/Dockerfile",
+    "tools/export_submission.py",
+    "tests/boundary/"
+   ],
+   "acceptance": "export of an empty selector builds for linux/amd64 and prints one valid line per sample commit",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 1.0,
+   "source": "P08",
+   "optional": false,
+   "module": "build/packaging",
+   "validation": "boundary test: exported tree contains only allowlisted paths",
+   "integration": "K18, K24"
+  },
+  {
+   "id": "K03",
+   "name": "freeze contracts: model.py, map schema v1, error codes",
+   "owner": "A1",
+   "objective": "freeze contracts: model.py, map schema v1, error codes",
+   "deps": [
+    "K02"
+   ],
+   "tier": "T1",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "14/07",
+    "14/08"
+   ],
+   "outputs": [
+    "contracts/",
+    "product/selector/model.py"
+   ],
+   "acceptance": "A2 review passed; schema hash recorded in contracts/SCHEMA.sha256",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 1.0,
+   "source": "P08",
+   "optional": false,
+   "module": "M0-M10 contracts",
+   "validation": "dataclass import test; no logic in model.py",
+   "integration": "every module task"
+  },
+  {
+   "id": "K04",
+   "name": "M1 env validator + M9 serializer + M10 guard",
+   "owner": "A7",
+   "objective": "M1 env validator + M9 serializer + M10 guard",
+   "deps": [
+    "K03"
+   ],
+   "tier": "T3",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "contracts/",
+    "SCORING.md rules (08/04)"
+   ],
+   "outputs": [
+    "product/selector/env.py",
+    "product/selector/emit.py",
+    "product/selector/guard.py",
+    "tests/unit/io/"
+   ],
+   "acceptance": "golden I/O tests: every SCORING.md reject code reproduced by a fixture and refused by guard",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 2.0,
+   "source": "P08",
+   "optional": false,
+   "module": "M1,M9,M10",
+   "validation": "ref_scorer (D-07) accepts 100% of emitted lines",
+   "integration": "K18"
+  },
+  {
+   "id": "K05",
+   "name": "M2 patch parser + in-memory hunk applier",
+   "owner": "A7",
+   "objective": "M2 patch parser + in-memory hunk applier",
+   "deps": [
+    "K03"
+   ],
+   "tier": "T2",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "contracts/",
+    "kit sample patches (data)"
+   ],
+   "outputs": [
+    "product/selector/patchparse.py",
+    "tests/unit/patch/"
+   ],
+   "acceptance": "X-13: post-image bytes equal `git apply` output on 100% of corpus+sample patches; malformed input -> ParseError, never an exception escape",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 2.0,
+   "source": "P08",
+   "optional": false,
+   "module": "M2",
+   "validation": "property tests on synthetic diffs (rename, delete, binary, no-newline, CRLF)",
+   "integration": "K11"
+  },
+  {
+   "id": "K06",
+   "name": "build: span index, name-reader index, def-dependency graph, static imports, registry map",
+   "owner": "A3",
+   "objective": "build: span index, name-reader index, def-dependency graph, static imports, registry map",
+   "deps": [
+    "K03"
+   ],
+   "tier": "T2",
+   "skills": [
+    "S01",
+    "S08"
+   ],
+   "tools": [
+    "claude",
+    "git",
+    "graphify"
+   ],
+   "inputs": [
+    "sqlglot@eb11aec"
+   ],
+   "outputs": [
+    "build/static/",
+    "maps/static/"
+   ],
+   "acceptance": "byte-identical rebuild twice; <= 2 s CPU on x86; every .py under sqlglot/ indexed",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 2.5,
+   "source": "P08",
+   "optional": false,
+   "module": "Layer A",
+   "validation": "rebuild hash compare",
+   "integration": "K10"
+  },
+  {
+   "id": "K07",
+   "name": "build: per-test coverage map in base image on amd64 (subprocess+multiprocessing aware) + import-time attribution + blind list",
+   "owner": "A5",
+   "objective": "build: per-test coverage map in base image on amd64 (subprocess+multiprocessing aware) + import-time attribution + blind list",
+   "deps": [
+    "K03"
+   ],
+   "tier": "T2",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git",
+    "docker",
+    "gh-actions"
+   ],
+   "inputs": [
+    "sqlglot@eb11aec",
+    "requirements.lock",
+    "python:3.13-slim@digest"
+   ],
+   "outputs": [
+    "build/coverage/",
+    "maps/coverage/"
+   ],
+   "acceptance": "X-12: blind list measured; contexts matched to tests.json ids >= 99%; two runs agree on >= 99.9% of (line,test) pairs",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A3",
+   "est_h": 3.0,
+   "source": "P08",
+   "optional": false,
+   "module": "Layer A",
+   "validation": "diff of two independent runs",
+   "integration": "K09"
+  },
+  {
+   "id": "K08",
+   "name": "build: fixture open/listdir trace map + static FIXTURES_DIR references",
+   "owner": "A3",
+   "objective": "build: fixture open/listdir trace map + static FIXTURES_DIR references",
+   "deps": [
+    "K06"
+   ],
+   "tier": "T2",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "sqlglot@eb11aec"
+   ],
+   "outputs": [
+    "build/fixtures/",
+    "maps/fixtures/"
+   ],
+   "acceptance": "every file under tests/fixtures is either mapped to >= 1 test or listed as unread; trace reproducible",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 1.5,
+   "source": "P08",
+   "optional": false,
+   "module": "Layer A",
+   "validation": "rebuild compare; spot check 10 fixtures by hand",
+   "integration": "K09"
+  },
+  {
+   "id": "K09",
+   "name": "build: map packer, provenance MANIFEST, size budget check",
+   "owner": "A3",
+   "objective": "build: map packer, provenance MANIFEST, size budget check",
+   "deps": [
+    "K06",
+    "K07",
+    "K08"
+   ],
+   "tier": "T2",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "maps/static/",
+    "maps/coverage/",
+    "maps/fixtures/"
+   ],
+   "outputs": [
+    "build/pack/",
+    "product/maps/"
+   ],
+   "acceptance": "packed maps <= 5 MB total; byte-identical repack; MANIFEST lists commit, image digest, lock sha, builder sha",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 1.0,
+   "source": "P08",
+   "optional": false,
+   "module": "Layer A",
+   "validation": "size + hash script",
+   "integration": "K10, K18"
+  },
+  {
+   "id": "K10",
+   "name": "M4 map store: lazy loaders + query API",
+   "owner": "A3",
+   "objective": "M4 map store: lazy loaders + query API",
+   "deps": [
+    "K06",
+    "K03"
+   ],
+   "tier": "T2",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "contracts/",
+    "maps/static/"
+   ],
+   "outputs": [
+    "product/selector/maps.py",
+    "tests/unit/maps/"
+   ],
+   "acceptance": "query results equal the builder's in-memory structures on 1,000 random keys; load CPU logged",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 1.5,
+   "source": "P08",
+   "optional": false,
+   "module": "M4",
+   "validation": "unit tests on a toy map",
+   "integration": "K11, K12"
+  },
+  {
+   "id": "K11",
+   "name": "M3 change intelligence: region classification, T1 no-op check",
+   "owner": "A4",
+   "objective": "M3 change intelligence: region classification, T1 no-op check",
+   "deps": [
+    "K05",
+    "K10"
+   ],
+   "tier": "T2",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "contracts/",
+    "product/selector/patchparse.py"
+   ],
+   "outputs": [
+    "product/selector/change.py",
+    "tests/unit/change/"
+   ],
+   "acceptance": "X-06 T1 soundness on the SYN no-op stratum: 0 false []; every hunk mapped to exactly one region kind",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 2.0,
+   "source": "P08",
+   "optional": false,
+   "module": "M3",
+   "validation": "corpus stratum run",
+   "integration": "K12"
+  },
+  {
+   "id": "K12",
+   "name": "M5 impact + M6 selection rules R1-R8 with reasons",
+   "owner": "A4",
+   "objective": "M5 impact + M6 selection rules R1-R8 with reasons",
+   "deps": [
+    "K11",
+    "K10"
+   ],
+   "tier": "T2",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "14/09",
+    "14/10"
+   ],
+   "outputs": [
+    "product/selector/impact.py",
+    "product/selector/select.py",
+    "tests/unit/select/"
+   ],
+   "acceptance": "X-02: 0 misses on held-out strata R1-R8; every selected test carries >= 1 reason code",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 3.0,
+   "source": "P08",
+   "optional": false,
+   "module": "M5,M6",
+   "validation": "eval harness K17",
+   "integration": "K13"
+  },
+  {
+   "id": "K13",
+   "name": "M7 risk/fallback ladder (T1..T4, widening levels)",
+   "owner": "A4",
+   "objective": "M7 risk/fallback ladder (T1..T4, widening levels)",
+   "deps": [
+    "K12"
+   ],
+   "tier": "T1",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "14/13",
+    "E-P8-3"
+   ],
+   "outputs": [
+    "product/selector/risk.py",
+    "tests/unit/risk/"
+   ],
+   "acceptance": "X-09 fallback share reported per stratum; every T4 cause has a reason code; widening thresholds documented with \u0394/300 arithmetic",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 1.5,
+   "source": "P08",
+   "optional": false,
+   "module": "M7",
+   "validation": "eval harness K17",
+   "integration": "K18"
+  },
+  {
+   "id": "K14",
+   "name": "M8 packer: LPT + k-sweep + exact small-n + zero-ms/slack fill + superset guard",
+   "owner": "A4",
+   "objective": "M8 packer: LPT + k-sweep + exact small-n + zero-ms/slack fill + superset guard",
+   "deps": [
+    "K03"
+   ],
+   "tier": "T2",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "14/11",
+    "E-P8-3"
+   ],
+   "outputs": [
+    "product/selector/pack.py",
+    "tests/unit/pack/"
+   ],
+   "acceptance": "X-08: equals brute force for n <= 10; never worse than the run-all packing; deterministic",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 1.5,
+   "source": "P08",
+   "optional": false,
+   "module": "M8",
+   "validation": "property tests",
+   "integration": "K18"
+  },
+  {
+   "id": "K15",
+   "name": "corpus generator + blind held-out split (P06 N5)",
+   "owner": "A6",
+   "objective": "corpus generator + blind held-out split (P06 N5)",
+   "deps": [
+    "K03"
+   ],
+   "tier": "T3",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git",
+    "docker"
+   ],
+   "inputs": [
+    "sqlglot@eb11aec",
+    "13/15"
+   ],
+   "outputs": [
+    "corpus/",
+    "eval/labels/"
+   ],
+   "acceptance": ">= 200 mutants, >= 12 kinds, double-label agreement on 10%; held-out hidden from A4",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 3.0,
+   "source": "P08",
+   "optional": false,
+   "module": "eval",
+   "validation": "relabel sample",
+   "integration": "K17"
+  },
+  {
+   "id": "K16",
+   "name": "suite determinism + flaky list X-11 (P06 N13)",
+   "owner": "A5",
+   "objective": "suite determinism + flaky list X-11 (P06 N13)",
+   "deps": [
+    "K02"
+   ],
+   "tier": "T3",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git",
+    "docker"
+   ],
+   "inputs": [
+    "sqlglot@eb11aec"
+   ],
+   "outputs": [
+    "bench/flaky/",
+    "maps/flaky/"
+   ],
+   "acceptance": ">= 5 baseline runs; flaky list with run counts",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A3",
+   "est_h": 1.0,
+   "source": "P08",
+   "optional": false,
+   "module": "Layer A",
+   "validation": "repeat run",
+   "integration": "K09"
+  },
+  {
+   "id": "K17",
+   "name": "eval harness: ref_scorer + corpus runner + regression table (P06 N8)",
+   "owner": "A6",
+   "objective": "eval harness: ref_scorer + corpus runner + regression table (P06 N8)",
+   "deps": [
+    "K15",
+    "K04"
+   ],
+   "tier": "T3",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "corpus/",
+    "tools/ref_scorer.py"
+   ],
+   "outputs": [
+    "eval/run.py",
+    "eval/reports/"
+   ],
+   "acceptance": "reproduces E-P7-1 run-all cost 36.817 s on the sample tests.json; per-stratum misses + cost table",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 1.5,
+   "source": "P08",
+   "optional": false,
+   "module": "eval",
+   "validation": "self-test on samples",
+   "integration": "G1"
+  },
+  {
+   "id": "K18",
+   "name": "M0 driver integration + end-to-end under official docker flags (X-10)",
+   "owner": "A7",
+   "objective": "M0 driver integration + end-to-end under official docker flags (X-10)",
+   "deps": [
+    "K04",
+    "K09",
+    "K13",
+    "K14",
+    "K16"
+   ],
+   "tier": "T3",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git",
+    "docker"
+   ],
+   "inputs": [
+    "product/"
+   ],
+   "outputs": [
+    "product/selector/main.py",
+    "tests/e2e/"
+   ],
+   "acceptance": "5 runs identical stdout hash; stdout < 2 MB at 90 commits; wall < 60 s; peak RSS < 1 GB; /tmp unused",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 1.5,
+   "source": "P08",
+   "optional": false,
+   "module": "M0",
+   "validation": "docker run with the kit flags (Makefile values copied, kit not executed)",
+   "integration": "G1"
+  },
+  {
+   "id": "K19",
+   "name": "boundary, no-cycle and compliance tests (X-14)",
+   "owner": "A7",
+   "objective": "boundary, no-cycle and compliance tests (X-14)",
+   "deps": [
+    "K18"
+   ],
+   "tier": "T3",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "14/14",
+    "14/15"
+   ],
+   "outputs": [
+    "tests/boundary/compliance/"
+   ],
+   "acceptance": "module import graph acyclic; no dev paths in export; no patch/edit-kind keys in maps (schema audit)",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 0.5,
+   "source": "P08",
+   "optional": false,
+   "module": "M10/CI",
+   "validation": "CI",
+   "integration": "G1"
+  },
+  {
+   "id": "G1",
+   "name": "gate G1: 0 held-out misses + compliance review",
+   "owner": "A2",
+   "objective": "gate G1: 0 held-out misses + compliance review",
+   "deps": [
+    "K17",
+    "K18",
+    "K19",
+    "K12"
+   ],
+   "tier": "T4",
+   "skills": [],
+   "tools": [
+    "codex"
+   ],
+   "inputs": [
+    "eval/reports/",
+    "COMPLIANCE.md"
+   ],
+   "outputs": [
+    "reviews/G1.md"
+   ],
+   "acceptance": "pass/fail with evidence; any miss blocks",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 0,
+   "review": "A1",
+   "est_h": 0.5,
+   "source": "P08",
+   "optional": false,
+   "module": "gate",
+   "validation": "A2 + cross-family reviewer",
+   "integration": "K20, K21"
+  },
+  {
+   "id": "K20",
+   "name": "refinements: N-2 heavy-test fine evidence (X-03), R2 name-graph tuning",
+   "owner": "A3",
+   "objective": "refinements: N-2 heavy-test fine evidence (X-03), R2 name-graph tuning",
+   "deps": [
+    "G1"
+   ],
+   "tier": "T2",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "eval/reports/"
+   ],
+   "outputs": [
+    "build/refine/",
+    "maps/refine/"
+   ],
+   "acceptance": "cost drops with 0 new held-out misses",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 2.0,
+   "source": "P08",
+   "optional": true,
+   "module": "Layer A/M5",
+   "validation": "eval harness",
+   "integration": "G2"
+  },
+  {
+   "id": "K21",
+   "name": "native x86 CPU profile of the product (X-04)",
+   "owner": "A5",
+   "objective": "native x86 CPU profile of the product (X-04)",
+   "deps": [
+    "G1"
+   ],
+   "tier": "T3",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git",
+    "gh-actions"
+   ],
+   "inputs": [
+    "product image"
+   ],
+   "outputs": [
+    "bench/cpu/"
+   ],
+   "acceptance": "median of 5 runs recorded on GitHub x64 runner; within the 12 \u00a73 budget",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A3",
+   "est_h": 1.0,
+   "source": "P08",
+   "optional": false,
+   "module": "bench",
+   "validation": "script",
+   "integration": "G2"
+  },
+  {
+   "id": "G2",
+   "name": "gate G2: practice submission + board read with UTC time",
+   "owner": "A1",
+   "objective": "gate G2: practice submission + board read with UTC time",
+   "deps": [
+    "K21"
+   ],
+   "tier": "T1",
+   "skills": [],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "eval/"
+   ],
+   "outputs": [
+    "ops/submissions.md"
+   ],
+   "acceptance": "valid submission; board value recorded with retrieval time",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 0,
+   "review": "A2",
+   "est_h": 0.5,
+   "source": "P08",
+   "optional": false,
+   "module": "gate",
+   "validation": "board read",
+   "integration": "K22, K23"
+  },
+  {
+   "id": "K22",
+   "name": "optional XC-lite variant behind its gate (X-01)",
+   "owner": "A4",
+   "objective": "optional XC-lite variant behind its gate (X-01)",
+   "deps": [
+    "G2"
+   ],
+   "tier": "T1",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "13/06",
+    "D-43",
+    "D-44"
+   ],
+   "outputs": [
+    "product/selector/xc.py",
+    "tests/unit/xc/"
+   ],
+   "acceptance": "0 false passes over >= 448 certifications; <= 0.1 s/commit CPU on amd64; else stays off",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 3.0,
+   "source": "P08",
+   "optional": true,
+   "module": "M7x",
+   "validation": "eval harness + x86 bench",
+   "integration": "K23"
+  },
+  {
+   "id": "K23",
+   "name": "final pick + README/COMPLIANCE docs (P06 N12)",
+   "owner": "A1",
+   "objective": "final pick + README/COMPLIANCE docs (P06 N12)",
+   "deps": [
+    "G2"
+   ],
+   "tier": "T1",
+   "skills": [],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "ops/submissions.md"
+   ],
+   "outputs": [
+    "ops/final_pick.md",
+    "product/README.md",
+    "product/COMPLIANCE.md"
+   ],
+   "acceptance": "chosen commit recorded; README lists techniques and cited ideas (D-26)",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 1.0,
+   "source": "P08",
+   "optional": false,
+   "module": "docs",
+   "validation": "A2 read",
+   "integration": "G3"
+  },
+  {
+   "id": "G3",
+   "name": "gate G3: cross-family final review",
+   "owner": "A2",
+   "objective": "gate G3: cross-family final review",
+   "deps": [
+    "K23"
+   ],
+   "tier": "T4",
+   "skills": [],
+   "tools": [
+    "codex"
+   ],
+   "inputs": [
+    "final diff"
+   ],
+   "outputs": [
+    "reviews/G3.md"
+   ],
+   "acceptance": "0 open findings",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 0,
+   "review": "A1",
+   "est_h": 0.5,
+   "source": "P08",
+   "optional": false,
+   "module": "gate",
+   "validation": "sign-off",
+   "integration": "submit"
+  }
+ ]
+}

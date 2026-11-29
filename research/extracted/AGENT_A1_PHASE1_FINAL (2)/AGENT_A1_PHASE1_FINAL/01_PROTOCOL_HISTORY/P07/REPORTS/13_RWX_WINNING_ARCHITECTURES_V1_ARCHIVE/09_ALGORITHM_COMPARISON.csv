@@ -1,0 +1,8 @@
+Architecture_ID,Architecture,Safety_1to10,Precision_1to10,CPU_efficiency_1to10,Memory_efficiency_1to10,Build_simplicity_1to10,Runtime_simplicity_1to10,Implementation_simplicity_1to10,Compliance_confidence_1to10,Generalization_1to10,Maintainability_1to10,Scoring_potential_1to10,Rationale
+A,Conservative file/coverage/import/fixture,8,3,9,9,9,9,9,9,7,9,4,Simple and auditable; broad selection; safest comparator/fallback but low precision.
+B,Python AST static analysis,5,7,8,8,8,8,6,9,5,7,6,Useful change-to-element mapping; static call/reference graph incomplete for dynamic Python.
+C,NameRTS-inspired static bipartite graph,6,9,7,7,5,7,5,7,6,5,8,Fine-grained name reachability; runtime metadata permission unresolved and pruning can be unsafe.
+D,Coverage + static graph union,8,8,6,7,6,7,5,8,8,7,9,Combines positive evidence; union may widen considerably and increase preprocessing.
+E,Uncertainty-aware tiered selector,9,6,8,8,7,8,7,9,9,8,8,Safety policy with categorical widening; precision depends on fallback trigger breadth.
+F,Score-aware worker scheduler (orthogonal),10,5,7,9,9,9,8,10,10,9,7,"Preserves selected set; numeric safety/precision scores indicate neutral/preserving role, not selection capability."
+G,Incremental conservative hybrid,8,9,8,7,4,9,4,7,8,6,10,Highest potential only if each layer earns its complexity in official-scorer ablations.

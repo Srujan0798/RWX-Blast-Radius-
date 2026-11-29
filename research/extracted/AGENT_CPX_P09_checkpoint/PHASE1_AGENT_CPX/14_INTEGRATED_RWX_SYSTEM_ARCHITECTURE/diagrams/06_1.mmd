@@ -1,0 +1,27 @@
+flowchart TB
+  subgraph DEV[Dev repo - offline, never shipped]
+    PIN[(sqlglot eb11aec)] --> ST[S1 static builders]
+    PIN --> CV[S2/S4 coverage passes]
+    PIN --> AU[S3 audit trace]
+    PIN --> FL[S5 flaky runs]
+    ST & CV & AU & FL --> PK[P1/P2 derive + pack]
+    PK --> VAL[P3 validate]
+    CORPUS[(corpus + labels)] --> EVAL[eval harness]
+    EVAL -. go/no-go .-> VAL
+  end
+  VAL --> EXP[export_submission allowlist]
+  EXP --> REPO[(public submission repo: Dockerfile, selector, maps, docs)]
+  REPO --> BUILD[grader docker build: clone sqlglot at pin, verify hash, compileall]
+  BUILD --> IMG[(image)]
+  subgraph RUN[Grader run - no network, read-only]
+    TJ[/data/tests.json/] --> M1
+    CM[/data/commits/*.patch/] --> M1
+    IMG --> M1
+    M1 --> M2 --> M3 --> M5 --> M6 --> M7 --> M8 --> M9 --> OUT[/stdout JSON lines/]
+    M4[(maps in memory)] --> M3 & M5 & M6 & M7
+    SRC[(/app/sqlglot pre-images)] --> M3
+    M10{{guard}} -. validates .-> M9
+    M10 -. fallback line .-> OUT
+    ERR[/stderr diagnostics/]
+    M10 -.-> ERR
+  end

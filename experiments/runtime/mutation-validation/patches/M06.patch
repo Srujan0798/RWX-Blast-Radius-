@@ -1,0 +1,13 @@
+diff --git a/sqlglot/optimizer/scope.py b/sqlglot/optimizer/scope.py
+index 0d2c8fa4b..44f63d5a3 100644
+--- a/sqlglot/optimizer/scope.py
++++ b/sqlglot/optimizer/scope.py
+@@ -6,7 +6,7 @@ import typing as t
+ from collections import defaultdict
+ from enum import Enum, auto
+ 
+-from sqlglot import exp
++# from sqlglot import exp
+ from sqlglot.errors import OptimizeError
+ from sqlglot.helper import find_new_name, mypyc_attr, seq_get
+ from builtins import type as Type

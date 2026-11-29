@@ -1,0 +1,12 @@
+flowchart TD
+  P[Parse patch] --> A{Parse and map cleanly?}
+  A -- No --> FULL[Full test suite]
+  A -- Yes --> D{Direct / explicit evidence?}
+  D -- Yes --> S1[Include direct and transitive tests]
+  D -- No --> U{Ambiguous dynamic construct?}
+  U -- Yes --> PKG[Broaden package / dependent tests]
+  U -- No --> MAPS[Union permitted baseline maps]
+  S1 --> CHECK[Validate and schedule]
+  PKG --> CHECK
+  MAPS --> CHECK
+  FULL --> CHECK

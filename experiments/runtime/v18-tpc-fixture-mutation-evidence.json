@@ -1,0 +1,17 @@
+{
+  "question": "Do the tpc-ds/tpc-h optimizer fixture tests exercise optimizer rule modules whose coverage-map entries are missing?",
+  "suite": "tests/test_optimizer.py::TestOptimizer::test_tpch, tests/test_optimizer.py::TestOptimizer::test_tpcds",
+  "runner": "docker run --rm --platform linux/amd64 -v /tmp/rwx-sqlglot[-mut]:/app/sqlglot rwx-v18-validation:latest sh -c 'cd /app/sqlglot && python -m pytest <suite> -q --tb=line -p no:cacheprovider'",
+  "baseline": {
+    "source": "/tmp/rwx-sqlglot (pinned eb11aec4be8cb2122afe713a4816662c3f0fb2fa, unmodified)",
+    "result": "2 passed, 121 subtests passed in 5.77s",
+    "log": "experiments/runtime/v18-tpc-fixture-baseline.log"
+  },
+  "mutated": {
+    "source": "/tmp/rwx-sqlglot-mut (sqlglot/optimizer/eliminate_subqueries.py: early 'return expression' makes the rule a no-op)",
+    "result": "71 failed, 2 passed, 50 subtests passed in 5.37s",
+    "log": "experiments/runtime/v18-eliminate-subqueries-tpc-mutation.log"
+  },
+  "coverage_map_gap": "maps/maps.json.z records zero covered lines for sqlglot/optimizer/eliminate_subqueries.py under tests 1440 (test_tpcds) and 1441 (test_tpch), yet mutating that module breaks both tests",
+  "conclusion": "tpc fixture tests are relevant to any optimizer rule body change, even when the coverage map does not link them; the fixture consumer set must include tpc-ds.sql and tpc-h.sql unconditionally for optimizer rule body edits instead of only for planner-imported modules"
+}

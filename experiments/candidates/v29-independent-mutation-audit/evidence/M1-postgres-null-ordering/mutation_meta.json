@@ -1,0 +1,14 @@
+{
+  "id": "M1-postgres-null-ordering",
+  "kind": "literal-constant",
+  "symbol": "Postgres.NULL_ORDERING",
+  "file": "sqlglot/dialects/postgres.py",
+  "rationale": "Class-level string constant; flips generated NULLS FIRST/LAST clauses for Postgres ORDER BY.",
+  "pinned_commit": "eb11aec4be8cb2122afe713a4816662c3f0fb2fa",
+  "worktree": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v29-independent-mutation-audit/worktrees/M1-postgres-null-ordering",
+  "patch_path": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v29-independent-mutation-audit/evidence/M1-postgres-null-ordering/mutation.patch",
+  "patch_sha256": "96a3b49b2cdf98c0e3b4fbf2d6192cee0d8fde5c608e2badb420a2c453ba639a",
+  "git_status": [
+    " M sqlglot/dialects/postgres.py"
+  ]
+}

@@ -1,0 +1,109 @@
+[
+  {
+    "commit": "5y72",
+    "candidate_count": 94,
+    "candidate_simulated_seconds": 18.232,
+    "failing_ids": [],
+    "narrowed_simulated_seconds": 0.0,
+    "cpu_seconds": 76.836,
+    "wall_seconds": 33.89,
+    "pytest_returncode": 0
+  },
+  {
+    "commit": "2haz",
+    "candidate_count": 198,
+    "candidate_simulated_seconds": 18.533,
+    "failing_ids": [],
+    "narrowed_simulated_seconds": 0.0,
+    "cpu_seconds": 124.685,
+    "wall_seconds": 48.69,
+    "pytest_returncode": 0
+  },
+  {
+    "commit": "4d63",
+    "candidate_count": 304,
+    "candidate_simulated_seconds": 17.963,
+    "failing_ids": [],
+    "narrowed_simulated_seconds": 0.0,
+    "cpu_seconds": 89.855,
+    "wall_seconds": 39.62,
+    "pytest_returncode": 0
+  },
+  {
+    "commit": "ktz3",
+    "candidate_count": 128,
+    "candidate_simulated_seconds": 17.406,
+    "failing_ids": [],
+    "narrowed_simulated_seconds": 0.0,
+    "cpu_seconds": 118.672,
+    "wall_seconds": 47.85,
+    "pytest_returncode": 0
+  },
+  {
+    "commit": "535z",
+    "candidate_count": 116,
+    "candidate_simulated_seconds": 17.963,
+    "failing_ids": [
+      1434
+    ],
+    "narrowed_simulated_seconds": 2.596,
+    "cpu_seconds": 51.339,
+    "wall_seconds": 19.14,
+    "pytest_returncode": 1
+  },
+  {
+    "commit": "2jrq",
+    "candidate_count": 103,
+    "candidate_simulated_seconds": 37.454,
+    "failing_ids": [
+      1104,
+      1106,
+      1325,
+      1355
+    ],
+    "narrowed_simulated_seconds": 29.454,
+    "cpu_seconds": 250.476,
+    "wall_seconds": 105.34,
+    "pytest_returncode": 1
+  },
+  {
+    "commit": "3utz",
+    "candidate_count": 37,
+    "candidate_simulated_seconds": 37.454,
+    "failing_ids": [
+      139,
+      1106,
+      1107,
+      1185,
+      1313,
+      1314,
+      1324,
+      1325,
+      1327,
+      1335,
+      1343,
+      1352,
+      1353,
+      1355,
+      1362,
+      1377,
+      1378,
+      1382,
+      1417,
+      1420,
+      1434,
+      1440,
+      1441,
+      1454,
+      1558,
+      1559,
+      1560,
+      1561,
+      1562
+    ],
+    "narrowed_simulated_seconds": 37.454,
+    "cpu_seconds": 58.301,
+    "wall_seconds": 34.92,
+    "pytest_returncode": 1
+  }
+]

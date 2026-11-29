@@ -1,0 +1,704 @@
+{
+ "experiment": "E-P6-1",
+ "root": "/tmp/p6",
+ "method": "path-pattern match on source files (no execution)",
+ "repos": {
+  "hermes-agent": {
+   "note": "",
+   "commit": "aeb5a071069dbd85d85f2c8d44337f16df29d475",
+   "commit_date": "2026-11-21T01:30:48-06:00",
+   "source_files_total": 18823,
+   "source_files_non_test_doc": 6930,
+   "capabilities": {
+    "subagent_delegation": {
+     "n_files": 82,
+     "examples": [
+      "agent/delegation_backends.py",
+      "agent/delegation_context.py",
+      "agent/delegation_provider.py",
+      "agent/delegation_registry.py",
+      "agent/subagent_lifecycle.py",
+      "apps/desktop/src/api/delegation.ts",
+      "apps/desktop/src/app/chat/composer/status-stack/subagent-controls.tsx",
+      "apps/desktop/src/app/chat/composer/status-stack/subagent-section.tsx"
+     ]
+    },
+    "hooks": {
+     "n_files": 200,
+     "examples": [
+      "agent/api_request_hooks.py",
+      "agent/auxiliary_hooks.py",
+      "agent/plugin_stream_hooks.py",
+      "agent/provider_route_hooks.py",
+      "agent/shell_hooks.py",
+      "agent/verify_hooks.py",
+      "apps/desktop/src/app/chat/composer/hooks/completion-route.ts",
+      "apps/desktop/src/app/chat/composer/hooks/use-at-completions.ts"
+     ]
+    },
+    "skills": {
+     "n_files": 98,
+     "examples": [
+      "agent/skill_bundles.py",
+      "agent/skill_commands.py",
+      "agent/skill_preprocessing.py",
+      "agent/skill_utils.py",
+      "agent/skills_index_delta.py",
+      "apps/desktop/src/api/skills.ts",
+      "apps/desktop/src/app/capabilities/skills/frontmatter.ts",
+      "apps/desktop/src/app/capabilities/skills/official-skill-detail.tsx"
+     ]
+    },
+    "memory_persistence": {
+     "n_files": 238,
+     "examples": [
+      "agent/agent_init_memory_provider.py",
+      "agent/credential_persistence.py",
+      "agent/memory_caller_scope.py",
+      "agent/memory_context.py",
+      "agent/memory_manager.py",
+      "agent/memory_manager_tools.py",
+      "agent/memory_provider.py",
+      "agent/persisted_turn_receipt.py"
+     ]
+    },
+    "mcp": {
+     "n_files": 82,
+     "examples": [
+      "agent/transports/hermes_tools_mcp_server.py",
+      "apps/desktop/electron/mcp-oauth-callback-ipc.ts",
+      "apps/desktop/src/api/mcp.ts",
+      "apps/desktop/src/app/capabilities/mcp/install-catalog-entry.ts",
+      "apps/desktop/src/app/capabilities/mcp/mcp-doc.ts",
+      "apps/desktop/src/app/capabilities/mcp/mcp-editor.tsx",
+      "apps/desktop/src/app/capabilities/mcp/mcp-logs.tsx",
+      "apps/desktop/src/app/capabilities/mcp/mcp-status.ts"
+     ]
+    },
+    "sandbox_permissions": {
+     "n_files": 67,
+     "examples": [
+      "acp_adapter/edit_approval.py",
+      "acp_adapter/permissions.py",
+      "agent/redact_approval_display.py",
+      "agent/terminal_approval_batch.py",
+      "apps/desktop/electron/linux-sandbox-relaunch.ts",
+      "apps/desktop/electron/media-capture-permission.ts",
+      "apps/desktop/electron/windows-sandbox-fallback.ts",
+      "apps/desktop/src/app/session/hooks/use-session-actions/restore-pending-approval.ts"
+     ]
+    },
+    "context_compaction": {
+     "n_files": 70,
+     "examples": [
+      "agent/agent_init_compression_notice.py",
+      "agent/compaction_display.py",
+      "agent/compaction_events.py",
+      "agent/compression_automation.py",
+      "agent/compression_facade.py",
+      "agent/compression_marker.py",
+      "agent/context_compressor.py",
+      "agent/context_compressor_durable.py"
+     ]
+    },
+    "tracing_observability": {
+     "n_files": 35,
+     "examples": [
+      "agent/account_usage.py",
+      "agent/account_usage_cache.py",
+      "agent/account_usage_nous.py",
+      "agent/billing_usage.py",
+      "agent/context_compressor_telemetry.py",
+      "agent/conversation_compression_telemetry.py",
+      "agent/moa_trace.py",
+      "agent/trace_upload.py"
+     ]
+    },
+    "model_routing_providers": {
+     "n_files": 188,
+     "examples": [
+      "agent/agent_init_fallback.py",
+      "agent/agent_init_memory_provider.py",
+      "agent/auxiliary_fallback_recovery.py",
+      "agent/browser_provider.py",
+      "agent/delegation_provider.py",
+      "agent/fallback_cooldown.py",
+      "agent/fallback_notice.py",
+      "agent/image_gen_provider.py"
+     ]
+    },
+    "worktree_isolation": {
+     "n_files": 17,
+     "examples": [
+      "apps/desktop/electron/git-worktree-ops.ts",
+      "apps/desktop/src/app/chat/sidebar/projects/worktree-dialog.tsx",
+      "cron/scheduler_worktree_maintenance.py",
+      "evals/token_accounting/worktree_prompt_prefix.py",
+      "hermes_cli/cli_commands_worktree.py",
+      "hermes_cli/session_worktree.py",
+      "hermes_cli/subcommands/worktree.py",
+      "hermes_cli/tui_worktree_resume.py"
+     ]
+    },
+    "scheduler_cron_loop": {
+     "n_files": 131,
+     "examples": [
+      "agent/idle_schedule.py",
+      "agent/monitoring/cron_health.py",
+      "agent/periodic_scheduler.py",
+      "apps/desktop/src/api/cron.ts",
+      "apps/desktop/src/app/chat/composer/status-stack/session-control-goal.tsx",
+      "apps/desktop/src/app/chat/sidebar/cron-jobs-section.tsx",
+      "apps/desktop/src/app/cron/blueprints.tsx",
+      "apps/desktop/src/app/cron/catch-up-field.tsx"
+     ]
+    }
+   }
+  },
+  "deepseek-harness": {
+   "note": "",
+   "commit": "2e39e70496aa02986ca6a820c5d497e816b69d7e",
+   "commit_date": "2026-11-18T18:58:42+08:00",
+   "source_files_total": 8042,
+   "source_files_non_test_doc": 3998,
+   "capabilities": {
+    "subagent_delegation": {
+     "n_files": 73,
+     "examples": [
+      "packages/client/ui-primitives/src/markdown/MarkdownDelegate.tsx",
+      "packages/client/ui-settings-subagent/src/client/SubagentCard.tsx",
+      "packages/client/ui-settings-subagent/src/client/SubagentLimitsFields.tsx",
+      "packages/client/ui-settings-subagent/src/client/SubagentModelSelectionFields.tsx",
+      "packages/client/ui-settings-subagent/src/client/index.ts",
+      "packages/client/ui-settings-subagent/src/client/locales.ts",
+      "packages/client/ui-settings-subagent/src/client/subagent-card-controller.ts",
+      "packages/client/ui-settings-subagent/src/client/subagent-limits-card-controller.ts"
+     ]
+    },
+    "hooks": {
+     "n_files": 2,
+     "examples": [
+      "packages/experimental/webworker-runtime/src/node/builtin_modules/implemented/async_hooks.ts",
+      "packages/experimental/webworker-runtime/src/node/builtin_modules/implemented/perf_hooks.ts"
+     ]
+    },
+    "skills": {
+     "n_files": 14,
+     "examples": [
+      ".agents/skills/dsh-cua-macos-signing/scripts/signing_e2e.py",
+      ".agents/skills/dsh-cua-macos-signing/scripts/signing_identity.py",
+      ".agents/skills/record-browser-gif/scripts/encode_gif.py",
+      "packages/experimental/creation-recommendations/src/skill.ts",
+      "packages/experimental/plugin-recommendations/src/skill.ts",
+      "packages/preset/agent-preset/skills/dsh-doc/templates/decoration/client.js",
+      "packages/preset/agent-preset/skills/dsh-doc/templates/decoration/index.js",
+      "packages/skill/skill-filesystem/src/index.ts"
+     ]
+    },
+    "memory_persistence": {
+     "n_files": 63,
+     "examples": [
+      "packages/client/shortcuts/src/persistence.ts",
+      "packages/client/ui-sidebar-browser/src/client/browser/BrowserPersistence.ts",
+      "packages/client/ui-sidebar-right/src/client/persistence.ts",
+      "packages/experimental/liveshare/src/host/owner-persistence.ts",
+      "packages/experimental/webworker-runtime/src/node/builtin_modules/mock/sqlite.ts",
+      "packages/experimental/webworker-runtime/src/storage/memory.ts",
+      "packages/ptc-runtime/ptc-runtime-node/src/persistent-process-entry.ts",
+      "packages/ptc-runtime/ptc-runtime-node/src/persistent-process.ts"
+     ]
+    },
+    "mcp": {
+     "n_files": 37,
+     "examples": [
+      "packages/acp/acp/src/mcp.ts",
+      "packages/experimental/browser-use-chrome-devtools-mcp/src/index.ts",
+      "packages/experimental/browser-use-playwright-mcp/src/index.ts",
+      "packages/experimental/browser-use-runtime/src/mcp.ts",
+      "packages/experimental/computer-use-cua-driver-mcp/src/index.ts",
+      "packages/experimental/cua-mcp/src/consent.ts",
+      "packages/experimental/cua-mcp/src/index.ts",
+      "packages/experimental/cua-mcp/src/projection.ts"
+     ]
+    },
+    "sandbox_permissions": {
+     "n_files": 68,
+     "examples": [
+      ".github/review-ownership/check-approval.mjs",
+      "apps/desktop/src/microphone-permissions.ts",
+      "packages/boot/plugin-manager/src/build-approval.ts",
+      "packages/client/ui-approval/src/client/ApprovalCard.tsx",
+      "packages/client/ui-approval/src/client/ApprovalPanel.tsx",
+      "packages/client/ui-approval/src/client/ApprovalWarning.tsx",
+      "packages/client/ui-approval/src/client/contract/slots.ts",
+      "packages/client/ui-approval/src/client/index.ts"
+     ]
+    },
+    "context_compaction": {
+     "n_files": 26,
+     "examples": [
+      "packages/attachment/attachment-local/src/compression-limiter.ts",
+      "packages/client/ui-chat/src/client/chat/CompactionCommandCard.tsx",
+      "packages/client/ui-chat/src/client/chat/CompactionItem.tsx",
+      "packages/client/ui-chat/src/client/conversation-nodes/compaction.ts",
+      "packages/client/ui-trajectory/src/client/trajectory-compaction-definition.ts",
+      "packages/compaction/command-compact/src/index.ts",
+      "packages/compaction/compaction-basic/src/answered-route.ts",
+      "packages/compaction/compaction-basic/src/config.ts"
+     ]
+    },
+    "tracing_observability": {
+     "n_files": 49,
+     "examples": [
+      "packages/client/ui-chat/src/client/chat/TurnUsagePanel.tsx",
+      "packages/client/ui-chat/src/client/performance-usage.ts",
+      "packages/client/ui-chat/src/client/settings/PerformanceUsageRow.tsx",
+      "packages/client/ui-trajectory/src/client/TrajectoryCell.tsx",
+      "packages/client/ui-trajectory/src/client/TrajectoryGroupHeader.tsx",
+      "packages/client/ui-trajectory/src/client/TrajectoryTable.tsx",
+      "packages/client/ui-trajectory/src/client/TrajectoryTimeline.tsx",
+      "packages/client/ui-trajectory/src/client/TrajectoryToolbar.tsx"
+     ]
+    },
+    "model_routing_providers": {
+     "n_files": 17,
+     "examples": [
+      "packages/api/workspace-files/src/client/provider.ts",
+      "packages/client/ui-chat/src/client/conversation-nodes/fallback.ts",
+      "packages/client/ui-model-selection/src/client/provider-order.ts",
+      "packages/client/ui-session/src/client/session-provider.tsx",
+      "packages/client/ui-settings-models/src/client/CustomProviderCard.tsx",
+      "packages/client/ui-settings-models/src/client/ProviderEditor.tsx",
+      "packages/experimental/forge-github/src/provider.ts",
+      "packages/experimental/forge-gitlab/src/provider.ts"
+     ]
+    },
+    "worktree_isolation": {
+     "n_files": 16,
+     "examples": [
+      "packages/experimental/client-ui-forge/src/client/WorktreeNameDialog.tsx",
+      "packages/experimental/client-ui-forge/src/client/WorktreeProgress.tsx",
+      "packages/experimental/client-ui-forge/src/client/WorktreeSettings.tsx",
+      "packages/experimental/client-ui-forge/src/client/WorktreeToggle.tsx",
+      "packages/experimental/client-ui-forge/src/client/worktree-settings-form.ts",
+      "packages/experimental/client-ui-forge/src/worktree.ts",
+      "packages/experimental/tool-worktree/src/index.ts",
+      "packages/experimental/worktree/src/archive.ts"
+     ]
+    },
+    "scheduler_cron_loop": {
+     "n_files": 89,
+     "examples": [
+      "apps/desktop/src/update-schedule.ts",
+      "packages/client/ui-goal/src/client/GoalBar.tsx",
+      "packages/client/ui-goal/src/client/GoalCommandInputView.tsx",
+      "packages/client/ui-goal/src/client/GoalCommandReference.tsx",
+      "packages/client/ui-goal/src/client/activation-source.ts",
+      "packages/client/ui-goal/src/client/goal-command-input.ts",
+      "packages/client/ui-goal/src/client/index.ts",
+      "packages/client/ui-goal/src/client/locales.ts"
+     ]
+    }
+   }
+  },
+  "grok-build": {
+   "note": "",
+   "commit": "2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8",
+   "commit_date": "2026-09-29T16:57:09Z",
+   "source_files_total": 3696,
+   "source_files_non_test_doc": 2604,
+   "capabilities": {
+    "subagent_delegation": {
+     "n_files": 42,
+     "examples": [
+      "crates/codegen/xai-grok-agent/src/prompt/subagent_prompts.rs",
+      "crates/codegen/xai-grok-pager/src/acp/subagent_label_registry.rs",
+      "crates/codegen/xai-grok-pager/src/acp/subagent_message.rs",
+      "crates/codegen/xai-grok-pager/src/app/acp_handler/subagent_activity.rs",
+      "crates/codegen/xai-grok-pager/src/app/acp_handler/subagent_lifecycle.rs",
+      "crates/codegen/xai-grok-pager/src/app/agent_view/subagent_takeover.rs",
+      "crates/codegen/xai-grok-pager/src/app/deferred_subagent_finishes.rs",
+      "crates/codegen/xai-grok-pager/src/app/subagent.rs"
+     ]
+    },
+    "hooks": {
+     "n_files": 20,
+     "examples": [
+      "crates/codegen/xai-grok-agent/src/plugins/hooks_adapter.rs",
+      "crates/codegen/xai-grok-config/src/global_hook_sources.rs",
+      "crates/codegen/xai-grok-external-agent-migration/src/hooks_cla.rs",
+      "crates/codegen/xai-grok-pager/src/minimal/hook.rs",
+      "crates/codegen/xai-grok-pager/src/notifications/hooks.rs",
+      "crates/codegen/xai-grok-sandbox/src/hook_write_deny.rs",
+      "crates/codegen/xai-grok-shell/src/extensions/hooks.rs",
+      "crates/codegen/xai-grok-shell/src/session/acp_session/hooks.rs"
+     ]
+    },
+    "skills": {
+     "n_files": 19,
+     "examples": [
+      "crates/codegen/xai-grok-agent/src/prompt/skills.rs",
+      "crates/codegen/xai-grok-pager/src/acp/skills_listing.rs",
+      "crates/codegen/xai-grok-pager/src/views/extensions_modal/skills_tab.rs",
+      "crates/codegen/xai-grok-shell/benches/skills_watcher_startup.rs",
+      "crates/codegen/xai-grok-shell/src/extensions/skills.rs",
+      "crates/codegen/xai-grok-shell/src/remote/skills_client.rs",
+      "crates/codegen/xai-grok-telemetry/src/events/skills.rs",
+      "crates/codegen/xai-grok-tools/src/implementations/opencode/skill/mod.rs"
+     ]
+    },
+    "memory_persistence": {
+     "n_files": 80,
+     "examples": [
+      "crates/codegen/xai-chat-state/src/persistence.rs",
+      "crates/codegen/xai-grok-config-types/src/memory.rs",
+      "crates/codegen/xai-grok-config/src/memory_v2.rs",
+      "crates/codegen/xai-grok-lifecycle/src/persist.rs",
+      "crates/codegen/xai-grok-memory/src/archive.rs",
+      "crates/codegen/xai-grok-memory/src/backend.rs",
+      "crates/codegen/xai-grok-memory/src/batch_dream.rs",
+      "crates/codegen/xai-grok-memory/src/batch_dream_catalog.rs"
+     ]
+    },
+    "mcp": {
+     "n_files": 68,
+     "examples": [
+      "crates/codegen/xai-grok-config-types/src/mcp.rs",
+      "crates/codegen/xai-grok-config/src/mcp_bearer_token_file.rs",
+      "crates/codegen/xai-grok-config/src/mcp_server_config.rs",
+      "crates/codegen/xai-grok-config/src/mcp_servers.rs",
+      "crates/codegen/xai-grok-config/src/mcp_servers/config_toml.rs",
+      "crates/codegen/xai-grok-config/src/mcp_servers/json_config.rs",
+      "crates/codegen/xai-grok-config/src/mcp_servers/preferences.rs",
+      "crates/codegen/xai-grok-config/src/mcp_servers/server_details.rs"
+     ]
+    },
+    "sandbox_permissions": {
+     "n_files": 111,
+     "examples": [
+      "crates/codegen/xai-grok-config-types/src/permission.rs",
+      "crates/codegen/xai-grok-config-types/src/sandbox.rs",
+      "crates/codegen/xai-grok-config/src/sandbox_mode.rs",
+      "crates/codegen/xai-grok-pager-pty-harness/src/scenarios/plan_approval_resume.rs",
+      "crates/codegen/xai-grok-pager-render/src/appearance/permission_cursor.rs",
+      "crates/codegen/xai-grok-pager/src/app/acp_handler/permissions.rs",
+      "crates/codegen/xai-grok-pager/src/app/dispatch/permissions.rs",
+      "crates/codegen/xai-grok-pager/src/views/permission_view.rs"
+     ]
+    },
+    "context_compaction": {
+     "n_files": 58,
+     "examples": [
+      "crates/codegen/xai-chat-state/src/compaction_image_context.rs",
+      "crates/codegen/xai-chat-state/src/compaction_mode.rs",
+      "crates/codegen/xai-chat-state/src/compaction_utils.rs",
+      "crates/codegen/xai-compaction-transcript/src/lib.rs",
+      "crates/codegen/xai-grok-agent/src/compaction.rs",
+      "crates/codegen/xai-grok-pager/src/slash/commands/compact.rs",
+      "crates/codegen/xai-grok-pager/src/slash/commands/compact_mode.rs",
+      "crates/codegen/xai-grok-pager/src/slash/commands/context_window.rs"
+     ]
+    },
+    "tracing_observability": {
+     "n_files": 131,
+     "examples": [
+      "crates/codegen/xai-chat-state/src/usage.rs",
+      "crates/codegen/xai-grok-otel/src/config.rs",
+      "crates/codegen/xai-grok-otel/src/lib.rs",
+      "crates/codegen/xai-grok-otel/src/otlp.rs",
+      "crates/codegen/xai-grok-otel/src/provider.rs",
+      "crates/codegen/xai-grok-otel/src/redact_common.rs",
+      "crates/codegen/xai-grok-otel/src/timeout.rs",
+      "crates/codegen/xai-grok-otel/src/trace_context.rs"
+     ]
+    },
+    "model_routing_providers": {
+     "n_files": 19,
+     "examples": [
+      "crates/codegen/xai-grok-auth/src/auth_provider.rs",
+      "crates/codegen/xai-grok-config-types/src/auth_provider.rs",
+      "crates/codegen/xai-grok-login/src/auth_provider.rs",
+      "crates/codegen/xai-grok-login/src/credential_provider.rs",
+      "crates/codegen/xai-grok-otel/src/provider.rs",
+      "crates/codegen/xai-grok-pager/src/app/acp_handler/routing.rs",
+      "crates/codegen/xai-grok-pager/src/app/dispatch/session/picker_routing.rs",
+      "crates/codegen/xai-grok-sampling-types/src/provider_error.rs"
+     ]
+    },
+    "worktree_isolation": {
+     "n_files": 80,
+     "examples": [
+      "crates/codegen/xai-fast-worktree/src/api.rs",
+      "crates/codegen/xai-fast-worktree/src/api/gc.rs",
+      "crates/codegen/xai-fast-worktree/src/api/gc/process_scan.rs",
+      "crates/codegen/xai-fast-worktree/src/api/gc/tests.rs",
+      "crates/codegen/xai-fast-worktree/src/auto_gc.rs",
+      "crates/codegen/xai-fast-worktree/src/bin/cli.rs",
+      "crates/codegen/xai-fast-worktree/src/bin/pool_perf_bench.rs",
+      "crates/codegen/xai-fast-worktree/src/bin/worktree_lifecycle_bench.rs"
+     ]
+    },
+    "scheduler_cron_loop": {
+     "n_files": 25,
+     "examples": [
+      "crates/codegen/xai-grok-pager/src/views/goal_detail.rs",
+      "crates/codegen/xai-grok-pager/src/views/scheduled_next.rs",
+      "crates/codegen/xai-grok-shell/src/session/acp_session_impl/goal.rs",
+      "crates/codegen/xai-grok-shell/src/session/acp_session_impl/goal_support.rs",
+      "crates/codegen/xai-grok-shell/src/session/goal_classifier.rs",
+      "crates/codegen/xai-grok-shell/src/session/goal_classifier/evidence.rs",
+      "crates/codegen/xai-grok-shell/src/session/goal_evaluator.rs",
+      "crates/codegen/xai-grok-shell/src/session/goal_next_step.rs"
+     ]
+    }
+   }
+  },
+  "claude-code": {
+   "note": "Repository LICENSE.md: '(c) Anthropic PBC. All rights reserved' (commercial terms). It contains plugins, examples and 'mods', NOT the harness source; matches here are plugin/mod code. Claude Code harness capabilities therefore cannot be PUBLICLY IMPLEMENTED evidence; they rest on official docs.",
+   "commit": "26a5b52bb5d9f53bff6b4804214ec88deab78ce3",
+   "commit_date": "2026-11-21T06:03:56Z",
+   "source_files_total": 3261,
+   "source_files_non_test_doc": 2798,
+   "capabilities": {
+    "subagent_delegation": {
+     "n_files": 0,
+     "examples": []
+    },
+    "hooks": {
+     "n_files": 2790,
+     "examples": [
+      "mods/agents-md/hooks/files/chain-root-of.ts",
+      "mods/agents-md/hooks/files/dropped-kinds.ts",
+      "mods/agents-md/hooks/files/files-of.ts",
+      "mods/agents-md/hooks/files/index.ts",
+      "mods/agents-md/hooks/files/insertion-index.ts",
+      "mods/agents-md/hooks/files/is-claude-file-on-walk.ts",
+      "mods/agents-md/hooks/files/is-kept-without-instructions.ts",
+      "mods/agents-md/hooks/files/is-project-own.ts"
+     ]
+    },
+    "skills": {
+     "n_files": 0,
+     "examples": []
+    },
+    "memory_persistence": {
+     "n_files": 1,
+     "examples": [
+      "mods/sec-default/hooks/early-run/create-call-memory.ts"
+     ]
+    },
+    "mcp": {
+     "n_files": 14,
+     "examples": [
+      "mods/easel/hooks/core/wire/metrics-in/expanded-datadog-mcp/datadog-mcp-series-of/datadog-mcp-series-of.ts",
+      "mods/easel/hooks/core/wire/metrics-in/expanded-datadog-mcp/datadog-mcp-series-of/datadog-series-with/datadog-series-with.ts",
+      "mods/easel/hooks/core/wire/metrics-in/expanded-datadog-mcp/datadog-mcp-series-of/datadog-series-with/index.ts",
+      "mods/easel/hooks/core/wire/metrics-in/expanded-datadog-mcp/datadog-mcp-series-of/index.ts",
+      "mods/easel/hooks/core/wire/metrics-in/expanded-datadog-mcp/datadog-mcp-series-of/spaced-points-of/index.ts",
+      "mods/easel/hooks/core/wire/metrics-in/expanded-datadog-mcp/datadog-mcp-series-of/spaced-points-of/spaced-point-at/index.ts",
+      "mods/easel/hooks/core/wire/metrics-in/expanded-datadog-mcp/datadog-mcp-series-of/spaced-points-of/spaced-point-at/spaced-point-at.ts",
+      "mods/easel/hooks/core/wire/metrics-in/expanded-datadog-mcp/datadog-mcp-series-of/spaced-points-of/spaced-points-of.ts"
+     ]
+    },
+    "sandbox_permissions": {
+     "n_files": 0,
+     "examples": []
+    },
+    "context_compaction": {
+     "n_files": 24,
+     "examples": [
+      "mods/diff/hooks/views/layout/truncate-start/index.ts",
+      "mods/diff/hooks/views/layout/truncate-start/truncate-start.ts",
+      "mods/easel/hooks/core/easel/limits/max-refusal-lines/lines-per-table-summarized.ts",
+      "mods/easel/hooks/core/reading/limits/max-tables-summarized.ts",
+      "mods/easel/hooks/core/tables/patterns/truncation-lines/bracket-note.ts",
+      "mods/easel/hooks/core/tables/patterns/truncation-lines/duckdb-foot.ts",
+      "mods/easel/hooks/core/tables/patterns/truncation-lines/index.ts",
+      "mods/easel/hooks/core/tables/tables-of-text/truncation-line/index.ts"
+     ]
+    },
+    "tracing_observability": {
+     "n_files": 273,
+     "examples": [
+      "mods/agents-md/hooks/telemetry/feature-name.ts",
+      "mods/agents-md/hooks/telemetry/index.ts",
+      "mods/agents-md/hooks/telemetry/load-counts-of.ts",
+      "mods/agents-md/hooks/telemetry/load-event.ts",
+      "mods/agents-md/hooks/telemetry/load-mark-of.ts",
+      "mods/agents-md/hooks/telemetry/load-row-of.ts",
+      "mods/agents-md/hooks/telemetry/mode-choice-of.ts",
+      "mods/agents-md/hooks/telemetry/mode-event.ts"
+     ]
+    },
+    "model_routing_providers": {
+     "n_files": 1,
+     "examples": [
+      "mods/sec-default/hooks/policy/routing-variables.ts"
+     ]
+    },
+    "worktree_isolation": {
+     "n_files": 1,
+     "examples": [
+      "mods/sec-default/hooks/policy/has-worktree-hook.ts"
+     ]
+    },
+    "scheduler_cron_loop": {
+     "n_files": 0,
+     "examples": []
+    }
+   }
+  },
+  "codex": {
+   "note": "",
+   "commit": "1145028ae47e8119955323d38ce34122d418f951",
+   "commit_date": "2026-11-21T08:39:16Z",
+   "source_files_total": 7198,
+   "source_files_non_test_doc": 4553,
+   "capabilities": {
+    "subagent_delegation": {
+     "n_files": 40,
+     "examples": [
+      "codex-rs/app-server-protocol/schema/typescript/SubAgentSource.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/SubAgentActivityKind.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/SubagentMigration.ts",
+      "codex-rs/code-mode-host/src/grpc/delegate.rs",
+      "codex-rs/core/src/codex_delegate.rs",
+      "codex-rs/core/src/context/multi_agent_mode_instructions.rs",
+      "codex-rs/core/src/context/multi_agent_usage_hint.rs",
+      "codex-rs/core/src/context/realtime_delegation.rs"
+     ]
+    },
+    "hooks": {
+     "n_files": 59,
+     "examples": [
+      "codex-rs/app-server-protocol/src/protocol/v2/hook.rs",
+      "codex-rs/config/src/hook_config.rs",
+      "codex-rs/config/src/requirements_layers/hooks.rs",
+      "codex-rs/core-plugins/src/executor_hooks.rs",
+      "codex-rs/core/src/context/hook_additional_context.rs",
+      "codex-rs/core/src/hook_environment_executor.rs",
+      "codex-rs/core/src/hook_mcp_executor.rs",
+      "codex-rs/core/src/hook_runtime.rs"
+     ]
+    },
+    "skills": {
+     "n_files": 97,
+     "examples": [
+      "codex-rs/app-server/src/skills_watcher.rs",
+      "codex-rs/config/src/skills_config.rs",
+      "codex-rs/core-plugins/src/skill_snapshots.rs",
+      "codex-rs/core/src/mcp_skill_dependencies.rs",
+      "codex-rs/core/src/skills.rs",
+      "codex-rs/ext/extension-api/src/contributors/skill_invocation.rs",
+      "codex-rs/ext/guardian-v2/src/async_scorer/trusted_skills.rs",
+      "codex-rs/ext/skills/src/aliases.rs"
+     ]
+    },
+    "memory_persistence": {
+     "n_files": 35,
+     "examples": [
+      "codex-rs/app-server-protocol/schema/typescript/ThreadMemoryMode.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/MemoryCitation.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/MemoryCitationEntry.ts",
+      "codex-rs/app-server-protocol/src/protocol/v2/memory.rs",
+      "codex-rs/app-server-transport/src/transport/remote_control/persistence.rs",
+      "codex-rs/app-server/src/request_processors/memory_status.rs",
+      "codex-rs/app-server/src/request_processors/persisted_resume_settings.rs",
+      "codex-rs/app-server/src/request_processors/thread_memory.rs"
+     ]
+    },
+    "mcp": {
+     "n_files": 176,
+     "examples": [
+      "codex-rs/app-server-protocol/schema/typescript/McpServerInfo.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/McpAppDisplayMode.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/McpAppUi.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/McpAuthStatus.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/McpElicitationArrayType.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/McpElicitationBooleanSchema.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/McpElicitationBooleanType.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/McpElicitationConstOption.ts"
+     ]
+    },
+    "sandbox_permissions": {
+     "n_files": 307,
+     "examples": [
+      "codex-rs/app-server-protocol/schema/typescript/ApplyPatchApprovalParams.ts",
+      "codex-rs/app-server-protocol/schema/typescript/ApplyPatchApprovalResponse.ts",
+      "codex-rs/app-server-protocol/schema/typescript/ExecCommandApprovalParams.ts",
+      "codex-rs/app-server-protocol/schema/typescript/ExecCommandApprovalResponse.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/ActivePermissionProfile.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/AdditionalFileSystemPermissions.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/AdditionalNetworkPermissions.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/AdditionalPermissionProfile.ts"
+     ]
+    },
+    "context_compaction": {
+     "n_files": 51,
+     "examples": [
+      "codex-rs/app-server-protocol/schema/typescript/AutoCompactTokenLimitScope.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/ContextCompactedNotification.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/ThreadCompactStartParams.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/ThreadCompactStartResponse.ts",
+      "codex-rs/app-server-remote-client/src/websocket_compression.rs",
+      "codex-rs/core/src/compact.rs",
+      "codex-rs/core/src/compact_model_fallback.rs",
+      "codex-rs/core/src/compact_pending_input.rs"
+     ]
+    },
+    "tracing_observability": {
+     "n_files": 126,
+     "examples": [
+      "codex-rs/app-server-daemon/src/telemetry.rs",
+      "codex-rs/app-server-protocol/schema/typescript/v2/AccountTokenUsageDailyBucket.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/AccountTokenUsageSummary.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/GetAccountTokenUsageParams.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/GetAccountTokenUsageResponse.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/OtelExporter.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/OtelHttpProtocol.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/OtelRequirements.ts"
+     ]
+    },
+    "model_routing_providers": {
+     "n_files": 108,
+     "examples": [
+      "codex-rs/app-server-protocol/schema/typescript/v2/AccountRoutingOverride.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/BedrockProviderId.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/GcpProviderId.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/ModelProviderCapabilitiesReadParams.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/ModelProviderCapabilitiesReadResponse.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/ModelProviderConfigWriteParams.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/ModelProviderConfigWriteResponse.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/ModelProviderDefaultSetParams.ts"
+     ]
+    },
+    "worktree_isolation": {
+     "n_files": 13,
+     "examples": [
+      "codex-rs/exec/src/worktree.rs",
+      "codex-rs/git-utils/src/worktree.rs",
+      "codex-rs/tui/src/app/managed_worktree_creation.rs",
+      "codex-rs/tui/src/chatwidget/worktree_picker.rs",
+      "codex-rs/tui/src/managed_worktree_tool_specs.rs",
+      "codex-rs/tui/src/managed_worktree_tools.rs",
+      "codex-rs/tui/src/worktree_browser.rs",
+      "codex-rs/tui/src/worktree_startup.rs"
+     ]
+    },
+    "scheduler_cron_loop": {
+     "n_files": 37,
+     "examples": [
+      "codex-rs/app-server-protocol/schema/typescript/v2/ScheduledTaskSchedule.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/ScheduledTaskSummary.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/ScheduledTaskWeekday.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/ThreadGoal.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/ThreadGoalClearParams.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/ThreadGoalClearResponse.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/ThreadGoalClearedNotification.ts",
+      "codex-rs/app-server-protocol/schema/typescript/v2/ThreadGoalGetParams.ts"
+     ]
+    }
+   }
+  }
+ }
+}

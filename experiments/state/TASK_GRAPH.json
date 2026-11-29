@@ -1,0 +1,179 @@
+{
+  "nodes": [
+    {
+      "id": "L01",
+      "name": "Intelligence Ingestion & Baseline Reproduction",
+      "status": "COMPLETED",
+      "dependencies": [],
+      "priority": "P0",
+      "estimated_hours": 4,
+      "actual_hours": 2
+    },
+    {
+      "id": "L02-M01",
+      "name": "Input Validation Module",
+      "status": "COMPLETED",
+      "dependencies": ["L01"],
+      "priority": "P0",
+      "estimated_hours": 2,
+      "actual_hours": 1,
+      "module": "MODULE_A"
+    },
+    {
+      "id": "L02-M02",
+      "name": "Patch Parsing Module",
+      "status": "COMPLETED",
+      "dependencies": ["L01"],
+      "priority": "P0",
+      "estimated_hours": 3,
+      "actual_hours": 1,
+      "module": "MODULE_B"
+    },
+    {
+      "id": "L02-M03",
+      "name": "ChangeSet Representation",
+      "status": "COMPLETED",
+      "dependencies": ["L02-M02"],
+      "priority": "P0",
+      "estimated_hours": 2,
+      "actual_hours": 1,
+      "module": "MODULE_C"
+    },
+    {
+      "id": "L02-M04",
+      "name": "Initial Test-Selection Engine (Conservative)",
+      "status": "COMPLETED",
+      "dependencies": ["L02-M03"],
+      "priority": "P0",
+      "estimated_hours": 4,
+      "actual_hours": 3,
+      "module": "MODULE_D"
+    },
+    {
+      "id": "L02-M05",
+      "name": "Selection Validator",
+      "status": "COMPLETED",
+      "dependencies": ["L02-M04"],
+      "priority": "P0",
+      "estimated_hours": 2,
+      "actual_hours": 1,
+      "module": "MODULE_E"
+    },
+    {
+      "id": "L02-M06",
+      "name": "Worker Scheduler (LPT + Adaptive)",
+      "status": "COMPLETED",
+      "dependencies": ["L02-M05"],
+      "priority": "P0",
+      "estimated_hours": 3,
+      "actual_hours": 2,
+      "module": "MODULE_F"
+    },
+    {
+      "id": "L02-M07",
+      "name": "Output Serializer",
+      "status": "COMPLETED",
+      "dependencies": ["L02-M06"],
+      "priority": "P0",
+      "estimated_hours": 1,
+      "actual_hours": 1,
+      "module": "MODULE_G"
+    },
+    {
+      "id": "L02-M08",
+      "name": "Error & Fallback Management",
+      "status": "COMPLETED",
+      "dependencies": ["L02-M04", "L02-M07"],
+      "priority": "P0",
+      "estimated_hours": 2,
+      "actual_hours": 1,
+      "module": "MODULE_H"
+    },
+    {
+      "id": "L02-E2E",
+      "name": "End-to-End Integration & Official Evaluator Test",
+      "status": "COMPLETED",
+      "dependencies": ["L02-M08"],
+      "priority": "P0",
+      "estimated_hours": 3,
+      "actual_hours": 2,
+      "module": "INTEGRATION"
+    },
+    {
+      "id": "L03",
+      "name": "Python Static Analysis & AST Intelligence",
+      "status": "PENDING",
+      "dependencies": ["L02-E2E"],
+      "priority": "P1",
+      "estimated_hours": 8,
+      "module": "L03"
+    },
+    {
+      "id": "L04",
+      "name": "Graph Engineering & Dependency Propagation",
+      "status": "PENDING",
+      "dependencies": ["L03"],
+      "priority": "P1",
+      "estimated_hours": 8,
+      "module": "L04"
+    },
+    {
+      "id": "L05",
+      "name": "Safe Test Selection & Uncertainty Intelligence",
+      "status": "PENDING",
+      "dependencies": ["L04"],
+      "priority": "P1",
+      "estimated_hours": 8,
+      "module": "L05"
+    },
+    {
+      "id": "L06",
+      "name": "Intelligent Worker Scheduling Optimization",
+      "status": "PENDING",
+      "dependencies": ["L05"],
+      "priority": "P1",
+      "estimated_hours": 4,
+      "module": "L06"
+    },
+    {
+      "id": "L07",
+      "name": "Full-System Integration & Competitive Optimization",
+      "status": "PENDING",
+      "dependencies": ["L06"],
+      "priority": "P2",
+      "estimated_hours": 8,
+      "module": "L07"
+    },
+    {
+      "id": "L08",
+      "name": "Final Adversarial Testing & Competition Release",
+      "status": "PENDING",
+      "dependencies": ["L07"],
+      "priority": "P2",
+      "estimated_hours": 6,
+      "module": "L08"
+    }
+  ],
+  "edges": [
+    {"from": "L01", "to": "L02-M01"},
+    {"from": "L01", "to": "L02-M02"},
+    {"from": "L02-M02", "to": "L02-M03"},
+    {"from": "L02-M03", "to": "L02-M04"},
+    {"from": "L02-M04", "to": "L02-M05"},
+    {"from": "L02-M05", "to": "L02-M06"},
+    {"from": "L02-M06", "to": "L02-M07"},
+    {"from": "L02-M04", "to": "L02-M08"},
+    {"from": "L02-M07", "to": "L02-M08"},
+    {"from": "L02-M08", "to": "L02-E2E"},
+    {"from": "L02-E2E", "to": "L03"},
+    {"from": "L03", "to": "L04"},
+    {"from": "L04", "to": "L05"},
+    {"from": "L05", "to": "L06"},
+    {"from": "L06", "to": "L07"},
+    {"from": "L07", "to": "L08"}
+  ],
+  "parallel_groups": [
+    ["L02-M01", "L02-M02"]
+  ],
+  "critical_path": ["L01", "L02-M02", "L02-M03", "L02-M04", "L02-M05", "L02-M06", "L02-M07", "L02-M08", "L02-E2E", "L03", "L04", "L05", "L06", "L07", "L08"]
+}

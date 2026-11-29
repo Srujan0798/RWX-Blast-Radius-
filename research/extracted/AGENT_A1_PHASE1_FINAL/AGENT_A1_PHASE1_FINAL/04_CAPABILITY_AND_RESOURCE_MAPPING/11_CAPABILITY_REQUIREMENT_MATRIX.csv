@@ -1,0 +1,8 @@
+requirement,useful_capability,resource_or_tool,responsible_agent,expected_benefit,phase2_verification
+A. Repo Understanding,Codebase knowledge graph,Graphify + Understand Anything,A4 Graph Eng.,Navigate sqlglot modules without reading every raw file,Complete module/test inventory in <30m
+B. Static Analysis,AST & bytecode symbol extraction,Python ast/dis + NameRTS,A5 Static Eng.,Resolve changed functions/classes instead of whole files,100% patch diff parse on 30 samples
+C. Baseline Coverage,Per-test line/func coverage,coverage.py + pytest,A4 Graph Eng.,Exact eb11aec test-to-line map (<5 MB compressed),Build map once; verify <0.2s load
+D. Impact Analysis,Transitive import + fixture propagation,NameRTS + conftest mapper,A4/A5,Catch indirect & fixture-driven failures,0 missed commits on 30 samples
+E. Test Selection,Conservative pruning + adversarial audit,Council + mattpocock/grill-me,A3 Reviewer,Eliminate false positives without risking +300s miss,0 misses on 30 samples + 30 synthetic
+F. Worker Allocation,Optimal k* LPT/MULTIFIT packing,Graham LPT + tests.json durations,A6 Scheduler,Minimize busiest_worker + 2*k per commit,Beat 3-worker naive split by >15%
+G. Perf & Reliability,Log compression & minimal diffs,Headroom + Ponytail + Docker amd64,A7 Ops,"Selector CPU <1s, RAM <200MB, repo <20MB",Pass --network none --user nobody run

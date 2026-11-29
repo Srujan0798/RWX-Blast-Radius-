@@ -1,0 +1,31 @@
+finding_id,category,description,source_id,source_url,evidence_type,confidence,date
+P03-F-001,leaderboard,Total RWX teams: 218,SRC-017,https://www.joinbuilders.org/buildathon/leaderboard,VERIFIED,HIGH,2026-11-21
+P03-F-002,leaderboard,Visible entries: 50 (baseline + 49 scored),SRC-017,https://www.joinbuilders.org/buildathon/leaderboard,VERIFIED,HIGH,2026-11-21
+P03-F-003,leaderboard,Best score: 136.1s (team 1212),SRC-017,https://www.joinbuilders.org/buildathon/leaderboard,VERIFIED,HIGH,2026-11-21
+P03-F-004,leaderboard,Second best: 138.1s (fortnite pirate token),SRC-017,https://www.joinbuilders.org/buildathon/leaderboard,VERIFIED,HIGH,2026-11-21
+P03-F-005,leaderboard,Top 5 gap: 15.4s,SRC-017,https://www.joinbuilders.org/buildathon/leaderboard,INFERRED,HIGH,2026-11-21
+P03-F-006,leaderboard,Team 67 ranked #4 with 151.4s,SRC-017,https://www.joinbuilders.org/buildathon/leaderboard,VERIFIED,HIGH,2026-11-21
+P03-F-007,leaderboard,Team 1212 also #1 in CAD De-ID (539 checks),SRC-017,https://www.joinbuilders.org/buildathon/leaderboard,VERIFIED,HIGH,2026-11-21
+P03-F-008,leaderboard,49 of 50 visible teams beat baseline,SRC-017,https://www.joinbuilders.org/buildathon/leaderboard,INFERRED,HIGH,2026-11-21
+P03-F-009,leaderboard,Elite tier (<155s): 9 teams,SRC-017,https://www.joinbuilders.org/buildathon/leaderboard,INFERRED,MEDIUM,2026-11-21
+P03-F-010,leaderboard,Competitive tier (155s–175s): 17 teams,SRC-017,https://www.joinbuilders.org/buildathon/leaderboard,INFERRED,MEDIUM,2026-11-21
+P03-F-011,score_distribution,Mean (excl baseline): 169.0s,SRC-017,https://www.joinbuilders.org/buildathon/leaderboard,INFERRED,MEDIUM,2026-11-21
+P03-F-012,score_distribution,Median: 175.5s,SRC-017,https://www.joinbuilders.org/buildathon/leaderboard,INFERRED,MEDIUM,2026-11-21
+P03-F-013,score_distribution,Std dev (excl baseline): 12.8s,SRC-017,https://www.joinbuilders.org/buildathon/leaderboard,INFERRED,MEDIUM,2026-11-21
+P03-F-014,score_distribution,IQR: 19.0s,SRC-017,https://www.joinbuilders.org/buildathon/leaderboard,INFERRED,MEDIUM,2026-11-21
+P03-F-015,score_distribution,Only 2 teams within 5% of best,SRC-017,https://www.joinbuilders.org/buildathon/leaderboard,INFERRED,HIGH,2026-11-21
+P03-F-016,score_distribution,Only 3 teams within 10% of best,SRC-017,https://www.joinbuilders.org/buildathon/leaderboard,INFERRED,HIGH,2026-11-21
+P03-F-017,submission_activity,Blast Radius queue depth: 0,SRC-018,https://www.joinbuilders.org/buildathon/status,VERIFIED,HIGH,2026-11-21
+P03-F-018,submission_activity,Blast Radius workers: 2/8 slots,SRC-018,https://www.joinbuilders.org/buildathon/status,VERIFIED,HIGH,2026-11-21
+P03-F-019,submission_activity,Blast Radius scored last hour: 85 runs,SRC-018,https://www.joinbuilders.org/buildathon/status,VERIFIED,HIGH,2026-11-21
+P03-F-020,submission_activity,Blast Radius rejected last hour: 1,SRC-018,https://www.joinbuilders.org/buildathon/status,VERIFIED,HIGH,2026-11-21
+P03-F-021,submission_activity,Scoring time: ~1–2.5 minutes per run,SRC-018,https://www.joinbuilders.org/buildathon/status,INFERRED,MEDIUM,2026-11-21
+P03-F-022,competitor_intel,Team 67 (ChopinBlock314) uses vastai VPS,SRC-017-chat,https://www.joinbuilders.org/buildathon/leaderboard,PUBLICLY_DOCUMENTED,MEDIUM,2026-11-21
+P03-F-023,competitor_intel,Team 67 has Claude unlimited enterprise + multiple accounts,SRC-017-chat,https://www.joinbuilders.org/buildathon/leaderboard,PUBLICLY_DOCUMENTED,LOW,2026-11-21
+P03-F-024,competitor_intel,Little Blast Radius-specific technical chat discussion,SRC-017-chat,https://www.joinbuilders.org/buildathon/leaderboard,INFERRED,MEDIUM,2026-11-21
+P03-F-025,competitive_gap,Theoretical lower bound ~110–115s,HYPOTHESIS,—,INFERRED,LOW,2026-11-21
+P03-F-026,competitive_gap,Current best (136.1s) is ~20–25s above theoretical lower bound,HYPOTHESIS,—,INFERRED,LOW,2026-11-21
+P03-F-027,competitive_gap,Optimal worker scheduling can save 30–120s,HYPOTHESIS,—,INFERRED,MEDIUM,2026-11-21
+P03-F-028,competitive_gap,Multi-layer fusion can improve 50–150s,HYPOTHESIS,—,INFERRED,MEDIUM,2026-11-21
+P03-F-029,approach_inference,Elite tier likely uses multi-layer static analysis,INFERRED,—,INFERRED,LOW,2026-11-21
+P03-F-030,approach_inference,Lower tiers likely use single-layer or simple approaches,INFERRED,—,INFERRED,LOW,2026-11-21

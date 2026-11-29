@@ -1,0 +1,150 @@
+{
+  "base_seconds": 124.757,
+  "build": {
+    "passed": true,
+    "returncode": 0,
+    "tail": "skipped",
+    "wall_seconds": 0.0
+  },
+  "byte_identical": true,
+  "candidate_image": "rwx-v28-hg",
+  "cpu_seconds": 1.444933,
+  "gates": {
+    "build": true,
+    "byte_identical": true,
+    "probe_ok": true,
+    "stdout_under_2mb": true,
+    "unit_tests": true,
+    "valid_output": true,
+    "zero_misses": true
+  },
+  "ledger_csv_row": "V28-HG,v28,v26_plus_adaptive_dialect_evidence,one_command_harness_constrained_amd64,sample_30_commits,adaptive,5571,0,124.757,124.757,1.445,1.432,180.4,VERIFIED_ZERO_MISS,sha256=be88faa595a52bd48222dbc7322fce1a37f0b515f6a6f684d15b20739a1032d8;tests=95;seeds=1-31337-90210;stdout_bytes=26121;mutation=provided",
+  "limitations": [
+    "cpu_seconds and peak_memory_mb come from an in-container rusage probe, not the server scorer",
+    "independent mutation comparison is not run; pass --mutation-evidence to attach outside-truth results"
+  ],
+  "median_wall_seconds": 1.4319,
+  "misses": 0,
+  "mutation": {
+    "path": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v28-dialect-precision/evidence/mutation_evidence.json",
+    "status": "provided",
+    "summary": {
+      "all_ok": true,
+      "mutations": {
+        "A7C1": {
+          "missing": [],
+          "ok": true,
+          "required": [
+            91
+          ],
+          "selected_count": 12
+        },
+        "A7C2": {
+          "missing": [],
+          "ok": true,
+          "required": [
+            563,
+            1601
+          ],
+          "selected_count": 22
+        },
+        "A7C3": {
+          "missing": [],
+          "ok": true,
+          "required": [
+            476
+          ],
+          "selected_count": 31
+        },
+        "M01": {
+          "missing": [],
+          "ok": true,
+          "required": [
+            563,
+            617
+          ],
+          "selected_count": 21
+        }
+      },
+      "selector": "v28 HG: class-literal gate + adaptive symbol-reference/name-token AST-dialect narrowing"
+    }
+  },
+  "output_sha256": "be88faa595a52bd48222dbc7322fce1a37f0b515f6a6f684d15b20739a1032d8",
+  "peak_memory_mb": 180.3984375,
+  "probe": {
+    "cpu_seconds": 1.444933,
+    "peak_memory_mb": 180.3984375,
+    "returncode": 0,
+    "runs": [
+      {
+        "cpu_seconds": 1.444933,
+        "peak_memory_mb": 180.3984375,
+        "returncode": 0
+      },
+      {
+        "cpu_seconds": 1.473515,
+        "peak_memory_mb": 180.39453125,
+        "returncode": 0
+      },
+      {
+        "cpu_seconds": 1.280312,
+        "peak_memory_mb": 180.3984375,
+        "returncode": 0
+      }
+    ]
+  },
+  "result_status": "VERIFIED_ZERO_MISS",
+  "seeds": [
+    {
+      "base_seconds": 124.757,
+      "misses": 0,
+      "rejected": null,
+      "returncode": 0,
+      "seed": 1,
+      "selected_test_count": 5571,
+      "simulated_seconds": 124.757,
+      "stdout_bytes": 26121,
+      "stdout_sha256": "be88faa595a52bd48222dbc7322fce1a37f0b515f6a6f684d15b20739a1032d8",
+      "total_seconds": 126.201933,
+      "wall_seconds": 1.505
+    },
+    {
+      "base_seconds": 124.757,
+      "misses": 0,
+      "rejected": null,
+      "returncode": 0,
+      "seed": 31337,
+      "selected_test_count": 5571,
+      "simulated_seconds": 124.757,
+      "stdout_bytes": 26121,
+      "stdout_sha256": "be88faa595a52bd48222dbc7322fce1a37f0b515f6a6f684d15b20739a1032d8",
+      "total_seconds": 126.201933,
+      "wall_seconds": 1.4057
+    },
+    {
+      "base_seconds": 124.757,
+      "misses": 0,
+      "rejected": null,
+      "returncode": 0,
+      "seed": 90210,
+      "selected_test_count": 5571,
+      "simulated_seconds": 124.757,
+      "stdout_bytes": 26121,
+      "stdout_sha256": "be88faa595a52bd48222dbc7322fce1a37f0b515f6a6f684d15b20739a1032d8",
+      "total_seconds": 126.201933,
+      "wall_seconds": 1.4319
+    }
+  ],
+  "selected_test_count": 5571,
+  "simulated_seconds": 124.757,
+  "stdout_bytes": 26121,
+  "total_seconds": 126.201933,
+  "unit_tests": {
+    "failed": false,
+    "ok": true,
+    "passed": true,
+    "returncode": 0,
+    "tests_run": 95,
+    "wall_seconds": 0.095
+  }
+}

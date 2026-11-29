@@ -1,0 +1,15 @@
+evidence_id,claim,source_id,classification,support,limitation_or_next_step
+E-001,RWX pinned base SHA is specified,SRC-001,VERIFIED FACT,Source page names pinned sqlglot revision,Local archive checkout still required
+E-002,Failure penalty is 300 seconds per missed commit,SRC-002,VERIFIED FACT,Direct scoring equation,None on equation; evaluator reproduction remains for Phase 2
+E-003,Runtime CPU adds user and system CPU to simulated score,SRC-002,VERIFIED FACT,Direct scoring equation,Actual candidate CPU not measured
+E-004,Coverage/import/fixture maps explicitly permitted,SRC-001,VERIFIED FACT,Named examples in official rules,Other metadata forms remain unresolved
+E-005,AST/name artifact permission beyond named maps,SRC-001,UNRESOLVED,Official text does not expressly enumerate every such artifact,Seek written organizer clarification
+E-006,Coverage absence cannot prove test irrelevance,SRC-004,RESEARCH-SUPPORTED / INFERENCE,Observed execution data has finite path coverage,Validate with synthetic cases
+E-007,Dynamic Python semantics can hide dependencies,SRC-005; SRC-006,RESEARCH-SUPPORTED,Static/dynamic analysis literature,Exact patterns in pinned repo not measured
+E-008,A+E+F should be first candidate,SRC-001; SRC-002,HYPOTHESIS,Minimize complexity and compliance risk under strong miss penalty,Requires official baseline and ablations
+E-009,NameRTS-style enrichment may improve selection,SRC-004,HYPOTHESIS,Research suggests potential name-based relevance,No RWX experiment or permission confirmation
+E-010,Older leaderboard showed 218 teams and later capture 264,SRC-009,VERIFIED SNAPSHOTS,Timestamped page observations differ over time,Not a current count
+E-011,Zero misses on public sample set indicates candidate safety,SRC-002,INFERENCE ONLY,Useful necessary gate,Not a proof for hidden final changes
+E-012,P09 baseline and benchmarks were not executed,Internal P09 dossier,VERIFIED STATUS,Completion reports label plan-only,No performance results available
+E-013,P10 cross-agent peer challenge is incomplete,Internal P10 dossier,VERIFIED STATUS,A2–A7 reports absent in this branch,Central orchestrator must append actual peer reports
+E-014,P11 candidate is not empirically validated,P09/P10/P11 package,VERIFIED STATUS,No submitted product/runtime in Phase 1,All implementation gates remain future work

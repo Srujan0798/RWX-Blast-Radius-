@@ -1,0 +1,7 @@
+method,granularity,analysis_type,required_input,safety,overhead,rwx_compliance,integration_effort,expected_value
+NameRTS (Clean-Room),Symbol / Function -> Test ID,Static AST/Bytecode + Build-Time Dynamic,eb11aec AST + co_names + build-time traces,Empirical 99.6% (+ our fallback -> ~100%),<0.5s runtime CPU,Allowed (eb11aec baseline),Medium,Very High (core precision)
+Per-Test Coverage Map,Line / Function -> Test ID,Dynamic (build-time),coverage.py dynamic_context on eb11aec,High for executed paths,0s runtime (precomputed),Explicitly Allowed,Low,Very High (safety floor)
+Graham LPT + k* Search,Test ID -> Worker [1..8],Deterministic Combinatorial,tests.json durations,100% (exact set preserved),<5ms runtime CPU,Allowed,Low,High (cuts makespan + 2*k)
+Ekstazi File-Level,File -> Test File,Static/Dynamic Import,Import graph + __init__.py,100% safe floor,<1ms runtime,Allowed,Low,Medium (fallback only)
+Meta PTS (ML),Commit features -> Prob,Supervised ML,Historical commit-failure logs,Probabilistic (unsafe),Low,Risky/Prohibited if commit-memorized,High,Rejected as primary
+ISSTA 2024 TCP,Test ordering,History + Duration,Past failure history,N/A (no reduction),Low,Allowed but useless,Low,Rejected

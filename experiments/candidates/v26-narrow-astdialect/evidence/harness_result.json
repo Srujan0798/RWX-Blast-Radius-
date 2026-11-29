@@ -1,0 +1,150 @@
+{
+  "base_seconds": 127.763,
+  "build": {
+    "passed": true,
+    "returncode": 0,
+    "tail": "skipped",
+    "wall_seconds": 0.0
+  },
+  "byte_identical": true,
+  "candidate_image": "rwx-v26",
+  "cpu_seconds": 1.267177,
+  "gates": {
+    "build": true,
+    "byte_identical": true,
+    "probe_ok": true,
+    "stdout_under_2mb": true,
+    "unit_tests": true,
+    "valid_output": true,
+    "zero_misses": true
+  },
+  "ledger_csv_row": "V26-H3B,v26,v25_plus_class_literal_gate,one_command_harness_constrained_amd64,sample_30_commits,adaptive,5809,0,127.763,127.763,1.267,1.393,178.7,VERIFIED_ZERO_MISS,sha256=bb7baf0a39ace9821fd63785cafd0a6de743c441ac7ee0b95d1de864eac5f894;tests=95;seeds=1-31337-90210;stdout_bytes=27116;mutation=provided",
+  "limitations": [
+    "cpu_seconds and peak_memory_mb come from an in-container rusage probe, not the server scorer",
+    "independent mutation comparison is not run; pass --mutation-evidence to attach outside-truth results"
+  ],
+  "median_wall_seconds": 1.3932,
+  "misses": 0,
+  "mutation": {
+    "path": "evidence/mutation_evidence.json",
+    "status": "provided",
+    "summary": {
+      "all_ok": true,
+      "mutations": {
+        "A7C1": {
+          "missing": [],
+          "ok": true,
+          "required": [
+            91
+          ],
+          "selected_count": 118
+        },
+        "A7C2": {
+          "missing": [],
+          "ok": true,
+          "required": [
+            563,
+            1601
+          ],
+          "selected_count": 156
+        },
+        "A7C3": {
+          "missing": [],
+          "ok": true,
+          "required": [
+            476
+          ],
+          "selected_count": 168
+        },
+        "M01": {
+          "missing": [],
+          "ok": true,
+          "required": [
+            563,
+            617
+          ],
+          "selected_count": 254
+        }
+      },
+      "selector": "v26 H3b: ast_dialect_tests union only on class-level literal-constant changes"
+    }
+  },
+  "output_sha256": "bb7baf0a39ace9821fd63785cafd0a6de743c441ac7ee0b95d1de864eac5f894",
+  "peak_memory_mb": 178.703125,
+  "probe": {
+    "cpu_seconds": 1.267177,
+    "peak_memory_mb": 178.703125,
+    "returncode": 0,
+    "runs": [
+      {
+        "cpu_seconds": 1.313574,
+        "peak_memory_mb": 178.703125,
+        "returncode": 0
+      },
+      {
+        "cpu_seconds": 1.267177,
+        "peak_memory_mb": 178.703125,
+        "returncode": 0
+      },
+      {
+        "cpu_seconds": 1.253693,
+        "peak_memory_mb": 178.58203125,
+        "returncode": 0
+      }
+    ]
+  },
+  "result_status": "VERIFIED_ZERO_MISS",
+  "seeds": [
+    {
+      "base_seconds": 127.763,
+      "misses": 0,
+      "rejected": null,
+      "returncode": 0,
+      "seed": 1,
+      "selected_test_count": 5809,
+      "simulated_seconds": 127.763,
+      "stdout_bytes": 27116,
+      "stdout_sha256": "bb7baf0a39ace9821fd63785cafd0a6de743c441ac7ee0b95d1de864eac5f894",
+      "total_seconds": 129.030177,
+      "wall_seconds": 1.3904
+    },
+    {
+      "base_seconds": 127.763,
+      "misses": 0,
+      "rejected": null,
+      "returncode": 0,
+      "seed": 31337,
+      "selected_test_count": 5809,
+      "simulated_seconds": 127.763,
+      "stdout_bytes": 27116,
+      "stdout_sha256": "bb7baf0a39ace9821fd63785cafd0a6de743c441ac7ee0b95d1de864eac5f894",
+      "total_seconds": 129.030177,
+      "wall_seconds": 1.4718
+    },
+    {
+      "base_seconds": 127.763,
+      "misses": 0,
+      "rejected": null,
+      "returncode": 0,
+      "seed": 90210,
+      "selected_test_count": 5809,
+      "simulated_seconds": 127.763,
+      "stdout_bytes": 27116,
+      "stdout_sha256": "bb7baf0a39ace9821fd63785cafd0a6de743c441ac7ee0b95d1de864eac5f894",
+      "total_seconds": 129.030177,
+      "wall_seconds": 1.3932
+    }
+  ],
+  "selected_test_count": 5809,
+  "simulated_seconds": 127.763,
+  "stdout_bytes": 27116,
+  "total_seconds": 129.030177,
+  "unit_tests": {
+    "failed": false,
+    "ok": true,
+    "passed": true,
+    "returncode": 0,
+    "tests_run": 95,
+    "wall_seconds": 0.094
+  }
+}

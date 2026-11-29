@@ -1,0 +1,7 @@
+source_id,category,document_name,url,retrieval_date_ist,status,evidence_class
+SRC-01,1-Hub,Builders Buildathon 2026 Hub,https://www.joinbuilders.org/buildathon,2026-11-21T13:18:00+05:30,Complete,VERIFIED FACT
+SRC-02,1-Track,RWX - Blast Radius Official Page,https://www.joinbuilders.org/buildathon/tracks/blast-radius,2026-11-21T11:40:00+05:30,Complete,VERIFIED FACT
+SRC-06,2-Scoring,Blast Radius SCORING.md (inline),https://www.joinbuilders.org/buildathon/tracks/blast-radius/files/SCORING.md?inline=1,2026-11-21T13:18:00+05:30,Inaccessible in sandbox,UNRESOLVED
+SRC-07,5-Starter,blast-radius-sample.tar.gz,https://www.joinbuilders.org/buildathon/tracks/blast-radius,2026-11-21T13:18:00+05:30,Not downloaded (Phase 2),UNRESOLVED
+SRC-13,6-Status,Builders Buildathon Status Page,https://www.joinbuilders.org/buildathon/status,2026-11-21T13:33:00+05:30,Complete,VERIFIED FACT
+SRC-14,3-Repo,tobymao/sqlglot Official GitHub,https://github.com/tobymao/sqlglot,2026-11-21T13:33:00+05:30,Complete,VERIFIED FACT

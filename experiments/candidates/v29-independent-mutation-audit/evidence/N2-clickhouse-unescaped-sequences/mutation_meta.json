@@ -1,0 +1,14 @@
+{
+  "id": "N2-clickhouse-unescaped-sequences",
+  "kind": "non-literal-dictcomp",
+  "symbol": "ClickHouse.UNESCAPED_SEQUENCES",
+  "file": "sqlglot/dialects/clickhouse.py",
+  "rationale": "Class-level dict containing a dict comprehension (**{... for i in range(1,32)}); gate must NOT fire. Changes how the \\0 escape unescapes for ClickHouse.",
+  "pinned_commit": "eb11aec4be8cb2122afe713a4816662c3f0fb2fa",
+  "worktree": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v29-independent-mutation-audit/worktrees/N2-clickhouse-unescaped-sequences",
+  "patch_path": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v29-independent-mutation-audit/evidence/N2-clickhouse-unescaped-sequences/mutation.patch",
+  "patch_sha256": "3556b7afae44b749c033054b05ef9ceeb850c60ef890d1b0b5248c1a77f2fb5d",
+  "git_status": [
+    " M sqlglot/dialects/clickhouse.py"
+  ]
+}

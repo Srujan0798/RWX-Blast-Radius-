@@ -1,0 +1,16 @@
+build/
+tests/
+docs/
+protocols/
+provenance/
+research/
+RWX_BUILDATHON/
+evaluation/
+experiments/
+release/
+output*.jsonl
+*.log
+sample/
+.git/
+__pycache__/
+*.pyc

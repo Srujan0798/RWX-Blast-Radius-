@@ -1,0 +1,5 @@
+component,original_source,actual_algorithm,rwx_adaptation,limitation,phase2_validation
+Name-Element Graph,NameRTS (arXiv:2605.25356),Bipartite Def/Use propagation + NEM,Clean-room MIT; test-ID granularity; build-time probes,Ignores comments in bytecode,"EXP-03: 0 misses, <160s"
+File/Import Safety Floor,Ekstazi (Gligoric 2015),Dynamic/import file dependency tracking,Precomputed eb11aec import + fixture closure,Coarse (83% fanout alone),EXP-02: 0 misses baseline
+Worker Packing,Graham LPT (SIAM 1969),Longest Processing Time first greedy,Evaluate k=1..8 with 1-swap minimizing max+2k,Needs accurate tests.json durations,"EXP-04: beat fixed k=3,8"
+Safe RTS Formalism,Rothermel & Harrold (1997),Inclusiveness of fault-revealing tests,4-tier uncertainty fallback on dynamic/init/comment,Conservative over-approx on Tier 3/4,EXP-05: 0 misses synthetic

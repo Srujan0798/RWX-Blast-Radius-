@@ -1,0 +1,9 @@
+flowchart TD
+S[Fixed selected test set] --> K[For k = 1..min(8,n)]
+K --> L[Sort by duration descending]
+L --> A[Assign next test to least-loaded worker]
+A --> C[Compute max load + 2k]
+C --> N{More k?}
+N -- Yes --> K
+N -- No --> M[Choose minimum objective]
+M --> O[Emit virtual worker lists]

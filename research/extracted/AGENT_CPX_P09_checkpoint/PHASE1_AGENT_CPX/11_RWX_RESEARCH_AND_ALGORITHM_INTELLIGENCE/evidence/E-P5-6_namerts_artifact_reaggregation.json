@@ -1,0 +1,180 @@
+{
+  "babelrts": {
+    "projects": {
+      "dask": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.067,
+        "safe_commits": 49
+      },
+      "loguru": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.1554,
+        "safe_commits": 38
+      },
+      "matplotlib": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.9763,
+        "safe_commits": 7
+      },
+      "pvlib": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.4623,
+        "safe_commits": 49
+      },
+      "pylint": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.6084,
+        "safe_commits": 24
+      },
+      "sklearn": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.1573,
+        "safe_commits": 50
+      },
+      "seaborn": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.1196,
+        "safe_commits": 49
+      },
+      "sphinx": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.1039,
+        "safe_commits": 40
+      },
+      "sympy": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.1286,
+        "safe_commits": 44
+      },
+      "xarray": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.0574,
+        "safe_commits": 33
+      }
+    },
+    "macro_test_file_reduction": 0.2836,
+    "safe_commits_total": 383,
+    "matched_commits_total": 500
+  },
+  "ekstap": {
+    "projects": {
+      "dask": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.0,
+        "safe_commits": 50
+      },
+      "loguru": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.1,
+        "safe_commits": 50
+      },
+      "matplotlib": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.0,
+        "safe_commits": 50
+      },
+      "pvlib": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.0985,
+        "safe_commits": 50
+      },
+      "pylint": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.06,
+        "safe_commits": 50
+      },
+      "sklearn": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.1582,
+        "safe_commits": 50
+      },
+      "seaborn": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.2659,
+        "safe_commits": 50
+      },
+      "sphinx": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.02,
+        "safe_commits": 50
+      },
+      "sympy": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.0,
+        "safe_commits": 50
+      },
+      "xarray": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.0391,
+        "safe_commits": 50
+      }
+    },
+    "macro_test_file_reduction": 0.0742,
+    "safe_commits_total": 500,
+    "matched_commits_total": 500
+  },
+  "namerts": {
+    "projects": {
+      "dask": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.5182,
+        "safe_commits": 50
+      },
+      "loguru": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.5555,
+        "safe_commits": 50
+      },
+      "matplotlib": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.5443,
+        "safe_commits": 50
+      },
+      "pvlib": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.9436,
+        "safe_commits": 50
+      },
+      "pylint": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.7975,
+        "safe_commits": 49
+      },
+      "sklearn": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.8998,
+        "safe_commits": 50
+      },
+      "seaborn": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.8292,
+        "safe_commits": 50
+      },
+      "sphinx": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.5054,
+        "safe_commits": 49
+      },
+      "sympy": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.7351,
+        "safe_commits": 50
+      },
+      "xarray": {
+        "matched_commits": 50,
+        "test_file_reduction_mean": 0.6622,
+        "safe_commits": 50
+      }
+    },
+    "macro_test_file_reduction": 0.6991,
+    "safe_commits_total": 498,
+    "matched_commits_total": 500
+  },
+  "paper_reported_for_comparison": {
+    "NameRTS_TestR": 0.699,
+    "NameRTS_SafeR": 0.996,
+    "EkstaP_TestR": 0.0742,
+    "BabelRTS_TestR": 0.2836,
+    "BabelRTS_SafeR": 0.766
+  }
+}

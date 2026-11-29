@@ -1,0 +1,109 @@
+{
+  "base_seconds": 148.283,
+  "build": {
+    "passed": true,
+    "returncode": 0,
+    "tail": "skipped",
+    "wall_seconds": 0.0
+  },
+  "byte_identical": true,
+  "candidate_image": "rwx-agent3-granularity",
+  "cpu_seconds": 1.739207,
+  "gates": {
+    "build": true,
+    "byte_identical": true,
+    "probe_ok": true,
+    "stdout_under_2mb": true,
+    "unit_tests": true,
+    "valid_output": true,
+    "zero_misses": true
+  },
+  "ledger_csv_row": "A3-CONSERVATIVE-GRANULARITY,v19_exact,v19.1,one_command_harness_constrained_amd64,sample_30_commits,adaptive,6189,0,148.283,148.283,1.739,1.458,168.3,VERIFIED_ZERO_MISS,sha256=0754d51de1df29552ca437fbb8f84421816bc0006c8e996cc312859d62e6fc32;tests=95;seeds=1-31337-90210;stdout_bytes=29086;mutation=not_run",
+  "limitations": [
+    "cpu_seconds and peak_memory_mb come from an in-container rusage probe, not the server scorer",
+    "independent mutation comparison is not run; pass --mutation-evidence to attach outside-truth results"
+  ],
+  "median_wall_seconds": 1.4584,
+  "misses": 0,
+  "mutation": {
+    "status": "not_run"
+  },
+  "output_sha256": "0754d51de1df29552ca437fbb8f84421816bc0006c8e996cc312859d62e6fc32",
+  "peak_memory_mb": 168.2578125,
+  "probe": {
+    "cpu_seconds": 1.739207,
+    "peak_memory_mb": 168.2578125,
+    "returncode": 0,
+    "runs": [
+      {
+        "cpu_seconds": 1.739207,
+        "peak_memory_mb": 167.75,
+        "returncode": 0
+      },
+      {
+        "cpu_seconds": 1.838905,
+        "peak_memory_mb": 168.43359375,
+        "returncode": 0
+      },
+      {
+        "cpu_seconds": 1.401039,
+        "peak_memory_mb": 168.2578125,
+        "returncode": 0
+      }
+    ]
+  },
+  "result_status": "VERIFIED_ZERO_MISS",
+  "seeds": [
+    {
+      "base_seconds": 148.283,
+      "misses": 0,
+      "rejected": null,
+      "returncode": 0,
+      "seed": 1,
+      "selected_test_count": 6189,
+      "simulated_seconds": 148.283,
+      "stdout_bytes": 29086,
+      "stdout_sha256": "0754d51de1df29552ca437fbb8f84421816bc0006c8e996cc312859d62e6fc32",
+      "total_seconds": 150.022207,
+      "wall_seconds": 1.4584
+    },
+    {
+      "base_seconds": 148.283,
+      "misses": 0,
+      "rejected": null,
+      "returncode": 0,
+      "seed": 31337,
+      "selected_test_count": 6189,
+      "simulated_seconds": 148.283,
+      "stdout_bytes": 29086,
+      "stdout_sha256": "0754d51de1df29552ca437fbb8f84421816bc0006c8e996cc312859d62e6fc32",
+      "total_seconds": 150.022207,
+      "wall_seconds": 1.3713
+    },
+    {
+      "base_seconds": 148.283,
+      "misses": 0,
+      "rejected": null,
+      "returncode": 0,
+      "seed": 90210,
+      "selected_test_count": 6189,
+      "simulated_seconds": 148.283,
+      "stdout_bytes": 29086,
+      "stdout_sha256": "0754d51de1df29552ca437fbb8f84421816bc0006c8e996cc312859d62e6fc32",
+      "total_seconds": 150.022207,
+      "wall_seconds": 1.4623
+    }
+  ],
+  "selected_test_count": 6189,
+  "simulated_seconds": 148.283,
+  "stdout_bytes": 29086,
+  "total_seconds": 150.022207,
+  "unit_tests": {
+    "failed": false,
+    "ok": true,
+    "passed": true,
+    "returncode": 0,
+    "tests_run": 95,
+    "wall_seconds": 0.114
+  }
+}

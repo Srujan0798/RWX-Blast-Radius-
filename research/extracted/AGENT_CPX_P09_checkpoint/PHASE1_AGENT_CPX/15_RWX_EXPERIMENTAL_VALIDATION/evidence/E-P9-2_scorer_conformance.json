@@ -1,0 +1,348 @@
+{
+ "experiment": "E-P9-2",
+ "status": "COMPLETED for ref_scorer vs spec; PLANNED for ref_scorer vs kit score.py (Phase 2)",
+ "commits": [
+  "a",
+  "b"
+ ],
+ "test_numbers": "0..9",
+ "n_cases": 41,
+ "spec_mismatches": 0,
+ "cases": [
+  {
+   "case": "valid_minimal",
+   "sha16": "619bc73d59f99c60",
+   "bytes": 62,
+   "expected_from_spec": "ok",
+   "ref_scorer": "ok",
+   "agree": true
+  },
+  {
+   "case": "valid_no_trailing_newline",
+   "sha16": "b657df23a1b7b62e",
+   "bytes": 64,
+   "expected_from_spec": "ok",
+   "ref_scorer": "ok",
+   "agree": true
+  },
+  {
+   "case": "valid_any_order",
+   "sha16": "f5d62c9a918238a8",
+   "bytes": 68,
+   "expected_from_spec": "ok",
+   "ref_scorer": "ok",
+   "agree": true
+  },
+  {
+   "case": "valid_float_whole",
+   "sha16": "c55ad27435094a17",
+   "bytes": 64,
+   "expected_from_spec": "ok",
+   "ref_scorer": "ok",
+   "agree": true
+  },
+  {
+   "case": "valid_exponent_whole",
+   "sha16": "27f463bcc9278ae6",
+   "bytes": 64,
+   "expected_from_spec": "ok",
+   "ref_scorer": "ok",
+   "agree": true
+  },
+  {
+   "case": "valid_8_plus_empties",
+   "sha16": "348fd327da291ffc",
+   "bytes": 108,
+   "expected_from_spec": "ok",
+   "ref_scorer": "ok",
+   "agree": true
+  },
+  {
+   "case": "valid_key_order_swapped",
+   "sha16": "f2625a90860f9aed",
+   "bytes": 59,
+   "expected_from_spec": "ok",
+   "ref_scorer": "ok",
+   "agree": true
+  },
+  {
+   "case": "valid_whitespace_json",
+   "sha16": "cce2eccb4b889e7d",
+   "bytes": 70,
+   "expected_from_spec": "ok",
+   "ref_scorer": "ok",
+   "agree": true
+  },
+  {
+   "case": "empty_stdout",
+   "sha16": "e3b0c44298fc1c14",
+   "bytes": 0,
+   "expected_from_spec": "missing_commit",
+   "ref_scorer": "missing_commit",
+   "agree": true
+  },
+  {
+   "case": "only_newline",
+   "sha16": "01ba4719c80b6fe9",
+   "bytes": 1,
+   "expected_from_spec": "not_json",
+   "ref_scorer": "not_json",
+   "agree": true
+  },
+  {
+   "case": "bom",
+   "sha16": "afa001ad44be870e",
+   "bytes": 65,
+   "expected_from_spec": "not_json",
+   "ref_scorer": "not_json",
+   "agree": true
+  },
+  {
+   "case": "crlf_line_end",
+   "sha16": "1e188f371e01df16",
+   "bytes": 64,
+   "expected_from_spec": "ok",
+   "ref_scorer": "ok",
+   "agree": true
+  },
+  {
+   "case": "nan",
+   "sha16": "2deee81bf276c335",
+   "bytes": 33,
+   "expected_from_spec": "not_json",
+   "ref_scorer": "not_json",
+   "agree": true
+  },
+  {
+   "case": "infinity",
+   "sha16": "ca374992e054f3bb",
+   "bytes": 38,
+   "expected_from_spec": "not_json",
+   "ref_scorer": "not_json",
+   "agree": true
+  },
+  {
+   "case": "blank_line_between",
+   "sha16": "b993be5ff7fd3668",
+   "bytes": 63,
+   "expected_from_spec": "not_json",
+   "ref_scorer": "not_json",
+   "agree": true
+  },
+  {
+   "case": "log_line_on_stdout",
+   "sha16": "fe342a1d4bc36c66",
+   "bytes": 79,
+   "expected_from_spec": "not_json",
+   "ref_scorer": "not_json",
+   "agree": true
+  },
+  {
+   "case": "extra_key",
+   "sha16": "5a1c996f660286c2",
+   "bytes": 34,
+   "expected_from_spec": "wrong_shape",
+   "ref_scorer": "wrong_shape",
+   "agree": true
+  },
+  {
+   "case": "missing_workers",
+   "sha16": "8a241450d35f7153",
+   "bytes": 15,
+   "expected_from_spec": "wrong_shape",
+   "ref_scorer": "wrong_shape",
+   "agree": true
+  },
+  {
+   "case": "commit_not_string",
+   "sha16": "fb9509f61e27e94d",
+   "bytes": 26,
+   "expected_from_spec": "wrong_shape",
+   "ref_scorer": "wrong_shape",
+   "agree": true
+  },
+  {
+   "case": "workers_not_list",
+   "sha16": "93305912d3d0d753",
+   "bytes": 28,
+   "expected_from_spec": "wrong_shape",
+   "ref_scorer": "wrong_shape",
+   "agree": true
+  },
+  {
+   "case": "top_level_list",
+   "sha16": "10dd286a858d211a",
+   "bytes": 30,
+   "expected_from_spec": "wrong_shape",
+   "ref_scorer": "wrong_shape",
+   "agree": true
+  },
+  {
+   "case": "unknown_commit",
+   "sha16": "292a9dd83ac4180f",
+   "bytes": 28,
+   "expected_from_spec": "unknown_commit",
+   "ref_scorer": "unknown_commit",
+   "agree": true
+  },
+  {
+   "case": "commit_with_patch_suffix",
+   "sha16": "7cd17fb2e8f0309c",
+   "bytes": 34,
+   "expected_from_spec": "unknown_commit",
+   "ref_scorer": "unknown_commit",
+   "agree": true
+  },
+  {
+   "case": "repeated_commit",
+   "sha16": "03173dd383ee4f6b",
+   "bytes": 62,
+   "expected_from_spec": "repeated_commit",
+   "ref_scorer": "repeated_commit",
+   "agree": true
+  },
+  {
+   "case": "worker_not_list",
+   "sha16": "19ee067788a325f3",
+   "bytes": 29,
+   "expected_from_spec": "wrong_shape",
+   "ref_scorer": "wrong_shape",
+   "agree": true
+  },
+  {
+   "case": "bool_test",
+   "sha16": "b0d4d3b0947d05f1",
+   "bytes": 34,
+   "expected_from_spec": "wrong_shape",
+   "ref_scorer": "wrong_shape",
+   "agree": true
+  },
+  {
+   "case": "string_test",
+   "sha16": "6ca10a55c0e4e5bb",
+   "bytes": 33,
+   "expected_from_spec": "wrong_shape",
+   "ref_scorer": "wrong_shape",
+   "agree": true
+  },
+  {
+   "case": "fraction_test",
+   "sha16": "f9bfc1f482fd3643",
+   "bytes": 33,
+   "expected_from_spec": "wrong_shape",
+   "ref_scorer": "wrong_shape",
+   "agree": true
+  },
+  {
+   "case": "null_test",
+   "sha16": "24be3082448b5c30",
+   "bytes": 34,
+   "expected_from_spec": "wrong_shape",
+   "ref_scorer": "wrong_shape",
+   "agree": true
+  },
+  {
+   "case": "nested_list_test",
+   "sha16": "3ec279c7520326ab",
+   "bytes": 33,
+   "expected_from_spec": "wrong_shape",
+   "ref_scorer": "wrong_shape",
+   "agree": true
+  },
+  {
+   "case": "unknown_test_high",
+   "sha16": "aec56d9af7d5ab74",
+   "bytes": 32,
+   "expected_from_spec": "unknown_test",
+   "ref_scorer": "unknown_test",
+   "agree": true
+  },
+  {
+   "case": "unknown_test_negative",
+   "sha16": "35cd960bbcebdccc",
+   "bytes": 32,
+   "expected_from_spec": "unknown_test",
+   "ref_scorer": "unknown_test",
+   "agree": true
+  },
+  {
+   "case": "huge_float_1e400",
+   "sha16": "139d8256617f3989",
+   "bytes": 35,
+   "expected_from_spec": "wrong_shape",
+   "ref_scorer": "wrong_shape",
+   "agree": true
+  },
+  {
+   "case": "repeated_test_same_worker",
+   "sha16": "d3f3d46480902910",
+   "bytes": 33,
+   "expected_from_spec": "repeated_test",
+   "ref_scorer": "repeated_test",
+   "agree": true
+  },
+  {
+   "case": "repeated_test_across",
+   "sha16": "66fd23cafbc41c35",
+   "bytes": 35,
+   "expected_from_spec": "repeated_test",
+   "ref_scorer": "repeated_test",
+   "agree": true
+  },
+  {
+   "case": "repeated_test_float_alias",
+   "sha16": "98c1fe895f2b0fc5",
+   "bytes": 37,
+   "expected_from_spec": "repeated_test",
+   "ref_scorer": "repeated_test",
+   "agree": true
+  },
+  {
+   "case": "nine_workers",
+   "sha16": "15f1aa62b1844d00",
+   "bytes": 74,
+   "expected_from_spec": "too_many_workers",
+   "ref_scorer": "too_many_workers",
+   "agree": true
+  },
+  {
+   "case": "missing_commit",
+   "sha16": "dff1d8a136c40cc6",
+   "bytes": 31,
+   "expected_from_spec": "missing_commit",
+   "ref_scorer": "missing_commit",
+   "agree": true
+  },
+  {
+   "case": "not_utf8",
+   "sha16": "e4688624e5f1ad06",
+   "bytes": 2,
+   "expected_from_spec": "not_utf8",
+   "ref_scorer": "not_utf8",
+   "agree": true
+  },
+  {
+   "case": "first_error_wins_order",
+   "sha16": "6fc551fcc32cfc18",
+   "bytes": 34,
+   "expected_from_spec": "unknown_commit",
+   "ref_scorer": "unknown_commit",
+   "agree": true
+  },
+  {
+   "case": "huge_int_literal_4301_digits",
+   "sha16": "65f772d9595958ce",
+   "bytes": 4331,
+   "expected_from_spec": "SPEC_AMBIGUOUS",
+   "ref_scorer": "not_json",
+   "agree": null
+  }
+ ],
+ "duration_rounding_disagreements_on_sample_tests_json": 0,
+ "static_diff_vs_score_py_read_as_data": [
+  "duration: ref_scorer uses round() (banker's), score.py uses floor(x*1000+0.5); identical on all 1620 sample durations (3 decimals) but could differ on a non-3-decimal value ending in exactly .5 ms",
+  "integer literals > 4300 digits: score.py parses them as float (-> inf -> wrong_shape); ref_scorer raises in int() -> not_json; SCORING.md text alone suggests unknown_test. Irrelevant to our product (we never emit such numbers) but a conformance difference: fix ref_scorer to follow score.py in Phase 2",
+  "unknown_commit: score.py checks against answers keys, SCORING.md against /data/commits; score.py's report mode refuses to score when they differ, so equivalent in use",
+  "CRLF: json.loads treats a trailing \\r as whitespace, so CRLF lines are accepted (verified for ref_scorer; score.py uses the same json.loads, expected identical). Our product still emits LF only"
+ ]
+}

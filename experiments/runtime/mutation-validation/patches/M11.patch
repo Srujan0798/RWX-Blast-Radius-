@@ -1,0 +1,13 @@
+diff --git a/tests/test_optimizer.py b/tests/test_optimizer.py
+index a7100f646..aa8828586 100644
+--- a/tests/test_optimizer.py
++++ b/tests/test_optimizer.py
+@@ -288,7 +288,7 @@ class TestOptimizer(unittest.TestCase):
+ 
+     @patch("sqlglot.generator.logger")
+     def test_optimize(self, logger):
+-        self.assertEqual(optimizer.optimize("x = 1 + 1", identify=False).sql(), "x = 2")
++        self.assertEqual(optimizer.optimize("x = 1 + 1", identify=False).sql(), "x = 3")
+ 
+         schema = {
+             "x": {"a": "INT", "b": "INT"},

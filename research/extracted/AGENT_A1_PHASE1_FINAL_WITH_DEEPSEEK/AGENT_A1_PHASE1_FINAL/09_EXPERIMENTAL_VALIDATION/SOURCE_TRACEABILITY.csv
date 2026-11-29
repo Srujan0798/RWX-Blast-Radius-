@@ -1,0 +1,5 @@
+claim_or_requirement,source_url_or_reference,source_type,retrieved_date,status,notes
+"Exact scoring formula, strict output parser, CPU measurement, 3-run median",https://www.joinbuilders.org/buildathon/tracks/blast-radius/files/SCORING.md?inline=1,Official text specification,2026-11-21,VERIFIED,Read directly; lines 0-50
+"Baseline, package rules, resource limits, final evaluation and sample kit",https://www.joinbuilders.org/buildathon/tracks/blast-radius,Official track page,2026-11-21,VERIFIED,Read directly; lines 8-95
+P08 architecture source-of-truth and runbook,14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/ within P08 cumulative dossier,Prior cumulative dossier,2026-11-21,AVAILABLE,Reopened from P08 checkpoint ZIP
+P09 experimental requirements,P09 user-provided protocol attachment,User source,2026-11-21,VERIFIED,Used as acceptance requirements

@@ -1,0 +1,59 @@
+EVIDENCE SNAPSHOT — S003
+URL: https://www.joinbuilders.org/buildathon/tracks/shopping-sessions
+CAPTURED: 2026-11-21 (UTC access window 07:25-07:35)
+METHOD: automated fetch (summarizing extraction). Numbers verbatim.
+GAP: this fetch did not capture the embedded practice leaderboard; re-fetch pending.
+
+=== TASK ===
+"Turn 60 million messy click-stream events into two exact daily Parquet tables. Fastest correct pipeline wins."
+
+Pipeline requirements:
+- Clean the logs in /data (duplicates, malformed lines, bad timestamps, late events)
+- Join each person's IDs (one shopper can have many user IDs; a third file links user IDs across long chains and shared devices)
+- Build sessions
+- Credit each session to the ad click that brought the shopper in
+- Count assisting campaigns from the week before
+- Write two daily Parquet tables: /output/user_daily/ (one per person), /output/campaign_daily/ (one per campaign)
+
+=== DATA ===
+- Input: CSV files with page views, add-to-carts, purchases, ad clicks
+- Practice data: about 20 million events (hidden practice set)
+- Final data: about 60 million events
+- Dev set: 1M events (seed 1), generator.zip provided (Rust source)
+- dev-answer.zip: expected user_daily.csv and campaign_daily.csv for the 1M dev set
+- 36 edge-case fixtures that starter implementations need to pass
+- Local validation: make check-dev
+
+=== SCORING ===
+Metric: Run time, lower is better
+Baseline to beat: 172.00 s (Starter: PySpark, local mode)
+Formula: "one run on hidden data (median of 3 under 20 s), start to exit" [exact semantics to be confirmed against rules.md]
+Ties: equal scores rank the earlier submission first
+Scorer version: shopping-sessions-4
+Final: chosen commit rebuilt and timed 3 times on 60 million new events (homepage)
+Practice runs capped at 2x baseline time and never more than 5 minutes; final runs capped at 3 minutes (over-cap run = no final score)
+
+=== RUNTIME CONSTRAINTS (verbatim key values) ===
+- Image must be linux/amd64 and at most 8 GB
+- Build: network access up to 10 minutes; runs: no network
+- Each run: 8 pinned vCPUs (hyperthreads), 24 GB memory, no swap
+- /data read-only; /scratch writable disk for spills; /output + /scratch together at most 50 GB
+- Root filesystem read-only except /tmp (64 MB in memory)
+- Runs as uid 1000; at most 4,096 processes and threads; at most 50 MB stdout (log to stderr)
+- Environment variables: DATA_DIR=/data, OUTPUT_DIR=/output, SCRATCH_DIR=/scratch, HOME=/scratch, NCPU=8, MEM_GB=24
+
+=== ENGINES / LIBRARIES ===
+- "Any engine, any language, any amount of AI: Spark, DuckDB, Polars, Rust, C++, plain Python"
+- Where a starter and rules.md disagree, rules.md wins
+- Starters available: starter-pyspark.zip, starter-duckdb.zip, starter-polars.zip
+
+=== RULES / TIMELINE ===
+- 2 submissions per hour
+- Cutoff: Sun 4:00 PM UTC
+- $5,000 prize
+
+=== DOC LINKS ON PAGE ===
+- rules.md — full spec: inputs, CSV dialect, cleaning, linked IDs, sessions, attribution, assists, output tables
+  https://www.joinbuilders.org/buildathon/tracks/shopping-sessions/rules.md
+- starter-pyspark.zip / starter-duckdb.zip / starter-polars.zip
+- dev-answer.zip / generator.zip

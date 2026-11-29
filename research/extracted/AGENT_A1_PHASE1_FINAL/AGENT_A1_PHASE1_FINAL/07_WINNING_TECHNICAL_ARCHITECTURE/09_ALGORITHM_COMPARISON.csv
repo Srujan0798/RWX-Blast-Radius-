@@ -1,0 +1,8 @@
+Architecture,Safety,Precision,CPU_Cost,Memory,Build_Time,Runtime,Complexity,Compliance,Generalization,Maintainability,Scoring_Potential,Avg_Judgment_Note
+A: Conservative Baseline,9,3,10,9,9,10,9,10,9,9,4,Safe floor; high test runtime from eager imports
+B: Python AST Static,5,7,9,9,9,9,7,10,6,8,5,Misses dynamic dispatch & callbacks
+C: NameRTS-Inspired,8,9,8,8,7,8,6,10,8,7,8,Strong precision; needs comment/init guard
+D: Hybrid Coverage+Static,8,8,8,8,6,8,6,10,8,7,8,Coverage catches dynamic calls; static catches unexecuted
+E: Uncertainty-Aware,9,7,9,8,8,9,7,10,9,8,8,Prevents +300s miss cliff on unseen edits
+F: Score-Aware Scheduler,10,10,10,10,10,10,9,10,10,9,9,Orthogonal multiplier: saves 2s/worker + makespan
+G: Incremental Hybrid (Pref),9,9,9,8,6,8,6,10,9,7,9,Combines D + E + F; highest expected final score

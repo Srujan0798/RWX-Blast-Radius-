@@ -1,0 +1,12 @@
+flowchart TD
+P[Patch] --> E[Evidence extraction]
+E --> D[Direct hits kept]
+E --> H[Independent corroboration]
+D --> U[Protected union]
+H --> Q[Experimental pruning candidate]
+Q --> SH[Shadow-only evaluation]
+SH --> G{No new misses and score improves?}
+G -- No --> U
+G -- Yes --> C[Controlled rule promotion]
+C --> U
+U --> O[Candidate output]

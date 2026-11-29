@@ -1,0 +1,22 @@
+fmea_id,component,failure_mode,effect,severity_1to10,occurrence_1to10,detection_1to10,rpn,mitigation,status
+F-01,I,silent omission of failing test from selection,300 s penalty per affected commit; invisible failure,10,3,9,270,recall-first tiers + slack hedging + G3 zero-miss gate + E4 calibration,REQUIRES PHASE 2 TESTING (calibration)
+F-02,M,invalid output line (schema/numbering/duplicates),run invalidated; score lost,10,2,2,40,validate-then-emit; per-commit L3 replacement; E0 contract audit,RESOLVED (procedure)
+F-03,J,escalation storm to L3 on many commits,score approaches select-all floor; savings lost,6,3,4,72,trigger telemetry + L3-rate alarm (<5%) + root-cause review,ACCEPTED RISK (monitored)
+F-04,A,metadata exceeds repo budget,submission rejected or files truncated,8,2,2,32,size gates + compact encoding + demotion path,ACCEPTED RISK (bounded)
+F-05,B,unhandled patch shape (binary/rename/unicode),crash or wrong changed-set,7,3,4,84,tolerant parser + escalate-to-L3 + fuzz E7,REQUIRES PHASE 2 TESTING
+F-06,C/D,dynamic-feature blind spot (getattr/monkey-patch/star imports),missed dependency → F-01,8,4,7,224,over-approximation + dynamic-signal escalation to L1/L2,REQUIRES PHASE 2 TESTING
+F-07,G/H,graph over-fan-out on hub modules,selection explodes; savings lost,5,3,4,60,distance cutoffs + selection-size telemetry + alarms,REQUIRES PHASE 2 TESTING
+F-08,F,stale/mismatched coverage maps (id drift; parametrization),wrong mappings → F-01,8,3,7,168,id cross-check vs tests.json + freshness rules + E3,REQUIRES PHASE 2 TESTING
+F-09,K/L,worker-count or rounding miscalculation,avoidable seconds lost; replica mismatch,4,2,2,16,k-search over LPT + replica bit-match G0.2,RESOLVED (math)
+F-10,N,CPU over budget,per-run score inflation,6,3,3,54,build/run split + profiling + stdlib-first,ACCEPTED RISK (budgeted)
+F-11,O,license/attribution/retention slip,compliance failure; possible disqualification,9,1,3,27,checklist per submission + LICENSE_AUDIT,ACCEPTED RISK (managed)
+F-12,M,replica drift after rule reinterpretation,poisoned tuning decisions,9,2,6,108,G0.2 re-run after any rule change; diff artifacts retained,REQUIRES PHASE 2 TESTING (first run)
+F-13,D,kind misclassification on hybrid patches,unsafe run-nothing or over-broad ladder,7,3,6,126,kind stats guards + unknown-kind default L2 + E2b audit,REQUIRES PHASE 2 TESTING
+F-14,J,unknown unrecovered P10 attack line,unanticipated failure class,5,2,8,80,T00 re-entry + gate-time FMEA review,UNRESOLVED (declared gap)
+F-15,I/J,overfit thresholds to sample kinds,finals regression,8,3,7,168,leave-one-kind-out CV + mutation harness E7,REQUIRES PHASE 2 TESTING
+F-16,run env,arch/caps/network surprise (arm64; time limits),env failures late in schedule,6,2,4,48,Day-1 inspection + conservative defaults,OPEN until Day 1
+F-17,process,knowledge loss between sessions (P01–P10 lesson),decisions/registers diverge from reality,5,3,3,45,same-session register updates; ledger discipline,STANDING RULE
+F-18,M,CPU-time accounting misunderstanding,systematic budget error,7,2,5,70,official-definition audit (E8) + starter CPU measurement (Q2),REQUIRES PHASE 2 TESTING
+F-19,M,stdout exceeds 2 MB cap,run rejected (voids one of 3 runs),10,1,2,20,emitter asserts total size before finishing; battery test,RESOLVED (procedure)
+F-20,A/M,final tests.json renumbers tests (numbers unstable),unknown_test rejects the run,10,2,3,60,COR-06 ID-keyed maps + live join + per-number validation at load,RESOLVED (design); OQ-1 verifies
+F-21,I,kind-informed policy drifts into a kind-to-tests table,disqualification risk (legality rule),9,1,5,45,legality screen in checklist; policy parameters only; methodology documented,ACCEPTED RISK (managed)

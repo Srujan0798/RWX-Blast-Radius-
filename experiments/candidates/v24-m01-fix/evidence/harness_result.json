@@ -1,0 +1,109 @@
+{
+  "base_seconds": 153.002,
+  "build": {
+    "passed": true,
+    "returncode": 0,
+    "tail": "#14 exporting config sha256:b8ba9942ef3c5fe7e11660316014b2035af4a03070d73825d7d046ad62a9550b done\n#14 exporting attestation manifest sha256:937ebe9d309ddf7bc3a1eb39ed734474915156564970aea460d6c739bc3261bf done\n#14 exporting manifest list sha256:f6163ac96cc848ce38ec8dbe5491ca0665183f24cc222f18c8265a4f3b38db95 done\n#14 naming to docker.io/library/rwx-v24-m01:latest done\n#14 DONE 0.3s",
+    "wall_seconds": 3.441
+  },
+  "byte_identical": true,
+  "candidate_image": "rwx-v24-m01",
+  "cpu_seconds": 1.31272,
+  "gates": {
+    "build": true,
+    "byte_identical": true,
+    "probe_ok": true,
+    "stdout_under_2mb": true,
+    "unit_tests": true,
+    "valid_output": true,
+    "zero_misses": true
+  },
+  "ledger_csv_row": "V24-M01,HEAD,v24,one_command_harness_constrained_amd64,sample_30_commits,adaptive,6465,0,153.002,153.002,1.313,1.429,169.0,VERIFIED_ZERO_MISS,sha256=fd604ce02acd1df76cd3a887e94065fdd51396ea55c85b8d919e6f49304208aa;tests=95;seeds=1-31337-90210;stdout_bytes=30234;mutation=not_run",
+  "limitations": [
+    "cpu_seconds and peak_memory_mb come from an in-container rusage probe, not the server scorer",
+    "independent mutation comparison is not run; pass --mutation-evidence to attach outside-truth results"
+  ],
+  "median_wall_seconds": 1.4286,
+  "misses": 0,
+  "mutation": {
+    "status": "not_run"
+  },
+  "output_sha256": "fd604ce02acd1df76cd3a887e94065fdd51396ea55c85b8d919e6f49304208aa",
+  "peak_memory_mb": 168.96484375,
+  "probe": {
+    "cpu_seconds": 1.31272,
+    "peak_memory_mb": 168.96484375,
+    "returncode": 0,
+    "runs": [
+      {
+        "cpu_seconds": 1.418396,
+        "peak_memory_mb": 168.96484375,
+        "returncode": 0
+      },
+      {
+        "cpu_seconds": 1.31272,
+        "peak_memory_mb": 168.96484375,
+        "returncode": 0
+      },
+      {
+        "cpu_seconds": 1.274231,
+        "peak_memory_mb": 168.96484375,
+        "returncode": 0
+      }
+    ]
+  },
+  "result_status": "VERIFIED_ZERO_MISS",
+  "seeds": [
+    {
+      "base_seconds": 153.002,
+      "misses": 0,
+      "rejected": null,
+      "returncode": 0,
+      "seed": 1,
+      "selected_test_count": 6465,
+      "simulated_seconds": 153.002,
+      "stdout_bytes": 30234,
+      "stdout_sha256": "fd604ce02acd1df76cd3a887e94065fdd51396ea55c85b8d919e6f49304208aa",
+      "total_seconds": 154.31472,
+      "wall_seconds": 1.4286
+    },
+    {
+      "base_seconds": 153.002,
+      "misses": 0,
+      "rejected": null,
+      "returncode": 0,
+      "seed": 31337,
+      "selected_test_count": 6465,
+      "simulated_seconds": 153.002,
+      "stdout_bytes": 30234,
+      "stdout_sha256": "fd604ce02acd1df76cd3a887e94065fdd51396ea55c85b8d919e6f49304208aa",
+      "total_seconds": 154.31472,
+      "wall_seconds": 1.443
+    },
+    {
+      "base_seconds": 153.002,
+      "misses": 0,
+      "rejected": null,
+      "returncode": 0,
+      "seed": 90210,
+      "selected_test_count": 6465,
+      "simulated_seconds": 153.002,
+      "stdout_bytes": 30234,
+      "stdout_sha256": "fd604ce02acd1df76cd3a887e94065fdd51396ea55c85b8d919e6f49304208aa",
+      "total_seconds": 154.31472,
+      "wall_seconds": 1.3977
+    }
+  ],
+  "selected_test_count": 6465,
+  "simulated_seconds": 153.002,
+  "stdout_bytes": 30234,
+  "total_seconds": 154.31472,
+  "unit_tests": {
+    "failed": false,
+    "ok": true,
+    "passed": true,
+    "returncode": 0,
+    "tests_run": 95,
+    "wall_seconds": 0.1
+  }
+}

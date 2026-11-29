@@ -1,0 +1,14 @@
+flowchart TD
+  SRC[Pinned source] --> AST[Python AST extraction]
+  AST --> E[Module/class/function elements]
+  AST --> R[Imports, references, bases, global access]
+  PATCH[Unified diff] --> H[Changed source spans]
+  H --> MAP[Map spans to old/new elements]
+  E --> G[Directed dependency graph]
+  R --> G
+  MAP --> REV[Reverse impact traversal]
+  G --> REV
+  REV --> T[Candidate tests]
+  T --> U[Uncertainty widening]
+  U --> OUT[Selected set]
+  NOTE[Unresolved dynamic behavior must widen] -.-> U

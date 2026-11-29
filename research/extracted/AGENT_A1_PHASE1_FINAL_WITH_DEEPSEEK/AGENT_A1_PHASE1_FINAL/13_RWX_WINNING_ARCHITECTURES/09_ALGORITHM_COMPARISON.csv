@@ -1,0 +1,10 @@
+Architecture_ID,Architecture,Safety_1to10,Expected_Reduction_1to10,Runtime_CPU_Efficiency_1to10,Generalization_1to10,Implementation_Feasibility_1to10,Auditability_Compliance_1to10,Weighted_Score_10,Rationale
+A,Conservative file/coverage/import/fixture,8,3,9,7,9,9,6.9,Comparator/fallback; coarse maps and conservative widening.
+B,AST and symbol-level impact,6,7,7,6,6,7,6.45,Improves change-span understanding; static Python semantics incomplete.
+C,NameRTS-inspired bipartite graph,6,9,7,6,5,6,6.8,Potential precision; affected-test metric differs from RWX misses; metadata and pruning risks.
+D1,Coverage + dependency evidence union,9,7,7,8,7,9,7.85,Safety-oriented union; can increase selected set.
+D2,Selective corroboration/pruning hybrid,6,9,8,6,5,7,7.0,Potential high selectivity; intersection/pruning can create misses.
+E,Categorical uncertainty-aware selector,9,6,8,9,8,9,8.0,Widen on ambiguity; no uncalibrated probabilities.
+F,Worker scheduler (orthogonal layer),10,8,9,9,9,10,9.1,Preserves selected set; score not directly comparable to standalone selectors.
+G,Full incremental hybrid,8,9,8,8,5,7,7.9,"High potential, but implementation complexity."
+G-Lite,Staged conservative hybrid,9,8,8,9,8,9,8.5,Primary hypothesis; each added layer must earn its complexity.

@@ -1,0 +1,799 @@
+{
+ "2haz": {
+  "status": "coverage_hybrid",
+  "selected": 100,
+  "paths": [
+   "sqlglot/dialects/dialect.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/dialects/dialect.py",
+    "structural": false,
+    "lexical_structural": false,
+    "line_numbers": [
+     1280
+    ],
+    "rules": {
+     "local_lines_or_func": 100,
+     "source_readers": 0
+    },
+    "recomputed_union": 100,
+    "observed_delta": 100,
+    "parity": true,
+    "exclusive": {
+     "local_lines_or_func": 100,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "2jrq": {
+  "status": "coverage_hybrid",
+  "selected": 79,
+  "paths": [
+   "sqlglot/optimizer/eliminate_joins.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/optimizer/eliminate_joins.py",
+    "structural": false,
+    "lexical_structural": false,
+    "line_numbers": [
+     71
+    ],
+    "rules": {
+     "local_lines_or_func": 28,
+     "optimizer_suite": 167,
+     "planner_importer": 60,
+     "importer_closure": 93,
+     "source_readers": 0
+    },
+    "recomputed_union": 231,
+    "observed_delta": 79,
+    "parity": false,
+    "exclusive": {
+     "local_lines_or_func": 0,
+     "optimizer_suite": 128,
+     "planner_importer": 8,
+     "importer_closure": 2,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "2qn5": {
+  "status": "coverage_hybrid",
+  "selected": 6,
+  "paths": [
+   "sqlglot/generators/clickhouse.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/generators/clickhouse.py",
+    "structural": false,
+    "lexical_structural": false,
+    "line_numbers": [
+     811
+    ],
+    "rules": {
+     "local_lines_or_func": 6,
+     "generator_suite": 10,
+     "expressions_suite": 79,
+     "source_readers": 0
+    },
+    "recomputed_union": 95,
+    "observed_delta": 6,
+    "parity": false,
+    "exclusive": {
+     "local_lines_or_func": 6,
+     "generator_suite": 10,
+     "expressions_suite": 79,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "2vdj": {
+  "status": "coverage_hybrid",
+  "selected": 1,
+  "paths": [
+   "tests/fixtures/optimizer/pushdown_predicates.sql"
+  ],
+  "files": []
+ },
+ "3utz": {
+  "status": "coverage_hybrid",
+  "selected": 37,
+  "paths": [
+   "sqlglot/serde.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/serde.py",
+    "structural": false,
+    "lexical_structural": false,
+    "line_numbers": [
+     53
+    ],
+    "rules": {
+     "whole_file": 37,
+     "source_readers": 1
+    },
+    "recomputed_union": 37,
+    "observed_delta": 37,
+    "parity": true,
+    "exclusive": {
+     "whole_file": 36,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "4d63": {
+  "status": "coverage_hybrid",
+  "selected": 229,
+  "paths": [
+   "sqlglot/dialects/snowflake.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/dialects/snowflake.py",
+    "structural": true,
+    "lexical_structural": false,
+    "line_numbers": [
+     133
+    ],
+    "rules": {
+     "whole_file": 227,
+     "dialect_suite": 11,
+     "dialect_common": 113,
+     "source_readers": 0
+    },
+    "recomputed_union": 304,
+    "observed_delta": 229,
+    "parity": false,
+    "exclusive": {
+     "whole_file": 180,
+     "dialect_suite": 2,
+     "dialect_common": 75,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "535z": {
+  "status": "coverage_hybrid",
+  "selected": 3,
+  "paths": [
+   "sqlglot/dialects/tsql.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/dialects/tsql.py",
+    "structural": true,
+    "lexical_structural": false,
+    "line_numbers": [
+     17
+    ],
+    "rules": {
+     "whole_file": 1,
+     "dialect_suite": 2,
+     "dialect_common": 113,
+     "source_readers": 1
+    },
+    "recomputed_union": 116,
+    "observed_delta": 3,
+    "parity": false,
+    "exclusive": {
+     "whole_file": 0,
+     "dialect_suite": 2,
+     "dialect_common": 113,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "5y72": {
+  "status": "coverage_hybrid",
+  "selected": 3,
+  "paths": [
+   "sqlglot/optimizer/eliminate_subqueries.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/optimizer/eliminate_subqueries.py",
+    "structural": false,
+    "lexical_structural": false,
+    "line_numbers": [
+     176
+    ],
+    "rules": {
+     "local_lines_or_func": 3,
+     "optimizer_suite": 167,
+     "importer_closure": 93,
+     "source_readers": 0
+    },
+    "recomputed_union": 223,
+    "observed_delta": 3,
+    "parity": false,
+    "exclusive": {
+     "local_lines_or_func": 0,
+     "optimizer_suite": 129,
+     "importer_closure": 55,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "66ks": {
+  "status": "coverage_hybrid",
+  "selected": 50,
+  "paths": [
+   "sqlglot/executor/context.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/executor/context.py",
+    "structural": false,
+    "lexical_structural": false,
+    "line_numbers": [
+     53
+    ],
+    "rules": {
+     "local_lines_or_func": 50,
+     "source_readers": 0
+    },
+    "recomputed_union": 50,
+    "observed_delta": 50,
+    "parity": true,
+    "exclusive": {
+     "local_lines_or_func": 50,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "6vvp": {
+  "status": "coverage_hybrid",
+  "selected": 1,
+  "paths": [
+   "tests/fixtures/optimizer/qualify_columns__invalid.sql"
+  ],
+  "files": []
+ },
+ "6ze8": {
+  "status": "coverage_hybrid",
+  "selected": 10,
+  "paths": [
+   "sqlglot/parsers/dremio.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/parsers/dremio.py",
+    "structural": true,
+    "lexical_structural": false,
+    "line_numbers": [
+     111
+    ],
+    "rules": {
+     "whole_file": 10,
+     "parser_suite": 81,
+     "expressions_suite": 79,
+     "source_readers": 1
+    },
+    "recomputed_union": 170,
+    "observed_delta": 10,
+    "parity": false,
+    "exclusive": {
+     "whole_file": 9,
+     "parser_suite": 81,
+     "expressions_suite": 79,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "8y7j": {
+  "status": "coverage_hybrid",
+  "selected": 1,
+  "paths": [
+   "sqlglot/generators/clickhouse.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/generators/clickhouse.py",
+    "structural": false,
+    "lexical_structural": false,
+    "line_numbers": [
+     55
+    ],
+    "rules": {
+     "local_lines_or_func": 1,
+     "generator_suite": 10,
+     "expressions_suite": 79,
+     "source_readers": 0
+    },
+    "recomputed_union": 90,
+    "observed_delta": 1,
+    "parity": false,
+    "exclusive": {
+     "local_lines_or_func": 1,
+     "generator_suite": 10,
+     "expressions_suite": 79,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "986c": {
+  "status": "coverage_hybrid",
+  "selected": 3,
+  "paths": [
+   "tests/fixtures/optimizer/unnest_subqueries.sql",
+   "sqlglot/typing/snowflake.py",
+   "sqlglot/dialects/singlestore.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/typing/snowflake.py",
+    "structural": false,
+    "lexical_structural": false,
+    "line_numbers": [
+     144
+    ],
+    "rules": {
+     "local_lines_or_func": 1,
+     "source_readers": 1
+    },
+    "recomputed_union": 2,
+    "observed_delta": 0,
+    "parity": false,
+    "exclusive": {
+     "local_lines_or_func": 1,
+     "source_readers": 1
+    }
+   },
+   {
+    "path": "sqlglot/dialects/singlestore.py",
+    "structural": true,
+    "lexical_structural": false,
+    "line_numbers": [
+     2
+    ],
+    "rules": {
+     "whole_file": 1,
+     "dialect_suite": 0,
+     "dialect_common": 113,
+     "source_readers": 1
+    },
+    "recomputed_union": 113,
+    "observed_delta": 0,
+    "parity": false,
+    "exclusive": {
+     "whole_file": 0,
+     "dialect_suite": 0,
+     "dialect_common": 112,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "9u5k": {
+  "status": "coverage_hybrid",
+  "selected": 1,
+  "paths": [
+   "sqlglot/generators/sqlite.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/generators/sqlite.py",
+    "structural": false,
+    "lexical_structural": false,
+    "line_numbers": [
+     263
+    ],
+    "rules": {
+     "local_lines_or_func": 5,
+     "generator_suite": 10,
+     "expressions_suite": 79,
+     "source_readers": 1
+    },
+    "recomputed_union": 95,
+    "observed_delta": 0,
+    "parity": false,
+    "exclusive": {
+     "local_lines_or_func": 5,
+     "generator_suite": 10,
+     "expressions_suite": 79,
+     "source_readers": 1
+    }
+   }
+  ]
+ },
+ "ary6": {
+  "status": "coverage_hybrid",
+  "selected": 111,
+  "paths": [
+   "sqlglot/parsers/bigquery.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/parsers/bigquery.py",
+    "structural": false,
+    "lexical_structural": false,
+    "line_numbers": [
+     500
+    ],
+    "rules": {
+     "local_lines_or_func": 111,
+     "parser_suite": 81,
+     "expressions_suite": 79,
+     "source_readers": 0
+    },
+    "recomputed_union": 261,
+    "observed_delta": 111,
+    "parity": false,
+    "exclusive": {
+     "local_lines_or_func": 101,
+     "parser_suite": 74,
+     "expressions_suite": 76,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "bap8": {
+  "status": "coverage_hybrid",
+  "selected": 0,
+  "paths": [
+   "sqlglot/transforms.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/transforms.py",
+    "structural": false,
+    "lexical_structural": false,
+    "line_numbers": [
+     912
+    ],
+    "rules": {
+     "local_lines_or_func": 1,
+     "source_readers": 0
+    },
+    "recomputed_union": 1,
+    "observed_delta": 0,
+    "parity": false,
+    "exclusive": {
+     "local_lines_or_func": 1,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "bj7g": {
+  "status": "coverage_hybrid",
+  "selected": 3,
+  "paths": [
+   "sqlglot/generators/clickhouse.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/generators/clickhouse.py",
+    "structural": false,
+    "lexical_structural": false,
+    "line_numbers": [
+     791
+    ],
+    "rules": {
+     "local_lines_or_func": 3,
+     "generator_suite": 10,
+     "expressions_suite": 79,
+     "source_readers": 0
+    },
+    "recomputed_union": 92,
+    "observed_delta": 3,
+    "parity": false,
+    "exclusive": {
+     "local_lines_or_func": 3,
+     "generator_suite": 10,
+     "expressions_suite": 79,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "bvw2": {
+  "status": "coverage_hybrid",
+  "selected": 2,
+  "paths": [
+   "tests/fixtures/optimizer/annotate_types.sql",
+   "sqlglot/dialects/materialize.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/dialects/materialize.py",
+    "structural": true,
+    "lexical_structural": false,
+    "line_numbers": [
+     3
+    ],
+    "rules": {
+     "whole_file": 1,
+     "dialect_suite": 0,
+     "dialect_common": 113,
+     "source_readers": 1
+    },
+    "recomputed_union": 114,
+    "observed_delta": 0,
+    "parity": false,
+    "exclusive": {
+     "whole_file": 0,
+     "dialect_suite": 0,
+     "dialect_common": 113,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "egys": {
+  "status": "coverage_hybrid",
+  "selected": 1,
+  "paths": [
+   "tests/fixtures/optimizer/simplify.sql"
+  ],
+  "files": []
+ },
+ "f4bn": {
+  "status": "coverage_hybrid",
+  "selected": 1,
+  "paths": [
+   "tests/fixtures/optimizer/pushdown_cte_alias_columns.sql"
+  ],
+  "files": []
+ },
+ "f4xa": {
+  "status": "coverage_hybrid",
+  "selected": 1,
+  "paths": [
+   "sqlglot/generators/drill.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/generators/drill.py",
+    "structural": false,
+    "lexical_structural": false,
+    "line_numbers": [
+     119
+    ],
+    "rules": {
+     "local_lines_or_func": 2,
+     "generator_suite": 10,
+     "expressions_suite": 79,
+     "source_readers": 1
+    },
+    "recomputed_union": 91,
+    "observed_delta": 0,
+    "parity": false,
+    "exclusive": {
+     "local_lines_or_func": 1,
+     "generator_suite": 10,
+     "expressions_suite": 79,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "fryt": {
+  "status": "coverage_hybrid",
+  "selected": 4,
+  "paths": [
+   "sqlglot/parsers/dremio.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/parsers/dremio.py",
+    "structural": false,
+    "lexical_structural": false,
+    "line_numbers": [
+     39
+    ],
+    "rules": {
+     "local_lines_or_func": 4,
+     "parser_suite": 81,
+     "expressions_suite": 79,
+     "source_readers": 1
+    },
+    "recomputed_union": 164,
+    "observed_delta": 4,
+    "parity": false,
+    "exclusive": {
+     "local_lines_or_func": 3,
+     "parser_suite": 81,
+     "expressions_suite": 79,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "gbav": {
+  "status": "coverage_hybrid",
+  "selected": 18,
+  "paths": [
+   "sqlglot/parsers/singlestore.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/parsers/singlestore.py",
+    "structural": true,
+    "lexical_structural": false,
+    "line_numbers": [
+     213
+    ],
+    "rules": {
+     "whole_file": 18,
+     "parser_suite": 81,
+     "expressions_suite": 79,
+     "source_readers": 1
+    },
+    "recomputed_union": 177,
+    "observed_delta": 18,
+    "parity": false,
+    "exclusive": {
+     "whole_file": 16,
+     "parser_suite": 81,
+     "expressions_suite": 78,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "gbhk": {
+  "status": "coverage_hybrid",
+  "selected": 1,
+  "paths": [
+   "tests/fixtures/optimizer/annotate_types.sql"
+  ],
+  "files": []
+ },
+ "j6uz": {
+  "status": "coverage_hybrid",
+  "selected": 2,
+  "paths": [
+   "sqlglot/parsers/bigquery.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/parsers/bigquery.py",
+    "structural": false,
+    "lexical_structural": false,
+    "line_numbers": [
+     650
+    ],
+    "rules": {
+     "local_lines_or_func": 2,
+     "parser_suite": 81,
+     "expressions_suite": 79,
+     "source_readers": 0
+    },
+    "recomputed_union": 162,
+    "observed_delta": 2,
+    "parity": false,
+    "exclusive": {
+     "local_lines_or_func": 2,
+     "parser_suite": 81,
+     "expressions_suite": 79,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "ktz3": {
+  "status": "coverage_hybrid",
+  "selected": 128,
+  "paths": [
+   "sqlglot/expressions/ddl.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/expressions/ddl.py",
+    "structural": true,
+    "lexical_structural": false,
+    "line_numbers": [
+     82
+    ],
+    "rules": {
+     "whole_file": 128,
+     "source_readers": 0
+    },
+    "recomputed_union": 128,
+    "observed_delta": 128,
+    "parity": true,
+    "exclusive": {
+     "whole_file": 128,
+     "source_readers": 0
+    }
+   }
+  ]
+ },
+ "mthh": {
+  "status": "coverage_hybrid",
+  "selected": 1,
+  "paths": [
+   "tests/fixtures/optimizer/merge_subqueries.sql"
+  ],
+  "files": []
+ },
+ "nwnx": {
+  "status": "coverage_hybrid",
+  "selected": 1,
+  "paths": [
+   "tests/fixtures/optimizer/pushdown_projections.sql"
+  ],
+  "files": []
+ },
+ "rszg": {
+  "status": "coverage_hybrid",
+  "selected": 4,
+  "paths": [
+   "tests/fixtures/optimizer/qualify_columns_ddl.sql",
+   "sqlglot/optimizer/scope.py",
+   "sqlglot/typing/snowflake.py"
+  ],
+  "files": [
+   {
+    "path": "sqlglot/optimizer/scope.py",
+    "structural": true,
+    "lexical_structural": false,
+    "line_numbers": [
+     10
+    ],
+    "rules": {
+     "whole_file": 732,
+     "optimizer_suite": 167,
+     "planner_importer": 60,
+     "optimizer_fixtures": 26,
+     "importer_closure": 1587,
+     "source_readers": 0
+    },
+    "recomputed_union": 1588,
+    "observed_delta": 0,
+    "parity": false,
+    "exclusive": {
+     "whole_file": 0,
+     "optimizer_suite": 0,
+     "planner_importer": 1,
+     "optimizer_fixtures": 0,
+     "importer_closure": 843,
+     "source_readers": 0
+    }
+   },
+   {
+    "path": "sqlglot/typing/snowflake.py",
+    "structural": false,
+    "lexical_structural": false,
+    "line_numbers": [
+     101
+    ],
+    "rules": {
+     "local_lines_or_func": 2,
+     "source_readers": 1
+    },
+    "recomputed_union": 3,
+    "observed_delta": 3,
+    "parity": true,
+    "exclusive": {
+     "local_lines_or_func": 2,
+     "source_readers": 1
+    }
+   }
+  ]
+ },
+ "st8f": {
+  "status": "coverage_hybrid",
+  "selected": 1,
+  "paths": [
+   "tests/fixtures/optimizer/isolate_table_selects.sql"
+  ],
+  "files": []
+ }
+}

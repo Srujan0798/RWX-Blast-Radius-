@@ -1,0 +1,11 @@
+rank,short_name,venue_year,identifier,url,technique,python_fit,rwx_fit,priority,evidence_class
+1,NameRTS,arXiv 2026,arXiv:2605.25356,https://arxiv.org/html/2605.25356v1,name-based dependency propagation (over-approximating, fine-grained),native Python,direct (safety = our miss problem),P0,RESEARCH-SUPPORTED
+2,Ekstazi (Gligoric et al.),ISSTA 2015,DOI 10.1145/2737924.2737955 (verify),https://users.ece.utexas.edu/~gligoric/papers/GligoricETAL15Ekstazi.pdf,per-test file dependency sets,model transfers,tooling Java-only; fallback tier,P0,RESEARCH-SUPPORTED
+3,STARTS,ICSE 2016,DOI 10.5555/3155562.3155684,https://dl.acm.org/doi/10.5555/3155562.3155684,static declaration diff RTS,transfers,diff->symbol->tests blueprint,P0,RESEARCH-SUPPORTED
+4,Extensive static RTS study,FSE 2016,ACM (verify DOI Day 1),https://dl.acm.org/doi/10.5555/3155562.3155684 (see notes),long-horizon static RTS behavior,transfers,map-freshness policy evidence,P1,RESEARCH-SUPPORTED
+5,FineRTS,2023,ACM (see S10),https://www.cs.cornell.edu/~legunsen/pubs/LiuETAL23FineRTS.pdf,precise static RTS via impact reasoning,transfers,P2 refinement path,P2,RESEARCH-SUPPORTED
+6,Graves et al. RTS empirical study,1998,(see S11),https://www.google.com/search?q=Graves+1998+empirical+study+regression+test+selection (record proper URL Day 1),coverage-based RTS foundations,transfers,metric definitions,P1,RESEARCH-SUPPORTED
+7,Zhang et al. analysis-vs-learning RTS,2022,ACM (see S12),(record proper URL Day 1),analysis-based vs ML-based RTS comparison,transfers,supports ML-first rejection,P1,RESEARCH-SUPPORTED
+8,Weiser program slicing,IEEE TSE 1984,DOI 10.1109/TSE.1984.5010248,https://ieeexplore.ieee.org/document/5010248,program slices as impact basis,transfers,component H formal basis,P1,RESEARCH-SUPPORTED
+9,Horwitz/Reps/Binkley,PLDI 1988,DOI 10.1145/77606.77608,https://dl.acm.org/doi/10.1145/77606.77608,interprocedural slicing via dependence graphs,transfers,reachability formulation,P1,RESEARCH-SUPPORTED
+10,Graham LPT bound,SIAM 1969,DOI 10.1137/0117039,https://epubs.siam.org/doi/10.1137/0117039,LPT worst-case makespan ratio,language-free,component L guarantee,P0,RESEARCH-SUPPORTED

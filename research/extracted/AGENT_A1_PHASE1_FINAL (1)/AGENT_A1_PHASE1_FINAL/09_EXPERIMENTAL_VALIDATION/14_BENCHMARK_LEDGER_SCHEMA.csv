@@ -1,0 +1,6 @@
+EXPERIMENT_ID,ARCHITECTURE_VERSION,SOURCE_REVISION,DATASET,CONFIGURATION,WORKER_COUNT,SELECTED_TEST_COUNT,MISSED_TEST_COUNT,FALSE_POSITIVE_COUNT,SIMULATED_TEST_SECONDS,WORKER_OVERHEAD_SECONDS,CPU_SECONDS,WALL_CLOCK_SECONDS,PEAK_MEMORY_MB,OFFICIAL_SCORE,VALIDATION_STATUS,RESULT_TIMESTAMP,REPRODUCTION_COMMAND,NOTES
+E0,baseline,TBD,30_sample_commits,all_tests_3_workers,3,TBD,0,TBD,TBD,TBD,TBD,TBD,TBD,1614.1,PENDING,,python scorer.py results.jsonl tests.json patches/,Official baseline reproduction
+E5,D+E+F,TBD,30_sample_commits,full_architecture,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,PENDING,,python selector.py && python scorer.py results.jsonl tests.json patches/,Selection correctness validation
+E14,D+E+F_no_fallback,TBD,30_sample_commits,fallback_disabled,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,PENDING,,python selector.py --no-fallback && python scorer.py results.jsonl tests.json patches/,Fallback ablation - CRITICAL SAFETY TEST
+E16,D+E+F,TBD,30_sample_commits,worker_comparison,TBD,TBD,0,TBD,TBD,TBD,TBD,TBD,TBD,TBD,PENDING,,python benchmark_scheduling.py,Worker scheduling strategy comparison
+E18,D+E+F,TBD,30_sample_commits,profiling_enabled,TBD,TBD,0,TBD,TBD,TBD,TBD,TBD,TBD,TBD,PENDING,,python -m cProfile -o profile.stats selector.py,Runtime performance profiling

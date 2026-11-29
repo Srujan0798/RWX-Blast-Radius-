@@ -1,0 +1,12 @@
+source_id,category,title,url,access_date,status,notes
+RWX-SRC-001,official_track,Blast Radius Track Page,https://www.joinbuilders.org/buildathon/tracks/blast-radius,2026-11-21,VERIFIED,Primary source for challenge description rules and constraints
+RWX-SRC-002,official_scoring,Blast Radius SCORING.md,https://www.joinbuilders.org/buildathon/tracks/blast-radius/files/SCORING.md?inline=1,2026-11-21,VERIFIED,Exact scoring rules input/output contracts validation rules
+RWX-SRC-003,official_starter,Blast Radius Sample Archive,https://www.joinbuilders.org/buildathon/tracks/blast-radius/files/blast-radius-sample.tar.gz,2026-11-21,NOT_INSPECTED,Starter kit with scorer sample commits and answers not yet downloaded
+RWX-SRC-004,target_repo,sqlglot Repository,https://github.com/tobymao/sqlglot,2026-11-21,VERIFIED,Target codebase at pinned commit eb11aec4be8cb2122afe713a4816662c3f0fb2fa
+RWX-SRC-005,academic_paper,KG-AST for Cheaper CI/CD,https://arxiv.org/pdf/2611.06950,2026-11-21,VERIFIED,Test selection recall rates and risk model design
+RWX-SRC-006,open_source,dgtest AST-based test selection,https://github.com/greatexpectationslabs/dgtest,2026-11-21,VERIFIED,Import graph test selection reference implementation
+RWX-SRC-007,open_source,pytest-impacted,https://github.com/promptromp/pytest-impacted,2026-11-21,VERIFIED,Reverse dependency graph traversal with conftest handling
+RWX-SRC-008,open_source,pytest-diff-selector,https://github.com/fruch/pytest-diff-selector,2026-11-21,VERIFIED,AST call graph test selection reference
+RWX-SRC-009,academic_paper,Revisiting Test Impact Analysis in CI,https://petertsehsun.github.io/papers/testImpactAnalysisTSE2021.pdf,2026-11-21,VERIFIED,Static vs dynamic test impact analysis comparison
+RWX-SRC-010,official_leaderboard,Buildathon Leaderboard,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21,VERIFIED,Live scores team counts competitive gaps
+RWX-SRC-011,official_status,Buildathon Status Page,https://www.joinbuilders.org/buildathon/status,2026-11-21,VERIFIED,Queue status worker counts run times

@@ -1,0 +1,19 @@
+source_id,priority_tier,title,url,access_date_ist,status,evidence_class
+SRC-01,1-Official,Builders Buildathon 2026 Hub,https://www.joinbuilders.org/buildathon,2026-11-21T11:40:00+05:30,Retrieved,VERIFIED FACT
+SRC-02,1-Official,RWX - Blast Radius Track & Rules,https://www.joinbuilders.org/buildathon/tracks/blast-radius,2026-11-21T11:40:00+05:30,Retrieved,VERIFIED FACT
+SRC-03,1-Official,Databricks - Shopping Sessions Track & Rules,https://www.joinbuilders.org/buildathon/tracks/shopping-sessions,2026-11-21T11:40:00+05:30,Retrieved,VERIFIED FACT
+SRC-04,1-Official,Builders - Mech Royale Track & Rules,https://www.joinbuilders.org/buildathon/tracks/builders,2026-11-21T11:40:00+05:30,Retrieved,VERIFIED FACT
+SRC-05,1-Official,Builders Buildathon Live Leaderboard,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T11:40:00+05:30,Retrieved,VERIFIED FACT
+SRC-06,3-Scoring,Blast Radius SCORING.md (inline),https://www.joinbuilders.org/buildathon/tracks/blast-radius/files/SCORING.md?inline=1,2026-11-21T13:18:00+05:30,Inaccessible in sandbox,UNRESOLVED
+SRC-07,5-Starter,blast-radius-sample.tar.gz,https://www.joinbuilders.org/buildathon/tracks/blast-radius,2026-11-21T13:18:00+05:30,Linked archive not downloaded,UNRESOLVED
+SRC-08,2-Spec,Shopping Sessions rules.md (inline),https://www.joinbuilders.org/buildathon/tracks/shopping-sessions/files/rules.md?inline=1,2026-11-21T13:18:00+05:30,Inaccessible in sandbox,UNRESOLVED
+SRC-09,5-Starter,Shopping Sessions starter-*.zip & dev-answer.zip,https://www.joinbuilders.org/buildathon/tracks/shopping-sessions,2026-11-21T13:18:00+05:30,Linked archives not downloaded,UNRESOLVED
+SRC-10,5-Generator,Shopping Sessions generator.zip,https://www.joinbuilders.org/buildathon/tracks/shopping-sessions,2026-11-21T13:18:00+05:30,Linked archive not downloaded,UNRESOLVED
+SRC-11,4-Protocol,Mech Royale protocol.md (inline),https://www.joinbuilders.org/buildathon/tracks/builders/files/protocol.md?inline=1,2026-11-21T13:18:00+05:30,Inaccessible in sandbox,UNRESOLVED
+SRC-12,5-Starter,mechfight-kit.tar.gz,https://www.joinbuilders.org/buildathon/tracks/builders,2026-11-21T13:18:00+05:30,Linked archive not downloaded,UNRESOLVED
+SRC-13,6-Status,Builders Buildathon Status Page,https://www.joinbuilders.org/buildathon/status,2026-11-21T13:33:00+05:30,Retrieved,VERIFIED FACT
+SRC-14,3-Repo,tobymao/sqlglot Official GitHub,https://github.com/tobymao/sqlglot,2026-11-21T13:33:00+05:30,Retrieved,VERIFIED FACT
+SRC-15,7-External,Web search for public Blast Radius competitor repos,https://github.com,2026-11-21T15:02:00+05:30,0 public repos found,UNKNOWN
+SRC-16,4-Paper,NameRTS (arXiv:2605.25356v1),https://arxiv.org/html/2605.25356v1,2026-11-21T16:37:00+05:30,Full text inspected,VERIFIED FACT
+SRC-17,4-Repo,ZJU-CTAG/NameRTS GitHub,https://github.com/ZJU-CTAG/NameRTS,2026-11-21T16:37:00+05:30,Repo tree & Apache-2.0 verified,VERIFIED FACT
+SRC-18,4-Paper,ISSTA 2024 LRTS TCP,https://shuaiwang516.github.io/pub/longRTS.pdf,2026-11-21T16:37:00+05:30,Verified,VERIFIED FACT

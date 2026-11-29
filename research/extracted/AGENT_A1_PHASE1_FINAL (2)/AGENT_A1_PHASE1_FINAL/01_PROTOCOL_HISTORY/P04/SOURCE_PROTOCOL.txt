@@ -1,0 +1,659 @@
+# BUILDERS BUILDATHON 2026
+# P04 — RWX CAPABILITY, RESOURCE & SKILL-TO-ENGINEERING MAPPING
+
+PROTOCOL ID: P04
+VERSION: 1.0
+PHASE: Phase 1 — Online Intelligence Collection
+TARGET: RWX — BLAST RADIUS
+EXECUTION: Seven independent parallel investigations
+AUTHORITY: Central Protocol Orchestrator
+OUTPUT: Capability and Resource Engineering Blueprint
+
+---
+
+# 1. MISSION
+
+Our target is exclusively RWX — Blast Radius.
+
+We have already established:
+- P01: Agent initialization.
+- P02: Official competition intelligence.
+- P03: Competitive intelligence.
+
+Now we must investigate our own capabilities.
+
+We have access to a broader agentic development ecosystem involving multiple models, specialized skills, research resources, plugins, harnesses, orchestration concepts, graph engineering, persistent memory and local hardware.
+
+Our objective is to determine exactly how these resources can contribute to constructing a technically superior RWX submission.
+
+Do not simply describe what these tools can do.
+
+Map each useful capability to a real engineering responsibility.
+
+The central question:
+
+WHAT RESOURCE SHOULD PERFORM WHAT TASK, THROUGH WHICH ARCHITECTURE, WITH WHAT EXPECTED BENEFIT AND HOW WILL THAT BENEFIT BE VERIFIED?
+
+Do not build the final product.
+
+Prepare the Phase 2 engineering resource blueprint.
+
+# 2. VERIFIED COMPUTING ENVIRONMENT
+
+Our local development machine:
+
+MacBook Pro M4 Pro.
+
+- 24 GB unified memory.
+- 512 GB storage.
+- Apple Silicon.
+- Cloud/API-backed high-capability models available.
+- Multiple external agents available for parallel intelligence gathering.
+
+Investigate the actual implications.
+
+Determine:
+- Local development feasibility.
+- Container support.
+- Apple Silicon compatibility.
+- ARM versus amd64 concerns.
+- Memory and storage constraints.
+- Parallel agent workload.
+- Benchmarking options.
+- Cross-compilation.
+- Local resource utilization.
+- Cloud infrastructure requirements.
+
+Do not assume CUDA or large-scale local model training capacity.
+
+The final evaluation environment is separate from the development machine.
+
+Respect the RWX competition's official runtime limits.
+
+# 3. NINE-PART SYSTEM ARCHITECTURE
+
+All investigations must map to these nine architectural capabilities.
+
+## CORE MODE 1 — COUNCIL OF KANGS
+
+Independent high-capability reasoning.
+
+Potential models:
+- GPT.
+- Claude.
+- Kimi.
+- Other available frontier models.
+
+Investigate:
+- Independent architectural reasoning.
+- Model specialization.
+- Cross-model criticism.
+- Consensus and disagreement resolution.
+- Model routing.
+- Quality comparison.
+- Technical verification.
+
+Determine which decisions deserve premium model intelligence and which do not.
+
+Do not rely on majority voting.
+
+## CORE MODE 2 — HIERARCHICAL MULTI-AGENT ORCHESTRATION
+
+Senior-level agents:
+- Strategic architect.
+- Technical planner.
+- Research authority.
+- Critical reviewer.
+
+Specialist agents:
+- Static-analysis specialist.
+- Algorithm engineer.
+- Graph engineer.
+- Performance specialist.
+
+Execution agents:
+- Coding.
+- Testing.
+- Documentation.
+- Benchmark operations.
+
+Investigate:
+- Task delegation.
+- Ownership.
+- Parallel execution.
+- Dependency management.
+- Subagent coordination.
+- Shared state.
+- Conflict prevention.
+- Agent output validation.
+
+Determine which responsibilities can safely run in parallel.
+
+## CORE MODE 3 — RESEARCH-PAPER INTEGRATION
+
+Investigate research and technical knowledge sources.
+
+Examples:
+- arXiv.
+- Research papers.
+- Peer-reviewed publications.
+- Technical documentation.
+- Open-source algorithm implementations.
+
+Identify methods relevant to:
+- Regression-test selection.
+- Change impact analysis.
+- Program slicing.
+- Dependency analysis.
+- Static analysis.
+- Test prioritization.
+- Test scheduling.
+- Uncertainty-aware selection.
+
+Determine how research results become practical engineering decisions.
+
+## CORE MODE 4 — THIRTY SKILLS, TOOLS AND PLUGINS
+
+Investigate the complete supplied skill catalogue.
+
+### Engineering
+1. Superpowers
+2. Matt Pocock Skills
+3. ECC
+4. Karpathy Skills
+5. Ponytail
+6. Agent Skills
+
+### Research and understanding
+7. REA
+8. Graphify
+9. Agent Reach
+10. Understand Anything
+11. Career Ops
+12. Last 30 Days
+
+### Large-project engineering
+13. gstack
+14. Caveman
+15. Claude-Mem
+16. Headroom
+17. GSD
+18. BMAD Method
+
+### Design and visualization
+19. UI UX Pro Max
+20. Taste
+21. Archify
+22. Impeccable
+23. PPT Master
+24. Diagram Design
+
+### Other capabilities
+25. Anthropic Skills
+26. OpenMontage
+27. HyperFrames
+28. Humanizer
+29. I Have ADHD
+30. Marketing Skills
+
+The supplied image is the source of this catalogue.
+
+The repositories must be verified individually.
+
+For each repository investigate:
+
+- Official repository URL.
+- Actual functionality.
+- Supported environment.
+- Installation requirements.
+- Compatibility.
+- Dependencies.
+- Relevant agent.
+- RWX engineering responsibility.
+- Expected benefit.
+- Integration complexity.
+- Whether it should be activated, adapted or ignored.
+
+Do not assume all repositories are installed.
+
+Do not activate irrelevant skills for the sake of using all thirty.
+
+A skill should be included only when it improves a concrete task.
+
+## CORE MODE 5 — HARNESS AND LOOP ENGINEERING
+
+Investigate current agentic environments.
+
+Potential ecosystems:
+- Hermes Agent.
+- DeepSeek Harness.
+- Grok Build / xAI CLI.
+- Claude Code.
+- Relevant MCP implementations.
+- Other useful agent execution frameworks.
+
+Examine:
+- Execution loops.
+- Persistent context.
+- Tool management.
+- Skill loading.
+- Hooks.
+- Subagents.
+- Model selection.
+- State handling.
+- Error recovery.
+- Tracing.
+- Testing.
+- Evaluation.
+- Continuous refinement.
+
+Identify ideas to incorporate into our development environment.
+
+Do not assume we need to install every framework.
+
+## CORE MODE 6 — GRAPH ENGINEERING
+
+Investigate how graph-based techniques can support RWX.
+
+Potential structures:
+- Source-file graph.
+- Python module-import graph.
+- Function and symbol graph.
+- Test-to-source coverage graph.
+- Fixture dependency graph.
+- Change-impact graph.
+- Test execution graph.
+- Agent task DAG.
+
+Investigate the appropriate data structures and algorithms.
+
+For each candidate graph determine:
+- Nodes.
+- Edges.
+- Edge direction.
+- Edge weights.
+- Graph construction process.
+- Storage requirements.
+- Computation cost.
+- Expected accuracy benefits.
+
+Avoid unnecessary graph complexity.
+
+## CORE MODE 7 — DUAL-LAYER INTEGRATION
+
+Investigate how our resources work at two levels.
+
+### DEVELOPMENT-TIME
+
+Models, agents, skills, research, plugins, harnesses, persistent memory and orchestration.
+
+### PRODUCT-TIME
+
+Relevant algorithms, static-analysis components, dependency maps, selection policies, deterministic scheduling and optimization.
+
+Determine what should remain exclusively in development infrastructure.
+
+Determine what is permitted and beneficial inside the competition submission.
+
+Network restrictions and all scoring rules must be respected.
+
+## FOUNDATION 8 — MEMORY AND STATE ENGINEERING
+
+Investigate:
+- Git-backed project memory.
+- Persistent research records.
+- Cross-model context.
+- Task state.
+- Decision records.
+- Source traceability.
+- Shared architecture knowledge.
+- Versioned agent outputs.
+- Context compression and retrieval.
+
+Design a source-of-truth approach.
+
+Agents must not work from contradictory project states.
+
+## FOUNDATION 9 — DETERMINISTIC ORCHESTRATION AND CONTROL
+
+Investigate:
+- State machines.
+- Event systems.
+- DAG execution.
+- Task scheduling.
+- Model routing.
+- Resource allocation.
+- Failure recovery.
+- Integration gates.
+- Observability.
+- Deterministic execution.
+
+Determine how a single central authority coordinates the entire workflow.
+
+# 4. RWX ENGINEERING REQUIREMENTS
+
+Map our resources to the actual technical components.
+
+### REQUIREMENT A — REPOSITORY UNDERSTANDING
+
+Understand the pinned sqlglot codebase.
+
+Potential capabilities:
+- Codebase indexing.
+- Python AST understanding.
+- Import resolution.
+- Symbol extraction.
+- Source-file relationships.
+
+### REQUIREMENT B — STATIC ANALYSIS
+
+Investigate:
+- AST parsing.
+- Changed symbol extraction.
+- Function and class definitions.
+- Import dependencies.
+- Call relationships.
+- Source-level change analysis.
+
+### REQUIREMENT C — BASELINE COVERAGE ANALYSIS
+
+Investigate:
+- Coverage collection.
+- Test-to-file relationships.
+- Test-to-symbol relationships where available.
+- Baseline coverage mapping.
+- Fixture relationships.
+
+Ensure that every proposed precomputed artifact complies with the official rules.
+
+### REQUIREMENT D — IMPACT ANALYSIS
+
+Investigate:
+- Direct dependencies.
+- Indirect dependencies.
+- Changed-file propagation.
+- Test relevance.
+- Impact confidence.
+- Conservative selection.
+
+### REQUIREMENT E — TEST SELECTION
+
+Determine resources relevant to:
+- Selecting required tests.
+- Avoiding missed failures.
+- Reducing unnecessary test execution.
+- Handling uncertain dependencies.
+- Maintaining generalization.
+
+### REQUIREMENT F — TEST WORKER ALLOCATION
+
+Investigate:
+- Worker scheduling.
+- Load balancing.
+- Test durations.
+- Worker initialization cost.
+- Up to eight workers.
+- CPU contention.
+- Empty worker removal.
+
+### REQUIREMENT G — PERFORMANCE AND RELIABILITY
+
+Investigate:
+- Startup cost.
+- Python interpreter overhead.
+- Memory.
+- CPU.
+- Graph construction.
+- Serialization.
+- Parallel execution.
+- Docker packaging.
+
+Every proposed architecture must respect the official runtime contract.
+
+# 5. CAPABILITY-TO-REQUIREMENT MAPPING
+
+This is the central deliverable.
+
+Build a matrix:
+
+| Engineering requirement | Useful capability | Resource or tool | Responsible agent | Expected benefit | Verification |
+|---|---|---|---|---|---|
+
+Map every relevant resource to a real RWX responsibility.
+
+Do not use vague labels like "improve coding efficiency."
+
+Describe the actual mechanism.
+
+For example:
+
+A repository-understanding skill could help an agent discover Python module relationships.
+
+A graph representation could store test-to-source relationships.
+
+A harness could automatically evaluate alternative selection algorithms.
+
+A high-capability reviewer could challenge unsafe test omissions.
+
+The expected benefit must be measurable in Phase 2.
+
+# 6. MODEL ALLOCATION MATRIX
+
+Compare our available model capabilities.
+
+Do not invent model benchmarks or assume one model is universally superior.
+
+Classify jobs:
+
+HIGH-INTELLIGENCE TASKS:
+- Overall architecture.
+- Research synthesis.
+- Complex algorithm design.
+- Adversarial evaluation.
+- Difficult debugging.
+
+MEDIUM-TIER TASKS:
+- Bounded implementation.
+- Documentation extraction.
+- Test creation.
+- Static reports.
+- Repetitive code analysis.
+
+LOW-COST EXECUTION:
+- Formatting.
+- File organization.
+- Simple transformations.
+- Mechanical validation.
+
+For each task determine:
+- Required intelligence level.
+- Need for tool use.
+- Context requirements.
+- Expected execution frequency.
+- Review requirement.
+
+Recommend model routing based on task complexity.
+
+# 7. HARDWARE AND RESOURCE ALLOCATION
+
+Develop a resource plan for our M4 Pro.
+
+Investigate:
+- Concurrent local agents.
+- Local container limitations.
+- Memory budgets.
+- CPU usage.
+- Disk storage.
+- Docker image footprint.
+- amd64 emulation or native remote alternatives.
+- Build reproducibility.
+- Local versus cloud work.
+
+The product must remain compatible with the official scoring container.
+
+Avoid assuming our Apple Silicon laptop directly reproduces the competition's x86 performance.
+
+# 8. DEVELOPMENT-TIME VERSUS PRODUCT-TIME MATRIX
+
+This distinction is mandatory.
+
+| Capability | Development-time | Product-time |
+|---|---|---|
+| High-tier LLM reasoning | Evaluate | Only if explicitly permitted and useful |
+| Multi-agent council | Architecture and review | Not assumed |
+| Research papers | Investigate methods | Implement relevant algorithms |
+| Skills | Agent capabilities | Not automatically embedded |
+| MCP and plugins | Development tools | No runtime network dependency |
+| Harness | Build/test/evaluate | Only deterministic required components |
+| Graphs | Plan and organize | Relevant selection/dependency graphs |
+| Memory | Preserve decisions and knowledge | Only necessary precomputed information |
+| Orchestration | Manage agents and tasks | Deterministic execution control |
+
+Identify all possible compliance issues.
+
+Do not embed a development-time dependency in the final product without demonstrating its necessity and permissibility.
+
+# 9. ADDITIONAL CAPABILITIES
+
+Investigate whether our architecture would benefit from:
+
+- Mutation testing.
+- Differential testing.
+- Property-based testing.
+- Static program analysis.
+- Symbol resolution.
+- Program slicing.
+- Profiling.
+- Benchmark automation.
+- Structured logging.
+- Reproducible environments.
+- Deterministic build systems.
+- Adversarial test generation.
+- Regression tracking.
+
+These are possible additions, not compulsory technology choices.
+
+Rank them by:
+- Expected score impact.
+- Engineering cost.
+- Available evidence.
+- Time to implementation.
+- Risk.
+
+# 10. CUMULATIVE DOSSIER UPDATE
+
+Continue the existing P01–P03 workspace.
+
+Add:
+
+10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/
+│
+├── 00_EXECUTIVE_SUMMARY.md
+├── 01_NINE_PART_ARCHITECTURE_MAPPING.md
+├── 02_THIRTY_SKILL_AUDIT.csv
+├── 03_MODEL_ALLOCATION_MATRIX.md
+├── 04_AGENT_RESPONSIBILITY_MATRIX.md
+├── 05_PLUGIN_AND_TOOL_INVENTORY.md
+├── 06_HARNESS_CAPABILITY_MAP.md
+├── 07_GRAPH_ENGINEERING_MAP.md
+├── 08_RESEARCH_RESOURCE_MAP.md
+├── 09_HARDWARE_AND_COMPUTE_PLAN.md
+├── 10_DEVELOPMENT_VS_PRODUCT.md
+├── 11_CAPABILITY_REQUIREMENT_MATRIX.csv
+├── 12_INTEGRATION_COSTS.md
+├── 13_RESOURCE_RISK_REGISTER.md
+└── 14_PHASE2_RESOURCE_BLUEPRINT.md
+
+Update:
+- README.md
+- SOURCE_REGISTER.csv
+- DECISIONS.md
+- RISKS.md
+- EXECUTION_HISTORY.md
+- MANIFEST.json
+
+Preserve all P01–P03 material.
+
+# 11. EVIDENCE AND VALIDATION RULES
+
+For each proposed resource distinguish:
+
+VERIFIED AVAILABLE:
+Direct evidence establishes access and operation.
+
+PUBLICLY AVAILABLE:
+The repository or service exists publicly but availability to our team is not established.
+
+COMPATIBLE:
+The resource's documented environment supports the intended agent or platform.
+
+UNTESTED:
+Compatibility or functionality has not been demonstrated.
+
+RECOMMENDED:
+Its expected contribution justifies further evaluation.
+
+REJECTED:
+Unnecessary, incompatible or low-value for this task.
+
+Never say a skill is installed merely because it appears in the user's list.
+
+Never claim a plugin is connected without evidence.
+
+Never invent access to paid models or APIs.
+
+# 12. FINAL DELIVERABLES
+
+Provide:
+
+1. Executive capability summary.
+2. Complete nine-part architecture mapping.
+3. Thirty-skill relevance and verification matrix.
+4. Model allocation plan.
+5. Seven-agent responsibility architecture.
+6. Plugin and tooling recommendations.
+7. Harness architecture recommendations.
+8. Graph engineering opportunities.
+9. Hardware and compute plan.
+10. Development/product separation.
+11. Resource integration risks.
+12. Phase 2 resource blueprint.
+13. Updated cumulative dossier.
+14. Updated manifest.
+
+# 13. ACCEPTANCE GATE
+
+P04 is complete only when:
+
+- All nine architectural components are mapped.
+- All thirty skill entries are evaluated.
+- Available versus unverified resources are distinguished.
+- Model allocation is specified.
+- Seven agent roles are mapped.
+- MacBook constraints are considered.
+- Each relevant capability has an RWX engineering responsibility.
+- Product-time restrictions are accounted for.
+- Integration cost and risks are documented.
+- Phase 2 resource allocation is actionable.
+
+# FINAL DIRECTIVE
+
+We are building a specialized intelligence-to-engineering operating environment for one competition.
+
+Use the power of multiple models without multiplying confusion.
+
+Use skills where they produce real engineering value.
+
+Use graph engineering where relationships matter.
+
+Use research where validated methods improve the solution.
+
+Use harnesses and feedback loops to establish measurable progress.
+
+Use persistent memory and deterministic orchestration to keep the entire system coherent.
+
+Do not use technology for decoration.
+
+Every capability must justify its place through an engineering responsibility and a measurable expected result.
+
+P04 begins now.

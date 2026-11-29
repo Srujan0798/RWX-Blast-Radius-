@@ -1,0 +1,17 @@
+flowchart TD
+P[Patch] --> D[Diff parser]
+D --> V{Valid and mapped?}
+V -- No --> ALL[All tests]
+V -- Yes --> F[Changed file postings]
+V --> C[Coverage map]
+V --> I[Import reverse map]
+V --> X[Fixture map]
+F --> U[Candidate union]
+C --> U
+I --> U
+X --> U
+U --> R{No candidates or global risk?}
+R -- Yes --> ALL
+R -- No --> S[Candidate tests]
+ALL --> S
+S --> W[Worker scheduler]

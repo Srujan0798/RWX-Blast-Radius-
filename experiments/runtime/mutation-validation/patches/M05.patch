@@ -1,0 +1,13 @@
+diff --git a/sqlglot/optimizer/scope.py b/sqlglot/optimizer/scope.py
+index 0d2c8fa4b..6f92d18bd 100644
+--- a/sqlglot/optimizer/scope.py
++++ b/sqlglot/optimizer/scope.py
+@@ -259,7 +259,7 @@ class Scope:
+         self._collected = True
+ 
+     def _ensure_collected(self) -> None:
+-        if not self._collected:
++        if self._collected:
+             self._collect()
+ 
+     def walk(self, prune: t.Callable[[exp.Expr], bool] | None = None) -> Iterator[exp.Expr]:

@@ -1,0 +1,590 @@
+# BUILDERS BUILDATHON 2026
+# P02 — RWX BLAST RADIUS: OFFICIAL INTELLIGENCE & TECHNICAL REVERSE ENGINEERING
+
+PROTOCOL ID: P02
+VERSION: 2.0
+STATUS: READY FOR DISPATCH
+PHASE: PHASE 1 — ONLINE INTELLIGENCE COLLECTION
+TARGET: RWX — BLAST RADIUS
+AGENTS: A1–A7
+EXECUTION: Seven independent parallel investigations
+AUTHORITY: Central Protocol Orchestrator
+
+## 1. MISSION
+
+Our competition selection is FINAL.
+
+We are participating exclusively in:
+
+RWX — BLAST RADIUS
+
+OFFICIAL CHALLENGE:
+https://www.joinbuilders.org/buildathon/tracks/blast-radius
+
+OFFICIAL SCORING SPECIFICATION:
+https://www.joinbuilders.org/buildathon/tracks/blast-radius/files/SCORING.md?inline=1
+
+OFFICIAL STARTER ARCHIVE:
+https://www.joinbuilders.org/buildathon/tracks/blast-radius/files/blast-radius-sample.tar.gz
+
+OFFICIAL COMPETITION STATUS:
+https://www.joinbuilders.org/buildathon/status
+
+Do not investigate Databricks, Mech Royale or Machina as alternative tracks.
+
+Do not reopen track selection.
+
+Our only mission is to acquire the technical intelligence required to build a first-place RWX solution.
+
+The competition asks us to select regression tests for individual code changes to sqlglot and distribute selected tests across up to eight workers.
+
+Our goal is to minimize total simulated CI seconds while avoiding missed failures.
+
+## 2. IMPORTANT PHASE BOUNDARY
+
+This is Phase 1.
+
+We are conducting online intelligence collection and technical research.
+
+DO NOT:
+- Build the actual competition solution.
+- Modify an actual starter project.
+- Execute the competition starter archive.
+- Claim that you inspected files that you have not accessed.
+- Produce fabricated benchmark results.
+- Spend time downloading and processing the complete challenge kit.
+
+The central team will introduce the official starter archive, datasets, scorer and local development environment during Phase 2.
+
+You MAY inspect public official web pages and publicly available text documentation, including SCORING.md.
+
+You MAY investigate research papers, existing algorithms, official repository documentation and relevant open-source engineering techniques.
+
+Your job is to prepare an exceptional research and architecture foundation.
+
+## 3. OFFICIAL COMPETITION FACTS TO VERIFY
+
+The official challenge currently specifies:
+
+- Base project: sqlglot.
+- Pinned commit: eb11aec4be8cb2122afe713a4816662c3f0fb2fa.
+- Each input is an independent unified code patch.
+- `/data/commits/<id>.patch` contains patches.
+- `/data/tests.json` contains numbered tests, file paths and recorded durations.
+- Every commit requires one output line.
+- Up to eight workers are supported.
+- Empty workers are dropped.
+- At most eight nonempty workers may remain.
+- The maximum repository size is 20 MB.
+- Build: four CPUs, 8 GB RAM and ten minutes.
+- Runtime: two CPUs, 4 GB RAM and three minutes for the practice batch.
+- Final runtime allowance: 4.5 minutes.
+- No runtime network access.
+- Runtime user: nobody.
+- Read-only disk and 64 MB temporary filesystem.
+- Maximum 256 processes.
+
+Baseline: 1,614.1 simulated seconds.
+
+These are initial facts, not a substitute for independent official-source verification.
+
+Record any changes or contradictions you discover.
+
+## 4. SCORING SYSTEM — EXACT REVERSE ENGINEERING
+
+Study the official SCORING.md.
+
+Understand every element of the evaluation.
+
+A. Per-test duration:
+Recorded durations are converted to integer milliseconds by rounding.
+
+B. Worker load:
+The total duration of all tests assigned to that worker.
+
+C. Worker cost:
+Two seconds per nonempty worker.
+
+D. Commit cost:
+The busiest worker's load plus two seconds per worker.
+
+E. Empty selection:
+Zero worker cost when no tests are selected.
+
+F. Miss penalty:
+300 seconds for each commit that leaves out at least one failing test.
+
+G. CPU cost:
+The CPU time consumed by all processes in the submitted container is added to the score.
+
+H. Aggregate score:
+Sum of all commit costs, missed-commit penalties and CPU time.
+
+I. Repeated evaluation:
+Three executions, with the middle total used as the score, rounded to one decimal.
+
+Lower is better.
+
+Investigate each component carefully.
+
+Produce:
+- The complete mathematical formula.
+- Variable definitions.
+- Boundary conditions.
+- Valid and invalid examples.
+- Consequences of different execution choices.
+- Potential score-sensitive engineering decisions.
+
+Do not merely paraphrase the scoring document.
+
+## 5. INPUT CONTRACT REVERSE ENGINEERING
+
+Document the complete official contract.
+
+### Patch inputs
+
+- Unified diff format.
+- Independent commits.
+- Pinned repository base.
+- Patch identifiers.
+- Changed-file information.
+- Added, removed and modified lines.
+- Renames and file-level changes where applicable.
+
+### Test metadata
+
+- Numbered tests.
+- Test identifiers.
+- Test file paths.
+- Recorded duration.
+- Skipped-test information.
+- Test numbering constraints.
+- Relationships between test numbers and test files.
+
+Identify what the scoring rules explicitly guarantee and what remains unknown until Phase 2.
+
+## 6. OUTPUT CONTRACT AND STRICT VALIDATION
+
+Document:
+
+Required output:
+
+One JSON line per commit.
+
+Each object has exactly:
+- `commit`
+- `workers`
+
+Each worker contains test numbers.
+
+Investigate:
+- Standard JSON requirements.
+- UTF-8.
+- Duplicate commit handling.
+- Duplicate test handling.
+- Unknown commit identifiers.
+- Unknown test numbers.
+- Empty workers.
+- Eight-worker maximum.
+- Missing output lines.
+- Output line ordering.
+- Stdout restrictions.
+- Stderr logging.
+- 2 MB stdout limit.
+- Crash and timeout rejection.
+- Build failure.
+- Memory-limit violations.
+
+Produce a complete submission-validation checklist.
+
+## 7. FAILURE SEMANTICS
+
+Investigate the exact meaning of a failing test.
+
+The official specification identifies:
+- Pytest failure.
+- Pytest error.
+- Timeout.
+- Test file import failure.
+
+A commit has a miss if any failing test has not been selected.
+
+A single missed test causes a 300-second penalty for that commit.
+
+Investigate:
+- Subtests.
+- Import failures.
+- Tests that fail only under specific changes.
+- Changes that affect several tests.
+- Multiple failing tests in one file.
+- Changes without failures.
+- Comment-only changes.
+- Uncertain dependencies.
+
+Document the difference between a safe zero-test decision and an unsafe omission.
+
+## 8. ALLOWED AND PROHIBITED INTELLIGENCE
+
+This section is critical.
+
+The official rules permit baseline-derived maps such as:
+
+- Coverage maps.
+- Import maps.
+- Fixture maps.
+
+The official rules prohibit answers worked out ahead of time and looked up by patch or kind of edit.
+
+Investigate the exact boundary.
+
+Document:
+
+1. What baseline analysis is permitted.
+2. What maps can be produced from the pinned repository.
+3. What patch-specific precomputed answers are prohibited.
+4. What kinds of edit-to-failure-test mappings are prohibited.
+5. Why general dependency analysis differs from memorized answers.
+6. What the organizers may inspect.
+7. How to make our architecture auditable.
+
+When uncertain, mark the matter unresolved.
+
+Do not invent permissive interpretations.
+
+## 9. BUILD AND RUNTIME ENVIRONMENT
+
+Reverse-engineer deployment constraints.
+
+### Build time
+
+- Four CPUs.
+- 8 GB RAM.
+- Ten minutes.
+- Network allowed under documented source restrictions.
+- Permitted public registries.
+- Fixed-tag GitHub releases.
+- Pinned sqlglot commit.
+
+### Runtime
+
+- Two CPUs.
+- 4 GB RAM.
+- Three-minute batch execution.
+- 4.5-minute final execution.
+- No network.
+- User nobody.
+- HOME=/tmp.
+- Read-only disk.
+- Empty 64 MB /tmp.
+- Maximum 256 processes.
+
+Investigate:
+- Docker behavior.
+- Reproducible builds.
+- Dependency pinning.
+- CPU efficiency.
+- Memory management.
+- Filesystem constraints.
+- Multiprocess overhead.
+- Build-time precomputation.
+- Runtime initialization.
+
+Identify engineering implications, but do not implement the product.
+
+## 10. TEST SELECTION AND OPTIMIZATION PROBLEM
+
+Develop a technical understanding of the problem itself.
+
+Investigate the following potential problem classes:
+
+- Regression test selection.
+- Test impact analysis.
+- Change impact analysis.
+- Static program analysis.
+- Dependency analysis.
+- Test prioritization.
+- Test scheduling.
+- Resource-constrained parallel execution.
+- Runtime-aware scheduling.
+- Risk-aware optimization.
+- Conservative versus aggressive test selection.
+
+Understand the tension between:
+
+1. Selecting fewer tests.
+2. Avoiding every missed failure.
+3. Reducing execution time.
+4. Limiting worker overhead.
+5. Minimizing our own CPU consumption.
+
+Do not conclude that selecting fewer tests is always better.
+
+Do not assume eight workers are always optimal.
+
+Determine what official evidence is available to support later technical design.
+
+## 11. FINAL EVALUATION AND GENERALIZATION
+
+Reverse-engineer the final evaluation.
+
+The official challenge specifies unseen commits, including kinds of changes not represented in practice.
+
+The top entries receive additional evaluation.
+
+Investigate:
+- Final commit distribution.
+- Increased final batch size.
+- Repeated evaluation.
+- Final score replacement.
+- Tie rules.
+- Submission cutoff.
+- Public repository persistence.
+- Final rebuild.
+- Fairness restrictions.
+
+Identify which approaches are likely to overfit practice and which generalize structurally.
+
+Do not attempt to infer actual hidden patch-to-failure answers.
+
+## 12. SEVEN-MODE INTEGRATION CONTEXT
+
+Our strategy uses seven core operating modes and two supporting foundations.
+
+CORE 1 — Council of Kangs:
+Independent intelligence from different high-tier models.
+
+CORE 2 — Hierarchical orchestration:
+Senior architecture and review models delegate to specialist and execution agents.
+
+CORE 3 — Research integration:
+Academic papers, technical documentation and validated algorithms.
+
+CORE 4 — Specialized skills and tools:
+The supplied 30-repository skill inventory, plugins, MCP and development tools.
+
+CORE 5 — Harness and loop engineering:
+Execution environments, context management, feedback, testing, evaluation and recovery.
+
+CORE 6 — Graph engineering:
+Dependency graphs, task DAGs, relationships, program structure and impact analysis.
+
+CORE 7 — Dual-layer integration:
+Apply relevant techniques to both development and the actual submitted product.
+
+FOUNDATION 8 — Memory and state engineering:
+Persistent project state, cross-model memory, source records, decisions and version history.
+
+FOUNDATION 9 — Deterministic orchestration:
+State machines, event systems, task management, execution isolation, retries and control.
+
+Your investigation must identify which parts are actually relevant to RWX.
+
+Do not force every capability into the submitted product.
+
+## 13. THE 30-SKILL INVENTORY
+
+Our supplied catalogue:
+
+Engineering:
+1. Superpowers
+2. Matt Pocock Skills
+3. ECC
+4. Karpathy Skills
+5. Ponytail
+6. Agent Skills
+
+Research:
+7. REA
+8. Graphify
+9. Agent Reach
+10. Understand Anything
+11. Career Ops
+12. Last 30 Days
+
+Project engineering:
+13. gstack
+14. Caveman
+15. Claude-Mem
+16. Headroom
+17. GSD
+18. BMAD Method
+
+Design:
+19. UI UX Pro Max
+20. Taste
+21. Archify
+22. Impeccable
+23. PPT Master
+24. Diagram Design
+
+Other:
+25. Anthropic Skills
+26. OpenMontage
+27. HyperFrames
+28. Humanizer
+29. I Have ADHD
+30. Marketing Skills
+
+This is a catalogue, not proof of installation.
+
+Identify which skills, if any, have actual relevance to:
+- Codebase research.
+- Static analysis.
+- Test engineering.
+- Research.
+- Agent orchestration.
+- Benchmarking.
+- Documentation.
+- Integration.
+
+Document actual functionality, source, compatibility and cost.
+
+Do not activate irrelevant skills.
+
+## 14. RESEARCH METHODOLOGY
+
+Use multiple evidence sources.
+
+Priority:
+
+1. Official RWX challenge documentation.
+2. Official SCORING.md.
+3. Official sqlglot documentation.
+4. Official sqlglot repository documentation.
+5. Official Python and pytest documentation.
+6. Academic research.
+7. Open-source implementations.
+8. Reputable engineering publications.
+
+Every significant finding requires:
+
+- Claim.
+- Source.
+- URL.
+- Publication or revision date if available.
+- Retrieval date.
+- Technical relevance.
+- Confidence.
+- Verification status.
+
+Do not fabricate sources, papers, benchmark results or experimental findings.
+
+## 15. P02 DOSSIER STRUCTURE
+
+Continue the existing P01 cumulative dossier.
+
+Add:
+
+08_RWX_OFFICIAL_INTELLIGENCE/
+│
+├── 00_EXECUTIVE_SUMMARY.md
+├── 01_OFFICIAL_CHALLENGE_SPEC.md
+├── 02_SCORING_MATHEMATICS.md
+├── 03_INPUT_CONTRACT.md
+├── 04_OUTPUT_CONTRACT.md
+├── 05_FAILURE_SEMANTICS.md
+├── 06_ALLOWED_AND_PROHIBITED_ANALYSIS.md
+├── 07_BUILD_AND_RUNTIME_LIMITS.md
+├── 08_FINAL_EVALUATION.md
+├── 09_REQUIREMENTS_TRACEABILITY.md
+├── 10_UNRESOLVED_QUESTIONS.md
+├── 11_ENGINEERING_IMPLICATIONS.md
+└── 12_SOURCE_REGISTER.csv
+
+Also update:
+- README.md
+- SOURCE_REGISTER.csv
+- DECISIONS.md
+- RISKS.md
+- EXECUTION_HISTORY.md
+- MANIFEST.json
+
+Preserve the original P01 content.
+
+Do not overwrite historical findings.
+
+## 16. EVIDENCE CLASSIFICATION
+
+Every important conclusion must be categorized:
+
+VERIFIED FACT
+DIRECTLY supported by official documentation.
+
+CROSS-VERIFIED
+Confirmed independently through additional reliable sources.
+
+INFERENCE
+Derived from official rules but not expressly stated.
+
+HYPOTHESIS
+A plausible engineering opportunity awaiting validation.
+
+UNRESOLVED
+Insufficient information.
+
+REJECTED
+A claim or approach invalidated by evidence.
+
+Do not promote hypotheses into verified facts.
+
+## 17. REQUIRED FINAL OUTPUT
+
+Return:
+
+A. Executive summary.
+
+B. Complete RWX specification.
+
+C. Exact scoring mathematics.
+
+D. Input/output contract analysis.
+
+E. Compliance and restriction analysis.
+
+F. Build/runtime analysis.
+
+G. Final evaluation and unseen-test analysis.
+
+H. Technical questions for Phase 2.
+
+I. Source traceability register.
+
+J. Updated cumulative dossier.
+
+K. Updated manifest.
+
+L. P02 completion report.
+
+Do not create a separate final project ZIP at this stage. Preserve the cumulative dossier for packaging at P11. A checkpoint ZIP may be supplied as an additional backup without replacing the source directory.
+
+## 18. ACCEPTANCE GATE
+
+P02 can be marked complete only after:
+
+1. Official RWX specification has been examined.
+2. Official SCORING.md has been examined.
+3. Scoring math is independently reproduced from the documented rules.
+4. Input and output requirements are documented.
+5. Failure semantics are understood.
+6. Allowed and prohibited approaches are documented.
+7. Build and runtime restrictions are recorded.
+8. Final unseen evaluation is documented.
+9. Missing information is identified.
+10. All major findings have source traceability.
+11. The P01 dossier is preserved and updated.
+
+## FINAL DIRECTIVE
+
+We have one competition and one engineering mission.
+
+Do not waste intelligence on alternative tracks.
+
+Do not start building.
+
+Do not assume our preferred algorithms are correct.
+
+First reverse-engineer the official competition completely.
+
+Every finding must contribute to our ability to build a technically superior, compliant and generalizable RWX test-selection system.
+
+P02 begins now.

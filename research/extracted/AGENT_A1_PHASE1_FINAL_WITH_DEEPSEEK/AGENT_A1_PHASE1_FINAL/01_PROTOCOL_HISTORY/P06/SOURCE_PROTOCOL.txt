@@ -1,0 +1,989 @@
+# BUILDERS BUILDATHON 2026
+# P06 — AGENTIC ECOSYSTEM, HARNESS ENGINEERING & AUTONOMOUS DEVELOPMENT ARCHITECTURE
+
+PROTOCOL ID: P06
+VERSION: 1.0
+PHASE: Phase 1 — Online Intelligence Collection
+TARGET: RWX — BLAST RADIUS
+EXECUTION: Seven independent parallel investigations
+AUTHORITY: Central Protocol Orchestrator
+OUTPUT: Agentic Development Operating Architecture
+
+---
+
+# 1. MISSION
+
+Our objective is to engineer an advanced AI-native development environment for building our RWX competition submission.
+
+We do not want to operate as a conventional team that sends isolated prompts to individual AI models.
+
+We want a coordinated intelligence and execution environment.
+
+Our intended operating pattern:
+
+HIGH-CAPABILITY MODELS:
+Plan, architect, reason, research, criticize and improve.
+
+SPECIALIST MODELS:
+Handle domain-specific analysis and bounded engineering tasks.
+
+MEDIUM-TIER EXECUTION MODELS:
+Perform implementation, documentation, testing and repetitive work.
+
+CONTINUOUS SUPERVISION:
+High-capability models observe outputs, inspect failures, evaluate progress and improve future tasks.
+
+CENTRAL AUTHORITY:
+Controls architecture, project state, task ownership, integration and final decisions.
+
+Your job is to investigate the strongest available methods for constructing this environment.
+
+The output must be a practical architecture that can be implemented within our remaining competition time.
+
+Do not build the actual RWX product.
+
+Do not install every available framework.
+
+Do not equate more agents with better engineering.
+
+---
+
+# 2. OUR NINE-PART OPERATING ARCHITECTURE
+
+The complete system must incorporate and evaluate the following.
+
+## CORE MODE 1 — COUNCIL OF KANGS
+
+A multi-model independent intelligence council.
+
+Potential participants:
+- GPT.
+- Claude.
+- Kimi.
+- Other relevant high-capability models.
+
+Investigate:
+
+1. Independent model reasoning.
+2. Parallel problem solving.
+3. Model specialization.
+4. Architectural comparison.
+5. Adversarial debate.
+6. Cross-model review.
+7. Evidence-based synthesis.
+8. Context sharing.
+9. Decision authority.
+10. Model disagreement resolution.
+
+Determine:
+
+- When multiple models should reason independently.
+- When models should collaborate.
+- When a single model is sufficient.
+- How to prevent correlated reasoning failures.
+- How to avoid excessive token consumption.
+- How to measure whether the council improves decisions.
+
+Do not use majority voting as the default final decision mechanism.
+
+Use reproducible tests and authoritative engineering evidence.
+
+## CORE MODE 2 — HIERARCHICAL MULTI-AGENT ORCHESTRATION
+
+Investigate a multi-tier agent hierarchy.
+
+### Tier 1 — Chief architect
+
+Responsibilities:
+- Overall strategy.
+- System architecture.
+- Task decomposition.
+- Critical decisions.
+- Integration approval.
+
+### Tier 2 — Senior specialist agents
+
+Responsibilities:
+- Research.
+- Algorithm architecture.
+- Code review.
+- Performance analysis.
+- Adversarial testing.
+
+### Tier 3 — Execution agents
+
+Responsibilities:
+- Bounded implementation.
+- Test creation.
+- Code modifications.
+- Documentation.
+- Benchmark preparation.
+
+### Tier 4 — Verification agents
+
+Responsibilities:
+- Independent validation.
+- Regression detection.
+- Acceptance checks.
+- Security and compliance review.
+
+Investigate how the hierarchy should be organized.
+
+Determine:
+- Delegation contracts.
+- Model routing.
+- Agent ownership.
+- Task dependencies.
+- Parallel execution.
+- Conflict resolution.
+- Output verification.
+- Retry and recovery.
+- Integration boundaries.
+
+Investigate how strong models can continuously supervise medium-tier workers without unnecessarily redoing their tasks.
+
+## CORE MODE 3 — RESEARCH-PAPER INTEGRATION
+
+Research should become a first-class component of the development workflow.
+
+Investigate how an agentic system can:
+
+1. Discover research papers.
+2. Retrieve original sources.
+3. Read technical content.
+4. Extract algorithms.
+5. Compare methodologies.
+6. Verify experimental claims.
+7. Inspect implementations.
+8. Create implementation hypotheses.
+9. Produce engineering tasks.
+10. Validate the resulting implementation.
+
+Investigate research-agent workflows, citation preservation, paper knowledge graphs and research memory.
+
+The system should distinguish research findings from assumptions.
+
+## CORE MODE 4 — SPECIALIZED SKILLS, PLUGINS AND TOOLS
+
+Investigate the supplied 30-skill catalogue.
+
+### Engineering
+1. Superpowers
+2. Matt Pocock Skills
+3. ECC
+4. Karpathy Skills
+5. Ponytail
+6. Agent Skills
+
+### Research and understanding
+7. REA
+8. Graphify
+9. Agent Reach
+10. Understand Anything
+11. Career Ops
+12. Last 30 Days
+
+### Project engineering
+13. gstack
+14. Caveman
+15. Claude-Mem
+16. Headroom
+17. GSD
+18. BMAD Method
+
+### Design and visualization
+19. UI UX Pro Max
+20. Taste
+21. Archify
+22. Impeccable
+23. PPT Master
+24. Diagram Design
+
+### Other
+25. Anthropic Skills
+26. OpenMontage
+27. HyperFrames
+28. Humanizer
+29. I Have ADHD
+30. Marketing Skills
+
+For each relevant repository determine:
+
+- Original source.
+- Actual supported functionality.
+- Architecture.
+- Installation requirements.
+- Supported agent environments.
+- Dependencies.
+- Permissions.
+- License.
+- Security implications.
+- Integration cost.
+- Suitable responsibilities.
+
+Investigate their combined use where justified.
+
+Do not assume every repository works with every agent.
+
+Do not assume all 30 are installed.
+
+Create a selection and activation architecture instead of indiscriminately loading all skills.
+
+## CORE MODE 5 — HARNESS AND LOOP ENGINEERING
+
+This is a major research area.
+
+Investigate the underlying architecture of modern agent harnesses.
+
+Potential systems:
+
+- Hermes Agent.
+- DeepSeek Harness.
+- Grok Build / xAI CLI.
+- Claude Code.
+- Other relevant agent runtimes.
+
+For every system, inspect available official documentation and public implementations.
+
+Investigate:
+
+A. Execution environment
+- Shell execution.
+- Tool calling.
+- Filesystem access.
+- Isolated workspaces.
+- Permissions.
+- Resource restrictions.
+
+B. Agent lifecycle
+- Initialization.
+- Planning.
+- Task assignment.
+- Tool execution.
+- Completion.
+- Failure handling.
+- Recovery.
+
+C. Agent capabilities
+- Skills.
+- Hooks.
+- Subagents.
+- Memory.
+- Context management.
+- Tool routing.
+- Model switching.
+
+D. Observability
+- Execution traces.
+- Tool-call records.
+- Error reports.
+- Task histories.
+- Token and resource measurements.
+
+E. Continuous improvement
+- Feedback.
+- Automated evaluation.
+- Regression checks.
+- Reflection.
+- Prompt and procedure refinement.
+- Reusable successful workflows.
+
+Do not assume the popular product is the technically best implementation.
+
+Extract useful architectural patterns and compare them objectively.
+
+## CORE MODE 6 — GRAPH ENGINEERING
+
+Investigate graph-based orchestration.
+
+Potential graphs:
+
+1. Master project DAG.
+2. Agent delegation graph.
+3. Research dependency graph.
+4. Engineering task graph.
+5. Repository dependency graph.
+6. Test dependency graph.
+7. Skill/tool relationship graph.
+8. Evaluation graph.
+
+Determine:
+
+- Graph representation.
+- Nodes and relationships.
+- Dependency resolution.
+- Scheduling.
+- Parallelism.
+- Conditional execution.
+- State propagation.
+- Failure propagation.
+- Incremental updates.
+- Cycle detection.
+- Execution observability.
+
+Explain when a graph engine is necessary and when a simple task queue is sufficient.
+
+Do not create unnecessary graph abstractions.
+
+## CORE MODE 7 — DUAL-LAYER INTEGRATION
+
+Our operating architecture must distinguish two layers.
+
+### A. DEVELOPMENT-TIME SYSTEM
+
+Use:
+- Multiple AI models.
+- Agent hierarchies.
+- Skills.
+- Plugins.
+- MCP.
+- Shell tools.
+- Research infrastructure.
+- Persistent memory.
+- Harnesses.
+- Graph orchestration.
+- Continuous evaluation.
+
+The objective is to maximize the effectiveness of our engineering operation.
+
+### B. PRODUCT-TIME SYSTEM
+
+The submitted RWX solution must contain only the components that contribute to its actual operation.
+
+Potential components:
+- Static analysis.
+- Dependency maps.
+- Graph traversal.
+- Test selection.
+- Worker scheduling.
+- Deterministic state management.
+- Runtime validation.
+
+Do not embed the complete multi-agent development environment inside the submitted program.
+
+Observe all official network, CPU, memory, package and runtime restrictions.
+
+## FOUNDATION 8 — MEMORY AND STATE ENGINEERING
+
+Investigate persistent intelligence.
+
+Required subjects:
+
+- Session memory.
+- Agent memory.
+- Task memory.
+- Workflow memory.
+- Project memory.
+- Research memory.
+- Architecture memory.
+- Decision memory.
+- Execution history.
+- Cross-model context transfer.
+
+Evaluate:
+
+- Git-backed memory.
+- Markdown memory.
+- Structured JSON state.
+- SQLite.
+- Vector retrieval.
+- Knowledge graphs.
+- Hybrid retrieval.
+- Context compression.
+
+Design a source-of-truth architecture.
+
+Every agent must work from a known project state.
+
+Do not allow agents to independently invent contradictory architecture versions.
+
+## FOUNDATION 9 — DETERMINISTIC ORCHESTRATION AND CONTROL PLANE
+
+Investigate deterministic execution control.
+
+Required subjects:
+
+- State machines.
+- Event-driven architecture.
+- Task DAGs.
+- Event logs.
+- Agent lifecycle management.
+- Model routing.
+- Resource allocation.
+- Retry policies.
+- Recovery.
+- Execution isolation.
+- Permissions.
+- Dependency tracking.
+- Observability.
+
+The orchestration layer should determine:
+- WHAT work is required.
+- WHEN it can execute.
+- WHO owns it.
+- WHAT it depends on.
+- WHETHER its output is accepted.
+
+---
+
+# 3. DEVELOPMENT ENVIRONMENT
+
+Our primary local machine:
+
+MacBook Pro M4 Pro.
+
+- 24 GB unified memory.
+- 512 GB storage.
+- Apple Silicon.
+
+Remote high-tier model access and external agents are available.
+
+Investigate the optimal distribution between:
+
+LOCAL:
+- Repository management.
+- CLI tools.
+- Code execution.
+- Container development.
+- Local evaluation.
+- Agent orchestration where suitable.
+
+REMOTE:
+- High-tier reasoning.
+- Research.
+- Independent technical analysis.
+- Specialized model execution.
+- Cloud-backed development agents.
+
+Determine:
+- Concurrency limits.
+- Local memory pressure.
+- Docker constraints.
+- Cross-platform compatibility.
+- API limitations.
+- Model context requirements.
+- Cost and latency trade-offs.
+- Storage management.
+
+Do not assume unlimited concurrency merely because multiple agents are available.
+
+Design an effective resource allocator.
+
+---
+
+# 4. AGENTIC ECOSYSTEM COMPARISON
+
+Investigate at least these environments:
+
+A. Hermes Agent.
+B. DeepSeek Harness.
+C. Grok Build / xAI CLI.
+D. Claude Code.
+
+For each evaluate:
+
+| Category | Required investigation |
+|---|---|
+| Architecture | Execution architecture |
+| Models | Model support and routing |
+| Agents | Subagent support |
+| Skills | Skill loading and reuse |
+| Tools | Shell and tool calling |
+| MCP | Protocol and integrations |
+| Memory | Persistence |
+| Context | Context engineering |
+| Hooks | Lifecycle extensions |
+| Loops | Iterative execution |
+| Observability | Tracing and logs |
+| Safety | Permissions and isolation |
+| Extensibility | Custom integration |
+| Performance | Resource overhead |
+| Adoption | Setup and operational complexity |
+
+Do not compare them based solely on marketing descriptions.
+
+Identify:
+- What is actually implemented.
+- What is claimed but not verified.
+- What features are available currently.
+- What features are specific to another platform.
+- What can be reused conceptually.
+- What can be integrated practically.
+
+Use official documentation and publicly inspectable repositories.
+
+Do not assume these frameworks are interchangeable.
+
+---
+
+# 5. SKILL ACTIVATION ARCHITECTURE
+
+Design a dynamic skill selection system.
+
+The goal:
+
+Only load the skill relevant to the current responsibility.
+
+Examples of possible responsibilities:
+
+- Codebase understanding.
+- Architecture planning.
+- Python static analysis.
+- Test engineering.
+- Research.
+- Graph analysis.
+- Implementation.
+- Code review.
+- Benchmarking.
+- Documentation.
+
+For every selected skill define:
+
+- Skill identifier.
+- Repository.
+- Version or commit.
+- Required environment.
+- Associated model or agent.
+- Activation condition.
+- Input.
+- Output.
+- Permission requirements.
+- Acceptance criteria.
+
+Investigate:
+- Skill dependency management.
+- Duplicate capability detection.
+- Skill conflicts.
+- Version pinning.
+- Execution permissions.
+- Skill auditing.
+- Reusable workflow templates.
+
+Produce a skill activation plan.
+
+Do not activate all skills simultaneously.
+
+---
+
+# 6. MULTI-MODEL ROUTING AND DELEGATION
+
+Design an intelligent routing architecture.
+
+The system must assign tasks according to difficulty and responsibility.
+
+### High-capability tasks
+
+- Architectural reasoning.
+- Research synthesis.
+- Difficult debugging.
+- Algorithm decisions.
+- Adversarial analysis.
+- Final code review.
+
+### Specialist tasks
+
+- Python AST investigation.
+- Graph algorithm design.
+- Test impact analysis.
+- Performance analysis.
+- Security auditing.
+
+### Medium-tier execution
+
+- Bounded code modifications.
+- Test generation.
+- Documentation.
+- Report production.
+- Data preparation.
+
+### Mechanical tasks
+
+- Formatting.
+- File validation.
+- Schema validation.
+- Simple transformations.
+- Repetitive operations.
+
+Determine:
+- Task classification.
+- Model selection.
+- Escalation rules.
+- Output contracts.
+- Review requirements.
+- Reassignment policies.
+- Context budgets.
+
+Provide concrete routing examples for our RWX engineering tasks.
+
+---
+
+# 7. AUTONOMOUS HARNESS LOOP
+
+Design a closed-loop engineering process.
+
+Required lifecycle:
+
+1. Observe project state.
+2. Identify outstanding objective.
+3. Decompose the task.
+4. Build or update the task DAG.
+5. Assign responsibility.
+6. Select the correct model.
+7. Load relevant skills and tools.
+8. Execute the task.
+9. Capture outputs and traces.
+10. Run acceptance tests.
+11. Review the result.
+12. Update memory and project state.
+13. Refine the next task.
+14. Escalate or recover on failure.
+
+Investigate additional loops where useful.
+
+Examples:
+
+- Research loop.
+- Coding loop.
+- Testing loop.
+- Debugging loop.
+- Performance loop.
+- Architecture review loop.
+- Integration loop.
+- Adversarial verification loop.
+
+Define when each loop starts and stops.
+
+Avoid uncontrolled recursive agent invocation.
+
+---
+
+# 8. HARNESS GOVERNANCE AND SAFETY
+
+Investigate:
+
+- Agent permission boundaries.
+- Workspace isolation.
+- Branch and worktree isolation.
+- File ownership.
+- Shared resources.
+- Secret handling.
+- External network restrictions.
+- Dependency pinning.
+- Command execution safety.
+- Destructive action prevention.
+- Human approval gates.
+- Failure rollback.
+- Reproducible logs.
+
+Define which actions require central approval.
+
+The central authority must control:
+- Shared architecture.
+- Main integration branch.
+- Final project state.
+- Submission preparation.
+
+Agents must not silently overwrite each other's work.
+
+---
+
+# 9. EVALUATION AND CONTINUOUS IMPROVEMENT
+
+Design the development harness around measurable results.
+
+Every engineering iteration must be evaluated.
+
+Potential measurements:
+
+- Task completion rate.
+- First-pass correctness.
+- Regression rate.
+- Review rejection rate.
+- Agent execution time.
+- Context/token consumption.
+- Model/tool failure rate.
+- Test coverage.
+- Benchmark score.
+- Resource consumption.
+- Integration success.
+
+Investigate:
+- Automated acceptance tests.
+- Independent reviewer agents.
+- Continuous integration.
+- Regression detection.
+- Performance tracking.
+- Benchmark comparison.
+- Trace analysis.
+- Failure classification.
+
+The harness should learn which workflows are reliable, not blindly reinforce every previous action.
+
+---
+
+# 10. TASK AND GRAPH ORCHESTRATION
+
+Design a unified project task graph.
+
+Each task must have:
+
+- Task ID.
+- Name.
+- Owner.
+- Objective.
+- Dependencies.
+- Required model tier.
+- Required skills.
+- Required tools.
+- Input.
+- Output.
+- Acceptance criteria.
+- Deadline.
+- Status.
+- Retry policy.
+- Review requirement.
+
+Investigate:
+- Parallel execution.
+- Conditional branches.
+- Dependency resolution.
+- Dynamic task generation.
+- Agent availability.
+- Priority scheduling.
+- Critical path.
+- Integration bottlenecks.
+
+The objective is a controlled system, not an uncontrolled swarm.
+
+---
+
+# 11. RECOMMENDED ARCHITECTURAL DELIVERABLE
+
+Develop a practical implementation design with the following layers:
+
+LAYER 1 — COMMAND AND DECISION AUTHORITY.
+
+LAYER 2 — MULTI-MODEL INTELLIGENCE COUNCIL.
+
+LAYER 3 — HIERARCHICAL AGENT RUNTIME.
+
+LAYER 4 — SKILL, TOOL AND PLUGIN REGISTRY.
+
+LAYER 5 — HARNESS AND EXECUTION ENVIRONMENT.
+
+LAYER 6 — MEMORY AND PROJECT STATE.
+
+LAYER 7 — TASK GRAPH AND EVENT ORCHESTRATION.
+
+LAYER 8 — EVALUATION AND OBSERVABILITY.
+
+LAYER 9 — PRODUCT ENGINEERING AND INTEGRATION.
+
+For every layer provide:
+- Responsibility.
+- Inputs.
+- Outputs.
+- Interfaces.
+- State.
+- Failure handling.
+- Security boundary.
+- Dependencies.
+- Implementation candidate.
+
+You may recommend a simpler or different architecture if your investigation demonstrates why it is superior.
+
+---
+
+# 12. DEVELOPMENT-TIME AND PRODUCT-TIME VALIDATION
+
+Provide two completely separate architecture diagrams.
+
+A. DEVELOPMENT-TIME:
+How our AI agents, models, skills, harnesses, memory and orchestration work together to build the software.
+
+B. PRODUCT-TIME:
+How the actual RWX solution operates inside the competition's constrained runtime.
+
+Explain:
+- Which components cross the boundary.
+- Which components stay outside.
+- Which dependencies are precomputed.
+- Which external services are never required.
+- Which restrictions must be enforced.
+
+Do not confuse development productivity with product performance.
+
+---
+
+# 13. IMPLEMENTATION PRIORITIZATION
+
+We have limited competition time.
+
+Rank the agentic infrastructure by practical priority.
+
+P0 — Essential for immediate engineering:
+Tasks without which implementation becomes unreliable.
+
+P1 — High-value accelerators:
+Capabilities that materially improve productivity or correctness.
+
+P2 — Optional enhancements:
+Useful only if they fit the remaining time.
+
+P3 — Deferred:
+Complex frameworks or integrations that do not materially improve the final submission.
+
+Do not recommend spending hours building a generalized agent platform when a lightweight task manager can solve the immediate problem.
+
+The architecture may be sophisticated internally while remaining minimal operationally.
+
+---
+
+# 14. DOSSIER UPDATE
+
+Continue the P01–P05 cumulative dossier.
+
+Add:
+
+12_AGENTIC_HARNESS_AND_ORCHESTRATION/
+│
+├── 00_EXECUTIVE_SUMMARY.md
+├── 01_AGENTIC_ECOSYSTEM_COMPARISON.md
+├── 02_NINE_PART_OPERATING_ARCHITECTURE.md
+├── 03_MODEL_ROUTING_MATRIX.md
+├── 04_HIERARCHICAL_AGENT_ARCHITECTURE.md
+├── 05_THIRTY_SKILL_ACTIVATION_MATRIX.csv
+├── 06_TOOL_AND_PLUGIN_REGISTRY.md
+├── 07_HARNESS_ENGINEERING.md
+├── 08_EXECUTION_LOOP_ARCHITECTURE.md
+├── 09_MEMORY_AND_CONTEXT_ENGINEERING.md
+├── 10_DETERMINISTIC_CONTROL_PLANE.md
+├── 11_GRAPH_AND_TASK_ORCHESTRATION.md
+├── 12_SECURITY_AND_PERMISSION_MODEL.md
+├── 13_EVALUATION_AND_OBSERVABILITY.md
+├── 14_DEVELOPMENT_TIME_ARCHITECTURE.md
+├── 15_PRODUCT_TIME_BOUNDARY.md
+├── 16_IMPLEMENTATION_PRIORITY.md
+├── 17_PHASE2_OPERATING_BLUEPRINT.md
+└── 18_UNRESOLVED_QUESTIONS.md
+
+Update:
+- README.md
+- SOURCE_REGISTER.csv
+- DECISIONS.md
+- RISKS.md
+- EXECUTION_HISTORY.md
+- MANIFEST.json
+
+Preserve P01–P05.
+
+---
+
+# 15. EVIDENCE CLASSIFICATION
+
+Classify each ecosystem capability:
+
+OFFICIALLY DOCUMENTED:
+Explicitly described by official documentation.
+
+PUBLICLY IMPLEMENTED:
+Supported by accessible implementation evidence.
+
+INDEPENDENTLY VERIFIED:
+Tested or confirmed by multiple sources.
+
+PLATFORM-DEPENDENT:
+Only available on certain environments.
+
+UNTESTED:
+Capability not directly verified.
+
+RECOMMENDED:
+Useful based on a documented engineering requirement.
+
+REJECTED:
+Unnecessary, incompatible or too costly.
+
+Never invent tool features or model access.
+
+---
+
+# 16. REQUIRED DELIVERABLES
+
+Return:
+
+1. Complete agentic ecosystem comparison.
+2. Nine-part architecture.
+3. Model routing system.
+4. Seven-agent hierarchy.
+5. Thirty-skill activation matrix.
+6. Plugin and MCP integration plan.
+7. Harness architecture.
+8. Autonomous loop architecture.
+9. Memory and context architecture.
+10. Deterministic orchestration design.
+11. Task graph.
+12. Permissions and security.
+13. Evaluation and observability.
+14. Development-time architecture.
+15. Product-time boundary.
+16. P0–P3 implementation priorities.
+17. Phase 2 implementation blueprint.
+18. Updated cumulative dossier.
+19. Updated manifest.
+
+---
+
+# 17. ACCEPTANCE GATE
+
+P06 is complete only when:
+
+- The named agentic environments have been investigated.
+- Available versus unverified features are distinguished.
+- All 30 repositories have been considered for relevance.
+- Model routing is designed.
+- Hierarchical agent responsibilities are defined.
+- Harness architecture is specified.
+- Autonomous loops have bounded execution.
+- Memory and context continuity are addressed.
+- Graph/task orchestration is documented.
+- Security and permissions are addressed.
+- Evaluation is measurable.
+- Development and product layers are separated.
+- The architecture is realistically implementable on our hardware and within the deadline.
+
+---
+
+# FINAL DIRECTIVE
+
+We are not assembling a random collection of AI tools.
+
+We are designing an integrated intelligence-to-execution operating environment.
+
+Different models should contribute different forms of reasoning.
+
+Senior agents should create and improve plans.
+
+Specialist agents should own technical domains.
+
+Execution agents should complete bounded work.
+
+Harnesses should provide controlled environments.
+
+Skills should provide reusable specialized procedures.
+
+Graphs should coordinate dependencies.
+
+Memory should preserve knowledge.
+
+Evaluation should determine whether the work is actually improving.
+
+One central authority must maintain coherence across the entire system.
+
+Our objective is not maximum agent activity.
+
+Our objective is maximum verified engineering output per unit of time and resources.
+
+Design the architecture accordingly.
+
+P06 begins now.

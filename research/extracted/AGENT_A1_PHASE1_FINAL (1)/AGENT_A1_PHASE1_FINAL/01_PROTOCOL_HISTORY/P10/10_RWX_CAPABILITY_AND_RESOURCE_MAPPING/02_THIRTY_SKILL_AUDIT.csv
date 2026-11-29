@@ -1,0 +1,31 @@
+skill_id,skill_name,category,rwx_relevance,activation_decision,rationale,primary_agent,expected_benefit,integration_complexity,verification_method,status
+1,Superpowers,Engineering,MEDIUM,DEFERRED,General engineering acceleration; may help with rapid prototyping but not RWX-specific,A3 (Systems Engineer),Development speedup,LOW,Measure build/test iteration time,UNTESTED
+2,Matt Pocock Skills,Engineering,LOW,IGNORE,TypeScript/type-system expertise; irrelevant to Python test-selection system,—,None,—,—,NOT_APPLICABLE
+3,ECC,Engineering,LOW,IGNORE,Error-correcting code expertise; not relevant to test selection problem,,None,—,—,NOT_APPLICABLE
+4,Karpathy Skills,Engineering,MEDIUM,DEFERRED,Systems thinking and optimization mindset; may inform architecture decisions,A1 (Strategic Architect),Architecture quality,LOW,Review architecture decisions against Karpathy principles,UNTESTED
+5,Ponytail,Engineering,LOW,IGNORE,Unknown functionality based on catalogue name; no clear RWX relevance,—,None,—,—,NOT_APPLICABLE
+6,Agent Skills,Engineering,MEDIUM,DEFERRED,Agent design patterns; may inform multi-agent orchestration for development phase,A1 (Central Orchestrator),Orchestration efficiency,LOW,Measure task delegation effectiveness,UNTESTED
+7,REA,Research,HIGH,ACTIVATE,Research synthesis and evidence evaluation; directly supports P02–P04 research missions,A2 (Research Lead),Research quality and speed,MEDIUM,Verify source traceability and evidence quality in dossiers,RECOMMENDED
+8,Graphify,Research,HIGH,ACTIVATE,Graph construction and analysis; directly supports import graph call graph coverage map building,A4 (Graph Engineer),Graph quality and construction speed,MEDIUM,Verify graph correctness on sample data,RECOMMENDED
+9,Agent Reach,Research,HIGH,ACTIVATE,Agent orchestration and delegation; directly supports multi-agent task routing,A1 (Central Orchestrator),Task routing efficiency,MEDIUM,Measure task completion rates and quality,RECOMMENDED
+10,Understand Anything,Research,HIGH,ACTIVATE,Technical comprehension and explanation; supports all agents in understanding sqlglot codebase and scoring rules,All agents,Reduced misunderstanding errors,LOW,Verify technical accuracy of agent outputs,RECOMMENDED
+11,Career Ops,Research,LOW,IGNORE,Career-related research; irrelevant to competition engineering,—,None,—,—,NOT_APPLICABLE
+12,Last 30 Days,Research,LOW,IGNORE,Recent news/research tracking; not relevant to established competition problem,—,None,—,—,NOT_APPLICABLE
+13,gstack,Project Engineering,HIGH,ACTIVATE,Project scaffolding and structure; directly supports repository organization and Dockerfile setup,A3 (Systems Engineer),Faster project setup,LOW,Verify repository structure matches competition requirements,RECOMMENDED
+14,Caveman,Project Engineering,HIGH,ACTIVATE,Build system management; directly supports Docker build optimization and local test harness,A3 (Systems Engineer),Build reliability and speed,MEDIUM,Measure build time and success rate,RECOMMENDED
+15,Claude-Mem,Project Engineering,MEDIUM,DEFERRED,Memory management for Claude; may support persistent context across sessions,A2 (Research Lead),Context continuity,LOW,Verify cross-session knowledge retention,UNTESTED
+16,Headroom,Project Engineering,HIGH,ACTIVATE,Resource optimization; directly supports CPU memory and runtime optimization,A5 (Performance Engineer),Lower CPU time and memory usage,MEDIUM,Profile selector CPU and memory usage,RECOMMENDED
+17,GSD,Project Engineering,HIGH,ACTIVATE,Execution discipline and task management; directly supports protocol completion and deadline management,A1 (Central Orchestrator),On-time protocol completion,LOW,Track protocol completion rates,RECOMMENDED
+18,BMAD Method,Project Engineering,MEDIUM,DEFERRED,Methodical development approach; may support structured implementation process,A3 (Systems Engineer),Implementation quality,LOW,Review code organization and test coverage,UNTESTED
+19,UI UX Pro Max,Design,LOW,IGNORE,UI/UX design; irrelevant to backend test-selection system,—,None,—,—,NOT_APPLICABLE
+20,Taste,Design,LOW,IGNORE,Design taste; irrelevant to algorithmic competition,—,None,—,—,NOT_APPLICABLE
+21,Archify,Design,MEDIUM,DEFERRED,Architecture design visualization; may help document and communicate selector architecture,A1 (Strategic Architect),Architecture clarity,LOW,Verify architecture documentation quality,UNTESTED
+22,Impeccable,Design,LOW,IGNORE,Quality standards; too vague to map to specific RWX responsibility,—,None,—,—,NOT_APPLICABLE
+23,PPT Master,Design,LOW,IGNORE,Presentation design; irrelevant unless final deliverable requires slides,—,None,—,—,NOT_APPLICABLE
+24,Diagram Design,Design,MEDIUM,DEFERRED,Technical diagram creation; may help visualize graph structures and data flow,A4 (Graph Engineer),Communication clarity,LOW,Verify diagram usefulness for implementation,UNTESTED
+25,Anthropic Skills,Other,LOW,IGNORE,Anthropic-specific capabilities; no clear RWX-specific value,—,None,—,—,NOT_APPLICABLE
+26,OpenMontage,Other,LOW,IGNORE,Unknown functionality based on catalogue name,—,None,—,—,NOT_APPLICABLE
+27,HyperFrames,Other,LOW,IGNORE,Unknown functionality based on catalogue name,—,None,—,—,NOT_APPLICABLE
+28,Humanizer,Other,LOW,IGNORE,Text humanization; irrelevant to technical competition,—,None,—,—,NOT_APPLICABLE
+29,I Have ADHD,Other,LOW,IGNORE,Productivity support; not relevant to agent-based development,—,None,—,—,NOT_APPLICABLE
+30,Marketing Skills,Other,LOW,IGNORE,Marketing expertise; irrelevant to engineering competition,—,None,—,—,NOT_APPLICABLE

@@ -1,0 +1,14 @@
+flowchart LR
+  TEST[Test file / test IDs] --> TN[Initial used names]
+  TN -->|DEF| CE[Visible code elements]
+  CE -->|USE| NN[Referenced names]
+  NN -->|DEF| CE2[Other code elements]
+  MOD[Import / visibility graph] --> CE
+  MOD --> TN
+  CH[Modified elements] --> HIT{Reachable?}
+  CE --> HIT
+  CE2 --> HIT
+  HIT -- Yes --> SEL[Select tests]
+  HIT -- No --> SKIP[Candidate skip only if no uncertainty]
+  DYN[Dynamic import / reflection / ambiguous attribute] --> FB[Conservative fallback]
+  FB --> SEL

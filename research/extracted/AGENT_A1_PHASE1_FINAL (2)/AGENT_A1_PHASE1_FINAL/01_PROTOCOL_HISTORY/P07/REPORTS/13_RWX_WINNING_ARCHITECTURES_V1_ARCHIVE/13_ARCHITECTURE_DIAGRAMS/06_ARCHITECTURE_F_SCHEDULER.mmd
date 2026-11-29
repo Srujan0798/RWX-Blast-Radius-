@@ -1,0 +1,9 @@
+flowchart TD
+  S[Fixed selected test set] --> D[Round durations to integer ms]
+  D --> K[For k = 1..min(8,n)]
+  K --> A[LPT / deterministic greedy assignment]
+  A --> L[Compute max worker load + 2000*k]
+  L --> CPU[Add measured whole-container CPU effect]
+  CPU --> MIN[Choose lowest reproducible complete score]
+  MIN --> V[Validate no duplicates / max 8 nonempty workers]
+  V --> OUT[Emit worker lists]

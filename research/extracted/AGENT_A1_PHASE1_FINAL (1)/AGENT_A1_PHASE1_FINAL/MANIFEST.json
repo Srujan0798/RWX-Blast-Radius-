@@ -1,0 +1,256 @@
+{
+  "agent_id": "NAMAZU_RESEARCH_01",
+  "protocol": "P05",
+  "protocol_name": "Research Paper Intelligence, Algorithm Discovery & Scientific Integration",
+  "version": "1.0",
+  "status": "COMPLETE",
+  "completed_at": "2026-11-21",
+  "total_files": 49,
+  "files": [
+    {
+      "path": "00_AGENT_PROFILE/IDENTITY.md",
+      "size_bytes": 1385,
+      "checksum_sha256": "2b2f21b4f8bfcdf8"
+    },
+    {
+      "path": "00_AGENT_PROFILE/RESEARCH_CHARTER.md",
+      "size_bytes": 2326,
+      "checksum_sha256": "f52ff6fe4dadcd8f"
+    },
+    {
+      "path": "00_AGENT_PROFILE/RESPONSIBILITIES.md",
+      "size_bytes": 2487,
+      "checksum_sha256": "6c9250720bd6152e"
+    },
+    {
+      "path": "01_OFFICIAL_SOURCES/SOURCE_REGISTER.csv",
+      "size_bytes": 2834,
+      "checksum_sha256": "1c18fe62a9c671fb"
+    },
+    {
+      "path": "01_OFFICIAL_SOURCES/SOURCE_VALIDATION.md",
+      "size_bytes": 1993,
+      "checksum_sha256": "a17734bbaf3e764a"
+    },
+    {
+      "path": "02_CAPABILITY_CONTEXT/HARDWARE_CONTEXT.md",
+      "size_bytes": 1630,
+      "checksum_sha256": "ae0d03ec0a941be3"
+    },
+    {
+      "path": "02_CAPABILITY_CONTEXT/NINE_PART_ARCHITECTURE.md",
+      "size_bytes": 3813,
+      "checksum_sha256": "cc7f952357dadc11"
+    },
+    {
+      "path": "02_CAPABILITY_CONTEXT/RELEVANT_SKILLS.md",
+      "size_bytes": 2628,
+      "checksum_sha256": "933f4219cf5cfcc4"
+    },
+    {
+      "path": "03_RESEARCH_METHODOLOGY/EVIDENCE_STANDARD.md",
+      "size_bytes": 2920,
+      "checksum_sha256": "a57f43dd3c213d8c"
+    },
+    {
+      "path": "03_RESEARCH_METHODOLOGY/RESEARCH_PLAN.md",
+      "size_bytes": 5598,
+      "checksum_sha256": "0f9aea1678ddb766"
+    },
+    {
+      "path": "03_RESEARCH_METHODOLOGY/VERIFICATION_RULES.md",
+      "size_bytes": 2733,
+      "checksum_sha256": "549391455ab67ed4"
+    },
+    {
+      "path": "04_INTELLIGENCE_RECORDS/PRELIMINARY_FINDINGS.md",
+      "size_bytes": 5663,
+      "checksum_sha256": "5e25e5c4052fb504"
+    },
+    {
+      "path": "05_DECISION_LEDGER/DECISIONS.md",
+      "size_bytes": 3310,
+      "checksum_sha256": "d14ef1028d5950e7"
+    },
+    {
+      "path": "06_RISK_REGISTER/RISKS.md",
+      "size_bytes": 4290,
+      "checksum_sha256": "ae0a7d7fbe9bbad6"
+    },
+    {
+      "path": "07_PROTOCOL_LOG/EXECUTION_HISTORY.md",
+      "size_bytes": 2540,
+      "checksum_sha256": "8a4024ea5dfc69a5"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 2527,
+      "checksum_sha256": "0b779d45b19a10b5"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/00_EXECUTIVE_SUMMARY.md",
+      "size_bytes": 5437,
+      "checksum_sha256": "98b95f6cb420f50c"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/01_NINE_PART_ARCHITECTURE_MAPPING.md",
+      "size_bytes": 12033,
+      "checksum_sha256": "87af3f11d80c7ace"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/02_THIRTY_SKILL_AUDIT.csv",
+      "size_bytes": 5622,
+      "checksum_sha256": "65b0780dbee942dd"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/03_MODEL_ALLOCATION_MATRIX.md",
+      "size_bytes": 8041,
+      "checksum_sha256": "9bafdaebddf922d2"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/04_AGENT_RESPONSIBILITY_MATRIX.md",
+      "size_bytes": 11223,
+      "checksum_sha256": "1caf4a0886422ab5"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/05_PLUGIN_AND_TOOL_INVENTORY.md",
+      "size_bytes": 8860,
+      "checksum_sha256": "c995ea20e106bcf9"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/06_HARNESS_CAPABILITY_MAP.md",
+      "size_bytes": 8113,
+      "checksum_sha256": "d061bf75c8527bca"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/07_GRAPH_ENGINEERING_MAP.md",
+      "size_bytes": 15418,
+      "checksum_sha256": "9984f82a995f8bf9"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/08_RESEARCH_RESOURCE_MAP.md",
+      "size_bytes": 10884,
+      "checksum_sha256": "254ce3407ddc9065"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/09_HARDWARE_AND_COMPUTE_PLAN.md",
+      "size_bytes": 7915,
+      "checksum_sha256": "b607587ab2700df8"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/10_DEVELOPMENT_VS_PRODUCT.md",
+      "size_bytes": 9930,
+      "checksum_sha256": "655eb1d9fedc46fb"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/11_CAPABILITY_REQUIREMENT_MATRIX.csv",
+      "size_bytes": 5282,
+      "checksum_sha256": "dc73383bcc7c3e1b"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/12_INTEGRATION_COSTS.md",
+      "size_bytes": 12212,
+      "checksum_sha256": "309b6f92b2835493"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/13_RESOURCE_RISK_REGISTER.md",
+      "size_bytes": 9612,
+      "checksum_sha256": "445533dc88ba8cff"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/14_PHASE2_RESOURCE_BLUEPRINT.md",
+      "size_bytes": 16930,
+      "checksum_sha256": "b2a8dac3df8f5e30"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/00_EXECUTIVE_RESEARCH_SUMMARY.md",
+      "size_bytes": 12000,
+      "checksum_sha256": "f23bc0878ea0a404"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/01_RESEARCH_BIBLIOGRAPHY.csv",
+      "size_bytes": 3781,
+      "checksum_sha256": "f1f9ed74c8d1dd6e"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/02_REGRESSION_TEST_SELECTION_FOUNDATIONS.md",
+      "size_bytes": 6614,
+      "checksum_sha256": "d1ada670bf82939e"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/03_PYTHON_REGRESSION_SELECTION.md",
+      "size_bytes": 9410,
+      "checksum_sha256": "70f6027d614e92d5"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/04_NAMERTS_DEEP_ANALYSIS.md",
+      "size_bytes": 11105,
+      "checksum_sha256": "439e6a1e8e4c8327"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/05_DYNAMIC_DEPENDENCY_RESEARCH.md",
+      "size_bytes": 6956,
+      "checksum_sha256": "5b924a71847b0ae0"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/06_STATIC_ANALYSIS_RESEARCH.md",
+      "size_bytes": 7145,
+      "checksum_sha256": "9c06a86723903722"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/07_GRAPH_AND_PROGRAM_SLICING_RESEARCH.md",
+      "size_bytes": 12131,
+      "checksum_sha256": "6ecc92d17f042065"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/08_COVERAGE_BASED_SELECTION.md",
+      "size_bytes": 9709,
+      "checksum_sha256": "92a62be02e797c4e"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/09_RISK_AND_SAFETY_MODELS.md",
+      "size_bytes": 9866,
+      "checksum_sha256": "0a49ca0efae0a3c6"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/10_TEST_SCHEDULING_RESEARCH.md",
+      "size_bytes": 8503,
+      "checksum_sha256": "fdcca621fd69e11c"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/11_PRIORITIZATION_VS_SELECTION.md",
+      "size_bytes": 7801,
+      "checksum_sha256": "9c95b0c9255590c4"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/12_EMPIRICAL_EVIDENCE_MATRIX.md",
+      "size_bytes": 10432,
+      "checksum_sha256": "8e3179d2c75e5a81"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/13_REPRODUCIBILITY_AND_LICENSE_AUDIT.md",
+      "size_bytes": 9121,
+      "checksum_sha256": "5d7aba943a7077f4"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/14_RWX_RESEARCH_TRANSFER_MATRIX.csv",
+      "size_bytes": 10524,
+      "checksum_sha256": "7cd53eef8c4f4561"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/15_ENGINEERING_HYPOTHESES.md",
+      "size_bytes": 18750,
+      "checksum_sha256": "9e9846fa29f2411b"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/16_PHASE2_EXPERIMENT_QUEUE.md",
+      "size_bytes": 15728,
+      "checksum_sha256": "c86f2f2cff0dfcbc"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/17_UNRESOLVED_RESEARCH_QUESTIONS.md",
+      "size_bytes": 11397,
+      "checksum_sha256": "258eb0a602ca9235"
+    }
+  ]
+}

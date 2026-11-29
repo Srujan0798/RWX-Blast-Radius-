@@ -1,0 +1,9 @@
+diff --git a/sqlglot/dialects/postgres.py b/sqlglot/dialects/postgres.py
+index 926591784..130d2e503 100644
+--- a/sqlglot/dialects/postgres.py
++++ b/sqlglot/dialects/postgres.py
+@@ -165,3 +165,4 @@ class Postgres(Dialect):
+     Parser = PostgresParser
+ 
+     Generator = PostgresGenerator
++

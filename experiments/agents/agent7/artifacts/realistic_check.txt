@@ -1,0 +1,10 @@
+source_root HEAD: eb11aec4b
+source_root dirty lines: 0
+M01: rc=0 selected=142 failing=2 missed=2
+   MISSED: ['tests/dialects/test_postgres.py::TestPostgres::test_array_offset', 'tests/dialects/test_presto.py::TestPresto::test_presto']
+M03: rc=0 selected=1613 failing=1 missed=0
+M04: rc=0 selected=1529 failing=27 missed=0
+M05: rc=0 selected=1613 failing=119 missed=0
+M11: rc=0 selected=260 failing=1 missed=0
+M13: rc=0 selected=1529 failing=3 missed=0
+M14: rc=0 selected=1438 failing=4 missed=0

@@ -1,0 +1,766 @@
+# BUILDERS BUILDATHON 2026
+# P10 — RWX ADVERSARIAL COUNCIL, RED-TEAM CHALLENGE & ARCHITECTURE STRESS TESTING
+
+PROTOCOL ID: P10
+VERSION: 1.0
+PHASE: Phase 1 — Adversarial Intelligence and Architecture Verification
+TARGET: RWX — BLAST RADIUS
+EXECUTION: Seven independent red-team investigations
+AUTHORITY: Central Protocol Orchestrator
+OUTPUT: Adversarial Architecture Audit and Failure Analysis Dossier
+
+---
+
+# 1. MISSION
+
+We have developed an extensive technical intelligence foundation through P01–P09.
+
+Our proposed engineering architecture combines:
+
+- Python static analysis.
+- AST and symbol intelligence.
+- Permitted baseline coverage.
+- Import and fixture relationships.
+- Graph-based dependency analysis.
+- NameRTS-inspired techniques.
+- Conservative test selection.
+- Uncertainty-aware fallback.
+- Worker scheduling.
+- CPU optimization.
+- Deterministic execution.
+- Automated benchmark validation.
+
+Our development operation additionally uses:
+
+- Multi-model intelligence.
+- Hierarchical agents.
+- Research-paper integration.
+- Specialized skills and tools.
+- Harness engineering.
+- Graph orchestration.
+- Continuous evaluation.
+- Persistent memory.
+- Deterministic control.
+
+We now want to attack this entire design.
+
+You are not here to defend our previous decisions.
+
+You are here to find reasons those decisions might be wrong.
+
+Your primary responsibility is to discover failures before they enter the actual implementation.
+
+Do not reopen track selection.
+
+RWX is our exclusive competition.
+
+Do not implement the product.
+
+---
+
+# 2. ADVERSARIAL GOVERNANCE
+
+Perform the investigation in two stages.
+
+STAGE A — INDEPENDENT RED-TEAM REVIEW
+
+Examine the architecture, scoring assumptions, research, compliance and experiment design independently.
+
+Do not see or copy the preliminary conclusions of other agents.
+
+STAGE B — COUNCIL CHALLENGE
+
+Once the independent reports are complete, exchange and challenge the conclusions.
+
+For every major disagreement:
+
+1. State the claim.
+2. State the counterargument.
+3. Identify the supporting evidence.
+4. Determine what can be verified.
+5. Identify the required experiment.
+6. Record the unresolved uncertainty.
+7. Recommend a decision.
+
+Do not use simple majority voting.
+
+An argument supported by an official rule or reproducible experiment takes precedence over unsupported consensus.
+
+---
+
+# 3. OFFICIAL COMPETITION COMPLIANCE ATTACK
+
+Start by auditing the proposed architecture against official rules.
+
+Official challenge:
+https://www.joinbuilders.org/buildathon/tracks/blast-radius
+
+Official scoring:
+https://www.joinbuilders.org/buildathon/tracks/blast-radius/files/SCORING.md?inline=1
+
+Investigate:
+
+- Input contract.
+- Output contract.
+- Worker constraints.
+- Runtime limits.
+- CPU limits.
+- Memory limits.
+- Repository size.
+- Build restrictions.
+- Network restrictions.
+- Filesystem restrictions.
+- User permissions.
+- Process limits.
+- Public repository requirements.
+- Licensing.
+- Submission procedure.
+
+For each architectural component ask:
+
+1. Is it permitted?
+2. Is it required?
+3. Is it available during build time?
+4. Is it available during runtime?
+5. Does it rely on network access?
+6. Does it rely on unavailable packages?
+7. Does it require prohibited information?
+8. Does it create a disqualification risk?
+
+Produce a compliance matrix.
+
+Never assume that a general research technique is automatically legal under the competition rules.
+
+---
+
+# 4. ADVERSARIAL ATTACK A — MISSED FAILING TESTS
+
+This is the highest-consequence failure category.
+
+The official score imposes a 300-second penalty for a commit that omits even one failing test.
+
+Attempt to identify every plausible reason that the proposed selection architecture could omit a failing test.
+
+Investigate:
+
+- File-level dependency misses.
+- Incomplete import relationships.
+- Unresolved names.
+- Dynamic attribute access.
+- Reflection.
+- Decorators.
+- Inheritance.
+- Monkey patching.
+- Shared variables.
+- Global state.
+- Import-time effects.
+- Dynamic imports.
+- Runtime dispatch.
+- Test fixtures.
+- Indirect calls.
+- Cross-module dependencies.
+- Multiple changed files.
+- Renamed files.
+- Deleted files.
+- Transitive dependencies.
+- External configuration.
+- Unrecognized patch structures.
+
+For every failure scenario specify:
+
+- Trigger.
+- Why the architecture misses it.
+- Which component should detect it.
+- Whether detection is possible from permitted information.
+- Required conservative fallback.
+- Validation experiment.
+
+Distinguish:
+- A demonstrated false negative.
+- A theoretically possible false negative.
+- An unknown dependency.
+- A deliberately unsupported case.
+
+Do not pretend static analysis is complete when it is not.
+
+---
+
+# 5. ADVERSARIAL ATTACK B — PYTHON STATIC ANALYSIS
+
+Challenge every proposed static-analysis assumption.
+
+Investigate:
+
+### Parsing problems
+- Syntax changes.
+- Incomplete fragments.
+- Multiline constructs.
+- Decorator changes.
+- Type annotations.
+- Nested definitions.
+- Async functions.
+- Imports inside functions.
+- Relative imports.
+
+### Binding problems
+- Shadowed variables.
+- Different scopes.
+- Aliases.
+- Re-exports.
+- Wildcard imports.
+- Conditional definitions.
+- Dynamic assignment.
+- Class attributes.
+- Inherited members.
+
+### Runtime problems
+- Dynamic imports.
+- getattr and setattr.
+- Monkey patching.
+- Reflection.
+- Dynamic dispatch.
+- Callbacks.
+- Descriptor behaviour.
+- Shared mutable state.
+
+Determine which methods are safe, approximate or fundamentally limited under static analysis alone.
+
+Challenge the suitability of NameRTS-style analysis for the pinned sqlglot codebase.
+
+Do not automatically accept the research paper's reported safety results as an RWX guarantee.
+
+---
+
+# 6. ADVERSARIAL ATTACK C — GRAPH ENGINEERING
+
+Attempt to break the proposed dependency graph.
+
+Investigate:
+
+- Missing nodes.
+- Missing edges.
+- Incorrect edge directions.
+- Overly broad edges.
+- Incomplete transitive closure.
+- Cycles.
+- Re-export chains.
+- Multiple aliases.
+- Duplicate symbols.
+- Ambiguous ownership.
+- Shared fixtures.
+- Stale metadata.
+- Cross-module references.
+- Graph initialization overhead.
+
+Test the conceptual behaviour of:
+
+- File graphs.
+- Import graphs.
+- Symbol graphs.
+- Name graphs.
+- Coverage graphs.
+- Fixture graphs.
+- Combined dependency graphs.
+
+Identify cases where merging multiple graphs increases false positives or false negatives.
+
+Investigate whether the proposed propagation algorithm could:
+
+1. Stop too early.
+2. Expand too far.
+3. Prune an essential relationship.
+4. Become computationally expensive.
+5. Consume excessive memory.
+
+Recommend a simpler representation wherever it is safer or faster.
+
+---
+
+# 7. ADVERSARIAL ATTACK D — COVERAGE AND DEPENDENCY RELIABILITY
+
+Challenge the use of baseline coverage.
+
+Investigate:
+
+- A test covering multiple modules.
+- A test reaching shared functions.
+- A test importing a module without executing every function.
+- Different execution paths through the same function.
+- Conditional coverage.
+- Missing coverage records.
+- Fixtures that access changed code indirectly.
+- Tests whose dependencies are created dynamically.
+- Test files with setup or teardown side effects.
+
+Determine what coverage proves and what it does not prove.
+
+Distinguish:
+- Execution evidence.
+- Static dependency evidence.
+- Semantic dependence.
+- Actual failure causation.
+
+Investigate whether coverage and static analysis complement one another or introduce overlapping and redundant relationships.
+
+---
+
+# 8. ADVERSARIAL ATTACK E — SCORING AND MATHEMATICAL OPTIMIZATION
+
+Independently reconstruct the official scoring equation.
+
+Attack all optimization assumptions.
+
+Investigate:
+
+### Selection
+- Selecting too few tests.
+- Selecting too many tests.
+- Full-suite fallback.
+- Conservative expansion.
+- Uncertainty thresholds.
+- Incorrect test durations.
+
+### Scheduling
+- Eight workers being slower than fewer workers.
+- Startup overhead.
+- Unequal test durations.
+- Load imbalance.
+- CPU contention.
+- Worker scheduling overhead.
+- Large and tiny test sets.
+
+### CPU
+- Graph construction.
+- Parsing overhead.
+- Python startup.
+- Serialization.
+- Caching.
+- Multiprocessing.
+- Initialization.
+
+Identify scenarios in which our optimization could reduce simulated test time but increase the actual official score.
+
+Identify incorrect assumptions in the proposed mathematical model.
+
+Do not substitute wall-clock measurements for the official cost formula.
+
+---
+
+# 9. ADVERSARIAL ATTACK F — UNSEEN-CHANGE GENERALIZATION
+
+The final evaluation includes unseen changes.
+
+Challenge whether the architecture generalizes beyond the 30 sample commits.
+
+Construct a catalogue of structural change scenarios:
+
+- Function implementation change.
+- Function signature change.
+- Class method change.
+- Inheritance modification.
+- Import modification.
+- Shared variable modification.
+- Global-state modification.
+- Multiple-file change.
+- Module addition.
+- Module deletion.
+- Rename.
+- Refactor.
+- Cross-module dependency.
+- Changes involving decorators.
+- Dynamically resolved references.
+- Changes outside known coverage paths.
+
+For every scenario determine:
+
+- Required information.
+- Expected architecture behaviour.
+- Likely blind spots.
+- Whether a conservative fallback is necessary.
+- How to test generalization lawfully.
+
+Do not attempt to derive or store hidden patch-to-failing-test answers.
+
+The purpose is to stress-test general structural reasoning.
+
+---
+
+# 10. ADVERSARIAL ATTACK G — CPU, MEMORY AND RUNTIME
+
+Assume the proposed architecture performs worse than expected.
+
+Identify why.
+
+Attack:
+
+- Repository size.
+- Python interpreter overhead.
+- AST parsing cost.
+- Graph construction cost.
+- Memory duplication.
+- Large coverage indexes.
+- Data serialization.
+- Excessive process creation.
+- Multiprocessing overhead.
+- Excessive worker count.
+- Initialization.
+- Dependency loading.
+- Output generation.
+
+Respect the official two-CPU and 4 GB runtime environment.
+
+Investigate the three-minute practice and 4.5-minute final runtime limits.
+
+Develop:
+- Worst-case scenarios.
+- Resource budgets.
+- Failure thresholds.
+- Simplification opportunities.
+- Safe fallback behaviour.
+
+Do not invent memory or runtime numbers.
+
+Identify what must be measured in Phase 2.
+
+---
+
+# 11. ADVERSARIAL ATTACK H — PRODUCT AND DEVELOPMENT BOUNDARY
+
+Challenge our use of agentic intelligence.
+
+We operate with:
+
+- Council of Kangs.
+- Hierarchical multi-agent orchestration.
+- Research integration.
+- Specialized skills and plugins.
+- Harness engineering.
+- Graph engineering.
+- Dual-layer integration.
+- Persistent memory.
+- Deterministic orchestration.
+
+Investigate potential failure modes:
+
+- Excessive agent coordination.
+- Contradictory implementations.
+- Context loss.
+- Incorrect model routing.
+- Stale memory.
+- Tool permission errors.
+- Skill incompatibility.
+- Duplicate implementation.
+- Uncontrolled recursive delegation.
+- Agent-produced code that passes superficial review but fails tests.
+- Integration conflicts.
+- Overengineered infrastructure.
+
+Determine which systems are genuinely useful and which add unnecessary complexity.
+
+Challenge the assumption that every available high-tier model should be invoked for every task.
+
+Define the minimum effective agentic system required for the deadline.
+
+Keep development-time and product-time systems strictly separated.
+
+---
+
+# 12. ADVERSARIAL ATTACK I — LICENSE AND SOURCE COMPLIANCE
+
+Investigate:
+
+- Research repository licenses.
+- Third-party dependency licenses.
+- Copied source code.
+- Algorithmic reimplementation.
+- Attribution.
+- MIT release requirements.
+- Public code availability.
+- Reproducible builds.
+
+Check every proposed external implementation.
+
+A paper's algorithm description and its repository's source code do not have identical reuse requirements.
+
+Never assume third-party dependencies can simply be redistributed under MIT.
+
+Identify any incompatible or unclear licenses.
+
+---
+
+# 13. FAILURE MODE AND EFFECT ANALYSIS
+
+Create a formal FMEA register.
+
+Required columns:
+
+- Failure ID.
+- Failure description.
+- Trigger.
+- Affected component.
+- Cause.
+- Detection method.
+- Consequence.
+- Probability assessment.
+- Severity.
+- Detection difficulty.
+- Risk classification.
+- Mitigation.
+- Validation experiment.
+- Residual uncertainty.
+
+Use qualitative probability levels where real probabilities are unavailable.
+
+Prioritize high-consequence failures, especially missed failing tests and disqualification risks.
+
+Do not invent numerical occurrence probabilities.
+
+---
+
+# 14. ADVERSARIAL EXPERIMENT CATALOGUE
+
+Create experiments that attempt to disprove the proposed architecture.
+
+Include:
+
+A. Static-analysis blind-spot experiments.
+
+B. Graph relationship failures.
+
+C. Coverage relationship failures.
+
+D. Dynamic Python cases.
+
+E. Multiple-file and renamed-file changes.
+
+F. Selection safety cases.
+
+G. Worker imbalance cases.
+
+H. CPU and memory stress cases.
+
+I. Malformed patch cases.
+
+J. Output-contract failures.
+
+K. Reproducibility failures.
+
+L. Unseen-category generalization cases.
+
+For each provide:
+
+- Experiment ID.
+- Attack objective.
+- Input characteristics.
+- Expected vulnerability.
+- Detection method.
+- Official compliance status.
+- Success condition for the attack.
+- Required architecture correction.
+
+Label unexecuted scenarios as planned experiments.
+
+---
+
+# 15. ARCHITECTURE CHALLENGE
+
+Independently assess:
+
+PRIMARY ARCHITECTURE:
+The proposed full-featured RWX design from P08.
+
+BACKUP ARCHITECTURE:
+The simpler and more conservative alternative.
+
+Try to establish:
+
+1. Is the primary architecture unnecessarily complex?
+2. Can a simpler system score better?
+3. Does additional analysis actually reduce test execution?
+4. Is the safety mechanism sufficiently conservative?
+5. Is NameRTS-inspired analysis worth the additional work?
+6. Is the graph representation justified?
+7. Is a combined graph superior to separate indexes?
+8. Is adaptive worker scheduling worthwhile?
+9. Does the architecture fit the deadline?
+10. Could an apparently less sophisticated competitor outperform us?
+
+Provide a direct recommendation:
+
+KEEP PRIMARY
+MODIFY PRIMARY
+SIMPLIFY PRIMARY
+USE BACKUP
+REJECT BOTH
+
+Support the decision with evidence.
+
+---
+
+# 16. COUNCIL DISAGREEMENT RESOLUTION
+
+After all seven agents complete their independent reviews, exchange the reports.
+
+Every agent must challenge at least:
+
+- Two important conclusions from another agent.
+- One significant architectural assumption.
+- One safety or compliance claim.
+
+Create a disagreement register.
+
+For each disagreement:
+
+- Original claim.
+- Counterclaim.
+- Source evidence.
+- Technical reasoning.
+- Necessary experiment.
+- Final status.
+- Recommended action.
+
+Unresolved disagreements must remain documented.
+
+Do not force artificial consensus.
+
+---
+
+# 17. FINAL ADVERSARIAL VERDICT
+
+Provide three outputs.
+
+### A. SURVIVING ARCHITECTURE
+
+The architecture that remains defensible after adversarial examination.
+
+### B. REQUIRED CORRECTIONS
+
+Every component requiring alteration, simplification or additional safeguards.
+
+### C. PROHIBITED OR REJECTED DESIGN ELEMENTS
+
+Every approach that should not enter Phase 2 because of:
+- Compliance violations.
+- Excessive risk.
+- Weak evidence.
+- Unnecessary complexity.
+- Unacceptable runtime cost.
+- Poor generalization.
+
+Your final verdict must prioritize actual competition performance over architectural sophistication.
+
+---
+
+# 18. DOSSIER UPDATE
+
+Continue P01–P09.
+
+Add:
+
+16_RWX_ADVERSARIAL_AND_RED_TEAM/
+│
+├── 00_EXECUTIVE_RED_TEAM_SUMMARY.md
+├── 01_OFFICIAL_COMPLIANCE_ATTACK.md
+├── 02_MISSED_TEST_FAILURE_CATALOGUE.md
+├── 03_PYTHON_STATIC_ANALYSIS_FAILURES.md
+├── 04_GRAPH_ENGINEERING_FAILURES.md
+├── 05_COVERAGE_AND_DEPENDENCY_FAILURES.md
+├── 06_SCORING_AND_OPTIMIZATION_ATTACK.md
+├── 07_UNSEEN_CHANGE_GENERALIZATION.md
+├── 08_CPU_MEMORY_AND_RUNTIME_FAILURES.md
+├── 09_AGENTIC_SYSTEM_FAILURES.md
+├── 10_LICENSE_AND_SOURCE_AUDIT.md
+├── 11_FMEA_REGISTER.csv
+├── 12_ADVERSARIAL_EXPERIMENTS.md
+├── 13_PRIMARY_VS_BACKUP_CHALLENGE.md
+├── 14_COUNCIL_DISAGREEMENT_REGISTER.md
+├── 15_ARCHITECTURE_CORRECTIONS.md
+└── 16_FINAL_RED_TEAM_VERDICT.md
+
+Update:
+- README.md
+- SOURCE_REGISTER.csv
+- DECISIONS.md
+- RISKS.md
+- EXECUTION_HISTORY.md
+- MANIFEST.json
+
+Preserve all previous protocols.
+
+---
+
+# 19. EVIDENCE RULES
+
+Use:
+
+VERIFIED FAILURE:
+Reproduced through an actual experiment.
+
+SPECIFICATION VIOLATION:
+Directly conflicts with official rules.
+
+HIGH-CONFIDENCE RISK:
+Supported by technical evidence but not yet reproduced.
+
+THEORETICAL FAILURE:
+A plausible failure mechanism requiring testing.
+
+UNKNOWN:
+Insufficient evidence.
+
+RESOLVED:
+Corrected and verified.
+
+Do not describe a theoretical attack as an executed attack.
+
+Do not fabricate probability estimates.
+
+Do not conceal unresolved risks.
+
+---
+
+# 20. ACCEPTANCE GATE
+
+P10 is complete only when:
+
+- Every major architectural component has been challenged.
+- Selection safety has been attacked.
+- Static-analysis blind spots are documented.
+- Graph assumptions are examined.
+- Coverage limitations are understood.
+- Scoring and scheduling mathematics are rechecked.
+- Unseen-change generalization risks are documented.
+- Runtime and CPU risks are examined.
+- Agentic coordination risks are identified.
+- Licensing and compliance are checked.
+- The primary and backup architectures are challenged.
+- At least two peer conclusions are challenged by each agent.
+- A formal FMEA is produced.
+- Required architecture corrections are documented.
+- The final red-team verdict is explicit.
+
+---
+
+# FINAL DIRECTIVE
+
+Your role is to break our engineering assumptions before the competition evaluator does.
+
+Do not praise the previous architecture.
+
+Do not preserve an algorithm simply because significant research went into it.
+
+Do not protect an agent's contribution.
+
+Do not confuse sophisticated design with reliable performance.
+
+A simpler, safer, faster architecture is preferable to an elaborate system that fails on an unseen commit.
+
+Identify the weaknesses.
+
+Prove what can be proven.
+
+Design experiments for what remains uncertain.
+
+Recommend what must change.
+
+P10 begins now.

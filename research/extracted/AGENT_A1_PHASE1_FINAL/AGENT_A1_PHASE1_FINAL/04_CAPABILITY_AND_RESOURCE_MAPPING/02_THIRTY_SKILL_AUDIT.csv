@@ -1,0 +1,31 @@
+id,skill_name,source_url,functionality,availability_status,environment,relevant_agent,rwx_responsibility,integration_cost,verdict
+1,Superpowers,https://github.com/obra/superpowers,"Spec, TDD, debugging & review workflow",PUBLICLY AVAILABLE,Claude Code/Codex,Senior & Execution,Enforce TDD & spec-first selector modules,Low,RECOMMENDED (Activate)
+2,Matt Pocock Skills,https://github.com/mattpocock/skills,"grill-me, tdd, two-axis code-review",PUBLICLY AVAILABLE,Claude Code,Adversarial Reviewer,Challenge unsafe test-pruning assumptions,Low,RECOMMENDED (Activate)
+3,ECC,https://github.com/affaan-m/ecc,Harness performance rules & hooks,PUBLICLY AVAILABLE,Claude Code,Harness Engineer,Tune hook latency & subagent rules,Med,RECOMMENDED (Adapt)
+4,Karpathy Skills,https://github.com/multica-ai/andrej-karpathy-skills,Minimalist CLAUDE.md coding discipline,PUBLICLY AVAILABLE,Claude Code,Execution Tier,Prevent over-engineered selector abstractions,Low,RECOMMENDED (Adapt)
+5,Ponytail,https://github.com/DietrichGebert/ponytail,Minimal-diff & bloat-prevention discipline,PUBLICLY AVAILABLE,Portable,Execution Tier,Keep selector & Dockerfile <20 MB and clean,Low,RECOMMENDED (Activate)
+6,Agent Skills,https://github.com/addyosmani/agent-skills,24 SDLC engineering skills,PUBLICLY AVAILABLE,Multi-agent,Execution Tier,Selective testing/refactoring patterns,Med,RECOMMENDED (Adapt)
+7,REA,UNTESTED,Research/engineering assistant pattern,UNTESTED,Unknown,None,Overlaps Superpowers/Research Lead,Med,REJECTED
+8,Graphify,https://github.com/Graphify-Labs/graphify,Codebase-to-knowledge-graph query hooks,PUBLICLY AVAILABLE,Claude Code/CLI,Graph Engineer,Query sqlglot relationships without raw file reads,Low,RECOMMENDED (Activate)
+9,Agent Reach,https://github.com/Panniantong/agent-reach,Zero-API social/web CLI scraper,PUBLICLY AVAILABLE,CLI,None,Not needed after Phase 1 online collection,Med,REJECTED
+10,Understand Anything,https://github.com/Egonex-AI/Understand-Anything,Interactive codebase graph explorer,PUBLICLY AVAILABLE,Multi-IDE,Graph Engineer,Secondary visual inspection of sqlglot modules,Med,RECOMMENDED (Adapt)
+11,Career Ops,UNTESTED,Job search automation,UNTESTED,Unknown,None,Irrelevant to RWX,—,REJECTED
+12,Last 30 Days,UNTESTED,Recent social/news digest,UNTESTED,Unknown,None,Irrelevant to RWX,—,REJECTED
+13,gstack,https://github.com/garrytan/gstack,Opinionated Claude Code workflow & telemetry,PUBLICLY AVAILABLE,Claude Code,Harness Engineer,Borrow telemetry/review patterns selectively,Med,RECOMMENDED (Adapt)
+14,Caveman,https://github.com/JuliusBrussee/caveman,Cuts ~65% output tokens preserving code,PUBLICLY AVAILABLE,Claude Code/CLI,All Subagents,Reduce subagent token burn & latency,Low,RECOMMENDED (Activate)
+15,Claude-Mem,https://github.com/thedotmack/claude-mem,SQLite persistent cross-session memory,PUBLICLY AVAILABLE,Claude Code/MCP,Chief Architect,Preserve benchmark & bug-fix context across sessions,Low,RECOMMENDED (Activate)
+16,Headroom,https://github.com/headroomlabs-ai/headroom,Compresses tool outputs/logs 21-57% (90% JSON),PUBLICLY AVAILABLE,Python/Proxy/CLI,Benchmark Ops,Compress verbose pytest/coverage outputs,Low,RECOMMENDED (Activate)
+17,GSD,https://github.com/gsd-build/get-shit-done,Spec-driven context engineering,PUBLICLY AVAILABLE,Claude Code,Chief Architect,Structure Phase 2 execution specs,Low,RECOMMENDED (Adapt)
+18,BMAD Method,https://github.com/bmad-code-org/bmad-method,Heavy enterprise agile multi-persona framework,PUBLICLY AVAILABLE,Multi-agent,None,Too heavy for 30-hour sprint,High,REJECTED
+19,UI UX Pro Max,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill,Frontend UI/UX design system,PUBLICLY AVAILABLE,Frontend,None,No UI in RWX Blast Radius,—,REJECTED
+20,Taste,https://github.com/Leonxlnx/taste-skill,Frontend aesthetic styling,PUBLICLY AVAILABLE,Frontend,None,No UI in RWX Blast Radius,—,REJECTED
+21,Archify,UNTESTED,Visual architecture/UI styling,UNTESTED,Unknown,None,Irrelevant to RWX,—,REJECTED
+22,Impeccable,UNTESTED,Frontend design workflow,UNTESTED,Unknown,None,Irrelevant to RWX,—,REJECTED
+23,PPT Master,UNTESTED,Slide deck generation,UNTESTED,Unknown,None,No slides judged in RWX,—,REJECTED
+24,Diagram Design,UNTESTED,Presentation diagramming,UNTESTED,Unknown,None,Irrelevant to RWX,—,REJECTED
+25,Anthropic Skills,https://github.com/anthropics/skills,Official reference skills & skill-creator,PUBLICLY AVAILABLE,Claude Code,Harness Engineer,Reference patterns for custom RWX skill,Low,RECOMMENDED (Activate)
+26,OpenMontage,UNTESTED,Programmatic video editing,UNTESTED,Unknown,None,Irrelevant to RWX ($100 side video optional),—,REJECTED
+27,HyperFrames,UNTESTED,Video frame rendering,UNTESTED,Unknown,None,Irrelevant to RWX,—,REJECTED
+28,Humanizer,UNTESTED,Prose humanization rewriter,UNTESTED,Unknown,None,Irrelevant to code/test selection,—,REJECTED
+29,I Have ADHD,UNTESTED,Personal focus assistant,UNTESTED,Unknown,None,Irrelevant to engineering pipeline,—,REJECTED
+30,Marketing Skills,https://github.com/coreyhaines31/marketingskills,"Copywriting, SEO & conversion",PUBLICLY AVAILABLE,Marketing,None,Irrelevant to RWX,—,REJECTED

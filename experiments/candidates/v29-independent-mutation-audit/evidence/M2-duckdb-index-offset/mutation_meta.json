@@ -1,0 +1,14 @@
+{
+  "id": "M2-duckdb-index-offset",
+  "kind": "literal-constant",
+  "symbol": "DuckDB.INDEX_OFFSET",
+  "file": "sqlglot/dialects/duckdb.py",
+  "rationale": "Class-level int constant; shifts array bracket offsets parsed/generated for DuckDB.",
+  "pinned_commit": "eb11aec4be8cb2122afe713a4816662c3f0fb2fa",
+  "worktree": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v29-independent-mutation-audit/worktrees/M2-duckdb-index-offset",
+  "patch_path": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v29-independent-mutation-audit/evidence/M2-duckdb-index-offset/mutation.patch",
+  "patch_sha256": "5d94067a290d771ee3517134a1b100e2575c3fd2f01e996b7c222d188989e53d",
+  "git_status": [
+    " M sqlglot/dialects/duckdb.py"
+  ]
+}

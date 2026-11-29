@@ -1,0 +1,13 @@
+diff --git a/sqlglot/dialects/duckdb.py b/sqlglot/dialects/duckdb.py
+index 9b28e54e7..db525dfed 100644
+--- a/sqlglot/dialects/duckdb.py
++++ b/sqlglot/dialects/duckdb.py
+@@ -18,7 +18,7 @@ from sqlglot.typing.duckdb import EXPRESSION_METADATA
+ class DuckDB(Dialect):
+     NULL_ORDERING = "nulls_are_last"
+     SUPPORTS_USER_DEFINED_TYPES = True
+-    INDEX_OFFSET = 1
++    INDEX_OFFSET = 2
+     CONCAT_COALESCE = True
+     CONCAT_WS_COALESCE = True
+     SUPPORTS_ORDER_BY_ALL = True

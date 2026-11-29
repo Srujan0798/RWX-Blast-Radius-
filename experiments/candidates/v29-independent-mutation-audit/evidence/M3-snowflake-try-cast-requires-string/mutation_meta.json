@@ -1,0 +1,14 @@
+{
+  "id": "M3-snowflake-try-cast-requires-string",
+  "kind": "literal-constant",
+  "symbol": "Snowflake.TRY_CAST_REQUIRES_STRING",
+  "file": "sqlglot/dialects/snowflake.py",
+  "rationale": "Class-level bool constant; changes TRY_CAST parsing/generation for Snowflake.",
+  "pinned_commit": "eb11aec4be8cb2122afe713a4816662c3f0fb2fa",
+  "worktree": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v29-independent-mutation-audit/worktrees/M3-snowflake-try-cast-requires-string",
+  "patch_path": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v29-independent-mutation-audit/evidence/M3-snowflake-try-cast-requires-string/mutation.patch",
+  "patch_sha256": "f62cc26a74703f32b5b4982f9a4f73507b2a1ea9250cce6ca0923792733cce00",
+  "git_status": [
+    " M sqlglot/dialects/snowflake.py"
+  ]
+}

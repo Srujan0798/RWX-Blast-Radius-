@@ -1,0 +1,9 @@
+Claim_ID,Category,Claim,Evidence_Class,Source_Ref,Retrieval_Date_IST,Phase2_Action
+EV-01,Official Rules,MIT License + <=20MB repo + 0-network + 2CPU/4GB + 3m/4.5m runtime + <=8 workers + <=2MB stdout,VERIFIED FACT,SRC-01/SRC-02,2026-11-21T11:40+05:30,Enforce in Gate 1 & Gate 2
+EV-02,Scoring Math,Score = busiest_worker_test_s + 2*num_workers + 300*missed_commit + cpu_s (middle of 3 runs rounded 0.1s),VERIFIED FACT,SRC-02,2026-11-21T11:40+05:30,Verify exact rounding in SCORING.md
+EV-03,Official Baseline,Starter baseline = 1614.1 simulated seconds (all tests on 3 workers); sqlglot@eb11aec,VERIFIED FACT,SRC-02/SRC-14,2026-11-21T13:33+05:30,Reproduce in EXP-A01
+EV-04,Leaderboard,141-team median 246.40s (11:40 IST); Top-5 moved to 136.1s-151.5s (15:02 IST); 0 public repos,VERIFIED FACT,SRC-02/SRC-05/SRC-15,2026-11-21T15:02+05:30,Target <140s with 0 misses
+EV-05,Research,NameRTS (arXiv:2605.25356v1) 69.90% skip & 99.6% safety; ZJU-CTAG/NameRTS is Apache-2.0,VERIFIED FACT,SRC-16/SRC-17,2026-11-21T16:37+05:30,Clean-room MIT only if EXP-03 passes
+EV-06,Research,PyCG fails 11/50 projects & 49% dynamic recall; Graham LPT 4/3-1/3k bound; ISSTA 2024 TCP rejected,RESEARCH-SUPPORTED,P05 Dossier,2026-11-21T16:37+05:30,Use LPT+1-Swap; reject standalone AST/TCP
+EV-07,Architecture,Enclosing-function coverage + Import/Fixture + 4-Tier Guard + k* LPT (Hardened Hybrid 1) beats baseline safely,HYPOTHESIS,P08/P10,2026-11-21T19:13+05:30,Validate in EXP-02
+EV-08,Starter Internals,Exact tests.json keys & SCORING.md cpu_s/rounding implementation,UNRESOLVED,SRC-06/SRC-07,2026-11-21T13:18+05:30,Inspect in T01

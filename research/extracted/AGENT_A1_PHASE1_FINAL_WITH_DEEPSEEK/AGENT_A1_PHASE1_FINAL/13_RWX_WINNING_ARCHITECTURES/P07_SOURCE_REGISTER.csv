@@ -1,0 +1,11 @@
+source_id,title,url,category,retrieved_date,claim_supported,verification
+P07S01,RWX Blast Radius official challenge,https://www.joinbuilders.org/buildathon/tracks/blast-radius,Official challenge,2026-11-21,"Scoring, allowed maps, environment and constraints",Verified
+P07S02,RWX SCORING.md,https://www.joinbuilders.org/buildathon/tracks/blast-radius/files/SCORING.md?inline=1,Official scoring,2026-11-21,"Exact cost formula, validation, CPU and median semantics",Verified
+P07S03,NameRTS paper,https://arxiv.org/abs/2605.25356,Academic preprint,2026-11-21,"Python name-element graph, pruning and reported results",Verified from paper text
+P07S04,NameRTS repository,https://github.com/ZJU-CTAG/NameRTS,Research implementation,2026-11-21,Implementation architecture and license follow-up,Public repository; not locally executed
+P07S05,Rothermel & Harrold 1997,https://doi.org/10.1145/248233.248262,Peer-reviewed paper,2026-11-21,Safe regression-test selection foundations,Verified bibliographic record
+P07S06,Yoo & Harman 2012,https://doi.org/10.1002/stvr.430,Survey,2026-11-21,"Distinguish minimization, selection and prioritization",Verified bibliographic record
+P07S07,Ekstazi ISSTA 2015,https://doi.org/10.1145/2771783.2771784,Peer-reviewed paper,2026-11-21,Dynamic file dependency RTS,Verified paper metadata/abstract
+P07S08,PyCG paper,https://arxiv.org/abs/2103.00587,Research preprint,2026-11-21,Static Python call graph capability and recall limits,Verified from paper text
+P07S09,Coverage.py contexts,https://coverage.readthedocs.io/en/7.14.3/contexts.html,Official tool documentation,2026-11-21,Per-test dynamic coverage contexts,Verified
+P07S10,pytest-cov contexts,https://pytest-cov.readthedocs.io/en/latest/contexts.html,Official tool documentation,2026-11-21,--cov-context=test behavior,Verified

@@ -1,0 +1,14 @@
+flowchart TD
+  PATCH[Patch] --> MAP[Changed line / element mapping]
+  MAP --> COV[Per-test coverage lookup]
+  MAP --> NAM[Static name graph reachability]
+  MAP --> IMP[Import dependency lookup]
+  MAP --> FIX[Fixture lookup]
+  MAP --> FILE[File-level fallback]
+  COV --> UNION[Union all positive evidence]
+  NAM --> UNION
+  IMP --> UNION
+  FIX --> UNION
+  FILE --> UNION
+  UNION --> UNC[Uncertainty controller]
+  UNC --> SET[Validated selected set]

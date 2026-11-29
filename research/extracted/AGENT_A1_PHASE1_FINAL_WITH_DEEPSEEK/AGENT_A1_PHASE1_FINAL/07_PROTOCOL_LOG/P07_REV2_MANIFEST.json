@@ -1,0 +1,808 @@
+{
+  "agent_id": "AGENT_01",
+  "specialization": "Independent Competition Selector & Strategic Analyst",
+  "phase": "Phase 1 \u2014 Online Intelligence Collection",
+  "protocol": "P07 v2",
+  "target": "RWX \u2014 Blast Radius",
+  "created_date": "2026-11-21",
+  "status": "Architecture design complete; no product implementation or benchmark execution",
+  "preserved_prior_p07_v1": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/",
+  "files": [
+    {
+      "path": "00_AGENT_PROFILE/IDENTITY.md",
+      "size_bytes": 1328,
+      "sha256": "2d5bee2787e3089300dcba4dbb62fdf270c2b86f52e34bd7f39415d09e384888"
+    },
+    {
+      "path": "00_AGENT_PROFILE/RESEARCH_CHARTER.md",
+      "size_bytes": 1600,
+      "sha256": "8969f80e34651fdf297afaf9553230f0b4dfe7650f38dbd78bae4059d2bd3dda"
+    },
+    {
+      "path": "00_AGENT_PROFILE/RESPONSIBILITIES.md",
+      "size_bytes": 2847,
+      "sha256": "0098dc11c31e0322cd87a22711d5774d3823f01645563380e8d6436f666cd02a"
+    },
+    {
+      "path": "01_OFFICIAL_SOURCES/SOURCE_REGISTER.csv",
+      "size_bytes": 25107,
+      "sha256": "9eaaa1129464ed79bd8019a2588b1fd8a359d1e33c9eedc5989e14fd288543f0"
+    },
+    {
+      "path": "01_OFFICIAL_SOURCES/SOURCE_VALIDATION.md",
+      "size_bytes": 2716,
+      "sha256": "7a84173229fe6f60f984eda890cf222292403ce198cd34bafd3c9653bdf3446b"
+    },
+    {
+      "path": "02_CAPABILITY_CONTEXT/HARDWARE_CONTEXT.md",
+      "size_bytes": 1529,
+      "sha256": "380cbcef5819840b1630cf320c1ae05afdb355adcbf019459cdaeca2c5e7f58a"
+    },
+    {
+      "path": "02_CAPABILITY_CONTEXT/NINE_PART_ARCHITECTURE.md",
+      "size_bytes": 3184,
+      "sha256": "f941380669428bd5b74d4191a84cfa8cefc594d2323c1b911a855083a9c38ac8"
+    },
+    {
+      "path": "02_CAPABILITY_CONTEXT/RELEVANT_SKILLS.md",
+      "size_bytes": 5519,
+      "sha256": "607272a405523541ac4da697d360d3ecc22daadb267747771173c690a2d586c2"
+    },
+    {
+      "path": "03_RESEARCH_METHODOLOGY/EVIDENCE_STANDARD.md",
+      "size_bytes": 1675,
+      "sha256": "690e3057a1bf709b6fb2b55cbda8d009c189726c9b4b8fe0c5a784c455540ab6"
+    },
+    {
+      "path": "03_RESEARCH_METHODOLOGY/RESEARCH_PLAN.md",
+      "size_bytes": 2693,
+      "sha256": "be5bbed809f10fa51617286cda6f7fd9480207c8ba4c90ea12689ce9ce291420"
+    },
+    {
+      "path": "03_RESEARCH_METHODOLOGY/VERIFICATION_RULES.md",
+      "size_bytes": 2260,
+      "sha256": "823c1a9ff865d55fb15659e34f9498d915566d650995002d609a129cd0fb21b4"
+    },
+    {
+      "path": "04_INTELLIGENCE_RECORDS/P01_INITIAL_OBSERVATIONS.md",
+      "size_bytes": 3963,
+      "sha256": "d220708f32975c71a1d0fdbba21ab394089c78e95ba521d020d63370cb30310d"
+    },
+    {
+      "path": "05_DECISION_LEDGER/DECISIONS.md",
+      "size_bytes": 10582,
+      "sha256": "7bcf52c4accafed9a670e5641201dc005584dbe4cd22dcb90c865da9461231e8"
+    },
+    {
+      "path": "06_RISK_REGISTER/RISKS.md",
+      "size_bytes": 12374,
+      "sha256": "ccd7de7ce73bd2e7699946969ab8d2bfa4cd763bef59362517e5c3e0f032b9b5"
+    },
+    {
+      "path": "07_PROTOCOL_LOG/EXECUTION_HISTORY.md",
+      "size_bytes": 9219,
+      "sha256": "d0e834f690c4c4f125ee740dfd1ff12c5243d6aa1796aa04cd1a0cea0565ed71"
+    },
+    {
+      "path": "07_PROTOCOL_LOG/P05_MANIFEST_SNAPSHOT.json",
+      "size_bytes": 16013,
+      "sha256": "d9cd1a0923cdf0cf7ebdaf74c9526260d0639a0365c08e3230b8ae134c9bf10d"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/00_EXECUTIVE_SUMMARY.md",
+      "size_bytes": 6687,
+      "sha256": "69a97c8973c2a947f2de2bb612e684e4bf11eb10091f06c11925ff8a2e170932"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/01_COMPETITION_WIDE_RULES.md",
+      "size_bytes": 5088,
+      "sha256": "9adf245e1433a884779d0dc5a395e5cdcb349a339d4cd582c8f0c3bce3203575"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/02_RWX_BLAST_RADIUS_SPEC.md",
+      "size_bytes": 8368,
+      "sha256": "98e518e55bc4aaec342c79ae375ba11a98e3f59974a9cf3bf3bfd0d43ac811e6"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/03_SHOPPING_SESSIONS_SPEC.md",
+      "size_bytes": 12462,
+      "sha256": "58e4d7894a28324a7bdf1e3da4dd433b4fc16ac2555a3cc8b55dc792c1c9e2f6"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/04_MECH_ROYALE_SPEC.md",
+      "size_bytes": 13131,
+      "sha256": "6d4d94aba6d81fca73894775e9bf1031446c88e4221ad81a4754b4a49638cd14"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/05_CROSS_TRACK_MATRIX.md",
+      "size_bytes": 5943,
+      "sha256": "97eacb096f8579b12305cfbbf5b5184077ed70067920ca207a7ae479238dbc0d"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/06_RUNTIME_AND_PACKAGING_MATRIX.md",
+      "size_bytes": 2527,
+      "sha256": "ac8261f8f444f9a073ac4051e463fdeefdb42e187a7d8d065ba9753df8b89219"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/07_SCORING_AND_FINAL_EVALUATION.md",
+      "size_bytes": 3206,
+      "sha256": "64f5d595809224d891832205480fb172e3922e957b8ee584f8fb02156b352225"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/08_RESTRICTIONS_AND_DISQUALIFICATION.md",
+      "size_bytes": 4344,
+      "sha256": "5ed89bacb655a6e49082c27ea140728aba2aa81069b0af2b75484d14e8ff2334"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/09_AMBIGUITIES_AND_MISSING_INFORMATION.md",
+      "size_bytes": 6741,
+      "sha256": "c24bf93eebd4f1f4be3ee04a6b70d80478359627aa10449899a2e492344f77d1"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/10_SOURCE_TRACEABILITY.csv",
+      "size_bytes": 9072,
+      "sha256": "66f4cd6d579c7aa5d0a030e9105a3433fcf0740c429f11b245c92142d6a0e7a2"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/00_EXECUTIVE_SUMMARY.md",
+      "size_bytes": 4048,
+      "sha256": "8bf21ed7251b84699f604bd2ab5855da4d63ff145856cdfcd679c7493dc001da"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/01_LEADERBOARD_SNAPSHOT.md",
+      "size_bytes": 2259,
+      "sha256": "ad54e070bd7dbde81323a3dec70cfecae2973f3e52f5f90cae405b7ff253803c"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/02_COMPLETE_SCORE_REGISTER.csv",
+      "size_bytes": 17428,
+      "sha256": "a22dafa4398b428b152c4de99e8ec4e23368679d20b4123c9528c3e2adb51f01"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/03_SCORE_DISTRIBUTION.md",
+      "size_bytes": 1876,
+      "sha256": "1b80e7e4a00029da2e686f287ed0ef187a2e421edc3c437ab41138f1f422e7bf"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/04_COMPETITIVE_GAP_ANALYSIS.md",
+      "size_bytes": 3832,
+      "sha256": "cbcac943586264b9e274f11e534faff559d75d27bba7cd0dd8dd0c3e4af8c2b0"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/05_SUBMISSION_ACTIVITY.md",
+      "size_bytes": 2416,
+      "sha256": "dc217111322c015e56ff49bfecbcb09fb563ff543c8587af48f63280d24252ee"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/06_PUBLIC_COMPETITOR_INTELLIGENCE.md",
+      "size_bytes": 3117,
+      "sha256": "690c295aa90ee2ee749911be9e58d6e5d936ee266853c955dec058976ffcf539"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/07_COMPETITOR_APPROACH_CLASSIFICATION.md",
+      "size_bytes": 2955,
+      "sha256": "709f6559eb8985b126309a8da3643612b077262d9f29e5f4cdaf07b9b7a491eb"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/08_SCORE_ECONOMICS.md",
+      "size_bytes": 3641,
+      "sha256": "f40929fa1ca486d8fe04e135d902c6edff0c6c033fb1370c9201df1a4fb713ce"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/09_FINAL_EVALUATION_RISKS.md",
+      "size_bytes": 3750,
+      "sha256": "306998edecc1d2157731e04436a8998248b5f688d9bd6bffca9e0649300a56bb"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/10_STRATEGIC_OPPORTUNITIES.md",
+      "size_bytes": 3305,
+      "sha256": "90bc125e0706f31b18834689270f903b272f6b628f2f74fa32b89bc15baa5680"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/11_RED_TEAM_REPORT.md",
+      "size_bytes": 3129,
+      "sha256": "53d443e19f1730e92c4c66b7e69757f6a8ca53e87416d7f26c0636a20627602e"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/12_SOURCE_TRACEABILITY.csv",
+      "size_bytes": 2101,
+      "sha256": "6c63e0a5bf540095286ecae116675c5320c0f2850b5ef584570ca297c7ae4e96"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/README.md",
+      "size_bytes": 712,
+      "sha256": "43d94c174e5d5393ebc63777942577f992c266225454231928642f7b8ad3675d"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/00_EXECUTIVE_SUMMARY.md",
+      "size_bytes": 8067,
+      "sha256": "6feb270c3db6d94334db717c5531df537c919c6e5e1547e0a22f24c42461300b"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/01_NINE_PART_ARCHITECTURE_MAPPING.md",
+      "size_bytes": 7101,
+      "sha256": "fdf2b377440c2276692f4096bdc9d6001fb17d90c59342b82430afa73feea6ec"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/02_THIRTY_SKILL_AUDIT.csv",
+      "size_bytes": 17804,
+      "sha256": "fdda9398c95bc958baa58101d9336e7b495338a2d6179bd97605d03a80afdd8d"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/03_MODEL_ALLOCATION_MATRIX.md",
+      "size_bytes": 3578,
+      "sha256": "3d3564d349e2ae417dd408c6b7d9065843a62ee67f4d9085a52d51fb42e25cd5"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/04_AGENT_RESPONSIBILITY_MATRIX.md",
+      "size_bytes": 3041,
+      "sha256": "eb1f98d725bf63df87ec610f72c37009a08fce80467dddd395f9d100a6895d1a"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/05_PLUGIN_AND_TOOL_INVENTORY.md",
+      "size_bytes": 5783,
+      "sha256": "06a025000102f99032fd499fdd787af8442cbebad14024343c613b4a10ec3d5c"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/06_HARNESS_CAPABILITY_MAP.md",
+      "size_bytes": 3466,
+      "sha256": "9ffcb33b8b8e466319b0f9eee420b1a6e7e41d1195639f71a5a52029e44f027c"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/07_GRAPH_ENGINEERING_MAP.md",
+      "size_bytes": 4678,
+      "sha256": "4a02dddb3b8aec5f1835180f04c138e70131fa60f44eb8a1a972014b209df36b"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/08_RESEARCH_RESOURCE_MAP.md",
+      "size_bytes": 4491,
+      "sha256": "f0c1cdc341abd2341c6f3a67f38d648a370f2b1a29eb78dda5cf580a9b8d05d7"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/09_HARDWARE_AND_COMPUTE_PLAN.md",
+      "size_bytes": 4078,
+      "sha256": "9e113f297d949230d7ddd6d274dfd68a1af517b9fea6e1a867954f17899803a9"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/10_DEVELOPMENT_VS_PRODUCT.md",
+      "size_bytes": 3818,
+      "sha256": "516ab7e39174b0e1385b537b33bb8d9c03e78416f1baa840c4c2fb31de4aca71"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/11_CAPABILITY_REQUIREMENT_MATRIX.csv",
+      "size_bytes": 3706,
+      "sha256": "6e1ae79648c7d2bc15b84e9d5c33d5619685de5e0b9d3534dd909e08e5dc6d03"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/12_INTEGRATION_COSTS.md",
+      "size_bytes": 2928,
+      "sha256": "13a9dd0c3311052817e8a554c4b438c42e4a4f7785d15c267c00f69d53fedaf3"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/13_RESOURCE_RISK_REGISTER.md",
+      "size_bytes": 3952,
+      "sha256": "e3f8cc3011ca0473b988d0e6783872d7fa8c7e4a26291871f885348b96f16435"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/14_PHASE2_RESOURCE_BLUEPRINT.md",
+      "size_bytes": 3939,
+      "sha256": "551010b731937e848293caad1737dd1351f7dea8a95e0f1ba5b352409430d557"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/README.md",
+      "size_bytes": 1929,
+      "sha256": "d0d9ac5303b852fa6b13bbe1107eb3458e9306eca744734c3d4dd1e3a4e1ad3e"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/00_EXECUTIVE_RESEARCH_SUMMARY.md",
+      "size_bytes": 6944,
+      "sha256": "21e1b6d248b31fc09fc15d154908c19345f247899c3e2ac9f193f7a410a602bf"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/01_RESEARCH_BIBLIOGRAPHY.csv",
+      "size_bytes": 6177,
+      "sha256": "bc2c481423fe5206c67962a2fd0009c929f616245a99e554982a0adc30285c1d"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/02_REGRESSION_TEST_SELECTION_FOUNDATIONS.md",
+      "size_bytes": 3806,
+      "sha256": "58f693b73411993faadcc0f32913f9afd97b481eb5931428ee3d3ab3c3db91e8"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/03_PYTHON_REGRESSION_SELECTION.md",
+      "size_bytes": 3682,
+      "sha256": "99473372412a5380e16b5974cbddd7e0d397599b700f8bb8ea8a873639bfbe44"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/04_NAMERTS_DEEP_ANALYSIS.md",
+      "size_bytes": 8730,
+      "sha256": "d62307c0cec8c6089c229512d281d08eeb72d1de4fbf145056ce33fdf8b0c80c"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/05_DYNAMIC_DEPENDENCY_RESEARCH.md",
+      "size_bytes": 2908,
+      "sha256": "706725e4ecf9a90f441869a468c14dabcaaab58dce68813ab64f3ef98e9900e0"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/06_STATIC_ANALYSIS_RESEARCH.md",
+      "size_bytes": 3360,
+      "sha256": "3c786f77ec389c7fbf99d00a566315acee4e810e28d81424e3d14be423f90c67"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/07_GRAPH_AND_PROGRAM_SLICING_RESEARCH.md",
+      "size_bytes": 3617,
+      "sha256": "197c969285ad0b1da8806d2fc0a7e9347882a7def7f3c120bb425b24f2a4a877"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/08_COVERAGE_BASED_SELECTION.md",
+      "size_bytes": 2242,
+      "sha256": "b07ec368d6c03020d687e6fcecd611f8ce333f5964a510d0674721d6e9160b25"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/09_RISK_AND_SAFETY_MODELS.md",
+      "size_bytes": 4002,
+      "sha256": "39b934972384d033ff7ed39ab790d1225c39eec368ea9d576ea3d458dbfb1563"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/10_TEST_SCHEDULING_RESEARCH.md",
+      "size_bytes": 2639,
+      "sha256": "9d4929c5b5fe54b7604473b4f02ab7dcf83334efdb9ace630d744af3172550ac"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/11_PRIORITIZATION_VS_SELECTION.md",
+      "size_bytes": 1946,
+      "sha256": "aa4aa9e2889632027cc315f3a7f98307caec5b7de7d3f7ec46b436cf85ebdc2b"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/12_EMPIRICAL_EVIDENCE_MATRIX.md",
+      "size_bytes": 2896,
+      "sha256": "5def434c6c55454bde5340eac371cb86cc3fed6e55fdf149aa8880f99774f972"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/13_REPRODUCIBILITY_AND_LICENSE_AUDIT.md",
+      "size_bytes": 3330,
+      "sha256": "16997b4c8d47648d50781ca4df51dff834befc2bade06d654a30a59fc9d3e5fa"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/14_RWX_RESEARCH_TRANSFER_MATRIX.csv",
+      "size_bytes": 3677,
+      "sha256": "b849574b79e644c0e174f052039249bad8f74bf5380a77ebc402a25f7b016c66"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/15_ENGINEERING_HYPOTHESES.md",
+      "size_bytes": 4656,
+      "sha256": "8ef3c113c248cceff15dff6da97a08c34e4203af8123a77f31fca743534c2609"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/16_PHASE2_EXPERIMENT_QUEUE.md",
+      "size_bytes": 3078,
+      "sha256": "b590d3c72b7da5d10f57b83e1736ed46a2a58a52b41af6e826146ab32448d87e"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/17_UNRESOLVED_RESEARCH_QUESTIONS.md",
+      "size_bytes": 2501,
+      "sha256": "3f3ebf114a5bbf1472515b189019fb2789ad1edb63b091b605979a98b8de6e04"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/README.md",
+      "size_bytes": 2446,
+      "sha256": "e7ccd3f0e0bd5ed9b072504232b62c3477cabe707880f6feeebe53c88bd60b66"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/00_EXECUTIVE_SUMMARY.md",
+      "size_bytes": 5239,
+      "sha256": "db84e881c3b3ac18cee8dfdb02a639c604767ea62292def248e92433c32826b6"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/01_AGENTIC_ECOSYSTEM_COMPARISON.md",
+      "size_bytes": 8227,
+      "sha256": "4a876aa47aee687b3550aceee304601fe60179d05d79976fa827999ee2bf4d73"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/02_NINE_PART_OPERATING_ARCHITECTURE.md",
+      "size_bytes": 4295,
+      "sha256": "54e3d4f7106433546cd0b428b63b2ef2b14ea548ab80ac4cd36e92c47b9dbcb0"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/03_MODEL_ROUTING_MATRIX.md",
+      "size_bytes": 3674,
+      "sha256": "d5fcb639e3350c82201550f385c54642045de86fbb8810769ae83ed7f6855d96"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/04_HIERARCHICAL_AGENT_ARCHITECTURE.md",
+      "size_bytes": 3495,
+      "sha256": "d6a207cd4302d9d84de9bb07b77edb03d46e4a8132b7df5c7af4a6c5a9dc4418"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/05_THIRTY_SKILL_ACTIVATION_MATRIX.csv",
+      "size_bytes": 15385,
+      "sha256": "f2ba73d4b2463383bb5ffed97cf1d481b571835b4669b75bc6de9089cc7c89f9"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/06_TOOL_AND_PLUGIN_REGISTRY.md",
+      "size_bytes": 3332,
+      "sha256": "e241ebe04421c36f1e0e2140a7d967c5f6c2f684b86e094a2d51eecd145667c8"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/07_HARNESS_ENGINEERING.md",
+      "size_bytes": 3997,
+      "sha256": "0e326b3d2385ade790b7b796eeca47d5dc2843099389149bc4f748b4c5e63fb3"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/08_EXECUTION_LOOP_ARCHITECTURE.md",
+      "size_bytes": 2869,
+      "sha256": "c65c69285956f50b4f00a82a7fa645eef8bfbaa40d8280823fa3f798b8b17534"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/09_MEMORY_AND_CONTEXT_ENGINEERING.md",
+      "size_bytes": 2872,
+      "sha256": "3ef38d7cb6ad8b83ffd2b87d4faff0d5bd12e241b5d9a1688d2d4fe4b7af0eb8"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/10_DETERMINISTIC_CONTROL_PLANE.md",
+      "size_bytes": 2715,
+      "sha256": "56e2cd5777fe6fe2ce05b04cb3a27a6dc8576d4db7e5a7e56a2ff656ffc63b99"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/11_GRAPH_AND_TASK_ORCHESTRATION.md",
+      "size_bytes": 2256,
+      "sha256": "855cecc2c8692db6b6d1ace0eb403685506efa01ba1d119d20bb4fad13c1ab0b"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/12_SECURITY_AND_PERMISSION_MODEL.md",
+      "size_bytes": 3363,
+      "sha256": "4e76c0a5c04f23e42f66dff8a6d5af6cfccefc2b9d46772add2472e405e8657e"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/13_EVALUATION_AND_OBSERVABILITY.md",
+      "size_bytes": 2777,
+      "sha256": "b55551cc0818ad319300b238cafc9a40bfa6cc10c4160fa3e76bb70ff501cdd6"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/14_DEVELOPMENT_TIME_ARCHITECTURE.md",
+      "size_bytes": 2784,
+      "sha256": "13aface02d63f21f2adfd87d0ec81a8cba686b99417372d6a950c059ae0888f8"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/15_PRODUCT_TIME_BOUNDARY.md",
+      "size_bytes": 2503,
+      "sha256": "0f37bdf45c24aeb3f0d3b50ffb9be6df668d8f78aa434338aa2acfa21f794090"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/16_IMPLEMENTATION_PRIORITY.md",
+      "size_bytes": 2635,
+      "sha256": "8d8c7e696e55ffa159c6a396c13b78ac13c8bca85ee97c8f7139ebde196bd363"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/17_PHASE2_OPERATING_BLUEPRINT.md",
+      "size_bytes": 3363,
+      "sha256": "0362b98bbb55810eb2a158c88a0a01bfc1ef99eb17898a111cd2353db97826c6"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/18_UNRESOLVED_QUESTIONS.md",
+      "size_bytes": 2628,
+      "sha256": "35974cfd91b2b928bf86276359bbeb5615a05729c82e67a26d7adfdab91b8198"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/P06_SOURCE_REGISTER.csv",
+      "size_bytes": 6935,
+      "sha256": "672e81fd1e77512ff4d03e96a140214bfbfbda25a86b7f1a33dc7c81bfe91484"
+    },
+    {
+      "path": "12_AGENTIC_HARNESS_AND_ORCHESTRATION/README.md",
+      "size_bytes": 1715,
+      "sha256": "6c2b5baee1726c704acc6dccc6918d989aec0054781d7bd0ebb801c94b279a3f"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/00_EXECUTIVE_SUMMARY.md",
+      "size_bytes": 4935,
+      "sha256": "3516579b18364338ff548b2d0bd62318afdfe41f59da7c23f11116d7bfba07d6"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/01_OPTIMIZATION_PROBLEM_FORMALIZATION.md",
+      "size_bytes": 7001,
+      "sha256": "62e20184f263bc5648ebf984f955be200d7058d61ff1863d3b8f65b3a69ff723"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/02_ARCHITECTURE_CANDIDATES.md",
+      "size_bytes": 4195,
+      "sha256": "13cd693d5a4fa28689fa4510b882016196dc8aa3c86d6df5339aa1bf51f9e578"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/03_CONSERVATIVE_SELECTION_ARCHITECTURE.md",
+      "size_bytes": 4837,
+      "sha256": "0c4913a167955f531b2a9dc05a724a4da991dab22ef50ad0cb7f9e79eeac5193"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/04_STATIC_ANALYSIS_ARCHITECTURE.md",
+      "size_bytes": 5044,
+      "sha256": "45f636700f3788de5ce556671660265a37ad076384274a74123e0490458d66fd"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/05_NAME_GRAPH_ARCHITECTURE.md",
+      "size_bytes": 5680,
+      "sha256": "a04a8b6ef53b19fea4309da85d93eae8fc225cf1521eec9db3bf784fd944a108"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/06_COVERAGE_GRAPH_HYBRID.md",
+      "size_bytes": 3790,
+      "sha256": "175655e57c6c9a9d90966bba288696da03cc74e7e27ef28b5ad5c0456006b674"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/07_UNCERTAINTY_AWARE_SELECTION.md",
+      "size_bytes": 4355,
+      "sha256": "d80f5d24a93bd855652389368e44ad574de9e0f29560c7bfa66962c59220ab0b"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/08_WORKER_SCHEDULING_ARCHITECTURE.md",
+      "size_bytes": 3488,
+      "sha256": "8b056155cc57fac7864dfc003aa5e420120675d0d5f3d4d414c5fb53d2b59cef"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/09_ALGORITHM_COMPARISON.csv",
+      "size_bytes": 1283,
+      "sha256": "da4393d95068c5c20fb868d393173a0c6551bec8d3484cdb4f378e60db0842f8"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/09_CPU_AND_RUNTIME_OPTIMIZATION.md",
+      "size_bytes": 3541,
+      "sha256": "f92d6f5297e9392a29dd3a581cf5472d62619346666fe5db121b18b0ded2e643"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/10_RESEARCH_TO_ARCHITECTURE_MAPPING.md",
+      "size_bytes": 5429,
+      "sha256": "8e0bc5b4c8f370a3a41fd0561571e8b8d729557cf5920b10fd296dd8c297c0e1"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/11_ARCHITECTURE_SCORECARD.md",
+      "size_bytes": 3186,
+      "sha256": "b5fcd8a6c01005604f4165ffa4c021d48615e396c538fc584311f6f5d1d6234d"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/12_COMPLIANCE_AND_SAFETY_AUDIT.md",
+      "size_bytes": 4282,
+      "sha256": "3bf42849105e936666ebb48292b13ac0e427f292d269a3983c81123dbabb2e19"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/13_ARCHITECTURE_DIAGRAMS/A_CONSERVATIVE_BASELINE.mmd",
+      "size_bytes": 376,
+      "sha256": "871495a7ff71f2021d4826e5904540333acb11c916801d918513731dc394a7b2"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/13_ARCHITECTURE_DIAGRAMS/B_AST_STATIC.mmd",
+      "size_bytes": 324,
+      "sha256": "161340829858cd8701204b645fc56aad451c16bc3bc39f404d83c1b61b05c829"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/13_ARCHITECTURE_DIAGRAMS/C_NAME_GRAPH.mmd",
+      "size_bytes": 235,
+      "sha256": "fb5e436a85aba45b6f7f12cb8df6cdaba46b83441054414a79f43fd6cdc88bc8"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/13_ARCHITECTURE_DIAGRAMS/D1_SAFETY_UNION.mmd",
+      "size_bytes": 225,
+      "sha256": "57826c005c057bc14d2eab5b79e385190712727525c685028851efa9d1eea6de"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/13_ARCHITECTURE_DIAGRAMS/D2_SELECTIVE_CORROBORATION.mmd",
+      "size_bytes": 342,
+      "sha256": "f7aa40d4610edfcc18cb5dfa6c16aeeab3059cb3d8663bfce78c7da976c687cc"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/13_ARCHITECTURE_DIAGRAMS/DEVELOPMENT_VS_PRODUCT.mmd",
+      "size_bytes": 565,
+      "sha256": "4b99111a45053b9be8222e8d7d16ed1b8c8043ef512954fa9aa20a7b3a6281b5"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/13_ARCHITECTURE_DIAGRAMS/E_UNCERTAINTY_CONTROLLER.mmd",
+      "size_bytes": 351,
+      "sha256": "d1766b4cf03dfc7a19ebbf8aa39497f7ecdc0302766104db85c77ecb8eccc70f"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/13_ARCHITECTURE_DIAGRAMS/F_WORKER_SCHEDULER.mmd",
+      "size_bytes": 291,
+      "sha256": "95a55904826060e4cea04d2f4ee057a4f52ff5ea5c353105450d61c61b48a8c2"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/13_ARCHITECTURE_DIAGRAMS/G_LITE_INTEGRATED.mmd",
+      "size_bytes": 409,
+      "sha256": "28514e6c6803e5a6cedaa190f764c5ed8e217c08bab481d1595dac9af4bf15c3"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/13_ARCHITECTURE_DIAGRAMS/README.md",
+      "size_bytes": 151,
+      "sha256": "87693ea3d71f3df068b46e39d6cdffb86523f5b01b393480afadb355f9009c7f"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/13_PSEUDOCODE_AND_DATA_STRUCTURES.md",
+      "size_bytes": 6085,
+      "sha256": "e787b2313aa4f654057c82d5b78854cacd2e381d4043030418266ff5003f6389"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/14_PHASE2_EXPERIMENT_QUEUE.md",
+      "size_bytes": 6565,
+      "sha256": "76b68f9a6975c48b13ecd7d546762a93230f9e54c96e47f0d8cdf58c4a6f4e78"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/15_RED_TEAM_AND_FAILURE_SCENARIOS.md",
+      "size_bytes": 4980,
+      "sha256": "16b6b2fa5ee96416989c51493a73529e3e2d04f42acc9ebe95be395232a563d3"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/16_FINAL_RECOMMENDATION.md",
+      "size_bytes": 2860,
+      "sha256": "a3cc781e0dd15dccd55705e506e7af7377a0194823eb056bd4dd60c284b51428"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/17_UNRESOLVED_QUESTIONS.md",
+      "size_bytes": 1982,
+      "sha256": "7177ee802e0a75ba2c1093f5f2baf0a39c09f8f164282a01b04d6c3f9878b1c6"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/P07_SOURCE_REGISTER.csv",
+      "size_bytes": 1818,
+      "sha256": "1bfbe98813bdc3e06e92db4ee7c9f8158e25a8f46775d5039124d29b9781811b"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES/P07_V2_COMPLETION_REPORT.md",
+      "size_bytes": 719,
+      "sha256": "49f4c13280f94aef8e3bbc42ab8b58fb4028565fa7c991efb8d7af48ba8cb026"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/00_EXECUTIVE_SUMMARY.md",
+      "size_bytes": 6093,
+      "sha256": "0d429f48894c0faf2fcde04b5be5a2472d7461976ce5125a742e9f98c3e07fda"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/01_ARCHITECTURE_PORTFOLIO.md",
+      "size_bytes": 7097,
+      "sha256": "bc296e3a2da27b1638fa96370fbc91adebb32b94ae205084d6b08a22580cbf99"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/02_CONSERVATIVE_BASELINE_ARCHITECTURE.md",
+      "size_bytes": 1934,
+      "sha256": "d67463c302a0c2ba6db2e23f6bb20f91a78268d5cfdfd920b57c544757fd1cc9"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/03_AST_STATIC_ANALYSIS_ARCHITECTURE.md",
+      "size_bytes": 2314,
+      "sha256": "6155c9740c10852a1a3b8c66b0470125afbf0df3a741ffdfdba70b9295986aa3"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/04_NAMERTS_INSPIRED_ARCHITECTURE.md",
+      "size_bytes": 3158,
+      "sha256": "d009a8c5feb867bcd5e92691cb9e07f8815109edcd6f350833daa77e1704b3ce"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/05_HYBRID_COVERAGE_GRAPH_ARCHITECTURE.md",
+      "size_bytes": 1885,
+      "sha256": "7520f8aee7730067baf1da3074cae3efb58bff96147ec6e6650f36eff41fa4ce"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/06_UNCERTAINTY_AWARE_SELECTION.md",
+      "size_bytes": 2583,
+      "sha256": "3e9f0119baecf110825c1f96efe468167b559e745ca21baba5200ac19d9ab7e1"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/07_WORKER_SCHEDULING_ARCHITECTURE.md",
+      "size_bytes": 2861,
+      "sha256": "5e807ec2a8f329f3326d2aa2731104a823238741e468083333077a59f0281b7d"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/08_INCREMENTAL_HYBRID_ARCHITECTURE.md",
+      "size_bytes": 3198,
+      "sha256": "5735d09cc6068c9ac03570270f52213d33b50e66c2baaafbc64652c7a617ae84"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/09_ALGORITHM_COMPARISON.csv",
+      "size_bytes": 1370,
+      "sha256": "662d0d2ec9d4a25fe2d9ff519576631c21de322b29bbebc0d6f207f7a7631925"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/10_SCORING_OPTIMIZATION.md",
+      "size_bytes": 3695,
+      "sha256": "750127e120a42fde87af2a388417d4412c824ed6e703bcea0e4e0d4ddd0ef49e"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/11_GENERALIZATION_AND_ROBUSTNESS.md",
+      "size_bytes": 2478,
+      "sha256": "d9390d515019e4ffee644700c7fbac84843377cd6a7179eb6bc21193dabfa7f7"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/12_RESEARCH_TO_ARCHITECTURE_TRACEABILITY.csv",
+      "size_bytes": 2274,
+      "sha256": "a745486863ac36239c36f1b52fc19300578278860a3d8eafd4a969e65edd12de"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/13_ARCHITECTURE_DIAGRAMS/01_ARCHITECTURE_A_BASELINE.mmd",
+      "size_bytes": 429,
+      "sha256": "0daa057a197f7664d7e564f9916b3c4f5bcf5fffbac8a31ce2d87b8ed49b2bb0"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/13_ARCHITECTURE_DIAGRAMS/02_ARCHITECTURE_B_AST.mmd",
+      "size_bytes": 497,
+      "sha256": "d994f467791e3f00d66bf5e2e280096c3f62bffeb2d4042d3e12bf192b935295"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/13_ARCHITECTURE_DIAGRAMS/03_ARCHITECTURE_C_NAMERTS_GRAPH.mmd",
+      "size_bytes": 502,
+      "sha256": "07dc2279922a72881ee26d9def530358b940dea33ddcb85585465d314b8281b8"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/13_ARCHITECTURE_DIAGRAMS/04_ARCHITECTURE_D_HYBRID.mmd",
+      "size_bytes": 448,
+      "sha256": "5f099ef48efcabe65bbce99db18caba88ca4c560c7b294afeb2dcbc7b1a37e46"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/13_ARCHITECTURE_DIAGRAMS/05_ARCHITECTURE_E_UNCERTAINTY_FLOW.mmd",
+      "size_bytes": 435,
+      "sha256": "10938b2bf0b9f583a641d455e1e51cbab526c2cd42b0c428a0743f73611b9565"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/13_ARCHITECTURE_DIAGRAMS/06_ARCHITECTURE_F_SCHEDULER.mmd",
+      "size_bytes": 405,
+      "sha256": "bd6c74d5549dcedf837b81af8dd083a9a69eba97047e287ecd9c870234c23ccd"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/13_ARCHITECTURE_DIAGRAMS/07_DEV_PRODUCT_BOUNDARY.mmd",
+      "size_bytes": 685,
+      "sha256": "56672af01656cf537cbe845fba47e6f0ca03bb4ba9f8036159bee699cc288fa0"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/13_ARCHITECTURE_DIAGRAMS/08_PREFERRED_G_LITE.mmd",
+      "size_bytes": 945,
+      "sha256": "5113c27e01bf842bdbdfde84b0f52670739c198ad291519477904f9f22425fef"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/14_NOVEL_COMBINATIONS.md",
+      "size_bytes": 4142,
+      "sha256": "ad8eed998efc6425def542f8c1a3c94c5ad67f2a9702ebd8dd210f44279636a1"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/15_PHASE2_EXPERIMENT_DESIGNS.md",
+      "size_bytes": 3946,
+      "sha256": "f1fe1e7291c341f28e2b4eec158a804bbb0276e20ce187a589e08e483fbe3f4a"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/16_RISK_AND_FAILURE_ANALYSIS.md",
+      "size_bytes": 3440,
+      "sha256": "12eab8a7ce02baffec382e40fb5134edd9b172b5f8a2e6145b1517d8ceaea408"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/17_PREFERRED_ARCHITECTURE.md",
+      "size_bytes": 3222,
+      "sha256": "31a1e57204158d77f41d34c17168ee847f4d6ebd0dc92431644683ba275be99c"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/18_UNRESOLVED_QUESTIONS.md",
+      "size_bytes": 2264,
+      "sha256": "f92e896f90e5590451c29008f5ffd16a50f8d95c71d25927823eddd2fc1fdb71"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/ARCHIVE_NOTE.md",
+      "size_bytes": 255,
+      "sha256": "6caec32212dbbd8e358d2a44ddb07edb3d0ee4785570d9a17f7b8a71681a19fc"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/P07_COMPLETION_REPORT.md",
+      "size_bytes": 1861,
+      "sha256": "7933a87fa69e2f97f0e1f68edca2f4cd43bd81f1586d54f4f6d7e674bb2e680c"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/P07_SOURCE_REGISTER.csv",
+      "size_bytes": 1739,
+      "sha256": "7203f4d547eea4249b924eb88b382899a0c5ce69f9ebb450ed64f3539b4f3f1b"
+    },
+    {
+      "path": "13_RWX_WINNING_ARCHITECTURES_V1_ARCHIVE/README.md",
+      "size_bytes": 148,
+      "sha256": "5b9f89b6388581ddcf2950eeea8628cc52680a7629743f518742c2eb83d2e5fb"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 539,
+      "sha256": "8954a8c782eb7d5eacde5a88eb2f50e859cdb35fb525baf9af1058ef9088fab7"
+    }
+  ],
+  "file_count_excluding_manifest": 159
+}

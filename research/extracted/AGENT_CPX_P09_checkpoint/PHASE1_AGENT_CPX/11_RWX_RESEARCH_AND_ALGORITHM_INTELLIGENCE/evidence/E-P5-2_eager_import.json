@@ -1,0 +1,36 @@
+{
+  "python": "3.14.8",
+  "source_modules": 184,
+  "test_files": 60,
+  "static_all_imports": {
+    "fraction_of_source_modules_per_test_file": {
+      "mean": 0.4476,
+      "median": 0.4728,
+      "min": 0.0,
+      "max": 0.4891
+    },
+    "modules_visible_to_every_test_file": 0,
+    "fraction_visible_to_every_test_file": 0.0
+  },
+  "static_toplevel_runtime_imports": {
+    "fraction_of_source_modules_per_test_file": {
+      "mean": 0.2223,
+      "median": 0.2337,
+      "min": 0.0,
+      "max": 0.2772
+    },
+    "modules_visible_to_every_test_file": 0,
+    "fraction_visible_to_every_test_file": 0.0
+  },
+  "dynamic_import_time": {
+    "import_sqlglot_only_modules": 36,
+    "fraction_of_source_modules_per_test_file": {
+      "mean": 0.2772,
+      "median": 0.3207,
+      "min": 0.0,
+      "max": 0.4293
+    },
+    "failed_imports": [],
+    "note": "sys.modules may include sqlglotc/compiled or namespace entries; counted by name prefix only"
+  }
+}

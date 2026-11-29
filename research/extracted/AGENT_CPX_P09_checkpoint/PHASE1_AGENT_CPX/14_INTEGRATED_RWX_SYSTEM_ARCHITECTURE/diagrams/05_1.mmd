@@ -1,0 +1,24 @@
+sequenceDiagram
+  participant D as M0 driver
+  participant E as M1 env
+  participant S as M4 maps
+  participant K as M8 pack
+  participant G as M10 guard
+  participant O as stdout
+  D->>E: load_environment(/data, /app)
+  E-->>D: Environment (catalog, commits, mode)
+  D->>S: MapStore.open (lazy) [skipped in DEGRADED_NO_MAPS]
+  D->>K: runall_assignment(catalog)
+  K-->>D: Assignment ALL (cost_ms, k)
+  loop each commit, sorted by id
+    D->>D: pipeline(ref) inside try/except
+    Note over D: M2 parse, M3 analyze, M5 propagate, M6 select, M7 decide, M8 schedule, M9 serialize
+    D->>G: check_line(line)
+    alt line valid
+      D->>O: append line
+    else any exception or GuardError
+      D->>G: fallback_line(commit, ALL) and diag to stderr
+      D->>O: append fallback line
+    end
+  end
+  D->>O: write buffer once, flush

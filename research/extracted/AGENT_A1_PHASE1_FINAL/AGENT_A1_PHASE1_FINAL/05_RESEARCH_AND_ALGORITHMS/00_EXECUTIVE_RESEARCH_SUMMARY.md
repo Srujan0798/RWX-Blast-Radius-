@@ -1,0 +1,12 @@
+# P05 Executive Research Summary — RWX Blast Radius
+
+- **Protocol:** P05 (v1.0) | **Timestamp:** `2026-11-21T16:36:25+05:30` | **Agent:** `AGENT_01`
+- **Target:** RWX — Blast Radius (`sqlglot@eb11aec`, 2 CPUs / 4 GB RAM / offline runtime, 300 s miss penalty)
+
+## Core Scientific Takeaways
+1. **Why File-Level & Call-Graph RTS Fail on Python:** In `NameRTS` ([arXiv:2605.25356](https://arxiv.org/html/2605.25356v1)), safe file-level RTS (`EkstaP`) skips only **7.42%** of test files on Python (`3.10%` time reduction) because eager `__init__.py` importing pulls in `83.27%` of source files per test on average. Conversely, static Python call graphs ([PyCG](https://arxiv.org/html/2403.00539v1)) failed on `11/50` projects in DyPyBench and captured only `49%` of dynamic [DynaPyt](https://www.software-lab.org/publications/fse2022_DynaPyt.pdf) edges—unsafe under RWX's 300 s miss penalty.
+2. **Primary Algorithmic Foundation — NameRTS + Coverage + Graham LPT:**
+   - **NameRTS** models Python as a bipartite graph of `CodeElement` (`Module`, `Class`, `Function`, `SharedVariable`) and `Name` nodes using `dis.hasname` (`co_names` vs `co_varnames`), achieving **69.90%** test-file skip, **45.59%** end-to-end time reduction, and **99.6%** commit safety across 500 commits (10 projects, 12k–426k LoC).
+   - **RWX Adaptation:** Instead of runtime `pytest-xdist` probing, we precompute `eb11aec` per-test `coverage.py` + NameRTS + `conftest.py` fixture maps at build time, add conservative fallbacks for comment/docstring-reading tests and registry decorators, and pack selected tests across `k* in 1..8` workers via [Graham LPT (1969)](https://epubs.siam.org/doi/10.1137/0117039).
+3. **Why TCP & ML-Only Selection Are Rejected as Primary:** [ISSTA 2024 LRTS](https://shuaiwang516.github.io/pub/longRTS.pdf) (`DOI:10.1145/3650212.3680307`) optimizes *fault-detection order* (`APFDc`), whereas RWX executes all selected tests per commit (`workers` order inside a worker does not reduce cost) and provides no multi-commit failure history. [Meta PTS](https://arxiv.org/abs/1810.05286) (`95%` test / `99.9%` change recall) is probabilistic and risks `+300 s` misses if used without a sound dependency floor.
+4. **Clean-Room IP Compliance:** [`ZJU-CTAG/NameRTS`](https://github.com/ZJU-CTAG/NameRTS) is **Apache-2.0** licensed. To preserve clean **MIT** compliance for Buildathon submission, we implement the algorithm cleanly from the paper specification rather than copying Apache-2.0 source files.

@@ -1,0 +1,67 @@
+{
+ "experiment": "E-P6-4",
+ "host": {
+  "machine": "x86_64",
+  "system": "Linux",
+  "cpus": 2,
+  "python": "3.14.8"
+ },
+ "utc": "2026-11-21T12:30:23Z",
+ "base_checkout_bytes": 77373953,
+ "base_git_dir_bytes": 59976441,
+ "worktrees": [
+  {
+   "n": 1,
+   "create_s": 0.132,
+   "worktree_bytes": 17397556
+  },
+  {
+   "n": 2,
+   "create_s": 0.148,
+   "worktree_bytes": 17397556
+  },
+  {
+   "n": 3,
+   "create_s": 0.151,
+   "worktree_bytes": 17397556
+  },
+  {
+   "n": 4,
+   "create_s": 0.126,
+   "worktree_bytes": 17397556
+  }
+ ],
+ "git_dir_after_4_worktrees_bytes": 60123893,
+ "pytest_serial_runs": [
+  {
+   "wall_s": 129.08,
+   "cpu_s": 128.94,
+   "maxrss_MB": 2078.6,
+   "exit": 1,
+   "summary": [
+    "1 failed, 1621 passed, 25453 subtests passed in 125.87s (0:02:05)"
+   ]
+  }
+ ],
+ "pytest_two_concurrent_runs": [
+  {
+   "wall_s": 175.37,
+   "cpu_s": 126.95,
+   "maxrss_MB": 2067.0,
+   "exit": 0,
+   "summary": [
+    "1621 passed, 25454 subtests passed in 171.50s (0:02:51)"
+   ]
+  },
+  {
+   "wall_s": 180.72,
+   "cpu_s": 129.4,
+   "maxrss_MB": 2065.3,
+   "exit": 0,
+   "summary": [
+    "1621 passed, 25454 subtests passed in 176.91s (0:02:56)"
+   ]
+  }
+ ],
+ "cleanup": "worktrees removed"
+}

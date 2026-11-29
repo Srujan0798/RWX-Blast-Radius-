@@ -1,0 +1,345 @@
+{
+ "agent_id": "CPX",
+ "specialization": "Empirical Verification & Proof-of-Work",
+ "track": "RWX Blast Radius",
+ "protocols_completed": [
+  "P01",
+  "P02"
+ ],
+ "dossier_version": "P02 v1.0",
+ "generated_utc": "2026-11-21T10:09Z",
+ "previous_manifest": "07_PROTOCOL_LOG/MANIFEST_P01_v1.0.json",
+ "file_count": 55,
+ "files": [
+  {
+   "path": "00_AGENT_PROFILE/IDENTITY.md",
+   "bytes": 902,
+   "sha256": "d91ef863f6b932f1c2d04783b4d3cd8e05943aa0af8faa30e9dbef65dd260568",
+   "protocol": "P01"
+  },
+  {
+   "path": "00_AGENT_PROFILE/RESEARCH_CHARTER.md",
+   "bytes": 1186,
+   "sha256": "ba69e9d20aeccae6ba0bf011d01c967f806328cd3cac330ab3e8f2c933bd3988",
+   "protocol": "P01"
+  },
+  {
+   "path": "00_AGENT_PROFILE/RESPONSIBILITIES.md",
+   "bytes": 2031,
+   "sha256": "f31df903d17adec72c0e0310cb089ee423ed61ce17d1071b0b879ecfd6197fd0",
+   "protocol": "P01"
+  },
+  {
+   "path": "01_OFFICIAL_SOURCES/SOURCE_REGISTER.csv",
+   "bytes": 4997,
+   "sha256": "a05876aee031849d7a399ca2afc846da55c6307a317ea564a7504e52942e6aaf",
+   "protocol": "P01 (updated in P02)"
+  },
+  {
+   "path": "01_OFFICIAL_SOURCES/SOURCE_VALIDATION.md",
+   "bytes": 1540,
+   "sha256": "f2155c289190ba60ef0509a24a9dcbdee5a7aa665bf093245c37596a2dad2b05",
+   "protocol": "P01"
+  },
+  {
+   "path": "01_OFFICIAL_SOURCES/snapshots/HASHES.txt",
+   "bytes": 622,
+   "sha256": "9003d2f42947247e444a70816e8790625f1f9c9eb6393b5730c1ea3297d156c6",
+   "protocol": "P01"
+  },
+  {
+   "path": "01_OFFICIAL_SOURCES/snapshots/blast-radius_SCORING.md",
+   "bytes": 3802,
+   "sha256": "26a9941ca2980d8da00bea00910a29703efac95ec79e30a15ab3482e3a9c0903",
+   "protocol": "P01"
+  },
+  {
+   "path": "01_OFFICIAL_SOURCES/snapshots/blast-radius_kit_README.md",
+   "bytes": 5259,
+   "sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   "protocol": "P01"
+  },
+  {
+   "path": "01_OFFICIAL_SOURCES/snapshots/mech-royale_kit_README.md",
+   "bytes": 3792,
+   "sha256": "c3e6f6ea99513874193a24672bb30574a602fe065f3041f384d660a9eebef691",
+   "protocol": "P01"
+  },
+  {
+   "path": "01_OFFICIAL_SOURCES/snapshots/mech-royale_protocol.md",
+   "bytes": 33235,
+   "sha256": "fa27ac191f6623d3a979e8d85389e5a18c373a41fcc832f4d08551ddcfb69e77",
+   "protocol": "P01"
+  },
+  {
+   "path": "01_OFFICIAL_SOURCES/snapshots/shopping-sessions_rules.md",
+   "bytes": 17202,
+   "sha256": "9dc9c600fb483292de92932ab30b0d40ec626b14df92777d84451c59cc2a2437",
+   "protocol": "P01"
+  },
+  {
+   "path": "02_CAPABILITY_CONTEXT/HARDWARE_CONTEXT.md",
+   "bytes": 1694,
+   "sha256": "5a9a5fea41e60cae7fa40c441fcffa1a80d45cc44222d05aec20668bd866a2f6",
+   "protocol": "P01"
+  },
+  {
+   "path": "02_CAPABILITY_CONTEXT/NINE_PART_ARCHITECTURE.md",
+   "bytes": 2185,
+   "sha256": "8a5cd632cd60f8eff22499a340e8f6ad45ec1a9c0cd070cff82027394162c955",
+   "protocol": "P01"
+  },
+  {
+   "path": "02_CAPABILITY_CONTEXT/RELEVANT_SKILLS.md",
+   "bytes": 6397,
+   "sha256": "f13f4357c249450a9c66b731888c3f2075787b3d6aa928626e57f85058d20e51",
+   "protocol": "P01"
+  },
+  {
+   "path": "03_RESEARCH_METHODOLOGY/EVIDENCE_STANDARD.md",
+   "bytes": 915,
+   "sha256": "fb98ea6a6c06ba1d4d51a6807542d03487df3a9f85e0d65efcd0fdbf59853fac",
+   "protocol": "P01"
+  },
+  {
+   "path": "03_RESEARCH_METHODOLOGY/RESEARCH_PLAN.md",
+   "bytes": 1712,
+   "sha256": "e3a808c7328326b6fe92b57e36e78dd281f43cae9611e5981b0946a5b9a7bf09",
+   "protocol": "P01"
+  },
+  {
+   "path": "03_RESEARCH_METHODOLOGY/VERIFICATION_RULES.md",
+   "bytes": 1260,
+   "sha256": "43ef5a7f493b463f924bae4d513e5e6644e72ae16d370919aa8d0526d38d5b14",
+   "protocol": "P01"
+  },
+  {
+   "path": "04_INTELLIGENCE_RECORDS/INDEX.md",
+   "bytes": 1162,
+   "sha256": "69548a71f0c0864a32b61a154e043688eb2bfb205d70ec5fd06b4b1d08136c0e",
+   "protocol": "P01 (updated in P02)"
+  },
+  {
+   "path": "04_INTELLIGENCE_RECORDS/IR-001_mission_and_tracks.md",
+   "bytes": 658,
+   "sha256": "8bb9abfbc2bbfc72ac1bce633b744285ad30dac731c7c211104c685abebea3cd",
+   "protocol": "P01"
+  },
+  {
+   "path": "04_INTELLIGENCE_RECORDS/IR-002_homepage_rules.md",
+   "bytes": 1106,
+   "sha256": "6a8c255621d86d96c446a0f76e780b5d980a3e5b272ae032c24142563010c27e",
+   "protocol": "P01"
+  },
+  {
+   "path": "04_INTELLIGENCE_RECORDS/IR-003_discrepancies.md",
+   "bytes": 1500,
+   "sha256": "8d25a04213676d8390fe0e3394fdaacae7ed43d287c7224204943b2a7ec60a1c",
+   "protocol": "P01"
+  },
+  {
+   "path": "04_INTELLIGENCE_RECORDS/IR-004_board_snapshot_meta.md",
+   "bytes": 909,
+   "sha256": "e142f120bf66e510fef397c83f954d7ceae7811d05b1040edd114e438d0bb14a",
+   "protocol": "P01"
+  },
+  {
+   "path": "04_INTELLIGENCE_RECORDS/IR-010_artifacts/coveragerc",
+   "bytes": 82,
+   "sha256": "af853a54dae0ac5a3bf0615e4bc52194a6611509ae922b14c5be1bd45ad73551",
+   "protocol": "P01"
+  },
+  {
+   "path": "04_INTELLIGENCE_RECORDS/IR-010_artifacts/evalsel.py",
+   "bytes": 3156,
+   "sha256": "9e22a745194bcc1bdc12b313bc6ecead6ccad995fa533795b9d64278e6630d3e",
+   "protocol": "P01"
+  },
+  {
+   "path": "04_INTELLIGENCE_RECORDS/IR-010_artifacts/evalsel2.py",
+   "bytes": 3790,
+   "sha256": "6713e416879a5624771b5f4c4b4b6fb05ab28d8fb8a59e41891386a608fd5e5d",
+   "protocol": "P01"
+  },
+  {
+   "path": "04_INTELLIGENCE_RECORDS/IR-010_artifacts/evalsel3.py",
+   "bytes": 3792,
+   "sha256": "f7a8285080fba0616542aca3635790b8978437297d3caf43aa0ad096ae3621bf",
+   "protocol": "P01"
+  },
+  {
+   "path": "04_INTELLIGENCE_RECORDS/IR-010_blast_radius_pow.md",
+   "bytes": 1861,
+   "sha256": "2d7ed83a2f6fd823a2ceffdb0c2edea303faf2e0c627d8c2f006340091ba1ed1",
+   "protocol": "P01"
+  },
+  {
+   "path": "04_INTELLIGENCE_RECORDS/IR-011_shopping_artifacts.md",
+   "bytes": 568,
+   "sha256": "f33b56db8df2cf1024ae4234e9fadae36a586b6b9414bd9db19a065ed3fc5202",
+   "protocol": "P01"
+  },
+  {
+   "path": "04_INTELLIGENCE_RECORDS/IR-012_mech_kit.md",
+   "bytes": 986,
+   "sha256": "770db5a81b3941a028024408126544bb93b8d4db845a4cd1fd0c5aa9590efe18",
+   "protocol": "P01"
+  },
+  {
+   "path": "04_INTELLIGENCE_RECORDS/IR-020_open_unknowns.md",
+   "bytes": 701,
+   "sha256": "bc6684570d5a829deb4895a1ca58a10485bfa99f512f0489bb29d9938edac6a3",
+   "protocol": "P01"
+  },
+  {
+   "path": "05_DECISION_LEDGER/DECISIONS.md",
+   "bytes": 3387,
+   "sha256": "27184007e28708c43207be070326e807ff8e2035dc910c60f4b67de00221c335",
+   "protocol": "P01 (updated in P02)"
+  },
+  {
+   "path": "06_RISK_REGISTER/RISKS.md",
+   "bytes": 3241,
+   "sha256": "c84ae878ad4fd858a45c678ba3ce55955444a4fa88dd1fd401c0a0980e240e3e",
+   "protocol": "P01 (updated in P02)"
+  },
+  {
+   "path": "07_PROTOCOL_LOG/EXECUTION_HISTORY.md",
+   "bytes": 3402,
+   "sha256": "b4698d9d1a89043df2e36a032ca34b9ebb363b8d193edb5e66f0a0a34121ca04",
+   "protocol": "P01 (updated in P02)"
+  },
+  {
+   "path": "07_PROTOCOL_LOG/MANIFEST_P01_v1.0.json",
+   "bytes": 6271,
+   "sha256": "199fc60a0561be360d4c268d54cccb62cfd2681f11ab56c95f67f5b0064b2c87",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/00_EXECUTIVE_SUMMARY.md",
+   "bytes": 4053,
+   "sha256": "1fbe1c9cd7e7fdacfbd7c84c4df76648b7f304c15a760c1c7e148712954a5479",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/01_OFFICIAL_CHALLENGE_SPEC.md",
+   "bytes": 6801,
+   "sha256": "82ed1de990ede2ab6b211c90bb559e3e13a88c28983a080caba864d89ac69838",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/02_SCORING_MATHEMATICS.md",
+   "bytes": 9058,
+   "sha256": "096529711fa989e3aefbf590f8a6c6c1c1951c3e59cf4dd4222506967f1dace3",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/03_INPUT_CONTRACT.md",
+   "bytes": 4211,
+   "sha256": "5d78491edf24b931919367c67f2e01bc9ae258a1f52fb296a8f74570ba0932a4",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/04_OUTPUT_CONTRACT.md",
+   "bytes": 2847,
+   "sha256": "569df30488444a8a2d5b68778c2832036d29399069aa9fdc64d3144510b57237",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/05_FAILURE_SEMANTICS.md",
+   "bytes": 5780,
+   "sha256": "2b3eba518fe6b8cf69ff86cdcf8f0b9aa8bfb9b7076b9591010c9d05a1d75739",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/06_ALLOWED_AND_PROHIBITED_ANALYSIS.md",
+   "bytes": 5381,
+   "sha256": "4d03b363a0de4394470662ed121b48e436070cfc435e5d31eaae7cfb49279188",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/07_BUILD_AND_RUNTIME_LIMITS.md",
+   "bytes": 4855,
+   "sha256": "6b5a93707452d6840c8bf9f7aa8ad52e32d1139e532df5a27d571424b9075161",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/08_FINAL_EVALUATION.md",
+   "bytes": 4194,
+   "sha256": "e09426bb96063b875dc47e866b53348c33a8acba7cb8440f593d6ab16a719b90",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/09_REQUIREMENTS_TRACEABILITY.md",
+   "bytes": 3228,
+   "sha256": "56650f486b16507a67e3387eacecd290299a74315e314649ecc56c48afa0ddf3",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/10_UNRESOLVED_QUESTIONS.md",
+   "bytes": 4174,
+   "sha256": "a2a23e3095af785551e039112dd60e5d87de843eb7469f26e5eee12f591830fe",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/11_ENGINEERING_IMPLICATIONS.md",
+   "bytes": 5152,
+   "sha256": "24994e9301c33bbedb765f0bb40a4a11980bc76268358db119df4ff0d1880455",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/12_SOURCE_REGISTER.csv",
+   "bytes": 4306,
+   "sha256": "880bb5cd675d96d06db69fa9c9f655745c0380e5b3ad1ee49e31961b6b8a3a7a",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/tools/cpu_floor.txt",
+   "bytes": 869,
+   "sha256": "604e6f9d28b7d4a9a206a78d40d5696b6c534cdd3ed5b6d880cf5722af2a7870",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/tools/oracle_check.py",
+   "bytes": 656,
+   "sha256": "25776048d05eb97981d5a7162c15fbf9039ff4aafc32b4087a4e0e4f13847794",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/tools/oracle_output.txt",
+   "bytes": 624,
+   "sha256": "7f4ad84c1e0964df8e6abeaa8870be0726fda219c2844579d8cb180b83de84ab",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/tools/ref_scorer.py",
+   "bytes": 4409,
+   "sha256": "7d82f5fdf9a14e27026db1ac4b281c06fe8c07aa3469afdbfeb2589b20500d54",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/tools/sensitivity.py",
+   "bytes": 1025,
+   "sha256": "b8b01786c2fb8380095dc819e2ebc2926fe7f50f2c0bc78d811ac9212a863e21",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/tools/sensitivity_output.txt",
+   "bytes": 784,
+   "sha256": "493dec4496ce8844678f14c1ec35b3f37798aaddd3093947be038e94642484a1",
+   "protocol": "P02"
+  },
+  {
+   "path": "08_RWX_OFFICIAL_INTELLIGENCE/tools/test_ref_scorer.py",
+   "bytes": 2708,
+   "sha256": "7c9c5345c680bf21744bd5d6cb6c17937e9b9c02c728f83174e39b5708b6d6fc",
+   "protocol": "P02"
+  },
+  {
+   "path": "README.md",
+   "bytes": 3376,
+   "sha256": "f4044c0df5b0f7f418ad9a9b31b5f56a2fb9d539246b10ed951a090c082be479",
+   "protocol": "P01 (updated in P02)"
+  }
+ ]
+}

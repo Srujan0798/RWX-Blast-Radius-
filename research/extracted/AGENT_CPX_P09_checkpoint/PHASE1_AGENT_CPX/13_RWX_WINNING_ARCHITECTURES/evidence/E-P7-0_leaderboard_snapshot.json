@@ -1,0 +1,106 @@
+{
+ "retrieved_utc": "2026-11-21T12:53:21Z",
+ "url": "https://www.joinbuilders.org/buildathon/tracks/blast-radius",
+ "html_sha256_prefix": "7c5303b50457db3f",
+ "note": "standings array embedded in the page HTML (RWX entry identified by rank-1 team 67 at 130.8 s); 'at' = time of the team's best submission",
+ "teams_listed": 50,
+ "top15": [
+  {
+   "at": "2026-11-21T11:02:16.490595+00:00",
+   "rank": 1,
+   "team": "67",
+   "score": 130.8
+  },
+  {
+   "at": "2026-11-21T08:12:28.244917+00:00",
+   "rank": 2,
+   "team": "1212",
+   "score": 136.1
+  },
+  {
+   "at": "2026-11-21T07:28:57.090073+00:00",
+   "rank": 3,
+   "team": "fortnite pirate token",
+   "score": 138.1
+  },
+  {
+   "at": "2026-11-21T09:45:04.197942+00:00",
+   "rank": 4,
+   "team": "ND",
+   "score": 144.9
+  },
+  {
+   "at": "2026-11-21T11:10:54.8017+00:00",
+   "rank": 5,
+   "team": "Boilerbuild",
+   "score": 145.6
+  },
+  {
+   "at": "2026-11-21T08:36:15.720995+00:00",
+   "rank": 6,
+   "team": "Flare",
+   "score": 151.5
+  },
+  {
+   "at": "2026-11-21T08:18:24.949826+00:00",
+   "rank": 7,
+   "team": "azing",
+   "score": 151.8
+  },
+  {
+   "at": "2026-11-21T07:23:01.67407+00:00",
+   "rank": 8,
+   "team": "Slightly Desaturated Orange",
+   "score": 152.2
+  },
+  {
+   "at": "2026-11-21T12:32:36.097511+00:00",
+   "rank": 9,
+   "team": "today is yesterday's tomorrow",
+   "score": 153.5
+  },
+  {
+   "at": "2026-11-21T02:43:58.024751+00:00",
+   "rank": 10,
+   "team": "SophiaOmri",
+   "score": 153.7
+  },
+  {
+   "at": "2026-11-21T10:58:34.866557+00:00",
+   "rank": 11,
+   "team": "HoneyBadgers",
+   "score": 155.1
+  },
+  {
+   "at": "2026-11-21T11:00:21.907606+00:00",
+   "rank": 12,
+   "team": "VibDiv",
+   "score": 155.5
+  },
+  {
+   "at": "2026-11-21T09:35:26.602415+00:00",
+   "rank": 13,
+   "team": "Steve WK",
+   "score": 158
+  },
+  {
+   "at": "2026-11-21T12:39:57.983962+00:00",
+   "rank": 14,
+   "team": "Nini",
+   "score": 158.8
+  },
+  {
+   "at": "2026-11-21T12:12:16.198072+00:00",
+   "rank": 15,
+   "team": "NeiKos496",
+   "score": 159.4
+  }
+ ],
+ "counts": {
+  "lt_140": 3,
+  "lt_150": 5,
+  "lt_160": 15,
+  "lt_200": 50,
+  "ge_300": 0
+ }
+}

@@ -1,0 +1,127 @@
+{
+  "base_seconds": 148.44,
+  "build": {
+    "passed": true,
+    "returncode": 0,
+    "tail": "#15 exporting config sha256:51d2cc198d0c0a77c40a9a11a0acdd783c27aa30610615c8684743d818a04661 done\n#15 exporting attestation manifest sha256:9c9c14bda89ce01311db88003214b319007b9bf32b275df2b74f34f95f30309e done\n#15 exporting manifest list sha256:b927265da8792294fef917ebff915678c3c4969d043a3e7815e7ad455146f42a done\n#15 naming to docker.io/library/rwx-v19-union-map:latest done\n#15 DONE 0.2s",
+    "wall_seconds": 7.243
+  },
+  "byte_identical": true,
+  "candidate_image": "rwx-v19-union-map",
+  "cpu_seconds": 0.88959,
+  "gates": {
+    "build": true,
+    "byte_identical": true,
+    "probe_ok": true,
+    "stdout_under_2mb": true,
+    "unit_tests": true,
+    "valid_output": true,
+    "zero_misses": true
+  },
+  "ledger_csv_row": "HARNESS-CANDIDATE,candidate,candidate,one_command_harness_constrained_amd64,sample_30_commits,adaptive,6192,0,148.440,148.440,0.890,0.979,168.5,VERIFIED_ZERO_MISS,sha256=e26c8ead00de136039d7986e2b3ba4e686d7e3e36b013c33b8b4d56b875faa90;tests=95;seeds=1-31337-90210;stdout_bytes=29098;mutation=provided",
+  "limitations": [
+    "cpu_seconds and peak_memory_mb come from an in-container rusage probe, not the server scorer",
+    "independent mutation comparison is not run; pass --mutation-evidence to attach outside-truth results"
+  ],
+  "median_wall_seconds": 0.9787,
+  "misses": 0,
+  "mutation": {
+    "path": "experiments/runtime/v18-tpc-fixture-mutation-evidence.json",
+    "status": "provided",
+    "summary": {
+      "baseline": {
+        "log": "experiments/runtime/v18-tpc-fixture-baseline.log",
+        "result": "2 passed, 121 subtests passed in 5.77s",
+        "source": "/tmp/rwx-sqlglot (pinned eb11aec4be8cb2122afe713a4816662c3f0fb2fa, unmodified)"
+      },
+      "conclusion": "tpc fixture tests are relevant to any optimizer rule body change, even when the coverage map does not link them; the fixture consumer set must include tpc-ds.sql and tpc-h.sql unconditionally for optimizer rule body edits instead of only for planner-imported modules",
+      "coverage_map_gap": "maps/maps.json.z records zero covered lines for sqlglot/optimizer/eliminate_subqueries.py under tests 1440 (test_tpcds) and 1441 (test_tpch), yet mutating that module breaks both tests",
+      "mutated": {
+        "log": "experiments/runtime/v18-eliminate-subqueries-tpc-mutation.log",
+        "result": "71 failed, 2 passed, 50 subtests passed in 5.37s",
+        "source": "/tmp/rwx-sqlglot-mut (sqlglot/optimizer/eliminate_subqueries.py: early 'return expression' makes the rule a no-op)"
+      },
+      "question": "Do the tpc-ds/tpc-h optimizer fixture tests exercise optimizer rule modules whose coverage-map entries are missing?",
+      "runner": "docker run --rm --platform linux/amd64 -v /tmp/rwx-sqlglot[-mut]:/app/sqlglot rwx-v18-validation:latest sh -c 'cd /app/sqlglot && python -m pytest <suite> -q --tb=line -p no:cacheprovider'",
+      "suite": "tests/test_optimizer.py::TestOptimizer::test_tpch, tests/test_optimizer.py::TestOptimizer::test_tpcds"
+    }
+  },
+  "output_sha256": "e26c8ead00de136039d7986e2b3ba4e686d7e3e36b013c33b8b4d56b875faa90",
+  "peak_memory_mb": 168.546875,
+  "probe": {
+    "cpu_seconds": 0.88959,
+    "peak_memory_mb": 168.546875,
+    "returncode": 0,
+    "runs": [
+      {
+        "cpu_seconds": 0.937195,
+        "peak_memory_mb": 168.4375,
+        "returncode": 0
+      },
+      {
+        "cpu_seconds": 0.879014,
+        "peak_memory_mb": 168.546875,
+        "returncode": 0
+      },
+      {
+        "cpu_seconds": 0.88959,
+        "peak_memory_mb": 168.55078125,
+        "returncode": 0
+      }
+    ]
+  },
+  "result_status": "VERIFIED_ZERO_MISS",
+  "seeds": [
+    {
+      "base_seconds": 148.44,
+      "misses": 0,
+      "rejected": null,
+      "returncode": 0,
+      "seed": 1,
+      "selected_test_count": 6192,
+      "simulated_seconds": 148.44,
+      "stdout_bytes": 29098,
+      "stdout_sha256": "e26c8ead00de136039d7986e2b3ba4e686d7e3e36b013c33b8b4d56b875faa90",
+      "total_seconds": 149.32959,
+      "wall_seconds": 0.9849
+    },
+    {
+      "base_seconds": 148.44,
+      "misses": 0,
+      "rejected": null,
+      "returncode": 0,
+      "seed": 31337,
+      "selected_test_count": 6192,
+      "simulated_seconds": 148.44,
+      "stdout_bytes": 29098,
+      "stdout_sha256": "e26c8ead00de136039d7986e2b3ba4e686d7e3e36b013c33b8b4d56b875faa90",
+      "total_seconds": 149.32959,
+      "wall_seconds": 0.9787
+    },
+    {
+      "base_seconds": 148.44,
+      "misses": 0,
+      "rejected": null,
+      "returncode": 0,
+      "seed": 90210,
+      "selected_test_count": 6192,
+      "simulated_seconds": 148.44,
+      "stdout_bytes": 29098,
+      "stdout_sha256": "e26c8ead00de136039d7986e2b3ba4e686d7e3e36b013c33b8b4d56b875faa90",
+      "total_seconds": 149.32959,
+      "wall_seconds": 0.9773
+    }
+  ],
+  "selected_test_count": 6192,
+  "simulated_seconds": 148.44,
+  "stdout_bytes": 29098,
+  "total_seconds": 149.32959,
+  "unit_tests": {
+    "failed": false,
+    "ok": true,
+    "passed": true,
+    "returncode": 0,
+    "tests_run": 95,
+    "wall_seconds": 0.088
+  }
+}

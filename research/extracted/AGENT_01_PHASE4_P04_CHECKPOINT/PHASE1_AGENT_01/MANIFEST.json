@@ -1,0 +1,663 @@
+{
+  "protocol": "P01",
+  "protocol_version": "1.0",
+  "phase": "Phase 1 \u2014 Online Intelligence Collection",
+  "agent_id": "AGENT_01",
+  "specialisation": "Systems Architect & Evaluation Authority",
+  "generated_utc": "2026-11-21T09:57:22.524804+00:00",
+  "mission": "Builders Buildathon 2026 \u2014 strongest credible path to first place",
+  "selected_track": "A \u2014 RWX Blast Radius (primary); B \u2014 Databricks Shopping Sessions (backup)",
+  "independence_declaration": "This dossier was authored in a single session in which the same agent also wrote the implementation it evaluates. Track A performance figures are EXPERIMENTALLY VALIDATED (reproducible via 03_RESEARCH_METHODOLOGY/VERIFICATION_RULES.md) but NOT INDEPENDENTLY VERIFIED. The track selection is recorded with falsification conditions in 05_DECISION_LEDGER/DECISIONS.md D1.",
+  "key_result": {
+    "selector_score_30_official_sample_commits_seconds": 176.732,
+    "misses": 0,
+    "oracle_floor_seconds": 94.351,
+    "starter_baseline_seconds": 1210.47,
+    "scaled_to_40_commit_practice_shape_seconds": 235.6,
+    "current_leader_seconds": 149.7,
+    "live_leader_2026-11-21T10:52Z_seconds": 131.5,
+    "remaining_gap": "twelve commits, 82.4 s local / 109.7 s scaled; eight of them should run nothing"
+  },
+  "directory_structure": {
+    "00_AGENT_PROFILE": [
+      "IDENTITY.md",
+      "RESPONSIBILITIES.md",
+      "RESEARCH_CHARTER.md"
+    ],
+    "01_OFFICIAL_SOURCES": [
+      "SOURCE_REGISTER.csv",
+      "SOURCE_VALIDATION.md"
+    ],
+    "02_CAPABILITY_CONTEXT": [
+      "NINE_PART_ARCHITECTURE.md",
+      "HARDWARE_CONTEXT.md",
+      "RELEVANT_SKILLS.md"
+    ],
+    "03_RESEARCH_METHODOLOGY": [
+      "RESEARCH_PLAN.md",
+      "VERIFICATION_RULES.md",
+      "EVIDENCE_STANDARD.md"
+    ],
+    "04_INTELLIGENCE_RECORDS": [
+      "INTEL-001-track-comparison.md",
+      "INTEL-002-scoring-model-and-commit-count.md",
+      "INTEL-003-measurement-traps.md",
+      "INTEL-004-track-b-poc.md",
+      "INTEL-005-track-c-poc.md",
+      "INTEL-006-leaderboard-forensics.md"
+    ],
+    "05_DECISION_LEDGER": [
+      "DECISIONS.md"
+    ],
+    "06_RISK_REGISTER": [
+      "RISKS.md"
+    ],
+    "07_PROTOCOL_LOG": [
+      "EXECUTION_HISTORY.md"
+    ],
+    "08_RWX_OFFICIAL_INTELLIGENCE": [
+      "00_EXECUTIVE_SUMMARY.md",
+      "01_OFFICIAL_CHALLENGE_SPEC.md",
+      "02_SCORING_MATHEMATICS.md",
+      "03_INPUT_CONTRACT.md",
+      "04_OUTPUT_CONTRACT.md",
+      "05_FAILURE_SEMANTICS.md",
+      "06_ALLOWED_AND_PROHIBITED_ANALYSIS.md",
+      "07_BUILD_AND_RUNTIME_LIMITS.md",
+      "08_FINAL_EVALUATION.md",
+      "09_REQUIREMENTS_TRACEABILITY.md",
+      "10_UNRESOLVED_QUESTIONS.md",
+      "11_ENGINEERING_IMPLICATIONS.md",
+      "12_SOURCE_REGISTER.csv"
+    ]
+  },
+  "files": [
+    {
+      "path": "/workspace/PHASE1_AGENT_01/00_AGENT_PROFILE/IDENTITY.md",
+      "bytes": 1388,
+      "sha256": "7bde588a3b7f33239a00a747a13910201861048201580ef6aa92177d02563251"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/00_AGENT_PROFILE/RESEARCH_CHARTER.md",
+      "bytes": 2023,
+      "sha256": "0dd8e12deffbf46db6775c31c8743da7656a1b02193f501688e8e03ae9855d05"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/00_AGENT_PROFILE/RESPONSIBILITIES.md",
+      "bytes": 1829,
+      "sha256": "98f6bd2d7221e124ff7c216fde74ce3171c44df0b8c563472cdd9a2f9cca2bb0"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/01_OFFICIAL_SOURCES/SOURCE_REGISTER.csv",
+      "bytes": 6070,
+      "sha256": "ca670b62db8ab70d00871573c358102434bfeab488fac7567db71b8fe42aeb19"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/01_OFFICIAL_SOURCES/SOURCE_VALIDATION.md",
+      "bytes": 3230,
+      "sha256": "92c64374884edd76df07c6dd6909a56d7d2e454c69244737592c066a1ded9aae"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/02_CAPABILITY_CONTEXT/HARDWARE_CONTEXT.md",
+      "bytes": 2960,
+      "sha256": "89f3a96c7994fabac85a29f1a4a96421a07665186bb123f15936a6a0132830af"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/02_CAPABILITY_CONTEXT/NINE_PART_ARCHITECTURE.md",
+      "bytes": 4449,
+      "sha256": "b0c89905b3bcc73efa3391cf2251a29764bc55d770ac2ce4a92901e1aa86d8fc"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/02_CAPABILITY_CONTEXT/RELEVANT_SKILLS.md",
+      "bytes": 2834,
+      "sha256": "8a84a65fcdd12dafa2eec937041ef13b922205cd37400b90e67d975a9598942c"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/03_RESEARCH_METHODOLOGY/EVIDENCE_STANDARD.md",
+      "bytes": 5863,
+      "sha256": "d4ccd8967f5b34fcfb530fe1475a91e63f0c2d45d78badb0589239ef4f1d05be"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/03_RESEARCH_METHODOLOGY/RESEARCH_PLAN.md",
+      "bytes": 3867,
+      "sha256": "79ea5dbc6d4c176028b4095d7eee14597abb51e696cee6510511193c7ca6c8e4"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/03_RESEARCH_METHODOLOGY/VERIFICATION_RULES.md",
+      "bytes": 3533,
+      "sha256": "dddc1000a77bd000ab0cab3aea12e71a7ec88c5b3c15d999e046e1b38ceadc51"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/04_INTELLIGENCE_RECORDS/INTEL-001-track-comparison.md",
+      "bytes": 4190,
+      "sha256": "7f9cddbb845af400af8a14516d4e6c4af4b042a6f9f139c24bc099a2a245d3eb"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/04_INTELLIGENCE_RECORDS/INTEL-002-scoring-model-and-commit-count.md",
+      "bytes": 3725,
+      "sha256": "7fde1af2211ba303e93b136dd8ba1c76b0655dbc116a97fef8ac1232aaf6d3f9"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/04_INTELLIGENCE_RECORDS/INTEL-003-measurement-traps.md",
+      "bytes": 4180,
+      "sha256": "928b5e8d8f097b03ae856dfb97867ca065b9063a34d03b306464cc0523d1c60a"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/04_INTELLIGENCE_RECORDS/INTEL-004-track-b-poc.md",
+      "bytes": 4077,
+      "sha256": "d110449f645a16f42000cb63c3ce6ba44c85116d099f3339c416c401c067827e"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/04_INTELLIGENCE_RECORDS/INTEL-005-track-c-poc.md",
+      "bytes": 3129,
+      "sha256": "77df70b85ac55afd1df3b6cba6658272f8fd9ea89a0886dd3aa782af98f37db0"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/04_INTELLIGENCE_RECORDS/INTEL-006-leaderboard-forensics.md",
+      "bytes": 4154,
+      "sha256": "3392d1e35e73e59ce8123f690e04cfed315bbac24a1fefebc8b3aafc13fce976"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/04_INTELLIGENCE_RECORDS/INTEL-007-live-board-and-closable-gap.md",
+      "bytes": 9179,
+      "sha256": "d72cac527b3207a208ac7185adf0d80fcd536d410628a654bdc8d146f3fc56d4"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/05_DECISION_LEDGER/DECISIONS.md",
+      "bytes": 18330,
+      "sha256": "4d647190a251042cd9cb3256b3408caf6fb7085c3ae4ebd94dddd3d7e33d3aa3"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/06_RISK_REGISTER/RISKS.md",
+      "bytes": 11980,
+      "sha256": "7081d90ea5218accba9189a679362207c8fefa828d1876a005f1cdb3f70a2209"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/07_PROTOCOL_LOG/EXECUTION_HISTORY.md",
+      "bytes": 11920,
+      "sha256": "3f73d2920f78288bc2e7ddd27b01b6c9e38a1663fc1b3d989089c6b69b44db7d"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/08_RWX_OFFICIAL_INTELLIGENCE/00_EXECUTIVE_SUMMARY.md",
+      "bytes": 9705,
+      "sha256": "c49fe652446bb78d1fd41438a5c81e9f1f6725d3ef12eef86c686b8769e56e47"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/08_RWX_OFFICIAL_INTELLIGENCE/01_OFFICIAL_CHALLENGE_SPEC.md",
+      "bytes": 5450,
+      "sha256": "e6959e82064b458e939ddebea7c54e1e5e64b152047e71881c0ba0910c6423aa"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/08_RWX_OFFICIAL_INTELLIGENCE/02_SCORING_MATHEMATICS.md",
+      "bytes": 9947,
+      "sha256": "e50286edacea696bc077a6069700ea715cbfc863fa68a18756702ce278fed6e3"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/08_RWX_OFFICIAL_INTELLIGENCE/03_INPUT_CONTRACT.md",
+      "bytes": 3799,
+      "sha256": "f5a3eb991bbf83e53f2478166c863b501d98e4fb337e9f55f98fee6d5eb1a564"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/08_RWX_OFFICIAL_INTELLIGENCE/04_OUTPUT_CONTRACT.md",
+      "bytes": 3710,
+      "sha256": "f90edb1fb8fddf03ec3e4b967bf72faa11a4af51936857a2e93b7cd6888b0956"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/08_RWX_OFFICIAL_INTELLIGENCE/05_FAILURE_SEMANTICS.md",
+      "bytes": 5535,
+      "sha256": "a09364e1e996b7381f27ed90ec28c1ec5f64c7dada00d9f93091642be52a13a6"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/08_RWX_OFFICIAL_INTELLIGENCE/06_ALLOWED_AND_PROHIBITED_ANALYSIS.md",
+      "bytes": 14759,
+      "sha256": "166b019ff23eb441f41bd51a620ff50cb6ac8d74da43213485b5d824686cd79f"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/08_RWX_OFFICIAL_INTELLIGENCE/07_BUILD_AND_RUNTIME_LIMITS.md",
+      "bytes": 5119,
+      "sha256": "a79f4ca25e16007da236de14301cba4dbc7ccb192c5324c1026e258e99924836"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/08_RWX_OFFICIAL_INTELLIGENCE/08_FINAL_EVALUATION.md",
+      "bytes": 7549,
+      "sha256": "0b1aacf85609fa1ce8efa14f655d904400687ab42a0a4975eabb743372fd1326"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/08_RWX_OFFICIAL_INTELLIGENCE/09_REQUIREMENTS_TRACEABILITY.md",
+      "bytes": 3618,
+      "sha256": "bb4cc6a859644cf54a3d4bf268214dd7ee96b6b3e3aedb2a6306c4a354eab76e"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/08_RWX_OFFICIAL_INTELLIGENCE/10_UNRESOLVED_QUESTIONS.md",
+      "bytes": 5581,
+      "sha256": "5fe439c8ef2e76146b19201ce5482cddd3dd7b17aa0eccf37707ecb0bdf6fc50"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/08_RWX_OFFICIAL_INTELLIGENCE/11_ENGINEERING_IMPLICATIONS.md",
+      "bytes": 6548,
+      "sha256": "5f6ede2f18ee43ae3e0e92706245c3d6262b547d65b5f59ea9807468b4637ee1"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/08_RWX_OFFICIAL_INTELLIGENCE/12_SOURCE_REGISTER.csv",
+      "bytes": 4834,
+      "sha256": "3662354abd355e8cd59daa8d8b2c22f08d4fc94eec18d3121b8717f027796b06"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/09_RWX_COMPETITIVE_INTELLIGENCE/00_EXECUTIVE_SUMMARY.md",
+      "bytes": 6489,
+      "sha256": "6c2e1615a894c6f7828fd7dd94d1eb6f32f788711f2951608029527e91379954"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/09_RWX_COMPETITIVE_INTELLIGENCE/01_LEADERBOARD_SNAPSHOT.md",
+      "bytes": 5009,
+      "sha256": "e145c3755ef6e1b4a365326162f5e6456393d494a13bf470fed76a01299fb57c"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/09_RWX_COMPETITIVE_INTELLIGENCE/02_COMPLETE_SCORE_REGISTER.csv",
+      "bytes": 10004,
+      "sha256": "e4722ad4100baa03f2d5214235d0f6526e4b295cc6beacc3f3582bdc42ba26c4"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/09_RWX_COMPETITIVE_INTELLIGENCE/03_SCORE_DISTRIBUTION.md",
+      "bytes": 4329,
+      "sha256": "f8bbfb224a3252847b47802d6bf28c1ecc34e727104ee133ce491e3e7daecf02"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/09_RWX_COMPETITIVE_INTELLIGENCE/04_COMPETITIVE_GAP_ANALYSIS.md",
+      "bytes": 4616,
+      "sha256": "77d620a42a570d743a9ff9b270f1f6891d8aae817a17fbdfbb08411bc9fc5628"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/09_RWX_COMPETITIVE_INTELLIGENCE/05_SUBMISSION_ACTIVITY.md",
+      "bytes": 6358,
+      "sha256": "c1b4c224799c6141c4dbd681d296b7fd2a0a9d1f7964a47aa7cf3a0808a788d1"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/09_RWX_COMPETITIVE_INTELLIGENCE/06_PUBLIC_COMPETITOR_INTELLIGENCE.md",
+      "bytes": 12049,
+      "sha256": "47bd7cc7a1e34a115d92de14ea474c828d1b7896dd871332db45207de3ca1c57"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/09_RWX_COMPETITIVE_INTELLIGENCE/07_COMPETITOR_APPROACH_CLASSIFICATION.md",
+      "bytes": 9682,
+      "sha256": "673a68a410c8fbc6536b99d5704f887412d96b5a0b354f96faebcc2697d73c89"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/09_RWX_COMPETITIVE_INTELLIGENCE/08_SCORE_ECONOMICS.md",
+      "bytes": 5760,
+      "sha256": "e17e6e65fcc7574840d4b2ba60e387ac6a03c26ebe535cb35d60b15807257442"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/09_RWX_COMPETITIVE_INTELLIGENCE/09_FINAL_EVALUATION_RISKS.md",
+      "bytes": 9688,
+      "sha256": "364e75d7f665bf1e093ec860715ddb037bcfa89c798900733c8ac4b63ed204af"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/09_RWX_COMPETITIVE_INTELLIGENCE/10_STRATEGIC_OPPORTUNITIES.md",
+      "bytes": 12199,
+      "sha256": "a32e9a84eabd2f1b8ccdf400fc028d9486f00514c9a9a0bd5878f184369c6f5d"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/09_RWX_COMPETITIVE_INTELLIGENCE/11_RED_TEAM_REPORT.md",
+      "bytes": 11636,
+      "sha256": "934dc3f865f41b15e6c1cb248f03935a10a65f4c68327fe7a09e7df32aa2f317"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/09_RWX_COMPETITIVE_INTELLIGENCE/12_SOURCE_TRACEABILITY.csv",
+      "bytes": 4821,
+      "sha256": "5011ba80c80bab51478917915e934e36e21703ffd7ed0d8d353c3d36c7756d52"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/00_EXECUTIVE_SUMMARY.md",
+      "bytes": 4600,
+      "sha256": "6953542465e22a249831da9da4710c81f975f0399f13ff85281f046e55e38e0e"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/01_NINE_PART_ARCHITECTURE_MAPPING.md",
+      "bytes": 7652,
+      "sha256": "878937d9109b292bb031484d5284b464aa97f91cea933a9dd644fe35cbc04e1d"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/02_THIRTY_SKILL_AUDIT.csv",
+      "bytes": 12777,
+      "sha256": "10215be168f0c7084e4e4b953f6b74b1ef3422dcc2c2c1849bc9cb75a427177b"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/03_MODEL_ALLOCATION_MATRIX.md",
+      "bytes": 5133,
+      "sha256": "0e043cb14a7f9e432e115e8178d6914dd88854a40d6d4ba3582157d6c97f202a"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/04_AGENT_RESPONSIBILITY_MATRIX.md",
+      "bytes": 4131,
+      "sha256": "59b338b1a7fe2908a4210c7699d21f0f22b9df18e8785efe7df652055e43663d"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/05_PLUGIN_AND_TOOL_INVENTORY.md",
+      "bytes": 4440,
+      "sha256": "7468204e418831f17877636218e3b3063d2b39ed5d839110bb9a8bd2246c0ba7"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/06_HARNESS_CAPABILITY_MAP.md",
+      "bytes": 3910,
+      "sha256": "e1e9dc03cc8009d2dda3ab37f93b4d9790f9db3e648851829d03a5fd464e4fac"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/07_GRAPH_ENGINEERING_MAP.md",
+      "bytes": 5606,
+      "sha256": "bb1338af9683684c8011391025c7418a8b267b1bf9f584399407adfcd343aa1a"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/08_RESEARCH_RESOURCE_MAP.md",
+      "bytes": 3838,
+      "sha256": "0ba955118b87718cf21a8e701025c5932f220ec71e81403c951a81d630e2c9f0"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/09_HARDWARE_AND_COMPUTE_PLAN.md",
+      "bytes": 8436,
+      "sha256": "9d1c2d19c0fe92bf6f41260ed3707552c129b3def5b636994ffa241fed2ebc68"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/10_DEVELOPMENT_VS_PRODUCT.md",
+      "bytes": 4514,
+      "sha256": "36521ececf6404f3956bad097aadb39a949592439bf4b612f13af4233edd7c50"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/11_CAPABILITY_REQUIREMENT_MATRIX.csv",
+      "bytes": 8894,
+      "sha256": "9f9ff7f1de7b9023c5211cf1ef6b31188a34efbf8607aab7730ed36797b71704"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/12_INTEGRATION_COSTS.md",
+      "bytes": 4097,
+      "sha256": "9117085757658f69ab17e5a65dc19922d5778ad8bfbe57169787eef65fb0f3ff"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/13_RESOURCE_RISK_REGISTER.md",
+      "bytes": 3992,
+      "sha256": "439b3ff40e0be606f1f4a465a551a9b68a9d47519bf7dec63284247a8712844b"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/14_PHASE2_RESOURCE_BLUEPRINT.md",
+      "bytes": 6350,
+      "sha256": "8026a4a2a93fb3a1248949fc2ea553fbb7ae0d19165d2857a71f7c72e013ce03"
+    },
+    {
+      "path": "/workspace/PHASE1_AGENT_01/README.md",
+      "bytes": 17674,
+      "sha256": "98610d2694a6f5adecf8aa7bdcb67cd980f4b3759f571d39f416943b5e37630f"
+    }
+  ],
+  "referenced_artefacts_outside_dossier": [
+    {
+      "path": "/workspace/REPORT.md",
+      "what": "the full 16-section decision report"
+    },
+    {
+      "path": "/workspace/BLUEPRINT.md",
+      "what": "21 execution protocol calls with gates and merge slots"
+    },
+    {
+      "path": "/workspace/GOVERNANCE.md",
+      "what": "PROJECT_STATE, TASK_GRAPH, RESEARCH/BENCHMARK/DECISION ledgers"
+    },
+    {
+      "path": "/workspace/brkit/",
+      "what": "the Track A implementation: selector, 4 map builders, applier, oracle runner, unit tests"
+    },
+    {
+      "path": "/workspace/harness/",
+      "what": "CONTRACT.md, the golden harness, the five state files"
+    },
+    {
+      "path": "/workspace/product/",
+      "what": "the submittable image tree (5.1 MB, MIT)"
+    },
+    {
+      "path": "/workspace/research/",
+      "what": "five independent research briefs"
+    },
+    {
+      "path": "/workspace/ss_work/",
+      "what": "Track B proof of work: 36/36 fixtures, 8/8 seeds, 28/28 probes"
+    },
+    {
+      "path": "/workspace/mech_work/",
+      "what": "Track C proof of work: simulator, conformance, latency"
+    },
+    {
+      "path": "/workspace/heldout/",
+      "what": "38 minted held-out mutations"
+    },
+    {
+      "path": "/workspace/PROTOCOL_CROSSWALK.md",
+      "what": "P01..P11 integration with the master protocol"
+    }
+  ],
+  "open_work": [
+    "P4b \u2014 rebuild the coverage map with branch=True (one 40-minute build; attacks the single most expensive commit, 2haz at 36.8 s)",
+    "P9 \u2014 compute the held-out set's ground truth with brkit/oracle_run.py (>= 25 of the 38 minted mutations)",
+    "P12 \u2014 build the image and run it under the scorer's exact flags on the M4 Pro (no Docker in this sandbox); produces the CPU seconds that are charged to the score",
+    "P03 \u2014 settle whether the Track B board number is at 1 M or 20 M scale",
+    "P4c/P9b \u2014 the pool correction and the three traps are implemented and documented; the protocol calls exist so the next agent does not rediscover them",
+    "The reader refinement for five commits (5y72, 66ks, ary6, j6uz, rszg) \u2014 the remaining precision work, worth roughly 70 s of the sample score"
+  ],
+  "limitations": [
+    "No Docker in this environment, so the image has never been built or run under the scorer's flags",
+    "The Track A measurements were not reproduced by a second party",
+    "The 40-commit practice set is a derived fact (arithmetic), not a disclosure; the 40/30 scaling assumes a matching distribution",
+    "The Track B 60 M final was never executed (the generator OOMs at 3 GB)",
+    "The Track C practice-to-final relationship is argued from a simulator we wrote, not from the organisers' engine"
+  ],
+  "protocols_completed": [
+    "P01",
+    "P02",
+    "P03",
+    "P04"
+  ],
+  "last_updated_utc": "2026-11-21T11:51:13.131150+00:00",
+  "p02": {
+    "protocol": "P02",
+    "version": "2.0",
+    "target": "RWX Blast Radius",
+    "track_selection": "FINAL \u2014 RWX only; not reopened",
+    "new_section": "08_RWX_OFFICIAL_INTELLIGENCE/",
+    "files_added": 13,
+    "evidence_taxonomy": [
+      "VERIFIED FACT",
+      "CROSS-VERIFIED",
+      "INFERENCE",
+      "HYPOTHESIS",
+      "UNRESOLVED",
+      "REJECTED"
+    ],
+    "taxonomy_supersedes": "P01 \u00a77 (mapping in 03_RESEARCH_METHODOLOGY/EVIDENCE_STANDARD.md, appended not overwritten)",
+    "phase_boundary_divergence": {
+      "declared": true,
+      "what": "P02 \u00a72 forbids building the solution, executing the starter archive and processing the complete kit; all three had already been done before P02 was received.",
+      "state": "working selector at 238.349 s with 0 misses on the 30 official sample commits; map, fixture/dialect/statement indexes and the golden harness exist",
+      "consequence": "Phase 2 = harden, generalise and ship \u2014 not build",
+      "action": "recorded in 08_.../00_EXECUTIVE_SUMMARY.md and 07_PROTOCOL_LOG/EXECUTION_HISTORY.md"
+    },
+    "independent_verification_in_flight": [
+      {
+        "seat": "A2",
+        "status": "LANDED",
+        "output": "/workspace/verify/scoring_math_verification.md",
+        "result": "CONFIRMS 94.351 / 107.194 / 1210.470 s exactly; re-derived the 40-commit count with a stronger physical-CPU proof; 22+ worked examples verified against score.py",
+        "appended_to": "08_.../02_SCORING_MATHEMATICS.md \u00a72.9.1"
+      },
+      {
+        "seat": "A3",
+        "status": "LANDED",
+        "output": "/workspace/verify/compliance_boundary.md",
+        "result": "CONFIRMS the boundary; CHALLENGES our comment rule (and Mechanism A) as having the prohibited shape; experiment shows a comment-only FIXTURE patch can break a test \u2014 our selector already covers that path",
+        "appended_to": "08_.../06_ALLOWED_AND_PROHIBITED_ANALYSIS.md \u00a76.8"
+      }
+    ],
+    "unresolved_questions": 10,
+    "new_decisions": [
+      "D15",
+      "D16",
+      "D17",
+      "D18"
+    ],
+    "new_risks": [
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R18",
+      "R19"
+    ],
+    "new_call": {
+      "id": "P12-a",
+      "what": "email the organisers the two compliance questions and ask for a one-line ruling; the fallback (over-select instead of under-select) costs \u224843 s scaled"
+    },
+    "mechanism_a_implemented": "brkit/equivalence.py \u2014 behaviour-preserving comparison rewrites (is<->== on None / enum members); 238.349 -> 176.732 s, still zero misses"
+  },
+  "p03": {
+    "protocol": "P03",
+    "version": "1.0",
+    "target": "RWX Blast Radius",
+    "track_selection": "FINAL \u2014 RWX only; not reopened",
+    "new_section": "09_RWX_COMPETITIVE_INTELLIGENCE/",
+    "files_added": 12,
+    "evidence_taxonomy": [
+      "VERIFIED",
+      "CROSS-VERIFIED",
+      "PUBLICLY DOCUMENTED",
+      "INFERRED",
+      "HYPOTHESIS",
+      "UNKNOWN"
+    ],
+    "publicly_accessible_leaderboard": {
+      "teams_in_track": 162,
+      "rows_visible": 50,
+      "pagination": false,
+      "api": false,
+      "rows_are_ranks": "VERIFIED \u2014 an independent sort by score gives zero mismatches against the displayed rank",
+      "population_ranking_established": false
+    },
+    "score_distribution_visible_sample": {
+      "n": 50,
+      "best_s": 131.5,
+      "second_s": 136.1,
+      "third_s": 138.1,
+      "worst_visible_s": 184.8,
+      "median_s": 174.5,
+      "mean_s": 169.6,
+      "stdev_s": 13.61,
+      "iqr_s": 18.2,
+      "improvement_over_baseline_best_pct": 91.85,
+      "within_5pct_of_leader": 2,
+      "within_10pct": 3,
+      "within_20pct": 9,
+      "teams_worse_than_baseline": 0
+    },
+    "our_position": {
+      "current_scaled_s": 235.6,
+      "implied_rank": "outside the visible top 50",
+      "after_closing_the_twelve_commits_scaled_s": 125.9,
+      "oracle_floor_scaled_s": 125.8,
+      "gap_local_s": 82.4,
+      "gap_scaled_s": 109.7,
+      "commits_in_gap": 12,
+      "commits_that_should_run_nothing": 8
+    },
+    "platform_telemetry": {
+      "samples": 184,
+      "resolution_s": 25,
+      "window_utc": "09:30:24 -> 10:34:43",
+      "worker_slots": 62,
+      "slot_utilisation_pct": 32.3,
+      "queue_depth_zero_samples": "168 of 184",
+      "median_queue_wait_ms": 180,
+      "runs_1h_median": 420,
+      "scored_1h_median": 404,
+      "rejected_1h_median": 16,
+      "rejection_rate_pct": 3.8,
+      "failed_1h": 0,
+      "p50_scoring_latency_s": 83.6,
+      "p95_scoring_latency_s": -543,
+      "scored_total_all_time": 4217,
+      "implication": "the 1-per-hour limit is a policy with ~3x spare capacity; our feedback latency is ~90 s, so iteration speed is not the constraint"
+    },
+    "board_movement": {
+      "window_utc": "06:49 -> 10:30",
+      "leader_06:49_s": 149.7,
+      "leader_10:30_s": 131.5,
+      "rate_s_per_hour": 5.0,
+      "note": "one team (67) now leads three of the four boards"
+    },
+    "red_team_accepted_correction": "past the oracle, more sophistication has NEGATIVE expected value (marginal gain <=5.7 s vs a 300 s miss risk); the plan switches to 'stop and bank'",
+    "open_items": [],
+    "independent_seat_a4": {
+      "status": "LANDED",
+      "output": "/workspace/verify/competitor_intelligence.md",
+      "result": "Identified that the #3 team `fortnite pirate token` = GitHub `jklein07` and that `jklein07/blast-radius` publicly documents a 138.1 s solution (semantic AST diff, per-test sys.monitoring coverage in a forked process, import-time state diffing, operator-swap value profiling, query-level fixture granularity, cheap-candidate verification, longest-first packing). Found the leader's public floor belief of ~118 s, public integrity claims affecting #1/#2, and the tie-break timestamps. We use the TECHNIQUE, never the code."
+    },
+    "new_mechanisms_adopted": [
+      "O-10 import-time state diffing (\u224853 s scaled)",
+      "O-11 generalised operator-swap profiling (\u224810 s scaled)",
+      "O-12 per-test forked coverage (removes the pool-attribution class of risk)"
+    ],
+    "target_revision": {
+      "was": "\u2248125.9 s scaled",
+      "now": "< 130 s required, \u2248118 s aimed",
+      "why": "the leader's public floor belief (118 s) implies the real 40-commit practice set is cheaper per commit than the 30 shipped samples scale to; our 30->40 scaling overstates our score",
+      "recalibrate": "on the first submission"
+    },
+    "plan_against": "138.1 s (fortnite pirate token) rather than 131.5 s (67), because #1/#2's standings are contested by public integrity claims (UNKNOWN if true) and the rules disqualify duplicate teams",
+    "red_line": "An endpoint is alleged to exist through which other teams' solutions could be seen. We have not pursued it and will not: public pages only, no copying another team's repository, every technique implemented ourselves from the pinned commit."
+  },
+  "p04": {
+    "protocol": "P04",
+    "version": "1.0",
+    "target": "RWX Blast Radius",
+    "track_selection": "FINAL",
+    "new_section": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/",
+    "files_added": 15,
+    "evidence_taxonomy": [
+      "VERIFIED AVAILABLE",
+      "PUBLICLY AVAILABLE",
+      "COMPATIBLE",
+      "UNTESTED",
+      "RECOMMENDED",
+      "REJECTED"
+    ],
+    "skill_audit": {
+      "total": 30,
+      "recommended": 12,
+      "untested": 4,
+      "rejected": 14,
+      "not_mit_safe_never_vendor": [
+        "Karpathy Skills (no LICENSE file)",
+        "Agent Skills (no root LICENSE)",
+        "Anthropic Skills (no root LICENSE)",
+        "OpenMontage (AGPL-3.0)"
+      ],
+      "availability_note": "every skill is classified PUBLICLY AVAILABLE \u2014 none is installed in this environment and we do not claim otherwise"
+    },
+    "central_deliverable": "11_CAPABILITY_REQUIREMENT_MATRIX.csv \u2014 27 rows: requirement | capability | resource | owner | MEASURABLE benefit | verification method",
+    "integration_cost_headline": "the remaining work prices at ~12-14 single-agent days against a 28-hour window -> four parallel lanes and a scope cut, not serial execution",
+    "independent_seat_a5": {
+      "status": "LANDED",
+      "outputs": [
+        "/workspace/verify/hardware_compute_plan.md",
+        "/workspace/verify/graph_engineering_map.md"
+      ],
+      "result": "Apple Silicon plan with three mechanisms, the emulation trap (local CPU seconds are an UPPER BOUND), a T-72/T-24/T-2h checklist and 10 explicitly UNTESTED claims; a measured ranking of the graph options; and the Python 3.11-vs-3.13 question"
+    },
+    "labelling_environment_RESOLVED": {
+      "question": "our map is built on CPython 3.11.2; the starter image is python:3.13-slim. Which is right?",
+      "method": "built the map under 3.13.15 and scored it with the organiser's own scorer",
+      "result_3_11": "1620 passed, 1 skipped -> map scores 176.732 s with 0 MISSES",
+      "result_3_13": "1621 passed, 0 skipped -> map scores 1891.546 s with 6 MISSES",
+      "fingerprint": "tests.json lists 1620 numbered tests and names test_variadic_iif_execution in 'skipped' \u2014 skipped only under 3.11",
+      "conclusion": "the organisers' labelling environment behaves like 3.11 = ours. DO NOT rebuild on 3.13 (would cost ~1800 s). The container's Python version is irrelevant: our program never runs a test.",
+      "generalised_rule": "when a published artefact enumerates a set a runtime would produce, treat it as evidence about the runtime and check it before optimising anything"
+    },
+    "recommendation": "P04 is the LAST Phase 1 protocol. Every hour after it must either close a commit or protect the score."
+  }
+}

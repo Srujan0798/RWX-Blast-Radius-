@@ -1,0 +1,27 @@
+{
+  "source_export_filename": "deepseek_data-2026-11-21.zip",
+  "source_export_sha256": "cf1a96396b6224bd22b26f6309cd4a12f28a5d6836c07ce1362487c4cc2681cb",
+  "source_export_chat_session_count": 105,
+  "selected_session": {
+    "archive_path": "chat_sessions/ea8576b1-c65a-4d2f-b805-0e222af9d194.json",
+    "id": "ea8576b1-c65a-4d2f-b805-0e222af9d194",
+    "title": "Hi greeting",
+    "inserted_at": "2026-11-21T10:11:38.741Z",
+    "updated_at": "2026-11-21T15:31:33.187Z",
+    "current_message_id": 56,
+    "message_count": 56,
+    "user_message_count": 28,
+    "assistant_message_count": 28,
+    "assistant_response_fragment_count": 28,
+    "tool_fragment_count": 64,
+    "user_file_reference_count": 16
+  },
+  "selection_reason": "This session contains the Builders Buildathon 2026 P01-P11 RWX Blast Radius investigation and its final handoff exchange.",
+  "scope": "Only the relevant Builders Buildathon session was imported. The other 104 account-export sessions were not copied into this competition dossier because they are unrelated to this project scope.",
+  "preservation_policy": {
+    "included": "All 56 message records; user request text; assistant RESPONSE fragments; all non-THINK fragments including TOOL_SEARCH, TOOL_OPEN, file-reference metadata, status, timestamps, parent IDs and usage metadata.",
+    "excluded": "THINK fragments (internal hidden reasoning).",
+    "attachments": "DeepSeek export file references have export_path=null; the original attachment bytes are not embedded in the DeepSeek export. The A1 dossier already contains the protocol source files where available."
+  },
+  "removed_think_fragment_count": 48
+}

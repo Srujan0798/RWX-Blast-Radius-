@@ -1,0 +1,10 @@
+diff --git a/tests/fixtures/optimizer/optimizer.sql b/tests/fixtures/optimizer/optimizer.sql
+index 86e0f9cbf..18a1477d3 100644
+--- a/tests/fixtures/optimizer/optimizer.sql
++++ b/tests/fixtures/optimizer/optimizer.sql
+@@ -1752,3 +1752,5 @@ ORDER BY
+   "y"."b",
+   "z"."b",
+   "w"."c";
++
++SELECT * FROM mutation_nonexistent_table_xyz

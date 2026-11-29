@@ -1,0 +1,13 @@
+diff --git a/sqlglot/dialects/clickhouse.py b/sqlglot/dialects/clickhouse.py
+index 1b47b1a13..9c8221324 100644
+--- a/sqlglot/dialects/clickhouse.py
++++ b/sqlglot/dialects/clickhouse.py
+@@ -38,7 +38,7 @@ class ClickHouse(Dialect):
+     EXPRESSION_METADATA = EXPRESSION_METADATA.copy()
+ 
+     UNESCAPED_SEQUENCES = {
+-        "\\0": "\0",
++        "\\0": "",
+         "\\e": "\x1b",
+         "\\N": "",
+         "\\/": "/",

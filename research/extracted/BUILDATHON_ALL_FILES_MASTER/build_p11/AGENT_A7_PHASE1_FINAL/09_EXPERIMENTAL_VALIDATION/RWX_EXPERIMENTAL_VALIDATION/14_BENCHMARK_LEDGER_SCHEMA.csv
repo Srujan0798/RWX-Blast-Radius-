@@ -1,0 +1,21 @@
+FIELD_NAME,DATA_TYPE,UNITS,REQUIRED,FILL_RULE,VALIDATION_CONSTRAINT,ILLUSTRATIVE_EXAMPLE,NOTES
+EXPERIMENT_ID,string,none,always,E-<num> per 13_ ID space; unique; append-only,must exist in 13_ index; never reused,E-21,"ILLUSTRATIVE ONLY - example shows format, not results"
+COMMIT,string,none,always,commit id or RANGE or BATCH_ALL for whole-mount rows,must match /data/commits ids or declared synthetic corpus id,BATCH_ALL,synthetic corpus ids carry the SYN- prefix
+ARCHITECTURE_VERSION,string,none,always,variant tag from 05_ matrix (SENTINEL; SCRYER; NAMER; BULWARK; LANCE; AEGIS; INTEGRAL; BACKUP; STARTER),must be one of the registered variant tags,INTEGRAL,STARTER = kit selector reference rows
+SOURCE_REVISION,string,none,always,git sha of the product repo under test,40-hex or the literal kit for starter-kit rows,kit,submission rows carry the submitted commit hash
+DATASET,string,none,always,corpus identifier + content hash,dataset hash recorded for reproducibility,SAMPLE30+a3f19c,content hash of the patch set
+CONFIGURATION,string,none,always,tier/layer flags in fixed order (L1; L1b; L2; L2b; L1f; L3; GATE; PIVOT),flag vocabulary is frozen; an unknown flag invalidates the row,L1+L1b+L2+L2b+L1f+GATE+PIVOT,backup rows use the backup flag set
+WORKER_COUNT,integer,workers,always,effective non-empty workers emitted for the row,1..8 after empty-worker drop per official rule,4,counts AFTER empty workers are dropped (SCORING.md rule 8)
+SELECTED_TEST_COUNT,integer,tests,always,size of A (selected set) for the row,0..1620 for sample rows,412,ILLUSTRATIVE ONLY
+MISSED_TEST_COUNT,integer,tests,always,size of B minus A (failing tests not selected),0 for any promotable row; >0 is a GATE 4 blocker,0,ILLUSTRATIVE ONLY - no real value exists yet
+FALSE_POSITIVE_COUNT,integer,tests,always,size of A minus B against the official failing set (P0 denominator),integer >= 0,265,ILLUSTRATIVE ONLY
+SIMULATED_TEST_SECONDS,decimal,seconds,always,sum of per-commit costs + miss penalty (ms-exact arithmetic then /1000),must equal local_scorer output exactly for the row,803.457,ILLUSTRATIVE ONLY
+WORKER_OVERHEAD_SECONDS,decimal,seconds,always,2000 ms x non-empty workers summed over commits,integer ms so no rounding drift,68.000,ILLUSTRATIVE ONLY
+CPU_SECONDS,decimal,seconds,always,container CPU user+sys across all processes start-to-exit,measured in the official envelope only (E-85 rule); median of 3 for submission rows,6.200,ILLUSTRATIVE ONLY - make sample does NOT measure this
+WALL_CLOCK_SECONDS,decimal,seconds,always,real elapsed batch time per platform class,never compared across platform classes,171.3,ILLUSTRATIVE ONLY
+PEAK_MEMORY,decimal,MB,always,cgroup memory.peak or ru_maxrss maximum,4 GB cap context; 200 MB budget context,142.5,ILLUSTRATIVE ONLY
+OFFICIAL_SCORE,decimal,seconds,always,simulated + CPU (median of 3 for submissions) rounded floor((us+50000)/100000)/10,must be reproducible from the row's other fields,809.7,ILLUSTRATIVE ONLY
+VALIDATION_STATUS,enum,none,always,PLANNED | RUNNING | COMPLETED | BLOCKED | RETIRED,RESULT-bearing rows must be COMPLETED with execution evidence,PLANNED,this whole schema ships with all rows PLANNED in Phase 1
+RESULT_TIMESTAMP,iso8601,none,when COMPLETED,UTC timestamp of result recording,format YYYY-MM-DDTHH:MM:SSZ,(empty while PLANNED),left empty in Phase 1 by design
+REPRODUCTION_COMMAND,string,none,always,exact command sequence to rebuild the row from sources,must be runnable on a fresh clone per E-99,make build && make sample && python3 tools/local_scorer.py ...,commands reference committed scripts only
+NOTES,string,none,always,free text: deviations; anomalies; decision references (D-/AD-),no invented measurements allowed in any field,"illustrative row - values are format examples, not measurements",ANY numeric field filled without execution evidence is a protocol violation

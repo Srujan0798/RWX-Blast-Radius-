@@ -1,0 +1,49 @@
+{
+  "benchmark_id": "B-H01",
+  "candidate_image": "blast-radius-harness-v17",
+  "measured_subject": "repository root src/ as found at 2026-11-22 12:01; unpromoted changes present, not v17 accepted state",
+  "commands": [
+    "python3 -m unittest discover -s tests -v",
+    "python3 build/candidate_harness.py --image blast-radius-harness-v17 --benchmark-id B-H01 --source-revision root_v17 --architecture-version planner_edge_narrowing --no-cache",
+    "python3 build/candidate_harness.py --image blast-radius-harness-v17 --benchmark-id B-H01 --source-revision root_v17 --architecture-version unpromoted_root_candidate --skip-build"
+  ],
+  "clean_amd64_build": {
+    "passed": true,
+    "wall_seconds": 38.549,
+    "note": "docker build --platform linux/amd64 --no-cache -t blast-radius-harness-v17 ."
+  },
+  "unit_tests": {
+    "tests_run": 88,
+    "passed": true
+  },
+  "constrained_sample": {
+    "hash_seeds": [1, 31337, 90210],
+    "simulated_seconds": 166.318,
+    "base_seconds": 166.318,
+    "misses": 0,
+    "selected_test_count": 6186,
+    "stdout_bytes": 29090,
+    "stdout_sha256": "82ace0e9c869033a49169efa547aad88877e527ee21b895cb231b1894c0ec21a",
+    "byte_identical": true,
+    "median_wall_seconds": 1.8738,
+    "cpu_seconds_median_of_3_probes": 1.44215,
+    "peak_memory_mb_median": 166.33203125,
+    "total_seconds": 167.76015
+  },
+  "gates": {
+    "unit_tests": true,
+    "clean_build": true,
+    "valid_output": true,
+    "zero_misses": true,
+    "byte_identical": true,
+    "stdout_under_2mb": true,
+    "probe_ok": true,
+    "independent_mutation_comparison": "not_run"
+  },
+  "result_status": "VERIFIED_ZERO_MISS_BY_HARNESS",
+  "limitations": [
+    "CPU and memory come from an in-container rusage probe, not the server scorer",
+    "independent mutation comparison was not executed; outside-truth validation belongs to protocol 05",
+    "this run does not promote the measured candidate into the accepted product"
+  ]
+}

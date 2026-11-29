@@ -1,0 +1,12 @@
+diff --git a/sqlglot/dialects/clickhouse.py b/sqlglot/dialects/clickhouse.py
+--- a/sqlglot/dialects/clickhouse.py
++++ b/sqlglot/dialects/clickhouse.py
+@@ -13,7 +13,7 @@
+ 
+ 
+ class ClickHouse(Dialect):
+-    INDEX_OFFSET = 1
++    INDEX_OFFSET = 0
+     NORMALIZE_FUNCTIONS: bool | str = False
+     NULL_ORDERING = "nulls_are_last"
+     SUPPORTS_USER_DEFINED_TYPES = False

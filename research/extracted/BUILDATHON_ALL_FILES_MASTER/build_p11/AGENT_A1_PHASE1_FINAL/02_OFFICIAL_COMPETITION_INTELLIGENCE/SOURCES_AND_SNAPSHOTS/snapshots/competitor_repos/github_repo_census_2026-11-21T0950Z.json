@@ -1,0 +1,2369 @@
+[
+ {
+  "full_name": "Klevelina/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T09:44:54Z",
+  "pushed": "2026-11-21T09:44:55Z",
+  "lang": null,
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "cyanwingsbird/Blast-Radius",
+  "desc": null,
+  "created": "2026-11-21T05:56:09Z",
+  "pushed": "2026-11-21T09:44:54Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "xqtann/blast-radius-entry",
+  "desc": null,
+  "created": "2026-11-21T07:24:50Z",
+  "pushed": "2026-11-21T09:41:34Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "hatimwen/b26-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T08:46:54Z",
+  "pushed": "2026-11-21T09:40:47Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "tfeng12753/shrapnel",
+  "desc": "Change-aware test selection for sqlglot. Maps each commit\u2019s blast radius to the tests it can affect, runs only those, and schedules them across workers to cut CI time.",
+  "created": "2026-11-21T06:18:04Z",
+  "pushed": "2026-11-21T09:43:02Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "CalvinChristofan/blast-radius-selector",
+  "desc": "Test selector for sqlglot patches",
+  "created": "2026-11-21T09:39:21Z",
+  "pushed": "2026-11-21T09:39:29Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Hiresh2007/buildathon-rwx-blast-radius",
+  "desc": "SQLGlot impact analysis and CI test scheduling for the RWX track.",
+  "created": "2026-11-21T08:09:00Z",
+  "pushed": "2026-11-21T09:38:59Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "aqeelabpro/blast-radius-fast",
+  "desc": "RWX Blast Radius test selector for Builders Buildathon",
+  "created": "2026-11-21T09:36:19Z",
+  "pushed": "2026-11-21T09:36:48Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "sandeepan-bora/rwx-blast-radius-solution",
+  "desc": "Coverage-guided static test selector for the RWX Blast Radius Buildathon track.",
+  "created": "2026-11-21T06:22:05Z",
+  "pushed": "2026-11-21T09:35:27Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "kieranbrennan1/blast-radius",
+  "desc": "Blast Radius (RWX, Builders Buildathon 2026): pick the sqlglot tests a patch can break",
+  "created": "2026-11-21T00:48:32Z",
+  "pushed": "2026-11-21T09:34:15Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "erdilatifi/BlastRadius",
+  "desc": "Proves tenant isolation on multi-tenant Kubernetes: injects a Chaos Mesh fault into one tenant, scores how many bystanders moved (goal: 0). Rust control plane, React console, Helm chart for existing clusters, GitOps demo platform.",
+  "created": "2026-11-11T23:31:32Z",
+  "pushed": "2026-11-21T09:32:49Z",
+  "lang": "Rust",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "ShukunZhang/blast-radius",
+  "desc": "Select which sqlglot tests to run for each commit.",
+  "created": "2026-11-20T23:51:13Z",
+  "pushed": "2026-11-21T09:31:43Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Prakprogrammer/blast-radius-apk",
+  "desc": "Builders Buildathon - RWX Blast Radius entry (team APK)",
+  "created": "2026-11-21T09:28:01Z",
+  "pushed": "2026-11-21T09:28:16Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "SarthakTallamraju1510/Ohio-State-Blast-Radius-Hackathon",
+  "desc": null,
+  "created": "2026-11-21T09:26:34Z",
+  "pushed": "2026-11-21T09:26:35Z",
+  "lang": null,
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "arnav-goel05/rwx-blast-radius",
+  "desc": "Error_404 team entry for the RWX Blast Radius Buildathon track",
+  "created": "2026-11-21T07:32:06Z",
+  "pushed": "2026-11-21T09:25:13Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Kushal343/blast-radius",
+  "desc": "Coverage-guided SQLGlot test selection for RWX Blast Radius",
+  "created": "2026-11-21T09:25:05Z",
+  "pushed": "2026-11-21T09:25:13Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "proxyphreak/blast-radius-ai",
+  "desc": "Visual Code Change & Ripple-Effect Engine for Mission-Critical Engineering",
+  "created": "2026-11-21T09:23:54Z",
+  "pushed": "2026-11-21T09:25:44Z",
+  "lang": "HTML",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Masudali23/blast-radius",
+  "desc": "Test selection for sqlglot patches: run what a change can reach, select what fails",
+  "created": "2026-11-21T05:25:09Z",
+  "pushed": "2026-11-21T09:23:31Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "cherylaurelia/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T01:01:34Z",
+  "pushed": "2026-11-21T09:13:17Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "zonia7867/zonomaly_RWX---Blast-Radius",
+  "desc": "This repo is part of the builders buildathon RWX - Blast Radius",
+  "created": "2026-11-21T09:11:13Z",
+  "pushed": "2026-11-21T09:12:51Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "13shreyansh/builders-blast-radius",
+  "desc": "Regression test selection and worker scheduling for the RWX Blast Radius track.",
+  "created": "2026-11-21T08:23:37Z",
+  "pushed": "2026-11-21T09:20:27Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "joshuamuellenbach25/RWX---Blast-Radius",
+  "desc": "Blast Radius test selector: reads each sqlglot patch and lists only the tests it can break, split across CI workers. Team BackwardsDeployeds.",
+  "created": "2026-11-20T23:57:02Z",
+  "pushed": "2026-11-21T09:46:25Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "sophiayuanproj/RWX---Blast-Radius",
+  "desc": "Building at the Buildathon",
+  "created": "2026-11-21T01:36:57Z",
+  "pushed": "2026-11-21T09:10:25Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "russel-gandhi/blast-radius",
+  "desc": "Coverage-based test selection for the RWX Blast Radius track",
+  "created": "2026-11-21T07:57:14Z",
+  "pushed": "2026-11-21T09:07:43Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Rishi2005cs/blast-radius",
+  "desc": "Buildathon - Blast-Radius",
+  "created": "2026-11-21T06:58:19Z",
+  "pushed": "2026-11-21T09:37:53Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "sudiptocpp/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T07:53:13Z",
+  "pushed": "2026-11-21T09:38:24Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "youssef-jeddi/crypto-kidz-blastRadius",
+  "desc": null,
+  "created": "2026-11-20T23:17:57Z",
+  "pushed": "2026-11-21T09:43:23Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "StrikerX99/undertakers-blast-radius-v5",
+  "desc": "Version 5",
+  "created": "2026-11-21T09:00:25Z",
+  "pushed": "2026-11-21T09:01:34Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "NP2420/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T01:14:03Z",
+  "pushed": "2026-11-21T09:46:16Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "johnsinned/blast_radius",
+  "desc": null,
+  "created": "2026-11-21T08:12:11Z",
+  "pushed": "2026-11-21T08:59:37Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "cet3res/blast-radius",
+  "desc": "RWX Blast Radius track entry (Builders Buildathon 2026): test selection for sqlglot patches",
+  "created": "2026-11-21T08:37:35Z",
+  "pushed": "2026-11-21T08:57:26Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "EkagraAgarwal/boilerbuild-blast-radius",
+  "desc": "RWX Blast Radius track entry (Builders Buildathon)",
+  "created": "2026-11-21T01:13:26Z",
+  "pushed": "2026-11-21T09:44:16Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Vahkhach/blast-radius-selector",
+  "desc": null,
+  "created": "2026-11-21T08:55:47Z",
+  "pushed": "2026-11-21T09:47:15Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "sumtingrong/rwx-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T08:32:25Z",
+  "pushed": "2026-11-21T08:54:45Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "JuanQuenga/buildathon-blast-radius",
+  "desc": "Builders Buildathon entry",
+  "created": "2026-11-20T23:59:08Z",
+  "pushed": "2026-11-21T09:44:27Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "SteveWilsonK/blast-radius-selector",
+  "desc": "Test selection for the Builders Buildathon Blast Radius track",
+  "created": "2026-11-21T06:32:57Z",
+  "pushed": "2026-11-21T09:45:55Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "CandyOre/Buildathon-RWX-Blast-Radius",
+  "desc": null,
+  "created": "2026-11-21T05:49:36Z",
+  "pushed": "2026-11-21T08:52:01Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "SachinBudania781/blast-radius",
+  "desc": "RWX Blast Radius test selector",
+  "created": "2026-11-21T08:05:56Z",
+  "pushed": "2026-11-21T09:48:03Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "colinbenaissa/blast-radius-selector",
+  "desc": "Test selector for sqlglot changes (Builders Buildathon, RWX Blast Radius track)",
+  "created": "2026-11-21T01:54:22Z",
+  "pushed": "2026-11-21T09:25:28Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "shobhit1kapoor/blast-radius-impact-selector",
+  "desc": "Source-based test selection for the JoinBuilders Blast Radius buildathon",
+  "created": "2026-11-21T08:48:32Z",
+  "pushed": "2026-11-21T08:50:22Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "solace4me/RWX_Blast_Radius",
+  "desc": null,
+  "created": "2026-11-21T00:05:12Z",
+  "pushed": "2026-11-21T08:47:56Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "jklein07/blast-radius",
+  "desc": "Change-aware test selection for sqlglot (Builders Buildathon, RWX Blast Radius)",
+  "created": "2026-11-21T00:00:28Z",
+  "pushed": "2026-11-21T08:46:55Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "creationofuniverse/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T05:20:45Z",
+  "pushed": "2026-11-21T08:45:25Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "f20230006-sketch/rwx-blast-radius",
+  "desc": "SQLGlot test selection and worker scheduling for RWX Blast Radius",
+  "created": "2026-11-21T07:56:56Z",
+  "pushed": "2026-11-21T09:45:50Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "LanceHuang245/blast-radius",
+  "desc": null,
+  "created": "2026-11-20T23:13:45Z",
+  "pushed": "2026-11-21T08:43:24Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "fernando-ace/Buildathon_RWX_Blast_Radius",
+  "desc": null,
+  "created": "2026-11-21T00:48:24Z",
+  "pushed": "2026-11-21T08:43:18Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "orbitautomation/buildathon-blast-radius",
+  "desc": null,
+  "created": "2026-11-20T23:27:10Z",
+  "pushed": "2026-11-21T08:43:17Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "pie527645-cloud/repo-atlas",
+  "desc": "Deterministic zero-LLM codebase orientation map generator, git blast-radius analyzer, and ultra-lean 3-tool MCP server.",
+  "created": "2026-11-21T08:42:57Z",
+  "pushed": "2026-11-21T08:43:03Z",
+  "lang": "TypeScript",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "shubham-jadhav-FiatLux/blast-radius-selector",
+  "desc": null,
+  "created": "2026-11-21T02:39:24Z",
+  "pushed": "2026-11-21T08:42:07Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "yadhu-tj/CodeScape",
+  "desc": "Spatial Codebase Intelligence & Resilience Platform: 3D dependency visualization, Hybrid Graph-RAG, deterministic blast-radius tracing, and sandboxed chaos testing for Python.",
+  "created": "2026-11-18T11:46:38Z",
+  "pushed": "2026-11-21T08:41:25Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "LAPR17/rwx-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T05:15:25Z",
+  "pushed": "2026-11-21T08:40:37Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "viktor-lorentz/blast-radius",
+  "desc": "RWX Blast Radius track entry (Builders Buildathon): test selection for sqlglot patches",
+  "created": "2026-11-21T01:27:56Z",
+  "pushed": "2026-11-21T08:40:10Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "13-pieces-teen/rwx-blast-radius",
+  "desc": "Coverage-guided SQLGlot test selection for RWX Blast Radius Buildathon 2026",
+  "created": "2026-11-21T08:31:05Z",
+  "pushed": "2026-11-21T08:37:12Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "FatihBerkeInan/pulselogic-blast-radius",
+  "desc": "PulseLogic original test-impact selector for Builders Buildathon Blast Radius",
+  "created": "2026-11-21T08:22:58Z",
+  "pushed": "2026-11-21T09:45:35Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "YuminPark78/blast-radius-entry",
+  "desc": null,
+  "created": "2026-11-21T01:26:21Z",
+  "pushed": "2026-11-21T08:32:58Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "PhoebeY05/blast-radius-selector",
+  "desc": null,
+  "created": "2026-11-21T04:42:52Z",
+  "pushed": "2026-11-21T08:32:17Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "chaos2024-cobra/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T08:19:18Z",
+  "pushed": "2026-11-21T08:31:46Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "koillea/rwx-blast-radius-v1",
+  "desc": null,
+  "created": "2026-11-20T23:37:33Z",
+  "pushed": "2026-11-21T09:09:50Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Koodsu/BuildersBlastRadius",
+  "desc": null,
+  "created": "2026-11-21T03:21:59Z",
+  "pushed": "2026-11-21T08:30:41Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "NotACheeto/blast-radius",
+  "desc": "Blast Radius test selector and worker scheduler for sqlglot",
+  "created": "2026-11-21T07:28:25Z",
+  "pushed": "2026-11-21T09:47:30Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "khangsian0412/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T06:14:32Z",
+  "pushed": "2026-11-21T08:26:00Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Raiaaa17/blast-radius",
+  "desc": "Blast Radius buildathon entry",
+  "created": "2026-11-21T08:24:57Z",
+  "pushed": "2026-11-21T09:42:11Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "RubinaTorkzadeh/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T06:25:52Z",
+  "pushed": "2026-11-21T08:24:39Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Durgesh1008/BlastRadius",
+  "desc": "Self-healing feature flag & canary rollout engine in .NET 9, Redis Pub/Sub, PostgreSQL & Angular. Evaluates rules in <0.5ms via in-memory MurmurHash3 bucketing and auto-kills faulty features within 50ms upon error rate spikes.",
+  "created": "2026-11-21T08:16:20Z",
+  "pushed": "2026-11-21T09:37:39Z",
+  "lang": "C#",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "AdvancedForge/builders-blast-radius",
+  "desc": null,
+  "created": "2026-11-20T23:29:30Z",
+  "pushed": "2026-11-21T08:20:41Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "buidangnguyen05/builders-buildathon-blast-radius",
+  "desc": "Test-selection entry for RWX Blast Radius (Builders buildathon): pick which sqlglot tests a patch can break. Includes eval harness, mutant generator and Colab labeling.",
+  "created": "2026-11-21T00:20:03Z",
+  "pushed": "2026-11-21T09:11:29Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "andrew-zhouu/builders-rwx-blast-radius-2026",
+  "desc": null,
+  "created": "2026-11-21T07:39:20Z",
+  "pushed": "2026-11-21T08:16:12Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "ByteForge1729/blast-radius",
+  "desc": "Coverage-guided test selection for sqlglot patches (RWX Blast Radius, Builders Buildathon 2026).",
+  "created": "2026-11-21T04:40:00Z",
+  "pushed": "2026-11-21T08:10:43Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Russell-Day/builders-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T03:25:14Z",
+  "pushed": "2026-11-21T09:14:40Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "pcetner/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T06:56:44Z",
+  "pushed": "2026-11-21T09:07:18Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "zlyuan9/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T06:49:35Z",
+  "pushed": "2026-11-21T08:05:30Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "aqeelabpro/rwx-blast-radius-fast",
+  "desc": null,
+  "created": "2026-11-21T07:59:16Z",
+  "pushed": "2026-11-21T08:04:02Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "himanshu-thalor/blast-radius",
+  "desc": "Coverage-based SQLGlot test selection for the RWX Blast Radius Buildathon track",
+  "created": "2026-11-20T23:38:12Z",
+  "pushed": "2026-11-21T08:02:17Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "himagna16/blast-radius-selector",
+  "desc": "Test selector for the RWX Blast Radius track",
+  "created": "2026-11-21T04:08:01Z",
+  "pushed": "2026-11-21T09:37:31Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "arjun2598/builders-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T03:52:25Z",
+  "pushed": "2026-11-21T08:02:15Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "SQ77/blast-radius",
+  "desc": "Selective CI tests for commits",
+  "created": "2026-11-21T03:12:29Z",
+  "pushed": "2026-11-21T09:10:02Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "BarsbekU/blast-radius",
+  "desc": "RWX Blast Radius buildathon: test selection for sqlglot changes",
+  "created": "2026-11-21T03:40:46Z",
+  "pushed": "2026-11-21T08:00:47Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "muha-0/rwx-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T07:52:41Z",
+  "pushed": "2026-11-21T09:25:40Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Hermes-25/builders-blast-radius",
+  "desc": "Coverage-guided regression-test selection for the Builders Buildathon",
+  "created": "2026-11-21T00:24:06Z",
+  "pushed": "2026-11-21T07:58:41Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "davidmadei/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T06:16:25Z",
+  "pushed": "2026-11-21T07:57:07Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "asm07519/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T05:33:45Z",
+  "pushed": "2026-11-21T07:56:44Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "ChristoAnsek/audited-change-gate",
+  "desc": "Automated Proof-of-Carrying Change Management for AIOps 2026",
+  "created": "2026-06-28T20:41:51Z",
+  "pushed": "2026-11-21T07:56:42Z",
+  "lang": "HTML",
+  "stars": 115,
+  "fork": false
+ },
+ {
+  "full_name": "h-ardy/buildathon-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T02:14:46Z",
+  "pushed": "2026-11-21T07:54:13Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "fabiocicerchia/expiry-radar",
+  "desc": "One inventory of everything that expires \u2014 TLS certs, intermediate CAs, secrets, IAM keys, domains \u2014 ranked by blast radius, so the cert on the payment path outranks the one on a staging dashboard.",
+  "created": "2026-08-02T11:39:45Z",
+  "pushed": "2026-11-21T07:51:20Z",
+  "lang": "Go",
+  "stars": 1,
+  "fork": false
+ },
+ {
+  "full_name": "pandasuwu/blast-radius",
+  "desc": null,
+  "created": "2026-11-20T23:21:40Z",
+  "pushed": "2026-11-21T09:26:33Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Osca-K/builders-buildit-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T00:38:13Z",
+  "pushed": "2026-11-21T07:47:01Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "radioheadfan123/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T01:06:43Z",
+  "pushed": "2026-11-21T09:47:09Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "osunmo/blast-radius-candidate",
+  "desc": "Blast Radius conservative SQLGlot test selection and scheduling candidate",
+  "created": "2026-11-21T07:45:10Z",
+  "pushed": "2026-11-21T08:43:30Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "shravan-del/pinpoint-blast-radius",
+  "desc": "Pinpoint's entry to the RWX Blast Radius track, Builders Buildathon 2026",
+  "created": "2026-11-21T00:16:17Z",
+  "pushed": "2026-11-21T07:44:39Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "yao-stuy/Builder2026Hack-BlastRadius",
+  "desc": null,
+  "created": "2026-11-21T05:26:08Z",
+  "pushed": "2026-11-21T07:49:56Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "icyyolo/SeekDeepMaxing-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T02:32:37Z",
+  "pushed": "2026-11-21T07:44:28Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "zaehuncho/argus-blast-radius",
+  "desc": "Team Argus - Builders Buildathon 2026, RWX Blast Radius track",
+  "created": "2026-11-20T23:24:15Z",
+  "pushed": "2026-11-21T07:41:39Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Srujan0798/RWX-Blast-Radius-",
+  "desc": "Harness the \u0101tman",
+  "created": "2026-11-21T07:39:27Z",
+  "pushed": "2026-11-21T07:39:29Z",
+  "lang": null,
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "skbgp/buildathon-rwx",
+  "desc": "Test selection and worker scheduling for the Builders Buildathon RWX Blast Radius track",
+  "created": "2026-11-21T02:30:24Z",
+  "pushed": "2026-11-21T07:38:13Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "StrikerX99/undertakers-blast-radius-v4",
+  "desc": "Version 4",
+  "created": "2026-11-21T07:33:03Z",
+  "pushed": "2026-11-21T07:34:11Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "NhatUndeath/blast-radius-rwx",
+  "desc": "RWX Blast Radius test selector",
+  "created": "2026-11-21T04:00:52Z",
+  "pushed": "2026-11-21T09:21:06Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "JWHaan/shrapnel",
+  "desc": "Blast Radius: coverage-guided test selection for sqlglot patches",
+  "created": "2026-11-21T06:57:11Z",
+  "pushed": "2026-11-21T07:30:11Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "jvenkumahanthi-coder/blast-radius",
+  "desc": "Coverage-based test selection for sqlglot (Builders Buildathon, RWX Blast Radius)",
+  "created": "2026-11-20T23:45:57Z",
+  "pushed": "2026-11-21T07:26:52Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "loveconnor/blast-radius",
+  "desc": "RWX Blast Radius entry: test selection and worker split for sqlglot patches",
+  "created": "2026-11-21T01:14:56Z",
+  "pushed": "2026-11-21T07:26:26Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "aqilc/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T07:23:00Z",
+  "pushed": "2026-11-21T07:23:06Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "getsavepoint/savepoint",
+  "desc": "Deterministic rollback & 60-second blast-radius airlock for AI agents (MCP, PostgreSQL, Stripe, S3, GitHub, Slack/Email).",
+  "created": "2026-11-17T11:39:50Z",
+  "pushed": "2026-11-21T08:52:02Z",
+  "lang": "TypeScript",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "youngestbillionaire/billions",
+  "desc": "RWX Blast Radius Buildathon submission",
+  "created": "2026-11-21T06:00:36Z",
+  "pushed": "2026-11-21T09:36:54Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "arnabxero/xero-blast-radius",
+  "desc": "Team-Xero entry for the RWX Blast Radius track (Builders Buildathon 2026)",
+  "created": "2026-11-21T00:59:54Z",
+  "pushed": "2026-11-21T07:13:46Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "mysukriramli/exploit-blast-radius-wire",
+  "desc": "By combining CISA KEV (active weaponization signal), OSV.dev (ecosystem package-version boundary mapping), and deps.dev (reverse-dependency topological reach), this repository acts as an Action Dispatcher rather than a passive alert board.",
+  "created": "2026-10-22T05:46:05Z",
+  "pushed": "2026-11-21T07:12:28Z",
+  "lang": "Python",
+  "stars": 1,
+  "fork": false
+ },
+ {
+  "full_name": "devakchow/team-kanyaraasi-blast-radius",
+  "desc": null,
+  "created": "2026-11-20T23:53:57Z",
+  "pushed": "2026-11-21T07:10:58Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "sntin/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T04:36:00Z",
+  "pushed": "2026-11-21T07:09:42Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "yashchoudhary14/blast-radius-selector",
+  "desc": "Test selection for the Builders Buildathon Blast Radius track",
+  "created": "2026-11-21T05:37:51Z",
+  "pushed": "2026-11-21T07:09:25Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "rtm-cc/BlastRadius",
+  "desc": null,
+  "created": "2026-10-28T08:41:33Z",
+  "pushed": "2026-11-21T07:08:10Z",
+  "lang": "Python",
+  "stars": 1,
+  "fork": false
+ },
+ {
+  "full_name": "yahya3867/buildathon-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T06:56:19Z",
+  "pushed": "2026-11-21T07:06:45Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Aman-Goswami2510/rwx-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T06:35:32Z",
+  "pushed": "2026-11-21T07:04:40Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "kundansai-138/ec63ea9762c1f05a5815fe38c2b79b39",
+  "desc": "Baseline coverage selection and cost-aware scheduling for the Blast Radius sqlglot challenge.",
+  "created": "2026-11-20T23:59:12Z",
+  "pushed": "2026-11-21T06:55:14Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "roro2006/blast-radius",
+  "desc": "Test selection for sqlglot patches (Blast Radius track)",
+  "created": "2026-11-21T01:33:45Z",
+  "pushed": "2026-11-21T09:41:17Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "MilkteaMon/rwx-blast-radius",
+  "desc": "SQLGlot test selection and worker scheduling for RWX Blast Radius.",
+  "created": "2026-11-21T05:57:54Z",
+  "pushed": "2026-11-21T06:53:01Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Rizwanzaman70/Bizz01-BlastRadius",
+  "desc": "Coverage-aware test impact analysis for RWX Builders Buildathon",
+  "created": "2026-11-21T06:48:01Z",
+  "pushed": "2026-11-21T06:49:20Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "akshayagg18/builders-blast-radius",
+  "desc": "Coverage-guided test selection and cost-aware scheduling for RWX Blast Radius",
+  "created": "2026-11-21T06:11:39Z",
+  "pushed": "2026-11-21T06:42:46Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Mizra1/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T05:56:43Z",
+  "pushed": "2026-11-21T08:56:44Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "s-meher/five-k-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T06:21:58Z",
+  "pushed": "2026-11-21T06:22:05Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "nbhagwat1/BlastRadius",
+  "desc": null,
+  "created": "2026-11-21T06:02:35Z",
+  "pushed": "2026-11-21T06:12:40Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "nandhus96/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T03:53:35Z",
+  "pushed": "2026-11-21T06:05:28Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "shanmukha-here/eagle-eye-blast-radius",
+  "desc": "Eagle Eye entry, Builders Buildathon 2026",
+  "created": "2026-11-20T23:17:57Z",
+  "pushed": "2026-11-21T08:46:27Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "zuhayrkabir/unos-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T06:00:46Z",
+  "pushed": "2026-11-21T06:01:29Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "KennethLei1492/RWX---Blast-Radius",
+  "desc": null,
+  "created": "2026-11-20T23:38:49Z",
+  "pushed": "2026-11-21T06:01:22Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Arnav3657/blast-radius-submit",
+  "desc": null,
+  "created": "2026-11-21T04:47:33Z",
+  "pushed": "2026-11-21T05:55:58Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "vs-githjk/fog-of-war",
+  "desc": "Blast Radius test selector (Builders Buildathon 2026, RWX track)",
+  "created": "2026-11-20T23:36:37Z",
+  "pushed": "2026-11-21T09:37:15Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "dennis711/Buildathon",
+  "desc": "RWX - Blast Radius",
+  "created": "2026-11-21T05:33:18Z",
+  "pushed": "2026-11-21T05:47:14Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "vid19/blast-radius-selector",
+  "desc": null,
+  "created": "2026-11-21T00:08:12Z",
+  "pushed": "2026-11-21T05:47:04Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "ElMehdi02/rwx-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T01:22:12Z",
+  "pushed": "2026-11-21T05:46:59Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "SsjRaz/rwx-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T05:42:36Z",
+  "pushed": "2026-11-21T06:19:06Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "fernandopupulin/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T05:43:02Z",
+  "pushed": "2026-11-21T06:55:44Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "yuji128/RWX-Blast_Radius",
+  "desc": null,
+  "created": "2026-11-21T01:54:06Z",
+  "pushed": "2026-11-21T05:43:03Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "zahiruk2/blast-radius-sqlglot",
+  "desc": "Buildathon Stuff",
+  "created": "2026-11-21T05:24:38Z",
+  "pushed": "2026-11-21T05:42:11Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "leifdavisson/net-docu-crawler",
+  "desc": "Zero-blast-radius, vendor-neutral network discovery, topology stitching, and documentation engine",
+  "created": "2026-11-08T17:48:32Z",
+  "pushed": "2026-11-21T05:40:46Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "muregii/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T01:34:57Z",
+  "pushed": "2026-11-21T05:37:08Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Figo-Koala/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T04:29:35Z",
+  "pushed": "2026-11-21T05:36:58Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Borovail/rwx-blast-radius",
+  "desc": "Test selection and scheduling for SQLGlot \u2014 RWX Blast Radius, Builders Buildathon 2026",
+  "created": "2026-11-21T00:06:46Z",
+  "pushed": "2026-11-21T05:36:18Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "dennis711us/Buildathon",
+  "desc": "RWX - Blast Radius",
+  "created": "2026-11-21T05:29:55Z",
+  "pushed": "2026-11-21T05:29:56Z",
+  "lang": null,
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "NecritsSoup/blast-radius-buildathon-2026",
+  "desc": "Coverage-based sqlglot test selection for Builders Buildathon 2026.",
+  "created": "2026-11-21T02:50:21Z",
+  "pushed": "2026-11-21T05:26:43Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "emmanueladdae1000-cloud/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T02:19:19Z",
+  "pushed": "2026-11-21T05:22:18Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "SeanL128/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T04:56:59Z",
+  "pushed": "2026-11-21T05:21:59Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "lecholette/codegraph-slicer",
+  "desc": "Static Python, Java, TypeScript, and JavaScript code graph for coding agents: bounded XML context slices, target-seeded lazy slicing, scale routing, blast-radius impact, local flow, and base-vs-head deltas.",
+  "created": "2026-10-31T16:25:23Z",
+  "pushed": "2026-11-21T05:21:47Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "rafigmammadov/rwx-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T05:00:08Z",
+  "pushed": "2026-11-21T05:19:47Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "koda-ai-studio/agent-bom",
+  "desc": "AI supply-chain BOM: every agent, MCP server and AI package, and what each one can reach. Open-source scanner and self-hosted control plane for code, containers, cloud and AI. Self-host free; local scans need no account.",
+  "created": "2026-02-22T21:38:37Z",
+  "pushed": "2026-11-21T05:18:26Z",
+  "lang": "Python",
+  "stars": 38,
+  "fork": false
+ },
+ {
+  "full_name": "manthan-parmar-1998/tetherwise",
+  "desc": "Read-only, pre-merge blast-radius check: who else breaks when this infra change ships?",
+  "created": "2026-11-21T05:17:50Z",
+  "pushed": "2026-11-21T05:37:44Z",
+  "lang": null,
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "anthonyteti/buildathon-blast-radius",
+  "desc": "Blast Radius test selector for the Builders Buildathon (RWX track)",
+  "created": "2026-11-21T03:44:00Z",
+  "pushed": "2026-11-21T05:11:50Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "StrikerX99/undertakers-blast-radius-v1",
+  "desc": "Blast Radius V1",
+  "created": "2026-11-21T05:05:59Z",
+  "pushed": "2026-11-21T05:10:03Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "LuBolin/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T02:52:16Z",
+  "pushed": "2026-11-21T05:06:53Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "PRANAW2004/RWX---Blast-Radius---Team-Worst-Case",
+  "desc": null,
+  "created": "2026-11-21T03:36:07Z",
+  "pushed": "2026-11-21T05:06:27Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "manishamishra230062-art/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T04:53:43Z",
+  "pushed": "2026-11-21T05:01:15Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "dou186f/blast-radius-dou186f",
+  "desc": "team:dou186f, track:blast-radius",
+  "created": "2026-11-21T05:00:26Z",
+  "pushed": "2026-11-21T09:40:58Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Warrior-hound/blast-radius",
+  "desc": "Blast Radius (RWX) test selector for the Builders Buildathon",
+  "created": "2026-11-20T23:34:28Z",
+  "pushed": "2026-11-21T04:58:44Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "alexwilldev/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T00:13:09Z",
+  "pushed": "2026-11-21T04:53:03Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "AineMuhammad/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T02:42:26Z",
+  "pushed": "2026-11-21T04:46:45Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Dulaj-Kavinda/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T03:24:09Z",
+  "pushed": "2026-11-21T04:40:42Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Ephug1/monkeats-blast-radius",
+  "desc": null,
+  "created": "2026-11-20T23:34:39Z",
+  "pushed": "2026-11-21T04:31:41Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "ela57/RWX",
+  "desc": "blast radius",
+  "created": "2026-11-21T04:27:59Z",
+  "pushed": "2026-11-21T04:28:01Z",
+  "lang": null,
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "TheKriserOne/blast-radius",
+  "desc": "Test selection and worker scheduling for the Blast Radius challenge",
+  "created": "2026-11-21T01:30:22Z",
+  "pushed": "2026-11-21T04:20:17Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "kcv1379/blast-radius-rwx",
+  "desc": null,
+  "created": "2026-11-20T23:53:46Z",
+  "pushed": "2026-11-21T04:20:06Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "nnyx0/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T04:18:43Z",
+  "pushed": "2026-11-21T04:18:49Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Rebecca922/rwx-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T03:51:54Z",
+  "pushed": "2026-11-21T04:18:37Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "justr00t/tf-sim",
+  "desc": "Eliminate Terraform policy fail-opens and CI/CD outages. Verify OPA Rego against provider schemas, backtest blast radius, and auto-patch HCL.",
+  "created": "2026-10-26T01:12:45Z",
+  "pushed": "2026-11-21T04:16:55Z",
+  "lang": "Go",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "anupsharma04/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T00:28:44Z",
+  "pushed": "2026-11-21T04:13:59Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "aghanem007/blast-radius",
+  "desc": "Buildathon: RWX Blast Radius test selector (team 2696)",
+  "created": "2026-11-20T23:41:07Z",
+  "pushed": "2026-11-21T07:44:07Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "redhat-et/ripwire",
+  "desc": "The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases off the complexity wall: blast radius, tests to run, quality deltas as you write. Every guess labelled, every loss published. Paddle out with a map.",
+  "created": "2026-07-29T15:58:33Z",
+  "pushed": "2026-11-21T09:20:45Z",
+  "lang": "C++",
+  "stars": 2560,
+  "fork": false
+ },
+ {
+  "full_name": "mike200004/blast-radius-sel",
+  "desc": "Builders Buildathon 2026",
+  "created": "2026-11-21T01:29:41Z",
+  "pushed": "2026-11-21T04:06:12Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "kkilborn25/RWX-BlastRadius",
+  "desc": null,
+  "created": "2026-11-21T03:58:48Z",
+  "pushed": "2026-11-21T03:58:49Z",
+  "lang": null,
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "ErikUmble/buildathon-blast-radius",
+  "desc": "Buildathon 2026 - blast-radius entry",
+  "created": "2026-11-21T03:57:20Z",
+  "pushed": "2026-11-21T03:57:22Z",
+  "lang": null,
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "nrupala/codetopo",
+  "desc": "See your codebase the way an agent sees it. Rust code-graph engine: index any repo, query descendants, blast radius, paths. CLI, HTTP API, and MCP server.",
+  "created": "2026-09-27T04:13:20Z",
+  "pushed": "2026-11-21T03:52:35Z",
+  "lang": "Rust",
+  "stars": 2,
+  "fork": false
+ },
+ {
+  "full_name": "vineetsista/blast-radius",
+  "desc": null,
+  "created": "2026-11-20T23:47:04Z",
+  "pushed": "2026-11-21T09:24:12Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "kfairy9999/forgepulse",
+  "desc": "Portable PR triage, CI failover, blast-radius, and policy for GitHub. Prototype with a live playground.",
+  "created": "2026-11-21T02:57:34Z",
+  "pushed": "2026-11-21T03:25:37Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "AbhirajTiwari12/blast-radius-selector",
+  "desc": "Test selection for sqlglot patches from coverage maps",
+  "created": "2026-11-20T23:19:37Z",
+  "pushed": "2026-11-21T03:19:36Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "atharv109/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T03:07:20Z",
+  "pushed": "2026-11-21T03:07:27Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "EquinoxWN/chaos-gamedays",
+  "desc": "YAML chaos experiment plans with a falsifiable hypothesis, blast radius and abort conditions, checked by a schema and safety rules and sealed before the game day starts.",
+  "created": "2026-10-29T17:01:42Z",
+  "pushed": "2026-11-21T03:06:00Z",
+  "lang": "Python",
+  "stars": 1,
+  "fork": false
+ },
+ {
+  "full_name": "Kalyan-Lankireddy/buildathon-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T00:09:57Z",
+  "pushed": "2026-11-21T03:02:06Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "yorgk/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T00:05:03Z",
+  "pushed": "2026-11-21T03:00:45Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "hrishitaa-p/blast-radius",
+  "desc": "Test selection and scheduling for the Builders Buildathon RWX Blast Radius track.",
+  "created": "2026-11-21T00:02:01Z",
+  "pushed": "2026-11-21T02:56:00Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "dstarnes05/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T02:32:38Z",
+  "pushed": "2026-11-21T02:46:41Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "MeeksonJr/rwx-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T00:30:41Z",
+  "pushed": "2026-11-21T02:42:44Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "MVai-Builders/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T02:22:53Z",
+  "pushed": "2026-11-21T02:41:54Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "SuperHuyGaming/blast-radius",
+  "desc": null,
+  "created": "2026-11-20T23:08:22Z",
+  "pushed": "2026-11-21T02:40:04Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "L00PLeGeNd/Witnis",
+  "desc": "Indexes your repo. On a PR it comments what the change touches, and whether tests actually ran.",
+  "created": "2026-11-03T10:52:53Z",
+  "pushed": "2026-11-21T02:30:08Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "alisalehidn/Blast-Radius",
+  "desc": null,
+  "created": "2026-11-21T02:23:22Z",
+  "pushed": "2026-11-21T02:26:44Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "qtm778-lgtm/blast-radius-v4",
+  "desc": null,
+  "created": "2026-11-21T02:20:28Z",
+  "pushed": "2026-11-21T02:25:34Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "rleesmathers-gif/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T02:24:46Z",
+  "pushed": "2026-11-21T02:24:47Z",
+  "lang": null,
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "thapashirisha422-ops/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T01:42:29Z",
+  "pushed": "2026-11-21T02:22:40Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "niranjankumarnk/blast-radius",
+  "desc": "Builders Buildathon, RWX track: Blast Radius",
+  "created": "2026-11-20T23:29:10Z",
+  "pushed": "2026-11-21T06:16:35Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "KingOfHades/blast-radius2",
+  "desc": null,
+  "created": "2026-11-21T02:04:50Z",
+  "pushed": "2026-11-21T02:05:36Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "raunak2007/blast-radius-entry",
+  "desc": null,
+  "created": "2026-11-21T00:34:21Z",
+  "pushed": "2026-11-21T09:11:55Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "AsymmetricalPBJ/Build26-Asymmetrical-RWX",
+  "desc": "Public repo for Team Asymmetrical's taking on of the RWX Blast Radius challenge for Builders Buildathon 2026.",
+  "created": "2026-11-21T00:18:56Z",
+  "pushed": "2026-11-21T01:57:55Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "gabri3lpedr-png/Blast-Radius",
+  "desc": null,
+  "created": "2026-11-20T23:35:54Z",
+  "pushed": "2026-11-21T01:56:50Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "vineetsista/rwx-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T01:55:16Z",
+  "pushed": "2026-11-21T01:56:39Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "samaimoola/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T01:52:48Z",
+  "pushed": "2026-11-21T01:53:03Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Archolith/menhir",
+  "desc": "Provenance, governed context, and code-impact analysis for coding agents.",
+  "created": "2026-08-10T19:29:57Z",
+  "pushed": "2026-11-21T01:50:07Z",
+  "lang": "Python",
+  "stars": 3,
+  "fork": false
+ },
+ {
+  "full_name": "michal-matusik/blast-radius",
+  "desc": "Blast Radius: coverage-driven sqlglot test selection",
+  "created": "2026-11-21T00:48:28Z",
+  "pushed": "2026-11-21T03:50:14Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "nuoyazhizhou/callwarden",
+  "desc": "CallWarden \u2014 Deep code intelligence for AI agents. Tree-sitter + SQLite + MCP: 120 tools, 16 languages, symbol version history, blast-radius analysis, and Guardian guardrails with Before-Edit Contracts. The warden that guards every call your agent makes.",
+  "created": "2026-07-03T09:34:58Z",
+  "pushed": "2026-11-21T09:37:23Z",
+  "lang": "Python",
+  "stars": 4,
+  "fork": false
+ },
+ {
+  "full_name": "BSV22/RWX-Blast-Radius",
+  "desc": null,
+  "created": "2026-11-21T01:25:19Z",
+  "pushed": "2026-11-21T01:27:39Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Brucee-ee/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T00:18:17Z",
+  "pushed": "2026-11-21T01:18:57Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "MamounE1/blast-radius",
+  "desc": null,
+  "created": "2026-11-20T23:26:56Z",
+  "pushed": "2026-11-21T01:18:56Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "draarivpatel-ui/blast-radius-zero",
+  "desc": "Offline default-deny action boundary and incident diagnostics console for agent-proposed infrastructure changes with Python/JS policy parity.",
+  "created": "2026-11-04T04:08:57Z",
+  "pushed": "2026-11-21T01:18:19Z",
+  "lang": "JavaScript",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "MahnoorKhan-1/blast-radius",
+  "desc": "Python-based test selection and worker optimization for the RWX Blast Radius Buildathon challenge",
+  "created": "2026-11-21T01:09:14Z",
+  "pushed": "2026-11-21T01:12:46Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "ourux/RWX-Blast-Radius",
+  "desc": null,
+  "created": "2026-11-21T00:39:57Z",
+  "pushed": "2026-11-21T01:10:41Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "KingOfHades/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T01:00:39Z",
+  "pushed": "2026-11-21T01:05:41Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "RagsNPaul/RWX-BlastRadius",
+  "desc": null,
+  "created": "2026-11-20T23:28:00Z",
+  "pushed": "2026-11-21T03:45:01Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "zayantauseef786/Builders-Buildathon---RWX_Blast-Radius",
+  "desc": null,
+  "created": "2026-11-21T00:53:23Z",
+  "pushed": "2026-11-21T00:56:15Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Neom10/razorbill-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T00:39:05Z",
+  "pushed": "2026-11-21T00:52:15Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "takchi1/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T00:49:50Z",
+  "pushed": "2026-11-21T00:49:52Z",
+  "lang": null,
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Britogus7/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T00:17:33Z",
+  "pushed": "2026-11-21T00:47:49Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "YashwanthNarayan/blast-radius",
+  "desc": null,
+  "created": "2026-11-21T00:05:19Z",
+  "pushed": "2026-11-21T05:46:20Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "iskyeye13/Blast-Radius",
+  "desc": null,
+  "created": "2026-11-21T00:26:46Z",
+  "pushed": "2026-11-21T00:33:28Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "chenmingxiao938-boop/rwx-blast-radius-2026",
+  "desc": null,
+  "created": "2026-11-21T00:15:13Z",
+  "pushed": "2026-11-21T04:19:50Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Robbin360/reins-mcp",
+  "desc": "Runtime security gateway for MCP. Intercepts agent actions, evaluates blast radius + sensitivity + time-of-day policies, then blocks / auto-approves / routes to a human. Append-only audit trail (database-enforced) for EU AI Act, SOC 2, GDPR. Public dry-run demo included",
+  "created": "2026-10-17T16:57:53Z",
+  "pushed": "2026-11-21T00:24:39Z",
+  "lang": "TypeScript",
+  "stars": 1,
+  "fork": false
+ },
+ {
+  "full_name": "yakbas3/blast-radius",
+  "desc": "Blast Radius buildathon entry",
+  "created": "2026-11-20T23:34:30Z",
+  "pushed": "2026-11-21T00:23:21Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "navasvarela/walkdiff",
+  "desc": "Review companion for GitHub and GitLab pull requests: changed units, blast radius, risk findings and an opt-in AI review",
+  "created": "2026-10-30T13:11:52Z",
+  "pushed": "2026-11-21T00:17:28Z",
+  "lang": "TypeScript",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "lightskinF/refrigeration-blast-radius",
+  "desc": "Simulation study of the Oct\u2013Nov 2026 attacks on supermarket refrigeration controllers: blast radius of one compromised remote-management node across 3 architectures, and in-store defences (command filter, independent alarm, automatic temperature protection). Python code and paper. Simulation only.",
+  "created": "2026-11-21T00:06:33Z",
+  "pushed": "2026-11-21T00:13:45Z",
+  "lang": "TeX",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "ramsha-codes/rwx-blast-radius",
+  "desc": "RWX Blast Radius buildathon entry",
+  "created": "2026-11-21T00:10:50Z",
+  "pushed": "2026-11-21T05:53:58Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "whyMiso/buildathon-blast-radius",
+  "desc": null,
+  "created": "2026-11-21T00:06:44Z",
+  "pushed": "2026-11-21T00:06:54Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "sarvesh2003/Hackathon_Submission_Blast_Radius",
+  "desc": null,
+  "created": "2026-11-20T23:59:42Z",
+  "pushed": "2026-11-20T23:59:44Z",
+  "lang": null,
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Peezy0/blast-radius-buildathon",
+  "desc": "RWX Blast Radius buildathon \u2014 test selection, worker scheduling, and reproducible evaluation",
+  "created": "2026-11-20T23:33:18Z",
+  "pushed": "2026-11-21T09:14:02Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "jacobcorbett/buildathon-blast-radius",
+  "desc": null,
+  "created": "2026-11-20T23:20:10Z",
+  "pushed": "2026-11-20T23:51:31Z",
+  "lang": "Rust",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "gatlegames97/Blast-Radius",
+  "desc": "Blast Radius Repository for Buildathon 2026",
+  "created": "2026-11-20T23:49:26Z",
+  "pushed": "2026-11-20T23:49:28Z",
+  "lang": null,
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Qua5eyeNimbl/rwx-blast-radius",
+  "desc": "RWX Blast Radius \u2014 intelligent test-impact analysis and optimized CI test selection",
+  "created": "2026-11-20T23:17:28Z",
+  "pushed": "2026-11-21T06:30:59Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "ShayonDhar/blast-radius-buildathon",
+  "desc": null,
+  "created": "2026-11-20T23:20:08Z",
+  "pushed": "2026-11-21T07:26:48Z",
+  "lang": null,
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "joepenmandev/arcsight-mcp",
+  "desc": "Stop Cursor & Claude from breaking working code \u2014 local blast-radius guardrail (npx arcsight init)",
+  "created": "2026-11-20T23:01:29Z",
+  "pushed": "2026-11-20T23:19:59Z",
+  "lang": "JavaScript",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "TAM-DS/deadbolt",
+  "desc": "Classic scanners find keys; DeadBolt finds authority.    Offline secret & agent-authority scanner \u2014 leaked keys, MCP configs, agent grants, git history & container layers, with deterministic blast-radius triage and human-approved revocation. Zero deps, zero network.",
+  "created": "2026-11-20T03:06:21Z",
+  "pushed": "2026-11-20T23:17:05Z",
+  "lang": "Python",
+  "stars": 1,
+  "fork": false
+ },
+ {
+  "full_name": "TheEhMan/blast_radius",
+  "desc": null,
+  "created": "2026-11-20T23:10:21Z",
+  "pushed": "2026-11-20T23:14:59Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "NVIDIA/Nomos",
+  "desc": "Stops AI agents from taking unwanted or overeager actions. Nomos reviews each proposed action against the agent's own context (its permissions, task, justification, blast radius and signed receipts of what it has observed) using OPA policy and an LLM council. Approved actions get a signed, single-use Writ; the executor runs exactly that.",
+  "created": "2026-05-22T17:06:44Z",
+  "pushed": "2026-11-20T23:06:04Z",
+  "lang": "Python",
+  "stars": 26,
+  "fork": false
+ },
+ {
+  "full_name": "bnachtwey/Fencing-AI",
+  "desc": "just my attempt to fence coding / CLI agents in pods for limiting the blast radius",
+  "created": "2026-11-18T14:07:56Z",
+  "pushed": "2026-11-20T22:20:14Z",
+  "lang": "Shell",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "lorenzo-cambiaghi/LynxMCP",
+  "desc": "LynxMCP: local MCP server for the code questions grep can't answer. Call graph and blast radius, hybrid semantic + lexical code search on ONNX Runtime, library docs and PDFs as sources. No cloud, no PyTorch.",
+  "created": "2026-05-10T09:45:50Z",
+  "pushed": "2026-11-20T22:01:35Z",
+  "lang": "Python",
+  "stars": 11,
+  "fork": false
+ },
+ {
+  "full_name": "IoakeimKyrgiafinis/RelateBugFinder",
+  "desc": "Neo4j-Relate-Hackathon entry. Relate Bug Finder: a VS Code extension that ranks the functions behind a stack trace, even ones not on the stack, from a code graph + git history in embedded Neo4j Relate. Deep trace, blast radius, MCP tools for AI agents.",
+  "created": "2026-11-20T21:53:02Z",
+  "pushed": "2026-11-20T22:00:54Z",
+  "lang": "TypeScript",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "rxshah/RI",
+  "desc": "slim agent toolkit for a non-coding Grok Bot fleet: 11 principles, verification and formal checks, blast-radius, tinycharts, and lean house rules.",
+  "created": "2026-11-11T06:30:03Z",
+  "pushed": "2026-11-20T21:17:30Z",
+  "lang": null,
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "MonoYoutube/blast-radius-liveops-copilot",
+  "desc": "Vibe-a-thon Track 3: a copilot across two systems, powered by Synapse-generated MCP servers.",
+  "created": "2026-11-20T17:46:24Z",
+  "pushed": "2026-11-20T21:15:18Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Shashankt255/glasscage",
+  "desc": "Security assessment platform for LLM and agentic applications. Probes a target, builds an AI Attack Knowledge Graph, and derives attack paths, trust boundaries, blast radius, coverage, and remediation. Zero dependencies.",
+  "created": "2026-07-29T06:53:02Z",
+  "pushed": "2026-11-20T20:39:47Z",
+  "lang": "Python",
+  "stars": 1,
+  "fork": false
+ },
+ {
+  "full_name": "hamc/blastproof",
+  "desc": "AI testing agent for pull requests: maps the blast radius of a diff, runs only the tests that cover it, drafts the ones that are missing, and gates the merge on a score. Plain-English YAML, no selectors. Local-first, BYOK.",
+  "created": "2026-07-25T11:25:38Z",
+  "pushed": "2026-11-20T20:24:24Z",
+  "lang": "TypeScript",
+  "stars": 11,
+  "fork": false
+ },
+ {
+  "full_name": "rishabh-024/TrustGraphAI",
+  "desc": "AI-powered Non-Human Identity Risk and Blast-Radius Intelligence Platform",
+  "created": "2026-11-15T17:02:44Z",
+  "pushed": "2026-11-20T20:17:38Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "LupusMalusDeviant/Whiskers",
+  "desc": "Whiskers, your Zero-Trust MCP Control Plane for Docker & Kubernetes. Tactile observability, mTLS mesh, blast-radius guardrails, and human-in-the-loop approvals for AI agents.",
+  "created": "2026-04-16T18:40:08Z",
+  "pushed": "2026-11-20T19:36:01Z",
+  "lang": "C#",
+  "stars": 3,
+  "fork": false
+ },
+ {
+  "full_name": "drewalth/claude-xcindex",
+  "desc": "Semantic Swift/ObjC symbol lookups for Claude Code \u2014 references, overrides, conformances, and blast radius from Xcode's SourceKit index.",
+  "created": "2026-04-18T04:37:20Z",
+  "pushed": "2026-11-20T19:10:39Z",
+  "lang": "Swift",
+  "stars": 3,
+  "fork": false
+ },
+ {
+  "full_name": "karanupd12/codetrace",
+  "desc": "Evidence-driven codebase change-impact analysis: connect a GitHub repo, build a dependency graph, see the blast radius of a change.",
+  "created": "2026-11-20T12:46:56Z",
+  "pushed": "2026-11-20T18:43:20Z",
+  "lang": "Java",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "juandresrodca/IntuneGraph",
+  "desc": "Turn your Microsoft Intune tenant into an interactive relationship graph, and ask your AI why a policy applies through the bundled MCP server. See what applies to a device or user and why, preview a group's blast radius, find broken assignments. Read-only Graph, offline demo, self-contained HTML viewer. Zero write scopes.",
+  "created": "2026-07-24T17:04:57Z",
+  "pushed": "2026-11-20T18:35:56Z",
+  "lang": "PowerShell",
+  "stars": 9,
+  "fork": false
+ },
+ {
+  "full_name": "BrightspireMaren19/legal-key-blast-radius",
+  "desc": "Typed legal matter drill that rotates a disposable leaked key and searches its audit trail.",
+  "created": "2026-10-04T18:32:02Z",
+  "pushed": "2026-11-20T18:16:59Z",
+  "lang": "TypeScript",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "RexySaragih/blast-radius-mcp",
+  "desc": null,
+  "created": "2026-11-20T17:44:21Z",
+  "pushed": "2026-11-20T17:48:12Z",
+  "lang": "TypeScript",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Ranjan884/CGX",
+  "desc": "CGX is a locally hosted change intelligence platform that analyzes software changes, service dependencies, blast radius, and deployment risks using machine learning. It integrates real application data to predict potential failures, track incidents, and provide actionable recommendations before deployment.",
+  "created": "2026-11-20T17:32:31Z",
+  "pushed": "2026-11-20T17:42:33Z",
+  "lang": "TypeScript",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "error-path/opendrs",
+  "desc": "PR blast radius analyzer: a 0-1 risk score for every pull request so AI-reviewed, low-risk PRs auto-approve into the merge queue. GitHub Action, CLI, Claude Code plugin, MCP server.",
+  "created": "2026-10-15T15:06:02Z",
+  "pushed": "2026-11-20T17:36:16Z",
+  "lang": "TypeScript",
+  "stars": 3,
+  "fork": false
+ },
+ {
+  "full_name": "satyanweshi11/testsigma-ai-engineer-assignment",
+  "desc": "Tri-layer knowledge graph (requirements / UI / code) that reports PR blast radius. Testsigma AI Engineer assignment.",
+  "created": "2026-11-20T05:52:12Z",
+  "pushed": "2026-11-20T16:53:17Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "jejak-dev/jejak",
+  "desc": "A model-agnostic workbench for coding agents, with cross-repo memory: the agent knows which services, database tables, and queues connect to each other, and can estimate the blast radius of a change before touching code.",
+  "created": "2026-11-14T09:04:48Z",
+  "pushed": "2026-11-20T16:44:58Z",
+  "lang": "TypeScript",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "zyvorai/kairo",
+  "desc": "Kairo \u2014 know the blast radius before you deploy. Kubernetes change-intelligence engine with capacity simulation and SAFE/REVIEW/BLOCK verdicts.",
+  "created": "2026-09-05T20:44:34Z",
+  "pushed": "2026-11-21T07:41:55Z",
+  "lang": "Go",
+  "stars": 3,
+  "fork": false
+ },
+ {
+  "full_name": "Akhilkumawat005/GraphTrace",
+  "desc": "Structural & evolutionary codebase dependency and blast-radius analysis engine with tree-sitter AST parsing, SQLite WAL graph persistence, selective test generation, and subgraph-grounded RAG.",
+  "created": "2026-11-18T17:14:13Z",
+  "pushed": "2026-11-20T16:22:08Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "qwexvf/ripple",
+  "desc": "AI-native code-intelligence engine in Rust \u2014 risk-ranked blast radius, PR review targeting, and cross-service call graphs across 13 languages. Runs as a CLI, an MCP server for AI agents, and a resident file-watching daemon.",
+  "created": "2026-07-24T00:00:31Z",
+  "pushed": "2026-11-20T15:13:07Z",
+  "lang": "Rust",
+  "stars": 1,
+  "fork": false
+ },
+ {
+  "full_name": "arinjaysaxena/blast-radius",
+  "desc": "See what a dependency upgrade will break in your code before you upgrade.",
+  "created": "2026-11-20T14:54:59Z",
+  "pushed": "2026-11-20T14:55:01Z",
+  "lang": null,
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "mjabbur/antigravity-ripwire",
+  "desc": "Code intelligence plugin for Google Antigravity: Personalized PageRank codebase map, caller graphs, Task Lens, and blast radius calculations.",
+  "created": "2026-10-05T11:17:10Z",
+  "pushed": "2026-11-20T14:47:14Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "panbanda/omen",
+  "desc": "SAST intelligence for AI agents. Complexity, hotspots, blast radius, and tech debt analysis over MCP.",
+  "created": "2025-11-26T11:32:40Z",
+  "pushed": "2026-11-20T14:38:07Z",
+  "lang": "Rust",
+  "stars": 23,
+  "fork": false
+ },
+ {
+  "full_name": "fabio-rovai/open-ontologies",
+  "desc": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
+  "created": "2026-03-09T09:08:58Z",
+  "pushed": "2026-11-20T13:54:09Z",
+  "lang": "Rust",
+  "stars": 2939,
+  "fork": false
+ },
+ {
+  "full_name": "Rajiv6165/havoc-engine",
+  "desc": "Chaos engineering platform for Kubernetes \u2014 intentionally breaks services to test resilience, with live blast-radius visualization, a resilience score, and AI-generated incident postmortems.",
+  "created": "2026-08-03T19:56:48Z",
+  "pushed": "2026-11-20T13:12:36Z",
+  "lang": "Go",
+  "stars": 1,
+  "fork": false
+ },
+ {
+  "full_name": "fireflysoftwaresolutions/devkit",
+  "desc": "One workspace for developers, Claude Code and Codex: the dev CLI, plugins and agent rules, guard hooks, a crew of specialist agents, blast-radius testing, CI/CD audits, handoff and a live dashboard.",
+  "created": "2026-11-06T03:14:08Z",
+  "pushed": "2026-11-20T12:04:51Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "matyasstoch/finance-tracker-template",
+  "desc": "Template for a private finance repo: bank CSV subscription audit, blast-radius card checklist, receipt matching, and tax rules.",
+  "created": "2026-11-20T09:32:38Z",
+  "pushed": "2026-11-20T09:32:44Z",
+  "lang": null,
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Go-Vernier/Vernier-OSS",
+  "desc": "Which services can this change reach? Blast radius of a pull request from static analysis joined with production traces. CLI, HTML report and TUI.",
+  "created": "2026-09-06T15:54:51Z",
+  "pushed": "2026-11-20T08:37:28Z",
+  "lang": "Rust",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "geekychris/claude-session-analyzer",
+  "desc": "Native desktop analyzer for Claude Code JSONL sessions \u2014 ingests ~/.claude/projects into SQLite, derives episodes/cost/bytes-read-before-edit/Bash drill-in/blast-radius. Wails UI + REST + MCP.",
+  "created": "2026-08-17T18:36:52Z",
+  "pushed": "2026-11-20T08:22:10Z",
+  "lang": "Go",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "ashwin9390/governed-infra-optimizer",
+  "desc": "Open reference implementation of governed infra optimization. Expert policy packs, shadow mode, earned autonomy, auto-rollback, plain-language explanations and an HMAC-signed decision ledger for cost, carbon, SLO and security. Prototype, dry-run only.",
+  "created": "2026-11-16T13:53:29Z",
+  "pushed": "2026-11-20T07:58:40Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "kruschdev/deadbolt",
+  "desc": "Deterministic governance layer, 2-hop blast-radius planner, brownfield repo modernizer, and self-rejecting Stage 4 validator for the 8090 Software Factory (HydraDB, ElevenLabs, Composio, MCP).",
+  "created": "2026-11-14T03:22:26Z",
+  "pushed": "2026-11-20T06:53:47Z",
+  "lang": "JavaScript",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "msking18/cognitive-personas",
+  "desc": "Zero-dependency, cross-harness cognitive persona framework for AI coding assistants: Adaptive Teacher, Sparring Teammate, and Blast-Radius Critic.",
+  "created": "2026-11-07T11:26:04Z",
+  "pushed": "2026-11-20T06:52:24Z",
+  "lang": "JavaScript",
+  "stars": 1,
+  "fork": false
+ },
+ {
+  "full_name": "alimaandev/ripple",
+  "desc": "The CI gate that knows the blast radius. Block risky TypeScript/JavaScript PRs before AI or anyone breaks your codebase.",
+  "created": "2026-08-07T10:15:16Z",
+  "pushed": "2026-11-20T06:48:23Z",
+  "lang": "TypeScript",
+  "stars": 1,
+  "fork": false
+ },
+ {
+  "full_name": "xgbtxy/ap",
+  "desc": "Fix the ground under AI coding & desktop agents on Windows & macOS: zero-Python .docx/.xlsx/.pdf/GBK reader, crash-free shell exec, AST blast-radius edits, non-Git undo & headless browser checks.",
+  "created": "2026-11-15T05:47:51Z",
+  "pushed": "2026-11-20T05:26:49Z",
+  "lang": "Rust",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "hitender12/causaldiff",
+  "desc": "Diffs as causal graphs, not text. See why a change matters with blast-radius analysis.",
+  "created": "2026-11-11T09:25:35Z",
+  "pushed": "2026-11-20T04:15:34Z",
+  "lang": "Python",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "LevelUpWorldHub/shipgate",
+  "desc": "ShipGate: Atlassian Forge release gate with Rovo Agent, Atlassian MCP, and Teamwork Graph blast-radius scoring for Codegeist 2026.",
+  "created": "2026-11-20T03:39:27Z",
+  "pushed": "2026-11-20T03:39:33Z",
+  "lang": "TypeScript",
+  "stars": 0,
+  "fork": false
+ },
+ {
+  "full_name": "Maheer1001/meteor-trajectory-simulator",
+  "desc": "Unity meteor trajectory simulator (A-Level CS NEA): RK4 gravity, atmospheric drag, heating and ablation, and impact crater and blast-radius estimates.",
+  "created": "2026-11-18T22:10:59Z",
+  "pushed": "2026-11-20T00:10:01Z",
+  "lang": "C#",
+  "stars": 0,
+  "fork": false
+ }
+]

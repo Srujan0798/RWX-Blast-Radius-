@@ -1,0 +1,1568 @@
+{
+  "package": "AGENT_A4_PHASE1_FINAL",
+  "agent_id": "A4",
+  "role": "Selection-Algorithm Engineer",
+  "protocol": "P11 \u2014 Final Intelligence Consolidation, Architecture Approval & Phase 2 Handoff",
+  "competition": "RWX \u2014 Blast Radius (locked); sqlglot @ eb11aec4be8cb2122afe713a4816662c3f0fb2fa",
+  "generated_utc": "2026-11-21 16:03:12Z",
+  "generator": "scripts/build_p11_archives.py",
+  "evidence_policy": "Seven-class claims register; sources with retrieval dates; declared gaps; no fabricated work",
+  "known_gaps": [
+    "No experiments or benchmarks executed during Phase 1 (desk arithmetic on kit data only - VERIFIED ARITHMETIC, not benchmarking); all performance figures are hypotheses",
+    "Two retained-paper DOIs are metadata-verified only (S059/S065) - record canonical DOIs at Phase 2 Day 1",
+    "UQ-23: audit reading of non-enumerated artifacts remains the top residual compliance unknown (COR-08 drop-ladder pre-committed)",
+    "Final tests.json renumbering behavior unverified until first final-cycle data (COR-06 ID-keying adopted; OQ-1)",
+    "Server-side CPU accounting (OQ-3) calibrates only after the first practice submission",
+    "Prize-amount contradiction retained (track page $5,000 vs directive $20,000) - no engineering impact",
+    "Practice-board leaderboard numbers are as-of-capture (2026-11-21T09:41-09:52Z) and will drift"
+  ],
+  "files_total": 310,
+  "checksummed_files": 308,
+  "self_excluded_files": [
+    "MANIFEST.json",
+    "SHA256SUMS.txt"
+  ],
+  "total_bytes": 11971059,
+  "files": [
+    {
+      "path": "00_AGENT_PROFILE/COMPLETION_STATUS.md",
+      "bytes": 2222,
+      "sha256": "30165dbea2b040f482f806e4db311ed7fb771910fbc75e30d48bd771f5cadceb"
+    },
+    {
+      "path": "00_AGENT_PROFILE/IDENTITY.md",
+      "bytes": 961,
+      "sha256": "7be4ec8f5122a1bf32704c1263f2fc450ed99d69e35efefe96892951972b216a"
+    },
+    {
+      "path": "00_AGENT_PROFILE/RESPONSIBILITIES.md",
+      "bytes": 379,
+      "sha256": "584077f0149fe71b8aedc673fa8383a526a20f20824c2fad606b56fd8f91f631"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_BLUEPRINT/BLAST_RADIUS_Blueprint_and_Roadmap_v1.docx",
+      "bytes": 134528,
+      "sha256": "dc5d2978369c45f53faccc875413287575c26950336ecc6ec628cc3a502a4cbe"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_BLUEPRINT/BLAST_RADIUS_Blueprint_and_Roadmap_v1.pdf",
+      "bytes": 437689,
+      "sha256": "66f67aa90868fda04d977fc77bde5c505f749fdee536f14d4eace4945a6e261b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_BLUEPRINT/governance/BENCHMARK_LEDGER.md",
+      "bytes": 2504,
+      "sha256": "cbc7b1232a964ed47c75ab868146a7bb60809d9bc8f3de287cba3c8c740677d5"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_BLUEPRINT/governance/DECISION_LEDGER.md",
+      "bytes": 3519,
+      "sha256": "03399265e5b64fb4d9cec9c56953179ba9ff4af2bcd886dd8395e3035225c1f5"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_BLUEPRINT/governance/PROJECT_STATE.md",
+      "bytes": 3070,
+      "sha256": "794fefef756554b8080f15f1e7817354038b6c9695259fc1d16f9da002756afc"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_BLUEPRINT/governance/RESEARCH_LEDGER.md",
+      "bytes": 5211,
+      "sha256": "73278227f865db7a7fdc2f2ec013a6c9bc10fae86809d0cbf5c40203e2af2a0b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_BLUEPRINT/governance/TASK_GRAPH.md",
+      "bytes": 4647,
+      "sha256": "f70f1f7833ee794cac8288aa05542d2cd507b6d6bd423c5667c57897886a7ddd"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/00_AGENT_PROFILE/IDENTITY.md",
+      "bytes": 2835,
+      "sha256": "5945fbb93c2189e86a62fc11551cc19bbc2e6939b33eeb2058ad40ba2871dce8"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/00_AGENT_PROFILE/RESEARCH_CHARTER.md",
+      "bytes": 4476,
+      "sha256": "14fd427b84b891362880d011716188626534dceace9e9bb54eae6768f33ae68a"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/00_AGENT_PROFILE/RESPONSIBILITIES.md",
+      "bytes": 3803,
+      "sha256": "b95b9ca7406187ccc23c4eb0786f0838890f162137b602969eabb462732c26a1"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/SOURCE_REGISTER.csv",
+      "bytes": 30041,
+      "sha256": "ff06deb241d8f40773367a22c0718ffca358922058fcd604ed3f9058dd59748b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/SOURCE_VALIDATION.md",
+      "bytes": 4633,
+      "sha256": "f02bd7a95a7d3d4f3d8bb3b03999ddabd7138da0eafdd6708dae1ce2a3930196"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/Snapshots_README.md",
+      "bytes": 1322,
+      "sha256": "05e532a35a83640acf8f5fb4dd8689a2dd7443bd372375e67729f695de4cf5fe"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/P03_all_tracks_leaderboard_2026-11-21T0942Z.json",
+      "bytes": 26287,
+      "sha256": "177b7c6a14742fdea84b4509850e3ca485ea56b5a6c7ab81f148d3860c92c77b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/P03_leaderboard_page_2026-11-21T0942Z.html",
+      "bytes": 131060,
+      "sha256": "aadd01eda57c7efd6c97f4528c1d1b4feba3c64d42eb15b352be7330a6e8249a"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/P03_live_endpoint_2026-11-21T0945Z.json",
+      "bytes": 31215,
+      "sha256": "6b11a834d89b78c36fc33e7945c07005b61c5621d9e2c0d3e0a95558f06a93dc"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/P03_standings_blast_radius_FULL_2026-11-21T0945Z.json",
+      "bytes": 20179,
+      "sha256": "e735a876595f276c6243a65877ae3afa034c759754448210680e9166c057b45b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/P03_standings_rwx_poll2_2026-11-21T0946Z.json",
+      "bytes": 20179,
+      "sha256": "e735a876595f276c6243a65877ae3afa034c759754448210680e9166c057b45b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/P03_standings_rwx_poll3_2026-11-21T0952Z.json",
+      "bytes": 20179,
+      "sha256": "3da5525816076fc6f135cbe68a0047273eaa836a46be689fc24e59fadfd5af04"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/P03_status_data_2026-11-21T0945Z.json",
+      "bytes": 831265,
+      "sha256": "5b319a2741736b6c1b801b142379c53758be3bb3b796cde1e2c6f36594f8d72a"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/P03_status_data_t2_2026-11-21T0946Z.json",
+      "bytes": 832649,
+      "sha256": "df1fd8d2a769e0f24cb17bf5727f1d3b8bda95a391fbaf9c6330231de0d559d7"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/P03_status_page_2026-11-21T0942Z.html",
+      "bytes": 1290093,
+      "sha256": "905b75289f34342fb48d8bae514598bbed2fba758ccc0dfe62f7ed71aaa540a1"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/P03_track_page_2026-11-21T0942Z.html",
+      "bytes": 130006,
+      "sha256": "6918748e177c40db6c3e76b6413ea28417be73116598d9dd07f96f152a4a6418"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/S001_homepage_2026-11-21.txt",
+      "bytes": 3775,
+      "sha256": "01bca24d408742657ec006cbf453acf264b6d28265a76f3c08d9351a330ab726"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/S002_blast_radius_2026-11-21.txt",
+      "bytes": 7523,
+      "sha256": "c45021ae1265144ad286dcc8b8e6b1362a32035bf4fc81358d317661398d64af"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/S003_shopping_sessions_2026-11-21.txt",
+      "bytes": 3146,
+      "sha256": "bb1ed1c70c9fef68eef5b5dfc8053b57b3444412482e2fdfeb9fbd030b049a2d"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/S004_mech_royale_2026-11-21.txt",
+      "bytes": 5396,
+      "sha256": "d8e32831fd2ce1e29823c45d18ef0dc224ab4ef8ac539ab3f3cf15f5b2e36c89"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/S006_rules_md_full_2026-11-21.md",
+      "bytes": 17202,
+      "sha256": "9dc9c600fb483292de92932ab30b0d40ec626b14df92777d84451c59cc2a2437"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/S007_protocol_md_full_2026-11-21.md",
+      "bytes": 33235,
+      "sha256": "fa27ac191f6623d3a979e8d85389e5a18c373a41fcc832f4d08551ddcfb69e77"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/S012b_S001b_shopping_board_and_homepage_2026-11-21.txt",
+      "bytes": 3150,
+      "sha256": "e5dc561a340068b8e8bef4bcb38055ed594590dce3d26914fe39409edc6f71af"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/competitor_repos/github_repo_census_2026-11-21T0950Z.json",
+      "bytes": 66432,
+      "sha256": "07547a21d3246ded0d1e602da295484b0ed78fc7ce3c823f1053338118cbb667"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/AsymmetricalPBJ_Build26-Asymmetrical-RWX.md",
+      "bytes": 5259,
+      "sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/StrikerX99_undertakers-blast-radius-v5.md",
+      "bytes": 8826,
+      "sha256": "36579e296aa741c8d016b8173444e40a3de67f69fc476c372686e66865cf06a9"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/aghanem007_blast-radius.md",
+      "bytes": 3957,
+      "sha256": "6d27534293b254861ed20973f3bfe137350ae90d4300d9d07cf7e86023f23285"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/anthonyteti_buildathon-blast-radius.md",
+      "bytes": 7013,
+      "sha256": "0a65638a44fdf39644b7c3c7509aa8790a3836bc130192fc14eef91271fe389b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/arnav-goel05_rwx-blast-radius.md",
+      "bytes": 2528,
+      "sha256": "37b5b1c943dd5df6cd550ca47f326f51cd05bad636803c831eac902bf0753e8a"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/dou186f_blast-radius-dou186f.md",
+      "bytes": 5259,
+      "sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/kieranbrennan1_blast-radius.md",
+      "bytes": 4425,
+      "sha256": "529538b1178b4682287f89a4866b64ec6c407197d4a3ce4d1c83558b45b17067"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/kundansai-138_ec63ea9762c1f05a5815fe38c2b79b39.md",
+      "bytes": 24853,
+      "sha256": "61686347cd9b2b0fc90fdb17b3bd52aedabf370726d9474b75334390b4b02b43"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/osunmo_blast-radius-candidate.md",
+      "bytes": 5715,
+      "sha256": "61bb6f5e5242935baeb81f6669ad2d05135c2515958c104957c871d940ea7cdf"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/shanmukha-here_eagle-eye-blast-radius.md",
+      "bytes": 12428,
+      "sha256": "401d792796511a9b4e04cea71348ed9cf3fa232cb8994927b5cf52fc322a3dfb"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/tfeng12753_shrapnel.md",
+      "bytes": 10667,
+      "sha256": "21d31846e4b37727d3172241b749ad656f4881063f9ed71453fbfa5cb0debb34"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/vs-githjk_fog-of-war.md",
+      "bytes": 14,
+      "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/youssef-jeddi_crypto-kidz-blastRadius.md",
+      "bytes": 4479,
+      "sha256": "63c08704941cdd82f54b1e334b5f2af35bad8d55580e5d55d394bf45155b74ec"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/zaehuncho_argus-blast-radius.md",
+      "bytes": 2498,
+      "sha256": "1d9bbf9d5de3115f8cb6483d52f2c6d31fdcec810a015ccfa0e40c8b43ce185c"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/starter_kits/blast_radius/blast-radius-sample.tar.gz",
+      "bytes": 38398,
+      "sha256": "81efabbc69c3c4367d928f2dba0f33ce9dccccbd080b54721b2636e5d8afab9d"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/starter_kits/blast_radius/kit_Dockerfile.txt",
+      "bytes": 378,
+      "sha256": "3034662d4b9a90635aa13d953e5f1a33d253bd24ffdd60b48040758b46b73e06"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/starter_kits/blast_radius/kit_Makefile.txt",
+      "bytes": 1201,
+      "sha256": "f0547fbdb512eb5e65bfb038d57c1121c711efe5601f2a0c8ab65c691a725f31"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/starter_kits/blast_radius/kit_README.md",
+      "bytes": 5259,
+      "sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/starter_kits/blast_radius/kit_SCORING.md",
+      "bytes": 3802,
+      "sha256": "26a9941ca2980d8da00bea00910a29703efac95ec79e30a15ab3482e3a9c0903"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/starter_kits/blast_radius/kit_sample_answers.json",
+      "bytes": 2411,
+      "sha256": "f0e9ff818596dbce527d4f2c008ae934089059f255a86f102d7a2fe91b172676"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/starter_kits/blast_radius/kit_sample_tests.json",
+      "bytes": 268660,
+      "sha256": "21257a93c58f4b0646c5122586d2141b4b340ad85b2f0bb251af3746de3f0dc2"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/01_OFFICIAL_SOURCES/starter_kits/blast_radius/kit_selector.py",
+      "bytes": 1142,
+      "sha256": "52ed812c2fc5bdacaa33704d88a2c55b6b0439791d3826f9291be1648b726e2d"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/02_CAPABILITY_CONTEXT/HARDWARE_CONTEXT.md",
+      "bytes": 4471,
+      "sha256": "efb1ff906051f2297a7eebf18d28c1c129a2de313823dbd9f0caa9d3052812d4"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/02_CAPABILITY_CONTEXT/NINE_PART_ARCHITECTURE.md",
+      "bytes": 5653,
+      "sha256": "a03294cc1320958736b880962e90d70aa59a6e9ae7e1d1411500c4a90bdcfaf0"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/02_CAPABILITY_CONTEXT/RELEVANT_SKILLS.md",
+      "bytes": 3985,
+      "sha256": "88ed99b6843e67552b12809e982d50fdbd7ef995a543f5852681e13e4b461b3f"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/03_RESEARCH_METHODOLOGY/EVIDENCE_STANDARD.md",
+      "bytes": 3034,
+      "sha256": "5b36bb4dfbaef60e06f66c07679029fc9985b17e9b8b7096c87427533a5f2249"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/03_RESEARCH_METHODOLOGY/RESEARCH_PLAN.md",
+      "bytes": 5604,
+      "sha256": "15eacfec6bf479ab1a933cad2c062325d2cb305877f73b1d019625affa411702"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/03_RESEARCH_METHODOLOGY/VERIFICATION_RULES.md",
+      "bytes": 2970,
+      "sha256": "5686a9498f8882d3d3e612fbe1d6de16362aa65f2b4550b37f72f8ba5de8bd55"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/04_INTELLIGENCE_RECORDS/INTEL_001_INITIAL_TRACK_SCAN.md",
+      "bytes": 13974,
+      "sha256": "5aa79333a24b5154cf41548c9ec6c517f0d62ec334f18f385674ce4d534950a4"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/05_DECISION_LEDGER/DECISIONS.md",
+      "bytes": 40036,
+      "sha256": "24a156d61b48f5a6bc8f05df61dbb949b7c547fb2289e83d2b93c6f7241da983"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/06_RISK_REGISTER/RISKS.md",
+      "bytes": 26220,
+      "sha256": "879cc70a933187c7dcc37d8fb8ad22d6fc47f8b2780c86cd3c51f695fc8b9a2a"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/07_PROTOCOL_LOG/EXECUTION_HISTORY.md",
+      "bytes": 40636,
+      "sha256": "7cc2072c5d9fad74073c40fdb9a69231f88a787f5c68ad78d35f7628392e8d83"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_OFFICIAL_COMPETITION_INTELLIGENCE/00_EXECUTIVE_SUMMARY.md",
+      "bytes": 4813,
+      "sha256": "e897a2fe5b5987f0b25cc1f7362198f3a439fde7edf69fbccad8404ac6f2674a"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_OFFICIAL_COMPETITION_INTELLIGENCE/01_COMPETITION_WIDE_RULES.md",
+      "bytes": 5154,
+      "sha256": "5650f320c0b72ef2ee5f30aa334b49550a5ba4eaecd2a417aa194e0d124d94db"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_OFFICIAL_COMPETITION_INTELLIGENCE/02_RWX_BLAST_RADIUS_SPEC.md",
+      "bytes": 14311,
+      "sha256": "d0ea6278f16236894ca881e6b1c600610ead2ad6c8f2beebcf0c7971e552f152"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_OFFICIAL_COMPETITION_INTELLIGENCE/03_SHOPPING_SESSIONS_SPEC.md",
+      "bytes": 14907,
+      "sha256": "d04815b5071a2ed365e3f257f00210d82422c9dfdde16c67c7d2faaf8991e095"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_OFFICIAL_COMPETITION_INTELLIGENCE/04_MECH_ROYALE_SPEC.md",
+      "bytes": 16861,
+      "sha256": "e10f910a1870239d19ec0e3cf0b1f7a506673aca835af3f3d193575430f05979"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_OFFICIAL_COMPETITION_INTELLIGENCE/05_CROSS_TRACK_MATRIX.md",
+      "bytes": 5951,
+      "sha256": "ea9dbece8aea546423cd023c8485285aa3c8380639e2e0431ef481cd25ab4464"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_OFFICIAL_COMPETITION_INTELLIGENCE/06_RUNTIME_AND_PACKAGING_MATRIX.md",
+      "bytes": 5032,
+      "sha256": "dfab5387d3c6feea9e94d4921c8e0a710e0949e3106c3c7736cb410576a764b4"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_OFFICIAL_COMPETITION_INTELLIGENCE/07_SCORING_AND_FINAL_EVALUATION.md",
+      "bytes": 7963,
+      "sha256": "7b2b7540f445a36d6ffbb0d55e07621ddc313ad36327973c5f7959bba124eeeb"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_OFFICIAL_COMPETITION_INTELLIGENCE/08_RESTRICTIONS_AND_DISQUALIFICATION.md",
+      "bytes": 6160,
+      "sha256": "a6a2715b17278aea0b665f322e34db1a185818631135aa94d4af32fb023d3295"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_OFFICIAL_COMPETITION_INTELLIGENCE/09_AMBIGUITIES_AND_MISSING_INFORMATION.md",
+      "bytes": 6223,
+      "sha256": "8fe81d67d5d26e553632e33a347577ed3b9ed0dc77fd68b33d6ba8962f04506b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_OFFICIAL_COMPETITION_INTELLIGENCE/10_SOURCE_TRACEABILITY.csv",
+      "bytes": 16196,
+      "sha256": "e48dc65f89bc76a35c3dfd64cc72275a4e84cd3187c7373cec7d5306c14bfcf9"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_RWX_OFFICIAL_INTELLIGENCE/00_EXECUTIVE_SUMMARY.md",
+      "bytes": 4246,
+      "sha256": "b029990fa8da9f107f930cfdfdbd77e2edd6102ff693596a871c5c277c840208"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_RWX_OFFICIAL_INTELLIGENCE/01_OFFICIAL_CHALLENGE_SPEC.md",
+      "bytes": 4766,
+      "sha256": "224e610f8f517b74ab89b9d09fd798a9b8290ec8859a00fd9beb190cc93c195e"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_RWX_OFFICIAL_INTELLIGENCE/02_SCORING_MATHEMATICS.md",
+      "bytes": 6412,
+      "sha256": "3af91a46474cda16d5b25aafae6bf65d6b76a779b99abd044caa6fd9bf6eb53a"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_RWX_OFFICIAL_INTELLIGENCE/03_INPUT_CONTRACT.md",
+      "bytes": 3659,
+      "sha256": "a6d98c618fd30680f5dcf2f445d1aaa8987870cb5c97a153e7c344d77b2c9ee5"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_RWX_OFFICIAL_INTELLIGENCE/04_OUTPUT_CONTRACT.md",
+      "bytes": 3663,
+      "sha256": "7c0db668a5e47ecab3089586d387978990000273cd6d71d93b016e27999b9a4d"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_RWX_OFFICIAL_INTELLIGENCE/05_FAILURE_SEMANTICS.md",
+      "bytes": 3712,
+      "sha256": "479d0a7b25ab0fdebe494d695ac3f234a2803d3690ce610b36d4a8302e9bef63"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_RWX_OFFICIAL_INTELLIGENCE/06_ALLOWED_AND_PROHIBITED_ANALYSIS.md",
+      "bytes": 6217,
+      "sha256": "62417e6be50f309fa44dfc787ad9ab81e3837db599a67f04c2bd28b18a0c2ef9"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_RWX_OFFICIAL_INTELLIGENCE/07_BUILD_AND_RUNTIME_LIMITS.md",
+      "bytes": 4060,
+      "sha256": "c69bf5a5c7bbd4cb47a1c250a01420fb0d26c9d44d3d6aa889f8aa0e46abbba8"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_RWX_OFFICIAL_INTELLIGENCE/08_FINAL_EVALUATION.md",
+      "bytes": 3758,
+      "sha256": "5fa10dba5ee475d215e309436751775a2d7fbc80d8f81d81e43765a9529547ed"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_RWX_OFFICIAL_INTELLIGENCE/09_REQUIREMENTS_TRACEABILITY.md",
+      "bytes": 2191,
+      "sha256": "bdea2e0d38279a76f5218d99aee744f4934925e239b9694f17f7ae3a8242e0f3"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_RWX_OFFICIAL_INTELLIGENCE/10_UNRESOLVED_QUESTIONS.md",
+      "bytes": 4368,
+      "sha256": "ef8c427401c6336896b91782c6a9832eb521b9cdcf5bcfda838e4a396d581dbf"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_RWX_OFFICIAL_INTELLIGENCE/11_ENGINEERING_IMPLICATIONS.md",
+      "bytes": 5728,
+      "sha256": "017694183f0373e9e58274602718c44b8f99e0cef4cab4e906d93f6c41abbae5"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_RWX_OFFICIAL_INTELLIGENCE/12_SOURCE_REGISTER.csv",
+      "bytes": 7237,
+      "sha256": "81a55bd5b75d616b4ac976c51cd891e120c85109302ee486440fde8f87ba863e"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/08_RWX_OFFICIAL_INTELLIGENCE/scoring_math_reproduction.py",
+      "bytes": 5359,
+      "sha256": "dd3b9293aada19c17e7836f490dd4f1238d21eeaa12240c7d84217a45571b990"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/09_RWX_COMPETITIVE_INTELLIGENCE/00_EXECUTIVE_SUMMARY.md",
+      "bytes": 6685,
+      "sha256": "6e265fe30697581f5ac8ae0f0a606b46387157566936583df9ff925b4b2bc48b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/09_RWX_COMPETITIVE_INTELLIGENCE/01_LEADERBOARD_SNAPSHOT.md",
+      "bytes": 5032,
+      "sha256": "bfc7126b847b28f880e2f31fd4fd9cf8b362f23a5cebc221b5bbbbd05a32490c"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/09_RWX_COMPETITIVE_INTELLIGENCE/02_COMPLETE_SCORE_REGISTER.csv",
+      "bytes": 33511,
+      "sha256": "def68c6474e81db317fe020a5177afe125f992394e9e10b0b3e052521653f6f4"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/09_RWX_COMPETITIVE_INTELLIGENCE/03_SCORE_DISTRIBUTION.md",
+      "bytes": 4228,
+      "sha256": "4e9c3dbc4e722b907bc08f47514a775fbae9ef4f0023c89152038c8fc3799dda"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/09_RWX_COMPETITIVE_INTELLIGENCE/04_COMPETITIVE_GAP_ANALYSIS.md",
+      "bytes": 6044,
+      "sha256": "6d35af08fa927261ae5d40fd1ecaf12e67cf8e1588261051d26426ebddb86f06"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/09_RWX_COMPETITIVE_INTELLIGENCE/05_SUBMISSION_ACTIVITY.md",
+      "bytes": 4850,
+      "sha256": "da288828a8b72b5a68b633339c9215f8e36c267b3f6027838a0d2eab7c7262c9"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/09_RWX_COMPETITIVE_INTELLIGENCE/06_PUBLIC_COMPETITOR_INTELLIGENCE.md",
+      "bytes": 9800,
+      "sha256": "5d86830bbc15c13252449edd84feb538524e833e133f155ab94c43cc00d87b3d"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/09_RWX_COMPETITIVE_INTELLIGENCE/07_COMPETITOR_APPROACH_CLASSIFICATION.md",
+      "bytes": 5710,
+      "sha256": "5a3453c095761625798b0ffba93df68fbc5377592409ce58b790d6e0d5577d74"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/09_RWX_COMPETITIVE_INTELLIGENCE/08_SCORE_ECONOMICS.md",
+      "bytes": 6445,
+      "sha256": "1a6f9e6fa2f33b3b49b7fcad0e3f5556c787feb731294cdadcaea4f6d7126221"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/09_RWX_COMPETITIVE_INTELLIGENCE/09_FINAL_EVALUATION_RISKS.md",
+      "bytes": 6184,
+      "sha256": "80d35aaf1051c54e0831a3f0c69280a8771fa3ee3660879b20160d0acc7cd51e"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/09_RWX_COMPETITIVE_INTELLIGENCE/10_STRATEGIC_OPPORTUNITIES.md",
+      "bytes": 5530,
+      "sha256": "0d55770ccbaf7a1c0189c9dabc93d8f22e536ef33c3a7efc6bea4750d74e2f85"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/09_RWX_COMPETITIVE_INTELLIGENCE/11_RED_TEAM_REPORT.md",
+      "bytes": 5946,
+      "sha256": "1301ee5bb131ac1686d9fe8f32f787dcd3a66610f0711dc1b87e67d6a3dc73e2"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/09_RWX_COMPETITIVE_INTELLIGENCE/12_SOURCE_TRACEABILITY.csv",
+      "bytes": 4127,
+      "sha256": "03de94aaac4ecb1e9b1a5f66cec4783b5869816d17c9ddd072316467d3514854"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/00_EXECUTIVE_SUMMARY.md",
+      "bytes": 7435,
+      "sha256": "ed11ab4b83ab04a64ca3bcd96b775cf3414eb2b8542204b67af3fa5f044b37f0"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/01_NINE_PART_ARCHITECTURE_MAPPING.md",
+      "bytes": 8840,
+      "sha256": "dbf3120afd8afe4c32bd6c9d3916c10d742d414744c60c1062f9ece747c55954"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/02_THIRTY_SKILL_AUDIT.csv",
+      "bytes": 15067,
+      "sha256": "44e99cb2ed5f31c4b0b2421c866c1c96b9f36edd8ccb4eca1b8a23aff25ee3cf"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/03_MODEL_ALLOCATION_MATRIX.md",
+      "bytes": 5238,
+      "sha256": "b813f21a2e0f6c2c091a69737d29af10673704eee0178746e936d058e98eca0c"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/04_AGENT_RESPONSIBILITY_MATRIX.md",
+      "bytes": 4236,
+      "sha256": "75e77fe8181f3732d7e2ab0e78de3c4b3935b3331b4e8908e3b0b4faa62ebb13"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/05_PLUGIN_AND_TOOL_INVENTORY.md",
+      "bytes": 6366,
+      "sha256": "fee429db1ca5e9aea39840f217f6587479a50f289878b814f9e1beecda1f1c0f"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/06_HARNESS_CAPABILITY_MAP.md",
+      "bytes": 5350,
+      "sha256": "aed2a2a7dceab49f02ef557d4c908263b68f7405e67a2519adff154749a51346"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/07_GRAPH_ENGINEERING_MAP.md",
+      "bytes": 5233,
+      "sha256": "d1a930359fce7c58d9712304a965e7ea121bd9ae860e7cb3506b8185bdd9ae8f"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/08_RESEARCH_RESOURCE_MAP.md",
+      "bytes": 5614,
+      "sha256": "bf72f9817a61afc3d5859ff93ee39d9125666fbc381fccd674e0fd2e925f12d5"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/09_HARDWARE_AND_COMPUTE_PLAN.md",
+      "bytes": 4656,
+      "sha256": "64dbfb22a2f5da5edc38a4762893cdc117b8bc9bb767f65e6dccb0c5d69500f0"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/10_DEVELOPMENT_VS_PRODUCT.md",
+      "bytes": 4840,
+      "sha256": "f74590428cd1384f1605b2c666012ab2b2a07a54c6ebe56a1c85d77a1fd796b7"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/11_CAPABILITY_REQUIREMENT_MATRIX.csv",
+      "bytes": 5791,
+      "sha256": "906c0db5bb3c1f17f87e5587bf7da1b6326ece490f9fed7ba19b16dce30de07e"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/12_INTEGRATION_COSTS.md",
+      "bytes": 3454,
+      "sha256": "bd18fb42851ffa207c10b4de295d182875a723d6085353f7f3e40b6dd291398a"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/13_RESOURCE_RISK_REGISTER.md",
+      "bytes": 4248,
+      "sha256": "c5bae50aec6e04ec5e51f06bbf22fbd124735e6564b9e84de3a40936f9202329"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/14_PHASE2_RESOURCE_BLUEPRINT.md",
+      "bytes": 4591,
+      "sha256": "19e4a4c4db2e1b96d4442788a75dde94d5cbf183e728b3de74f3c46945afcad7"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/00_EXECUTIVE_RESEARCH_SUMMARY.md",
+      "bytes": 10781,
+      "sha256": "029d70b91df6ca157ed08247f9fbdbb6b270379e8660a6879f9102e5d1427e2e"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/01_RESEARCH_BIBLIOGRAPHY.csv",
+      "bytes": 20102,
+      "sha256": "a299dc877c313b2f74a4981d6512fa818af84d68b980c861f608bd901e774b14"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/02_REGRESSION_TEST_SELECTION_FOUNDATIONS.md",
+      "bytes": 10460,
+      "sha256": "c140fff1eaaefb8f84495cd8a6014e11b042a9b192087f4e9ddf9c7559815929"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/03_PYTHON_REGRESSION_SELECTION.md",
+      "bytes": 8494,
+      "sha256": "fbba129ce42f42416d3753a35f1d756c70faf4e04ad7a8302fda4fe3d4d3de93"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/04_NAMERTS_DEEP_ANALYSIS.md",
+      "bytes": 19336,
+      "sha256": "01f03b3bdc78e142a0e8ad9e5ff7d224d519612ff5a7874cec34d29544f97917"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/05_DYNAMIC_DEPENDENCY_RESEARCH.md",
+      "bytes": 12237,
+      "sha256": "e6cef79fb7bb228661de167c5d73cfb828d374e83316cf00d10155c5e028205e"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/06_STATIC_ANALYSIS_RESEARCH.md",
+      "bytes": 9763,
+      "sha256": "7b2e2310ab76d58894695d3a1efca86699eef34cfda51b077d424309914b032a"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/07_GRAPH_AND_PROGRAM_SLICING_RESEARCH.md",
+      "bytes": 8813,
+      "sha256": "007871896077a7a5b5ffe05b9b2f5b44d6cc5201401a55a1e1798d13049c1e99"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/08_COVERAGE_BASED_SELECTION.md",
+      "bytes": 7058,
+      "sha256": "43d335385345fb5a1543f42951d7177195b435e352f409b286684abba33bb87c"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/09_RISK_AND_SAFETY_MODELS.md",
+      "bytes": 7898,
+      "sha256": "ee12165698ff45a77d78d8c4177379b1e5658a8f778f59267deaa3cdeaf6ff3c"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/10_TEST_SCHEDULING_RESEARCH.md",
+      "bytes": 7441,
+      "sha256": "d87c6f0e9632f91043df768ae461627e3f8765160d86aab3c1984d9ddf2afeb1"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/11_PRIORITIZATION_VS_SELECTION.md",
+      "bytes": 4949,
+      "sha256": "6d84d88b0f8595c6090062604c6ee73ccae7744c0d587b9f1762814985d5f446"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/12_EMPIRICAL_EVIDENCE_MATRIX.md",
+      "bytes": 7016,
+      "sha256": "71321c72fc2437eb16e5f38e3c5074bb4dce31c24e9f8af954a08994c23506a0"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/13_REPRODUCIBILITY_AND_LICENSE_AUDIT.md",
+      "bytes": 6391,
+      "sha256": "4b73934dcafa68084c8420def2016d04f386be53661dbd54d2aa4785682f33ca"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/14_RWX_RESEARCH_TRANSFER_MATRIX.csv",
+      "bytes": 7647,
+      "sha256": "a88d198d934bda66d68909f26deb15290803e116b589eeb3b041d05cdc496ca6"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/15_ENGINEERING_HYPOTHESES.md",
+      "bytes": 13380,
+      "sha256": "407ad17cc9b7f52c30c85ea0290a5ce81fcfbd7d547d9863e40fffe2344a0efe"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/16_PHASE2_EXPERIMENT_QUEUE.md",
+      "bytes": 5091,
+      "sha256": "c58ac92412501a3b158fa7d32ae2fdf6a7036a867a83d7781810901ac1fb46de"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/17_UNRESOLVED_RESEARCH_QUESTIONS.md",
+      "bytes": 6189,
+      "sha256": "026aef9b991322c8baebe899fd3832867b29f72280baf5fea0496642652c99aa"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/00_EXECUTIVE_SUMMARY.md",
+      "bytes": 7432,
+      "sha256": "ad98fa16fd676a8606503990c738be20f2036f4ba571db1380bd364ab54198d6"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/01_AGENTIC_ECOSYSTEM_COMPARISON.md",
+      "bytes": 15622,
+      "sha256": "15fc4ac83ae122b22c7b28184ccd25156754911ddc9137a65dea64728d31cdb5"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/02_NINE_PART_OPERATING_ARCHITECTURE.md",
+      "bytes": 13186,
+      "sha256": "11b1b4c7e2c5f84e3ee4dd3b67911b826a070c29cb62193473b98341b4b34513"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/03_MODEL_ROUTING_MATRIX.md",
+      "bytes": 10090,
+      "sha256": "0aadf72862241cda2368d95abf38cebbe92e30f1e8899d949976c59bfebfbd3b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/04_HIERARCHICAL_AGENT_ARCHITECTURE.md",
+      "bytes": 7335,
+      "sha256": "5f23e35039b165229a3834b74ea77fa2d50274044517ab9044bf3d494cc96a9d"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/05_THIRTY_SKILL_ACTIVATION_MATRIX.csv",
+      "bytes": 9436,
+      "sha256": "8f80afd6163ee1bbbfdab7e4e1cd07fee70b8c7bc52bf33771d77a957362109f"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/06_TOOL_AND_PLUGIN_REGISTRY.md",
+      "bytes": 8388,
+      "sha256": "44ab8e78af0f3714b526bf0f695d1de2ea30ffbbce1698bcd0e774880da239d9"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/07_HARNESS_ENGINEERING.md",
+      "bytes": 8521,
+      "sha256": "4da2fd627c802b4a9bff12177f3ce342cb02ce56ce386a7c3e0725ad29776859"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/08_EXECUTION_LOOP_ARCHITECTURE.md",
+      "bytes": 6506,
+      "sha256": "ffc9c0cdb1855cbd22fc7da5fc81a9dc5c25ceb1ae5c3156a0936549f3cf6017"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/09_MEMORY_AND_CONTEXT_ENGINEERING.md",
+      "bytes": 7460,
+      "sha256": "47274baf74cd6577c56ecb4476c115cb1a43ab688f8fb691512ab3618501beb8"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/10_DETERMINISTIC_CONTROL_PLANE.md",
+      "bytes": 7223,
+      "sha256": "f88ac929e8e000e5b0ebefa94901172a3a79a7037e85ae48ad45db06d852bf2c"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/11_GRAPH_AND_TASK_ORCHESTRATION.md",
+      "bytes": 6358,
+      "sha256": "9b3a76370d337d8a7be8f43de74b0760ad1cff450ec827ba05348e52f6fb611c"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/12_SECURITY_AND_PERMISSION_MODEL.md",
+      "bytes": 7124,
+      "sha256": "3c6fdca4ef00bcae983cd863eb9b15baa6354f123f0e0f6c9328272402df1300"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/13_EVALUATION_AND_OBSERVABILITY.md",
+      "bytes": 7087,
+      "sha256": "6f109d3a7a3de5c03fe6b10ddd813a11ecb21d88cd9609997e069825820be3f4"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/14_DEVELOPMENT_TIME_ARCHITECTURE.md",
+      "bytes": 8639,
+      "sha256": "10facd7729bd4e4dc1ff2a7e939d64e97b1b17270e394dab2c3e0a2273c2c81e"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/15_PRODUCT_TIME_BOUNDARY.md",
+      "bytes": 8097,
+      "sha256": "d5ef52d92e46318a0300419447428d71a821534a0f3fcda79f89b447bfdf7e7e"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/16_IMPLEMENTATION_PRIORITY.md",
+      "bytes": 6104,
+      "sha256": "5005b4622999102ea5e6ef86e10eb55165b8a95a7db8831dedfcfe68d0f8c43b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/17_PHASE2_OPERATING_BLUEPRINT.md",
+      "bytes": 6001,
+      "sha256": "9acbdff121404cb7b0a07e995656439ed5487b0ac5120b83841f14672133fb0e"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/12_AGENTIC_HARNESS_AND_ORCHESTRATION/18_UNRESOLVED_QUESTIONS.md",
+      "bytes": 4477,
+      "sha256": "9595cc1664d544e48c4f700099057a3889a314997d20df00a1d58b54aec8f7a3"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/00_EXECUTIVE_SUMMARY.md",
+      "bytes": 9202,
+      "sha256": "751d1219f5ef08f4e73756dd16c0d36c419798699ba6200094825efd3fa43ef9"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/01_OPTIMIZATION_PROBLEM_FORMALIZATION.md",
+      "bytes": 11601,
+      "sha256": "2892d8d4d07c2088c9c4c06310646d52bd35709d1e8424cd892647c6fd2003e2"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/02_ARCHITECTURE_CANDIDATES.md",
+      "bytes": 8485,
+      "sha256": "2e2da73a4d20836f613bdb1553b4245f6b2bdf385eea1c54c96160a3ae04bdcb"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/03_CONSERVATIVE_SELECTION_ARCHITECTURE.md",
+      "bytes": 6485,
+      "sha256": "72e5bcb5ec06a388b6610cf8153e1b2504a5d4decf2679568e8017504a7371d8"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/04_STATIC_ANALYSIS_ARCHITECTURE.md",
+      "bytes": 6028,
+      "sha256": "14d57fbf397b746167800feec1e24e0aa3c901ced16fe24edf19796fdcc1883b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/05_NAME_GRAPH_ARCHITECTURE.md",
+      "bytes": 7952,
+      "sha256": "df98574e1a0729ab80a2c5fe673bca9d7483ea310e94e816d6e9e14fee7782e7"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/06_COVERAGE_GRAPH_HYBRID.md",
+      "bytes": 8294,
+      "sha256": "e75161be54eb3a0eaf9fb2b44371125447206977b4d42235fa05317f2ceba61e"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/07_UNCERTAINTY_AWARE_SELECTION.md",
+      "bytes": 7505,
+      "sha256": "3bd24eb358df9f924ed1d458897a8dce15b13927f92b6c6d4cec52403ba37461"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/08_WORKER_SCHEDULING_ARCHITECTURE.md",
+      "bytes": 6477,
+      "sha256": "1f0ffec1a0237d342b4755fb19e879167188ece29747a2e6000e2d740f690c57"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/09_CPU_AND_RUNTIME_OPTIMIZATION.md",
+      "bytes": 5833,
+      "sha256": "e47b7c77af03edf22de637005326ffc1c0ba9693044460de804b1e5a3fce7fc8"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/10_INCREMENTAL_HYBRID_ARCHITECTURE.md",
+      "bytes": 6647,
+      "sha256": "dba48b4afe0dbd4a508d34bc71a7efe0522fc4835eaebbf112a9a27a07639afb"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/11_ARCHITECTURE_SCORECARD.md",
+      "bytes": 6022,
+      "sha256": "8f1ebaf7dae9100fab73b1f62b523aed068c9364343f645c55f6a7439463d1a0"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/12_COMPLIANCE_AND_SAFETY_AUDIT.md",
+      "bytes": 7697,
+      "sha256": "f79495a1ed04334b77cdb23648fda62fbfe85ad405cd00c47f3d420b5e42b4eb"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/13_PSEUDOCODE_AND_DATA_STRUCTURES.md",
+      "bytes": 6912,
+      "sha256": "d8fe1467fdf04e4fb047417f1f5e06ea27adc68f9d352f551b531b3eaf112d3c"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/14_PHASE2_EXPERIMENT_QUEUE.md",
+      "bytes": 5742,
+      "sha256": "6d0703b4c8a564faea7d3a8b25704b5193bfbde1d8b727a9e30f9890f3594ec5"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/15_RED_TEAM_AND_FAILURE_SCENARIOS.md",
+      "bytes": 6611,
+      "sha256": "b3cb9fadefa46a2fde8aa30ed6088a208b1b79f6f19e8868c869152c18aa9e93"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/16_FINAL_RECOMMENDATION.md",
+      "bytes": 6523,
+      "sha256": "9ff2e0cc08ca6bc5063d06a24ba409a5f773dd276c891051d3cc5fc5e3d5d177"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/17_NOVEL_COMBINATIONS.md",
+      "bytes": 5123,
+      "sha256": "d76149fb385f45bb41909ccf19c44911623ec1191274d745305da70a7eeb93b2"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/18_RESEARCH_TO_ARCHITECTURE_TRACEABILITY.csv",
+      "bytes": 9615,
+      "sha256": "51cf26213b2fd742e3ccd1cc24a8484f85dcadba219c489fc8152c1c73a06c0d"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/19_ALGORITHM_PORTFOLIO.csv",
+      "bytes": 6002,
+      "sha256": "e8790f6fa94931c1d1b21c88645edb143194ece2d7d15d0da39211736f0c86b8"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/20_ARCHITECTURE_DIAGRAMS/00_DIAGRAM_INDEX.md",
+      "bytes": 803,
+      "sha256": "34e2526c579258a38efab2d3b059cfc91712629e5bd39ed001178a12bcff414b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/20_ARCHITECTURE_DIAGRAMS/01_ARCHITECTURE_PIPELINES.md",
+      "bytes": 4796,
+      "sha256": "e9a9825c066cd83d22d6ce49ea20ce893232199ee63c4453ea600af4f0af5f5c"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/20_ARCHITECTURE_DIAGRAMS/02_DATAFLOW_AND_BOUNDARY.md",
+      "bytes": 4141,
+      "sha256": "555eae361f51792e3219f2f47b1bbdbf340c8c2bd9105932d9e100953775d15f"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/20_ARCHITECTURE_DIAGRAMS/03_SCHEDULING_AND_FAILURE_FLOWS.md",
+      "bytes": 2544,
+      "sha256": "325b916957bf1d842a2d3fa18a640df91d5ba451868c9e0d67db312d171be1c0"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/13_RWX_WINNING_ARCHITECTURES/21_UNRESOLVED_QUESTIONS.md",
+      "bytes": 3250,
+      "sha256": "3af8e6fd408adac5a692026bf6ba71844d76cdded834a3dc56175d08ac905ded"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/00_EXECUTIVE_ARCHITECTURE.md",
+      "bytes": 6205,
+      "sha256": "b52d4a59767a5de3dabc6e3ed0d4b53389e42ae40bfe5cdf10506d7865e9c13a"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/01_ARCHITECTURE_DECISIONS.md",
+      "bytes": 9644,
+      "sha256": "0577424f53e93345443d4fb98700ea96c6f2853d33f5b68b8d588439ca89a6a0"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/02_SYSTEM_CONTEXT_DIAGRAM.md",
+      "bytes": 2508,
+      "sha256": "50aa3a3379674b62f8056dd082a04b6d0f3ffeb1ddc7cb7383d6c329d598de30"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/03_COMPONENT_ARCHITECTURE.md",
+      "bytes": 3755,
+      "sha256": "4e0279cf297d2d44144784330751400c21c558702f694c9aadfd05a907a457b2"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/04_BUILD_TIME_PIPELINE.md",
+      "bytes": 5406,
+      "sha256": "2f435c0b6d1ab1894e0904d59244dda6663aee8c50629df798e6faaed18f9aff"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/05_RUNTIME_EXECUTION_PIPELINE.md",
+      "bytes": 3758,
+      "sha256": "1a267d01db455aac484af1a5735527a56ba76dabe2248ffa7a08f5c05d99a6c0"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/06_DATA_FLOW_DIAGRAM.md",
+      "bytes": 3051,
+      "sha256": "0c376450f83a14f2036ec41771816f712262919fa738f69d7ded6475fed7d07d"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/07_MODULE_INTERFACE_CONTRACTS.md",
+      "bytes": 10952,
+      "sha256": "a3723c829472e91660aac4e114fc0b93dac12b9bfadb621094b7373b2377072e"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/08_DATA_STRUCTURE_DESIGN.md",
+      "bytes": 5495,
+      "sha256": "c5ee370f9984a5d01cd5be8f736c05a663e4c07da8a033134edf0e2f7738aeed"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/09_SELECTION_AND_IMPACT_ALGORITHM.md",
+      "bytes": 5571,
+      "sha256": "7c61bbb77f1de3d0d4b2f2df897c5df5b55f4faccbfc0af29c1d48c43498a0ed"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/10_GRAPH_ARCHITECTURE.md",
+      "bytes": 3927,
+      "sha256": "a476e82ce4d954d3b72db3c68afa09688abe1da67c60f97ff9d51cf28f1add97"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/11_WORKER_SCHEDULING_DESIGN.md",
+      "bytes": 2985,
+      "sha256": "ddec903cd111b11805cc2df343127a94be0950b3c41a60c6a905dc91c9802cc0"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/12_SCORING_AND_PERFORMANCE_BUDGET.md",
+      "bytes": 3784,
+      "sha256": "91f11ff8d95c2c4a6a43eef36c0d14834fadd406eff8551646dd07656ca1060c"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/13_FALLBACK_AND_ERROR_HANDLING.md",
+      "bytes": 3669,
+      "sha256": "fe658e765ba6ebb4e4b75d818b4c2e6dbab428f9039fcd74acaf076cc917b1b9"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/14_COMPLIANCE_AND_SECURITY.md",
+      "bytes": 3211,
+      "sha256": "d7a51ba0000ab264bbad460e94be7d85b745c2ae176afd81f261f5804a5f6730"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/15_PRODUCT_DIRECTORY_STRUCTURE.md",
+      "bytes": 4435,
+      "sha256": "03212b7dbf01802f46eb9052594dd033001cc70b4ef6f6923d57f7b7cd5f8a3b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/16_AGENT_OWNERSHIP_MATRIX.md",
+      "bytes": 4398,
+      "sha256": "9929403a824a49d4141768d12128b29576b28362da08bf323e5661b88a1de00b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/17_IMPLEMENTATION_TASK_DAG.md",
+      "bytes": 5842,
+      "sha256": "ff487c641e1fc116382173e323a1a48f633eadc6079418aa805b460bdcfe462c"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/18_PRIMARY_AND_BACKUP_ARCHITECTURE.md",
+      "bytes": 4897,
+      "sha256": "e126dfab9cc54013d415b812e2bb9f171e7ac8941b29ae91ca7826a219730d4d"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/19_PHASE2_INTEGRATION_BLUEPRINT.md",
+      "bytes": 2985,
+      "sha256": "822986710a60de9b2e05d5fc90f64a85b93b61f32a39ef78c4675f1bbd95d193"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/20_UNRESOLVED_ENGINEERING_DECISIONS.md",
+      "bytes": 3312,
+      "sha256": "fdce427e7dacabeb4a3b5229114ff03a831031d1bf870c7c2bac2eee62e4b308"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/00_EXECUTIVE_SUMMARY.md",
+      "bytes": 10240,
+      "sha256": "dcc5d26307c95ea4bd89ef9eede110652ac0833c285dc656ec4e37a7feb8be2a"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/01_BASELINE_REPRODUCTION_PLAN.md",
+      "bytes": 12068,
+      "sha256": "490079ccd4fb942c5ea24551715edaed6de2c94e6be43c794a8587dafa10ef44"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/02_INPUT_OUTPUT_TEST_PLAN.md",
+      "bytes": 9610,
+      "sha256": "6719d175bc6eb212bec40cb2a533f4fbc2809cc75248b6cc872f1e29eda676ae"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/03_SELECTION_CORRECTNESS_PLAN.md",
+      "bytes": 8057,
+      "sha256": "1f6bd4073b9cba8cef2e22b1986df8a2caaa592d51a829b1e4804cc461a9959e"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/04_SAFETY_VALIDATION.md",
+      "bytes": 9975,
+      "sha256": "573e043d72d070c035e9bd6581ae1cf9db7fdaf0e514c7faa1f7934f38341570"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/05_ARCHITECTURE_COMPARISON_MATRIX.csv",
+      "bytes": 5251,
+      "sha256": "0384e518a46ab189207744519830c55b047484a3179571141665f1686ee50870"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/06_ABLATION_EXPERIMENTS.md",
+      "bytes": 5429,
+      "sha256": "2dab2982070622332a571da2d7233086a2eb53570bad4726ace339f92dd673b7"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/07_WORKER_SCHEDULING_BENCHMARKS.md",
+      "bytes": 6767,
+      "sha256": "b3da3ae531b7c8a9e128c2b0971f8f404b967de87fe1511f83660742180b5e97"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/08_CPU_MEMORY_AND_RUNTIME_PROFILING.md",
+      "bytes": 6536,
+      "sha256": "10bc1ffc8ffc78524d51a43070159140ee15a08666db6c2465e7558fd17cf939"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/09_GENERALIZATION_TEST_PLAN.md",
+      "bytes": 6422,
+      "sha256": "88caafccd49816a70c229c3a3d831873d1fe3d93ec7ec5476e49c3a2112b9169"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/10_DETERMINISM_AND_REPRODUCIBILITY.md",
+      "bytes": 5119,
+      "sha256": "4ba81e2360cdd475b7e96e724eb01f388aed8b289cceb5e620e369428e4fbb7b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/11_ADVERSARIAL_TEST_CATALOGUE.md",
+      "bytes": 6821,
+      "sha256": "a92774b839a6672c773f4cbda35d78ff3b924b323e248dcf8bed7da7aac4a634"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/12_ACCEPTANCE_GATES.md",
+      "bytes": 5355,
+      "sha256": "042243eefbc2588165e9e82a4f0732a3fdabf0a913fe3668ee1fc8eb32241e63"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/13_EXPERIMENT_PRIORITY_QUEUE.md",
+      "bytes": 5968,
+      "sha256": "c7a37e45bee3ae53a5d264b2f226de6b87c8ee39aeeb7fa875e228dda9515701"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/14_BENCHMARK_LEDGER_SCHEMA.csv",
+      "bytes": 3849,
+      "sha256": "3307b0a462e2be3785904700442b745f71e35a199715f98b76419976ef614de6"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/15_EXPERIMENTAL_DECISION_RULES.md",
+      "bytes": 4956,
+      "sha256": "766f98fe6caaccd0f7560788120ad99bdf0b70d46dd5510dd095cf811ef7f6bb"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/15_RWX_EXPERIMENTAL_VALIDATION/16_PHASE2_VALIDATION_RUNBOOK.md",
+      "bytes": 6213,
+      "sha256": "2545f3c777a51fabce060b19cf71ff73b6fabcc20323a28ae1d0aa56bd3486db"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/00_EXECUTIVE_RED_TEAM_SUMMARY.md",
+      "bytes": 8271,
+      "sha256": "e1da03635e4c61b208741f05e3098b3db9bc660bbb3bba3b95af0563fb28482e"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/01_OFFICIAL_COMPLIANCE_ATTACK.md",
+      "bytes": 12238,
+      "sha256": "318cffb1db25c968bf5980fda54bb18ca8cc23bb499468e35b624f6647713a0b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/02_MISSED_TEST_FAILURE_CATALOGUE.md",
+      "bytes": 11284,
+      "sha256": "1d0a61046e76fbf2f82fe0c29ab150d8fcad1733acebd331ce6429faf313836b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/03_PYTHON_STATIC_ANALYSIS_FAILURES.md",
+      "bytes": 7429,
+      "sha256": "b13da2741ab480b86fc1443d6ac8b4cd750b2a1b9ab31579bcaa8ab9ded4bd52"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/04_GRAPH_ENGINEERING_FAILURES.md",
+      "bytes": 8232,
+      "sha256": "d4aafe370e294f4ae75c14d392bbba6e3086ff6b05af54bc4eb064d6315b03d3"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/05_COVERAGE_AND_DEPENDENCY_FAILURES.md",
+      "bytes": 5864,
+      "sha256": "6d9df0467d6a46742f8de8d6c95d4d72e73e1490bf1a7836a3e8cc72418831e0"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/06_SCORING_AND_OPTIMIZATION_ATTACK.md",
+      "bytes": 8420,
+      "sha256": "ad74c4960abbdc62010df3933fe2388c96d6f61595b24f4ed61b581e8ed5e7b1"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/07_UNSEEN_CHANGE_GENERALIZATION.md",
+      "bytes": 6273,
+      "sha256": "c4d83792fc62284ba31bd6d8adf278b9ff7229ef7564f935a33263c358fab478"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/08_CPU_MEMORY_AND_RUNTIME_FAILURES.md",
+      "bytes": 6946,
+      "sha256": "75250ddb22d39c7ef33266aad5389137c3315ea4de2b5c66b7f2c2c7bdb0399c"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/09_AGENTIC_SYSTEM_FAILURES.md",
+      "bytes": 5813,
+      "sha256": "e9ca2f12b5af18cb89177d4c16dcfc28ba9c77ca631e931576c548532af742be"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/10_LICENSE_AND_SOURCE_AUDIT.md",
+      "bytes": 5608,
+      "sha256": "6099c8fd0bb3ba8170372c64d3ee4a363b8e49da6a317ef8b4d4be0c63fb8c70"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/11_FMEA_REGISTER.csv",
+      "bytes": 14066,
+      "sha256": "04c7fb136bd29840c944d0a93aa26ec99c83e5e08304e8d28bc4f865972f1605"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/12_ADVERSARIAL_EXPERIMENTS.md",
+      "bytes": 14936,
+      "sha256": "b926fd866033083d1f448e70c54012563021f5e54c7a42271b159360d4736690"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/13_PRIMARY_VS_BACKUP_CHALLENGE.md",
+      "bytes": 5734,
+      "sha256": "557cc17aa95412b33869c9095b8103a1a7b870900a4e096e858534242d271741"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/14_COUNCIL_DISAGREEMENT_REGISTER.md",
+      "bytes": 9644,
+      "sha256": "07f0a291e5baff8db8df6b21f12930de358b3f31c132b3c37392f9c037a1cfb8"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/15_ARCHITECTURE_CORRECTIONS.md",
+      "bytes": 5910,
+      "sha256": "0e878ec9fdbc85efb66884e492577bb661f93c4bed40b321827676504b2ee09d"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/16_RWX_ADVERSARIAL_AND_RED_TEAM/16_FINAL_RED_TEAM_VERDICT.md",
+      "bytes": 7409,
+      "sha256": "ce00b6c24490e090c711487074c3b8c762ddc38b41dd8a76d7cc14685c21fa60"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/MANIFEST.json",
+      "bytes": 56573,
+      "sha256": "242a0d608cf0aec852afcd485f636475b7013c395e76cb66d6c985cf4f0cd4e0"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/README.md",
+      "bytes": 13148,
+      "sha256": "84f02ba4b800fbea8a0ccd710aaa8adb8f24ca21c76a11b5e06e97c7ead1a02b"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_DOSSIER/_P11_PRESERVATION_NOTICE.md",
+      "bytes": 787,
+      "sha256": "e2497a52ddc8141058003005eec153b631d05be7e806e93c11fb9bd3b5ee075d"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_PROTOCOL_SNAPSHOTS/AGENT_A1_PHASE1_P01.zip",
+      "bytes": 53219,
+      "sha256": "2bc7ecbf692c29a339ad7c0a7e8e3f842a0bd9c49751823ebb4ebaf98d0a3886"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_PROTOCOL_SNAPSHOTS/AGENT_A1_PHASE1_P02.zip",
+      "bytes": 935308,
+      "sha256": "936b81093d84e02ed71ad8fe5b8ead4f42171002bd4f57d1673114f596784d05"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_PROTOCOL_SNAPSHOTS/AGENT_A1_PHASE1_P07.zip",
+      "bytes": 1027944,
+      "sha256": "9b306c4ecfd2848a7390f67dbf8d6dcec08efc637394d02cf0de2716716d4d42"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_PROTOCOL_SNAPSHOTS/AGENT_A1_PHASE1_P08.zip",
+      "bytes": 1088905,
+      "sha256": "8686d65f2985def15ee83910fe65c20cf3e7bfb956b0ced1280871499d8b28d7"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_PROTOCOL_SNAPSHOTS/AGENT_A1_PHASE1_P09.zip",
+      "bytes": 1155638,
+      "sha256": "349480ba48db8f9e6294e11ba419e529f5f47d17268a9df55d5b61fcbfef54b4"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_PROTOCOL_SNAPSHOTS/AGENT_A1_PHASE1_P10.zip",
+      "bytes": 1232296,
+      "sha256": "70f80d25808b3a8f26eb266205cae03aa74bc16bed3e4da868d97de387d7afc6"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/ORIGINAL_PROTOCOL_SNAPSHOTS/README.md",
+      "bytes": 330,
+      "sha256": "088532a5c7f3642416f386f244d2a1758534ff6f6657a3162dbd3c1cd5af38e6"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/P01/STATUS_AND_FINDINGS.md",
+      "bytes": 1468,
+      "sha256": "1c162420c6d206de64c49a6da52558b6f7101b103f742cdbce671801ce709d51"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/P02/STATUS_AND_FINDINGS.md",
+      "bytes": 2365,
+      "sha256": "42598ff4256a76cdfd8e7def1980715066cb11ae42ea9d59fec08719d10a0b5c"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/P03/STATUS_AND_FINDINGS.md",
+      "bytes": 1889,
+      "sha256": "76b347697fd9b7ee33c7b51bf2c4dbc0a1eb50174d66323421c9095f228a165f"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/P04/STATUS_AND_FINDINGS.md",
+      "bytes": 1785,
+      "sha256": "ca933e6e5cf7401fb6d06cbf4e591ad3ba1e765b9cdf51686a52932c8480fc00"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/P05/STATUS_AND_FINDINGS.md",
+      "bytes": 1890,
+      "sha256": "d1b13ac3a3603bdddab4666bbf644da5cbc562ac2f7c69f02189dbc5aeb96a09"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/P06/STATUS_AND_FINDINGS.md",
+      "bytes": 1494,
+      "sha256": "97e660a8ae9587c72684a0c613dc1786e5fca71f7b28c074e05bf7adc394e0a7"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/P07/STATUS_AND_FINDINGS.md",
+      "bytes": 1722,
+      "sha256": "8ea0a87f0b90158f25581914e1fe64bd66f1e14d057e9de40630c0ee38cb3c99"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/P08/STATUS_AND_FINDINGS.md",
+      "bytes": 1518,
+      "sha256": "2fbb67b665ec0dc40341d6d4df459d98c128f55f30599728e7f7a4e531b770c7"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/P09/STATUS_AND_FINDINGS.md",
+      "bytes": 1632,
+      "sha256": "82cd665fd1e883befb775a734f1ea5a77c149b8ab110217f4c4fb36030c0dbc0"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/P10/STATUS_AND_FINDINGS.md",
+      "bytes": 2037,
+      "sha256": "753bb897eac27919aa3d13c580fbc9add2134ec85d66ecf6f687b377d044bd58"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/P11/P11_REPORT.md",
+      "bytes": 4448,
+      "sha256": "2653158ba982a6d8899c2b13fadfa80da6f9607fda5c25943fabeccb1e930d65"
+    },
+    {
+      "path": "01_PROTOCOL_HISTORY/P11/PACKAGING_LOG.md",
+      "bytes": 1644,
+      "sha256": "96f94bb71d5c900fd0ccd617c5797ca55f68ea3f9bd3793fe9e749f15c2eea0d"
+    },
+    {
+      "path": "02_OFFICIAL_COMPETITION_INTELLIGENCE/COMPETITION_SOURCEBOOK.md",
+      "bytes": 9381,
+      "sha256": "ebc5bb661e1c4cd46263fc050e49110a3b0112f83e0cbcd046abe9eb3187a072"
+    },
+    {
+      "path": "02_OFFICIAL_COMPETITION_INTELLIGENCE/CONSTRAINTS.md",
+      "bytes": 4322,
+      "sha256": "3f755b5afb70050be4e714ec4e3f5fc53fbd6be29bdc4132fe2fd7d4f02c3d8a"
+    },
+    {
+      "path": "02_OFFICIAL_COMPETITION_INTELLIGENCE/OFFICIAL_STARTER_KIT/blast-radius-sample.tar.gz",
+      "bytes": 38398,
+      "sha256": "81efabbc69c3c4367d928f2dba0f33ce9dccccbd080b54721b2636e5d8afab9d"
+    },
+    {
+      "path": "02_OFFICIAL_COMPETITION_INTELLIGENCE/OFFICIAL_STARTER_KIT/kit_Dockerfile.txt",
+      "bytes": 378,
+      "sha256": "3034662d4b9a90635aa13d953e5f1a33d253bd24ffdd60b48040758b46b73e06"
+    },
+    {
+      "path": "02_OFFICIAL_COMPETITION_INTELLIGENCE/OFFICIAL_STARTER_KIT/kit_Makefile.txt",
+      "bytes": 1201,
+      "sha256": "f0547fbdb512eb5e65bfb038d57c1121c711efe5601f2a0c8ab65c691a725f31"
+    },
+    {
+      "path": "02_OFFICIAL_COMPETITION_INTELLIGENCE/OFFICIAL_STARTER_KIT/kit_README.md",
+      "bytes": 5259,
+      "sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71"
+    },
+    {
+      "path": "02_OFFICIAL_COMPETITION_INTELLIGENCE/OFFICIAL_STARTER_KIT/kit_SCORING.md",
+      "bytes": 3802,
+      "sha256": "26a9941ca2980d8da00bea00910a29703efac95ec79e30a15ab3482e3a9c0903"
+    },
+    {
+      "path": "02_OFFICIAL_COMPETITION_INTELLIGENCE/OFFICIAL_STARTER_KIT/kit_sample_answers.json",
+      "bytes": 2411,
+      "sha256": "f0e9ff818596dbce527d4f2c008ae934089059f255a86f102d7a2fe91b172676"
+    },
+    {
+      "path": "02_OFFICIAL_COMPETITION_INTELLIGENCE/OFFICIAL_STARTER_KIT/kit_sample_tests.json",
+      "bytes": 268660,
+      "sha256": "21257a93c58f4b0646c5122586d2141b4b340ad85b2f0bb251af3746de3f0dc2"
+    },
+    {
+      "path": "02_OFFICIAL_COMPETITION_INTELLIGENCE/OFFICIAL_STARTER_KIT/kit_selector.py",
+      "bytes": 1142,
+      "sha256": "52ed812c2fc5bdacaa33704d88a2c55b6b0439791d3826f9291be1648b726e2d"
+    },
+    {
+      "path": "02_OFFICIAL_COMPETITION_INTELLIGENCE/OPEN_QUESTIONS.md",
+      "bytes": 3163,
+      "sha256": "898658de14ced4013a21932f6edaff1f097a90c6c73e79bc8d05a098c98973da"
+    },
+    {
+      "path": "02_OFFICIAL_COMPETITION_INTELLIGENCE/SCORING_MODEL.md",
+      "bytes": 6291,
+      "sha256": "4a11055a52800f7849659869dad18c4f71db8f9379dcfde6f72652d0b62d310f"
+    },
+    {
+      "path": "03_COMPETITIVE_INTELLIGENCE/FIELD_ANALYSIS.md",
+      "bytes": 3346,
+      "sha256": "303c997585dd54c09c055b17c4d4d4636ddc8024b38baedf56504739972c982c"
+    },
+    {
+      "path": "04_CAPABILITY_AND_RESOURCE_MAPPING/PHASE2_SKILL_ACTIVATION.md",
+      "bytes": 2495,
+      "sha256": "3d7389bb0416147f539a54ccd58707f525f40740aada3b938610269a74286fc4"
+    },
+    {
+      "path": "04_CAPABILITY_AND_RESOURCE_MAPPING/SKILL_CATALOGUE_STATUS.md",
+      "bytes": 2037,
+      "sha256": "5e613622e67ea4346c4bf19d549119f8e8e6b4ab7807a3f94e42e9dc84415996"
+    },
+    {
+      "path": "04_CAPABILITY_AND_RESOURCE_MAPPING/TOOL_AND_LICENSE_AUDIT.md",
+      "bytes": 2562,
+      "sha256": "48b8d96dd8b8418ce9f72c6a1a96f7881fc60fc45637dc375aefddd75f3aa2f5"
+    },
+    {
+      "path": "05_RESEARCH_AND_ALGORITHMS/ALGORITHM_NOTES.md",
+      "bytes": 5232,
+      "sha256": "b4a0258b61be04a29852ced4af9ecf4c334f8658afbb34d9e9088e4de5b4f414"
+    },
+    {
+      "path": "05_RESEARCH_AND_ALGORITHMS/PAPER_SHORTESTLIST.csv",
+      "bytes": 2157,
+      "sha256": "f6a8ca06cbd50b3192af593deeb458fe97c2afc06ebbb0257a321270393688c8"
+    },
+    {
+      "path": "05_RESEARCH_AND_ALGORITHMS/RESEARCH_LIBRARY.md",
+      "bytes": 7887,
+      "sha256": "25271ed257f1c182ddee7a0c043acd797657178f632a4fbf1876d7f4f5520309"
+    },
+    {
+      "path": "06_AGENTIC_HARNESS_ARCHITECTURE/DEV_VS_PRODUCT_RUNTIME.md",
+      "bytes": 2148,
+      "sha256": "d6b35770d59d10d109d6c31d5a4a091904716d7812ba924d014cefd4f07992fc"
+    },
+    {
+      "path": "06_AGENTIC_HARNESS_ARCHITECTURE/NINE_PART_OPERATING_ARCHITECTURE.md",
+      "bytes": 4373,
+      "sha256": "3ad82f465389abfe4156295c2dd77d82940e5dea02092e2de7728100df828f32"
+    },
+    {
+      "path": "07_WINNING_TECHNICAL_ARCHITECTURE/ARCHITECTURE_DECISION_RECORD.md",
+      "bytes": 4393,
+      "sha256": "d8dbb1ceb750d9ac8dc717bbba9229305fd6e6819cf2a2347b09d4f62b386bec"
+    },
+    {
+      "path": "07_WINNING_TECHNICAL_ARCHITECTURE/BACKUP_ARCHITECTURE.md",
+      "bytes": 2278,
+      "sha256": "9fc721e9a98636fd2b7fb176e889b5266331cd5c7fdd204fd599290d06003b42"
+    },
+    {
+      "path": "07_WINNING_TECHNICAL_ARCHITECTURE/DIAGRAMS.md",
+      "bytes": 5720,
+      "sha256": "127c44348716fffbe3fccf4516d00585986a218d6e133de20119734ce0ee9dd9"
+    },
+    {
+      "path": "07_WINNING_TECHNICAL_ARCHITECTURE/PRIMARY_ARCHITECTURE.md",
+      "bytes": 10237,
+      "sha256": "c479dd12a3c8111a491e3dbf3355d49935ce63e50f3a0c48584f7b36fc774f03"
+    },
+    {
+      "path": "08_INTEGRATED_SYSTEM_DESIGN/DATA_FLOW_AND_INTERFACES.md",
+      "bytes": 3188,
+      "sha256": "23002b67fdb35a120f0d17cc41566e5528fab6ec8089e15b2d0f266239237a6b"
+    },
+    {
+      "path": "08_INTEGRATED_SYSTEM_DESIGN/FALLBACK_LADDER.md",
+      "bytes": 2956,
+      "sha256": "1674437a3af1e97b51c1f6a76e0e87422b580fe84aae84ea009d8dfeea13adb6"
+    },
+    {
+      "path": "09_EXPERIMENTAL_VALIDATION/BENCHMARK_METHODOLOGY.md",
+      "bytes": 2715,
+      "sha256": "bf214c9b17ee04066681a24831676a6cceb2d249154f67ce2ec600794be94408"
+    },
+    {
+      "path": "09_EXPERIMENTAL_VALIDATION/METRICS_AND_EXPERIMENT_STATUS.md",
+      "bytes": 2828,
+      "sha256": "62407843cd6b5bd84c9a2ccb3e219c614b228479133a2ad836550ca9b1cace17"
+    },
+    {
+      "path": "10_ADVERSARIAL_AUDIT/AGENT_VERDICT.md",
+      "bytes": 1862,
+      "sha256": "4ce7bdba1159a8131c73f04506d8d1c784582684f7be7590fe3918ea7c585bbb"
+    },
+    {
+      "path": "10_ADVERSARIAL_AUDIT/CORRECTIONS_REGISTER.md",
+      "bytes": 3560,
+      "sha256": "dc187d7f61596c8e5777d79a9c473cc35f9a96913f468ae5116938bba473bec4"
+    },
+    {
+      "path": "10_ADVERSARIAL_AUDIT/P10_ATTACK_LINES.md",
+      "bytes": 3522,
+      "sha256": "52af60c73d9f011c83768bb194e6cb49c99510c48f38b8155f87eb396c30fc9f"
+    },
+    {
+      "path": "11_PHASE2_ENGINEERING_HANDOFF/AGENT_ALLOCATION.md",
+      "bytes": 2430,
+      "sha256": "8bc9f2887313a81573bf7e01a2d4a41020fdc98cb8dabeadb404d076e4b8f0a3"
+    },
+    {
+      "path": "11_PHASE2_ENGINEERING_HANDOFF/BASELINE_REPRODUCTION.md",
+      "bytes": 2744,
+      "sha256": "b0cf52366f0bda7f9f632e6ddbd508cfb218279b47be46f66c1938d037d18942"
+    },
+    {
+      "path": "11_PHASE2_ENGINEERING_HANDOFF/ENVIRONMENT_SETUP.md",
+      "bytes": 3922,
+      "sha256": "a9ad6b224651d86bca15ee0491c550a801044daaf5f6552a41b9bcd56f8b81ca"
+    },
+    {
+      "path": "11_PHASE2_ENGINEERING_HANDOFF/IMPLEMENTATION_SEQUENCE.md",
+      "bytes": 1763,
+      "sha256": "a18ba58746fffd692c3701acd5b7b33cde4041786d76d29f2aec0ca382f2ef61"
+    },
+    {
+      "path": "11_PHASE2_ENGINEERING_HANDOFF/STARTER_INSPECTION_PLAN.md",
+      "bytes": 2453,
+      "sha256": "a2b3d892643ed7b9a97df5465eaf4a193b11bd42c8888ae58897460b7c4296b0"
+    },
+    {
+      "path": "11_PHASE2_ENGINEERING_HANDOFF/SUBMISSION_CHECKLIST.md",
+      "bytes": 2175,
+      "sha256": "14a684403946236ec732c2bb2087602b6ad68f87e41edefaa15d69c501d668b0"
+    },
+    {
+      "path": "11_PHASE2_ENGINEERING_HANDOFF/TASK_DAG.md",
+      "bytes": 6944,
+      "sha256": "682ffd6d514e97bc9d2a621f5af06a5aeb372f85bceceb5b59d56211f50213fb"
+    },
+    {
+      "path": "11_PHASE2_ENGINEERING_HANDOFF/VALIDATION_GATES.md",
+      "bytes": 2975,
+      "sha256": "74897e4d6227aeb5cb9c97ae8e8bdd3b8f64707777251e76fb393977f0de04ab"
+    },
+    {
+      "path": "12_SOURCE_AND_EVIDENCE/EVIDENCE_REGISTER.csv",
+      "bytes": 5498,
+      "sha256": "93dfe82c47da09a53abf5252b4fc748b571b6a53e9e909dd4918e05453c98b26"
+    },
+    {
+      "path": "12_SOURCE_AND_EVIDENCE/LICENSE_AUDIT.md",
+      "bytes": 1960,
+      "sha256": "65c424438922937234d63f5bdd67f78183b032d05a463267cdb82798197f7ba3"
+    },
+    {
+      "path": "12_SOURCE_AND_EVIDENCE/SOURCE_REGISTER.csv",
+      "bytes": 5561,
+      "sha256": "241d0aa529c40a535f7e2a4efde8983407af9a2cafe9bded40cc426c601c4b00"
+    },
+    {
+      "path": "13_DECISIONS_AND_RISKS/DECISIONS.md",
+      "bytes": 3764,
+      "sha256": "a509d8e823b1c0a73d319d2bdf31f2aeb6cd49f20cd721ca13095b49b348cc83"
+    },
+    {
+      "path": "13_DECISIONS_AND_RISKS/DISAGREEMENTS.md",
+      "bytes": 2968,
+      "sha256": "a09fa2a4fa4a6c439f80efda95bac729329f179a05d47123a2eae3ed03b3cbd8"
+    },
+    {
+      "path": "13_DECISIONS_AND_RISKS/FMEA.csv",
+      "bytes": 3698,
+      "sha256": "a247b63ba150de44b1dee198caff92e9efd94fcc561bb193765c617a2d72d04a"
+    },
+    {
+      "path": "13_DECISIONS_AND_RISKS/RISKS.md",
+      "bytes": 3954,
+      "sha256": "ca4c45d89da1ed2b4dc909ac6ea37a82bc450ed74a849f740ed8dbf47f220cff"
+    },
+    {
+      "path": "COMPLETION_REPORT.md",
+      "bytes": 5997,
+      "sha256": "dab9bb9b7f002180645f13d0bb38f109b0804883d46610b30068561504a02578"
+    },
+    {
+      "path": "EXECUTIVE_SUMMARY.md",
+      "bytes": 3103,
+      "sha256": "d928ec4e1d1b3308c7a7d86d43e9f58f37b3fe4c32bbf242cacd61c0cab3c336"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5717,
+      "sha256": "1b469cc7a409ea85ba8f5a63c53a3ce9f33e2236799d152c7026889a967cc5de"
+    }
+  ]
+}

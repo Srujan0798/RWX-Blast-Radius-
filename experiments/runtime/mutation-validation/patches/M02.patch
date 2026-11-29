@@ -1,0 +1,13 @@
+diff --git a/sqlglot/serde.py b/sqlglot/serde.py
+index 4c6afe4f2..ab545d07a 100644
+--- a/sqlglot/serde.py
++++ b/sqlglot/serde.py
+@@ -9,7 +9,7 @@ from types import ModuleType
+ StackVal = tuple[t.Any, t.Optional[int], t.Optional[str], bool]
+ 
+ 
+-INDEX = "i"
++INDEX = "j"
+ ARG_KEY = "k"
+ IS_ARRAY = "a"
+ CLASS = "c"

@@ -1,0 +1,10 @@
+flowchart LR
+  V0[V0 verify: commit sha, base digest, lock sha] --> S1[S1 static: spans, names, def-graph, classes, imports, test structure]
+  V0 --> S2[S2 coverage pass 1: per-test contexts, patch=subprocess, concurrency=multiprocessing]
+  V0 --> S3[S3 audit trace: open/listdir/scandir per test]
+  S2 --> S4[S4 coverage pass 2: shuffled order]
+  V0 --> S5[S5 flaky probe: 5 baseline runs]
+  S1 & S2 & S3 & S4 & S5 --> P1[P1 derive: function bitsets, file/pkg users, flags, blind list]
+  P1 --> P2[P2 pack + MANIFEST + size check]
+  P2 --> P3[P3 validate: rebuild hash, query parity, compliance audit]
+  P3 --> C[(commit product/maps)]

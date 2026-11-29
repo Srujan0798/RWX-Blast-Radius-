@@ -1,0 +1,12 @@
+flowchart LR
+  TEAM([Team + dev agents A1-A7]) -->|develop, evaluate| DEVREPO[(private dev repo)]
+  DEVREPO -->|export allowlist| SUB[(public GitHub submission repo, at most 20 MB)]
+  GH[(github.com/tobymao/sqlglot @ eb11aec)] -->|clone at docker build| GRADERB[grader build: 4 cores, 8 GB, 10 min, network]
+  PYPI[(Docker Hub: python:3.13-slim digest)] --> GRADERB
+  SUB --> GRADERB
+  GRADERB --> IMG[(image)]
+  IMG --> GRADERR[grader run x3: 2 cores, 4 GB, no network, read-only, 3 min / 4.5 min final]
+  HIDDEN[(hidden commits + tests.json)] -->|/data mounts| GRADERR
+  GRADERR -->|stdout lines| SCORER[scorer: SCORING.md]
+  SCORER -->|median of 3; top 5 re-scored 5x| BOARD[leaderboard]
+  BOARD -->|read with UTC retrieval time| TEAM

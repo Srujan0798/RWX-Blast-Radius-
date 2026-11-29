@@ -1,0 +1,35 @@
+{
+ "experiment": "E-P9-4",
+ "python": "3.14.8",
+ "runs_per_config": 5,
+ "utc": "2026-11-21T13:56:32Z",
+ "results": {
+  "plain_seed0": {
+   "distinct_str_hash_outputs": 1,
+   "distinct_str_set_orders": 1,
+   "distinct_int_set_orders": 1,
+   "flags_isolated_hashrand": [
+    "0",
+    "0"
+   ]
+  },
+  "isolated_seed0": {
+   "distinct_str_hash_outputs": 5,
+   "distinct_str_set_orders": 5,
+   "distinct_int_set_orders": 1,
+   "flags_isolated_hashrand": [
+    "1",
+    "1"
+   ]
+  },
+  "isolated_noseed": {
+   "distinct_str_hash_outputs": 5,
+   "distinct_str_set_orders": 5,
+   "distinct_int_set_orders": 1,
+   "flags_isolated_hashrand": [
+    "1",
+    "1"
+   ]
+  }
+ }
+}

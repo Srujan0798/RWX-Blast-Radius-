@@ -1,0 +1,524 @@
+# BUILDERS BUILDATHON 2026
+# P03 — RWX COMPETITIVE INTELLIGENCE & LEADERBOARD REVERSE ENGINEERING
+
+PROTOCOL ID: P03
+VERSION: 1.0
+PHASE: Phase 1 — Online Intelligence Collection
+TARGET: RWX — BLAST RADIUS
+EXECUTION: Seven independent agents
+OUTPUT: Competitive intelligence dossier
+AUTHORITY: Central Protocol Orchestrator
+
+---
+
+# 1. MISSION
+
+We have selected RWX — Blast Radius as our exclusive competition.
+
+Our purpose is to understand the actual competitive environment.
+
+We are not merely trying to beat the starter baseline of 1,614.1 simulated seconds.
+
+We are trying to outperform the strongest participating teams and win first place.
+
+Investigate:
+
+- Actual leaderboard standings.
+- Highest-performing submissions.
+- Score distribution.
+- Competitive gaps.
+- Submission patterns.
+- Publicly available technical information.
+- Possible engineering approaches.
+- Final evaluation risks.
+- Opportunities to build a superior solution.
+
+Do not reopen track selection.
+
+Do not propose switching to another competition.
+
+Do not start implementing the actual product.
+
+# 2. OFFICIAL SOURCES
+
+Main challenge:
+https://www.joinbuilders.org/buildathon/tracks/blast-radius
+
+Official leaderboard:
+https://www.joinbuilders.org/buildathon/leaderboard
+
+Live competition status:
+https://www.joinbuilders.org/buildathon/status
+
+Scoring rules:
+https://www.joinbuilders.org/buildathon/tracks/blast-radius/files/SCORING.md?inline=1
+
+Competition homepage:
+https://www.joinbuilders.org/buildathon
+
+Use primary sources wherever possible.
+
+Investigate any additional publicly accessible official information.
+
+# 3. LIVE LEADERBOARD REVERSE ENGINEERING
+
+This is your first responsibility.
+
+Access the official leaderboard and determine:
+
+1. Total RWX teams.
+2. Number of entries displayed.
+3. Whether the entire leaderboard is publicly accessible.
+4. How the entries are ordered.
+5. Whether rows represent ranks, team identifiers or submission sequence.
+6. Lowest recorded practice score.
+7. Second-lowest score.
+8. Third-lowest score.
+9. Top five scores.
+10. Top ten scores.
+11. Median score, where sufficient data is available.
+12. Score distribution and clustering.
+13. Number of teams below the baseline.
+14. Number of teams within 5%, 10% and 20% of the leading score.
+15. Number of invalid or rejected submissions, where verifiable.
+
+Important:
+
+The displayed team-row order must not be assumed to be leaderboard ranking.
+
+Sort numerical scores independently.
+
+If the page exposes only a subset of teams, explicitly distinguish the visible sample from the complete competition population.
+
+Never claim to know the actual first-place team if the complete rankings cannot be established.
+
+# 4. SCORE DISTRIBUTION ANALYSIS
+
+The competition metric is simulated CI seconds.
+
+Lower scores are better.
+
+Official baseline:
+1,614.1 seconds.
+
+For every accessible team score, collect:
+
+- Team identifier, where public.
+- Public team name, where available.
+- Practice score.
+- Timestamp or retrieval date.
+- Displayed rank, if explicitly provided.
+- Submission information, if publicly available.
+- Source URL.
+- Confidence.
+
+Create a numerical score distribution.
+
+Calculate:
+
+- Best observed score.
+- Second-best observed score.
+- Score gap between leading entries.
+- Mean.
+- Median.
+- Standard deviation, if sample size supports it.
+- Quartiles.
+- Interquartile range.
+- Percentage improvement over baseline.
+- Relative gap from best known result.
+
+Do not calculate population statistics from incomplete data without clearly disclosing the coverage.
+
+# 5. COMPETITIVE PERFORMANCE GAP
+
+Analyze the engineering challenge represented by the leading scores.
+
+Investigate:
+
+- How far competitors have improved over the baseline.
+- Whether many teams have converged toward a similar score.
+- Whether there are exceptional outliers.
+- Whether the best scores are clustered.
+- Whether score improvements are slowing.
+- Whether additional improvements are likely to require better test selection, scheduling, lower CPU cost or other methods.
+
+Develop multiple performance-target scenarios.
+
+For example:
+
+- Baseline-beating target.
+- Competitive target.
+- Leading-score matching target.
+- First-place challenging target.
+- Exceptional target.
+
+Do not invent a score target and describe it as a proven achievable result.
+
+For every target explain:
+- Why it is relevant.
+- What must improve.
+- What evidence is available.
+- What remains hypothetical.
+
+# 6. SUBMISSION AND COMPETITION TIMELINE
+
+Investigate the platform's submission behaviour.
+
+Officially relevant rules include:
+- Initial limit of one submission per hour per team.
+- The organizer may increase this limit if the queue remains short.
+- The final selected submission is scored on unseen commits.
+- Only the final result determines the prize.
+- The practice leaderboard carries no prize.
+
+Determine:
+
+1. Current RWX submission frequency.
+2. Scoring frequency.
+3. Queue behaviour.
+4. Worker availability.
+5. Median and p95 scoring time.
+6. Rejected submissions.
+7. Whether submission rate changes.
+8. Whether the platform reveals score history.
+9. Whether previous team scores are replaced or preserved.
+10. How much time is realistically available for further iterations.
+
+Take timestamped snapshots.
+
+Do not confuse:
+- Submissions.
+- Scored runs.
+- Teams.
+- Participants.
+- Workers.
+
+They are different measurements.
+
+# 7. PRACTICE SCORE VS FINAL SCORE
+
+Investigate the exact distinction.
+
+The official rules specify that:
+
+- Practice results appear on the practice board.
+- Practice scores do not award the prize.
+- The final runs against unseen changes.
+- At least the top five entries undergo further evaluation.
+- The additional final evaluation uses five runs rather than three.
+- Those entries run one at a time on an idle machine.
+- The middle result replaces the initial result.
+
+Investigate the implications for competitive strategy.
+
+Questions:
+
+1. How representative are practice scores of the final?
+2. How much generalization matters?
+3. Why could a very strong practice score deteriorate on unseen changes?
+4. What is the impact of nondeterministic CPU usage?
+5. Why must we avoid overfitting the 30 sample commits?
+6. How should we validate robustness before selecting our final submission?
+
+Never assume a top practice entry will win the final.
+
+# 8. PUBLIC COMPETITOR INTELLIGENCE
+
+Investigate publicly available competitive information.
+
+Sources may include:
+
+- Official team profiles.
+- Publicly linked GitHub repositories.
+- Public project documentation.
+- Public technical explanations.
+- Publicly shared benchmark methodologies.
+- Public event announcements.
+- Public technical discussions.
+
+Do not attempt to access private repositories, private accounts, confidential team communications or restricted platform information.
+
+Do not exploit platform vulnerabilities or bypass authentication.
+
+Do not copy another team's code or reuse a competing team's repository.
+
+The purpose is to understand the competitive landscape and discover general technical approaches.
+
+For every public implementation or technical claim:
+
+- Record its source.
+- Identify what was actually inspected.
+- Distinguish documented features from inferred features.
+- Explain the likely competitive advantage.
+- Document uncertainty.
+
+Do not invent a competitor's architecture from a leaderboard score.
+
+# 9. COMPETITOR APPROACH CLASSIFICATION
+
+Where sufficient public evidence exists, classify approaches into categories:
+
+A. Simple file-based selection.
+
+B. Test-file and import mapping.
+
+C. Coverage-driven selection.
+
+D. AST-based analysis.
+
+E. Symbol-level impact analysis.
+
+F. Dependency graphs.
+
+G. Program slicing.
+
+H. Dynamic test execution.
+
+I. Historical test-impact information.
+
+J. Hybrid static and dynamic analysis.
+
+K. Runtime-aware test selection.
+
+L. Parallel worker optimization.
+
+These are classification categories for investigation, not claims about actual competitors.
+
+Identify:
+
+- Which approaches are documented.
+- Which are reasonably inferable.
+- Which are unknown.
+- Which have strong theoretical potential.
+- Which require validation.
+
+# 10. THE SCORE ECONOMICS
+
+Reconstruct the official scoring equation.
+
+For each commit:
+
+- Busiest worker duration.
+- Two-second cost per worker.
+- Up to eight workers.
+- Three hundred seconds for any missed failure.
+- CPU seconds added across the batch.
+
+Investigate the relationship between:
+
+- Number of selected tests.
+- Number of workers.
+- Worker assignment.
+- Test duration.
+- CPU consumption.
+- Probability of missed failures.
+
+Analyze why blindly increasing worker count may not improve total score.
+
+Analyze why simply selecting fewer tests may be disastrous.
+
+Identify the theoretical opportunities available from the scoring function.
+
+Keep all calculations consistent with SCORING.md.
+
+# 11. SUBMISSION TIMING AND TIE-BREAKING
+
+Investigate the official ranking rules.
+
+Document:
+- Equal practice scores.
+- Submission timestamp priority.
+- Final one-second grouping rule.
+- Ordering within tie groups.
+- Top-five additional evaluation.
+- Final score replacement.
+- The selected commit requirement.
+- Repository persistence.
+- Final rebuild.
+
+Identify whether early submission creates a competitive advantage in tie situations.
+
+Do not confuse a score advantage with a tie-breaking advantage.
+
+# 12. COMPETITION-INTELLIGENCE DASHBOARD
+
+Create one structured report containing:
+
+LEADERBOARD:
+- Total teams.
+- Visible entries.
+- Confirmed complete ranking coverage.
+- Best known score.
+- Top scores.
+- Score distribution.
+
+COMPETITIVE GAP:
+- Baseline.
+- Best known score.
+- Improvement percentage.
+- Competitive target scenarios.
+
+SUBMISSION DYNAMICS:
+- Run frequency.
+- Queue conditions.
+- Scoring throughput.
+- Submission limits.
+
+PUBLIC INTELLIGENCE:
+- Public technical approaches.
+- Public documentation.
+- Source quality.
+- Confidence.
+
+FINAL EVALUATION:
+- Unseen-test risk.
+- Repeatability.
+- Tie rules.
+- Final rescoring.
+
+# 13. RED-TEAM QUESTIONS
+
+Challenge the assumption that improving the practice score guarantees victory.
+
+Ask:
+
+- Could the leading scores reflect unstable or overfitted solutions?
+- Are the visible scores representative?
+- Are there teams with unpublished or hidden competitive advantages?
+- Is the sample set sufficiently representative?
+- Could more sophisticated graph analysis actually improve the final score?
+- Could the development agent infrastructure consume more time than it saves?
+- Could aggressive test selection produce 300-second penalties?
+- Could conservative selection still achieve a competitive result?
+- What would make an apparent first-place strategy fail on unseen changes?
+
+Provide the strongest argument against our current expected winning approach.
+
+# 14. STRATEGIC OPPORTUNITY REGISTER
+
+Prepare a ranked list of potential competitive opportunities.
+
+For each opportunity:
+
+1. Name.
+2. Underlying technical principle.
+3. Relevant official scoring mechanism.
+4. Potential improvement.
+5. Implementation complexity.
+6. Available evidence.
+7. Unknowns.
+8. Risk.
+9. Required Phase 2 experiment.
+
+Rank opportunities by potential competitive impact and implementability.
+
+Do not produce generic suggestions.
+
+# 15. DOSSIER UPDATE
+
+Continue the P01 and P02 cumulative dossier.
+
+Add:
+
+09_RWX_COMPETITIVE_INTELLIGENCE/
+│
+├── 00_EXECUTIVE_SUMMARY.md
+├── 01_LEADERBOARD_SNAPSHOT.md
+├── 02_COMPLETE_SCORE_REGISTER.csv
+├── 03_SCORE_DISTRIBUTION.md
+├── 04_COMPETITIVE_GAP_ANALYSIS.md
+├── 05_SUBMISSION_ACTIVITY.md
+├── 06_PUBLIC_COMPETITOR_INTELLIGENCE.md
+├── 07_COMPETITOR_APPROACH_CLASSIFICATION.md
+├── 08_SCORE_ECONOMICS.md
+├── 09_FINAL_EVALUATION_RISKS.md
+├── 10_STRATEGIC_OPPORTUNITIES.md
+├── 11_RED_TEAM_REPORT.md
+└── 12_SOURCE_TRACEABILITY.csv
+
+Update:
+- README.md
+- SOURCE_REGISTER.csv
+- DECISIONS.md
+- RISKS.md
+- EXECUTION_HISTORY.md
+- MANIFEST.json
+
+Preserve P01 and P02.
+
+# 16. EVIDENCE CLASSIFICATION
+
+Use:
+
+VERIFIED:
+Directly confirmed by the official source.
+
+CROSS-VERIFIED:
+Confirmed through independent sources.
+
+PUBLICLY DOCUMENTED:
+Explicitly stated by a team or public implementation.
+
+INFERRED:
+A technical conclusion derived from evidence.
+
+HYPOTHESIS:
+A possible competitive explanation requiring testing.
+
+UNKNOWN:
+Not publicly established.
+
+Do not transform guesses into competitor facts.
+
+# 17. REQUIRED DELIVERABLES
+
+Submit:
+
+1. Executive competitive-intelligence summary.
+2. Timestamped official leaderboard evidence.
+3. Numerical score register.
+4. Score distribution and competitive gaps.
+5. Submission dynamics analysis.
+6. Public competitor approach investigation.
+7. Final-versus-practice evaluation analysis.
+8. Strategic opportunity register.
+9. Red-team report.
+10. Updated cumulative dossier.
+11. Updated manifest.
+
+Keep the dossier structured and reproducible.
+
+Do not manufacture full leaderboard coverage when only partial information is publicly accessible.
+
+# 18. ACCEPTANCE CRITERIA
+
+P03 is complete when:
+
+- The official RWX leaderboard has been inspected.
+- The actual accessible team population is recorded.
+- Score ordering has been independently checked.
+- The score distribution is correctly calculated from available data.
+- Operational statistics are distinguished from competitive statistics.
+- Public competitive evidence is categorized.
+- The score economics have been independently examined.
+- Final evaluation risks are documented.
+- Competitive opportunities have been prioritized.
+- Every significant claim has source traceability.
+
+# FINAL DIRECTIVE
+
+We already selected RWX.
+
+There is no further track-selection discussion.
+
+Your mission is to reveal the actual competitive environment and identify what it will take to outperform the strongest competitors.
+
+Do not build.
+
+Do not blindly copy.
+
+Do not speculate without marking uncertainty.
+
+Produce actionable competitive intelligence for the central engineering architect.
+
+P03 begins now.

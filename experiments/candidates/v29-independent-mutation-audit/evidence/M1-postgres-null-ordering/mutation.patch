@@ -1,0 +1,13 @@
+diff --git a/sqlglot/dialects/postgres.py b/sqlglot/dialects/postgres.py
+index 926591784..e524240ec 100644
+--- a/sqlglot/dialects/postgres.py
++++ b/sqlglot/dialects/postgres.py
+@@ -18,7 +18,7 @@ class Postgres(Dialect):
+     TYPED_DIVISION = True
+     CONCAT_COALESCE = True
+     CONCAT_WS_COALESCE = True
+-    NULL_ORDERING = "nulls_are_large"
++    NULL_ORDERING = "nulls_are_small"
+     SUPPORTS_LIMIT_ALL = True
+     COLUMN_ALIAS_PRECEDENCE = {
+         exp.Distinct: AliasPrecedence.SOURCE,

@@ -1,0 +1,51 @@
+rank,team,score_s,score_at_10_30_s,delta_since_10_30_s,submission_timestamp_utc,source_url,retrieved_utc,coverage,confidence,delta_vs_leader_pct,improvement_over_baseline_pct
+1,67,131.5,131.5,0.0,2026-11-21T09:26:55.256898+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,0.0,91.85
+2,1212,136.1,136.1,0.0,2026-11-21T08:12:28.244917+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,3.5,91.57
+3,fortnite pirate token,138.1,138.1,0.0,2026-11-21T07:28:57.090073+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,5.02,91.44
+4,ND,144.9,144.9,0.0,2026-11-21T09:45:04.197942+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,10.19,91.02
+5,Flare,151.5,151.5,0.0,2026-11-21T08:36:15.720995+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,15.21,90.61
+6,azing,151.8,151.8,0.0,2026-11-21T08:18:24.949826+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,15.44,90.6
+7,Slightly Desaturated Orange,152.2,152.2,0.0,2026-11-21T07:23:01.67407+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,15.74,90.57
+8,SophiaOmri,153.7,153.7,0.0,2026-11-21T02:43:58.024751+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,16.88,90.48
+9,today is yesterday's tomorrow,154.9,154.9,0.0,2026-11-21T08:25:47.3243+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,17.79,90.4
+10,Steve WK,158.0,158.0,0.0,2026-11-21T09:35:26.602415+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,20.15,90.21
+11,HoneyBadgers,159.2,159.2,0.0,2026-11-21T09:55:06.717462+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,21.06,90.14
+12,VibDiv,160.4,160.4,0.0,2026-11-21T07:59:26.515192+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,21.98,90.06
+13,Unlimited PTO,160.7,160.7,0.0,2026-11-21T08:37:55.152374+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,22.21,90.04
+14,Trust the Process,162.3,162.3,0.0,2026-11-21T09:40:32.539974+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,23.42,89.94
+15,Undertaker,164.5,164.5,0.0,2026-11-21T09:01:57.295941+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,25.1,89.81
+16,Larp,165.5,165.5,0.0,2026-11-21T02:28:04.25652+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,25.86,89.75
+17,LSU_i_Bosna_Najbolja,167.9,167.9,0.0,2026-11-21T08:44:14.145744+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,27.68,89.6
+18,who dey,168.6,168.6,0.0,2026-11-21T07:54:35.926421+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,28.21,89.55
+19,Boilerbuild,168.9,168.9,0.0,2026-11-21T10:09:49.925284+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,28.44,89.54
+20,claudebots,169.2,169.2,0.0,2026-11-21T10:09:00.202681+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,28.67,89.52
+21,Advanced,172.2,172.2,0.0,2026-11-21T06:46:29.08713+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,30.95,89.33
+22,JstD,172.5,172.5,0.0,2026-11-21T05:54:45.990403+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,31.18,89.31
+23,NeiKos496,173.9,173.9,0.0,2026-11-21T09:10:45.479968+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,32.24,89.23
+24,hillclimbers,174.4,174.4,0.0,2026-11-21T08:05:31.032836+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,32.62,89.2
+25,sirPeasALot,174.5,174.5,0.0,2026-11-21T03:02:19.835289+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,32.7,89.19
+26,ERror 404,174.5,174.5,0.0,2026-11-21T08:08:19.249682+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,32.7,89.19
+27,poteto,174.6,174.6,0.0,2026-11-21T07:30:01.725885+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,32.78,89.18
+28,Seven Duce,175.0,175.0,0.0,2026-11-21T10:08:42.025461+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,33.08,89.16
+29,Anthony Teti,175.5,175.5,0.0,2026-11-21T06:04:11.614729+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,33.46,89.13
+30,Tark305,175.5,175.5,0.0,2026-11-21T09:16:53.967274+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,33.46,89.13
+31,Overcooked,175.6,175.6,0.0,2026-11-21T03:20:01.039468+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,33.54,89.12
+32,matchaluvrs39,175.9,175.9,0.0,2026-11-21T07:04:56.20191+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,33.76,89.1
+33,geuuu,176.9,176.9,0.0,2026-11-21T05:52:05.997991+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,34.52,89.04
+34,alone,176.9,176.9,0.0,2026-11-21T10:02:09.96742+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,34.52,89.04
+35,NP,178.2,178.2,0.0,2026-11-21T05:24:53.781666+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,35.51,88.96
+36,Ain's Team,178.6,178.6,0.0,2026-11-21T04:54:59.005995+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,35.82,88.94
+37,Twintato,178.7,178.7,0.0,2026-11-21T06:31:26.714497+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,35.89,88.93
+38,cw18,179.5,179.5,0.0,2026-11-21T09:25:53.334016+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,36.5,88.88
+39,StormGamer,179.6,179.6,0.0,2026-11-21T10:21:25.830777+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,36.58,88.87
+40,RoboM,180.8,180.8,0.0,2026-11-21T06:28:12.677307+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,37.49,88.8
+41,sparkling coffee,180.9,180.9,0.0,2026-11-21T06:28:48.55364+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,37.57,88.79
+42,W.E.C,181.4,181.4,0.0,2026-11-21T02:28:26.683759+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,37.95,88.76
+43,6767,182.8,182.8,0.0,2026-11-21T10:19:21.396462+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,39.01,88.67
+44,Green Bay Hackers,184.1,184.1,0.0,2026-11-21T08:42:21.870954+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,40.0,88.59
+45,Yuki,184.3,184.3,0.0,2026-11-21T05:45:50.921045+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,40.15,88.58
+46,BingBU,184.4,184.4,0.0,2026-11-21T03:41:26.023658+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,40.23,88.58
+47,TTYJDAM,184.7,184.7,0.0,2026-11-21T07:28:49.967113+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,40.46,88.56
+48,AT,184.8,184.8,0.0,2026-11-21T03:37:06.445149+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,40.53,88.55
+49,Solo dodo,184.8,184.8,0.0,2026-11-21T04:07:17.018945+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,40.53,88.55
+50,Mustikas,184.8,184.8,0.0,2026-11-21T08:55:52.527983+00:00,https://www.joinbuilders.org/buildathon/leaderboard,2026-11-21T10:37:38.548377+00:00,visible top 50 of 162 teams,VERIFIED,40.53,88.55

@@ -1,0 +1,12 @@
+flowchart TD
+P[Patch] --> V{Parse/index valid?}
+V -- No --> ALL[Full suite]
+V -- Yes --> G{Global/dynamic risk?}
+G -- Yes --> ALL
+G -- No --> D[Direct evidence]
+D --> I[Add import/fixture/static evidence]
+I --> U{Unresolved relation or empty result?}
+U -- Yes --> B[Broaden scope / full fallback]
+U -- No --> S[Return candidate set]
+ALL --> S
+B --> S

@@ -1,0 +1,14 @@
+flowchart TD
+  P[Unified patch] --> N[Normalize changed paths and hunks]
+  N --> C[Coverage postings]
+  N --> I[Reverse import index]
+  N --> F[Fixture and file maps]
+  C --> U[Union positive evidence]
+  I --> U
+  F --> U
+  U --> Q{Parse or mapping uncertain?}
+  Q -- Yes --> W[Broaden package or full suite]
+  Q -- No --> S[Selected test IDs]
+  W --> S
+  S --> V[Validate IDs and deduplicate]
+  V --> O[Scheduler / JSON output]

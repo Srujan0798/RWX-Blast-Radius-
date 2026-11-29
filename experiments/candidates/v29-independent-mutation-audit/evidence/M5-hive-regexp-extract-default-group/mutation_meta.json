@@ -1,0 +1,14 @@
+{
+  "id": "M5-hive-regexp-extract-default-group",
+  "kind": "literal-constant",
+  "symbol": "Hive.REGEXP_EXTRACT_DEFAULT_GROUP",
+  "file": "sqlglot/dialects/hive.py",
+  "rationale": "Class-level int constant; changes REGEXP_EXTRACT default group for Hive.",
+  "pinned_commit": "eb11aec4be8cb2122afe713a4816662c3f0fb2fa",
+  "worktree": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v29-independent-mutation-audit/worktrees/M5-hive-regexp-extract-default-group",
+  "patch_path": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v29-independent-mutation-audit/evidence/M5-hive-regexp-extract-default-group/mutation.patch",
+  "patch_sha256": "977afdfffd71d3b79c4cea6ebc7f85fba380f35a9dbe5c8cbb3ee5d8f064cd18",
+  "git_status": [
+    " M sqlglot/dialects/hive.py"
+  ]
+}

@@ -1,0 +1,31 @@
+id,category,title,url_or_path,access_time_utc,retrieval_method,used_for,class
+SRC-001,official,"Builders Buildathon — home","https://www.joinbuilders.org/buildathon",2026-11-21T06:14:00Z,curl,"timeline, prize, submission rules, final format",VERIFIED FACT
+SRC-002,official,"Track A — RWX Blast Radius","https://www.joinbuilders.org/buildathon/tracks/blast-radius",2026-11-21T06:12:00Z,curl,"problem, scoring, limits, final rules, leaderboard",VERIFIED FACT
+SRC-003,official,"Track B — Databricks Shopping Sessions","https://www.joinbuilders.org/buildathon/tracks/shopping-sessions",2026-11-21T06:12:00Z,curl,"problem, scoring, limits, final rules, leaderboard",VERIFIED FACT
+SRC-004,official,"Track C — Builders Mech Royale","https://www.joinbuilders.org/buildathon/tracks/builders",2026-11-21T06:12:00Z,curl,"problem, scoring, limits, final rules, leaderboard",VERIFIED FACT
+SRC-005,official,"Leaderboard — all tracks","https://www.joinbuilders.org/buildathon/leaderboard",2026-11-21T06:49:00Z,curl,"rank/team/score/timestamp for the top 50 of each board",VERIFIED FACT
+SRC-006,official,"SCORING.md (Track A, exact scoring rules)",dl/SCORING.md,2026-11-21T06:14:00Z,unpacked from blast-radius-sample.tar.gz,"cost model, 10 rejection rules, miss semantics, integer-ms arithmetic",VERIFIED FACT
+SRC-007,official,"blast-radius-sample.tar.gz (starter kit)",dl/blast-radius-sample.tar.gz,2026-11-21T06:14:00Z,download,"30 sample commits, tests.json (1620 tests), answers.json, official scorer score.py",VERIFIED FACT
+SRC-008,official,"rules.md (Track B, full specification)",dl/rules.md,2026-11-21T06:14:00Z,download,"CSV dialect, timestamps, linked IDs, sessionisation, attribution, output tables",VERIFIED FACT
+SRC-009,official,"generator.zip (Track B dataset generator, Rust)",dl/generator.zip,2026-11-21T06:14:00Z,download,"what dirt exists; seed/size reproduction",VERIFIED FACT
+SRC-010,official,"dev-answer.zip (Track B dev-set answer)",dl/dev-answer.zip,2026-11-21T06:14:00Z,download,"ground truth for the 1M dev set",VERIFIED FACT
+SRC-011,official,"starter-duckdb.zip",dl/starter-duckdb.zip,2026-11-21T06:14:00Z,download,"DuckDB skeleton + 36 fixtures + README pitfalls",VERIFIED FACT
+SRC-012,official,"starter-polars.zip",dl/starter-polars.zip,2026-11-21T06:14:00Z,download,"Polars skeleton",VERIFIED FACT
+SRC-013,official,"starter-pyspark.zip",dl/starter-pyspark.zip,2026-11-21T06:14:00Z,download,"PySpark skeleton (the 172 s baseline)",VERIFIED FACT
+SRC-014,official,"protocol.md (Track C rulebook)",dl/protocol.md,2026-11-21T06:14:00Z,download,"arena, weapons, observations, actions, mechfight/1 protocol",VERIFIED FACT
+SRC-015,official,"mechfight-kit.tar.gz (Track C kit)",dl/mechfight-kit.tar.gz,2026-11-21T06:14:00Z,download,"starter bots, check.py, arena, schema, 300-frame stream",VERIFIED FACT
+SRC-016,repo,"sqlglot @ eb11aec4be8cb2122afe713a4816662c3f0fb2fa","https://github.com/tobymao/sqlglot/tree/eb11aec4be8cb2122afe713a4816662c3f0fb2fa",2026-11-21T07:00:00Z,git clone + checkout,"the code under test; test layout; fixture framework; process pool",VERIFIED FACT
+SRC-017,docs,"coverage.py — dynamic contexts","https://coverage.readthedocs.io/en/latest/contexts.html",2026-11-21T06:40:00Z,web_fetch,"per-test context recording",VERIFIED FACT
+SRC-018,docs,"coverage.py — subprocess measurement","https://coverage.readthedocs.io/en/latest/subprocess.html",2026-11-21T09:30:00Z,web_fetch,"child-process coverage (the pool problem)",VERIFIED FACT
+SRC-019,paper,"Kalagnanam & Henrion, A Comparison of Decision Analysis and Expert Rules for Sequential Diagnosis, UAI 1988","https://arxiv.org/abs/1304.2362",2026-11-21T06:40:00Z,web_fetch,"cost-sensitive test sequencing by cost/probability ratio",VERIFIED FACT
+SRC-020,paper,"Turney, Cost-Sensitive Classification, 2000","https://storm.cis.fordham.edu/~gweiss/selected-papers/turney2000.pdf",2026-11-21T06:40:00Z,web_fetch,"asymmetric cost matrices; buy-all-plausible-tests rule",VERIFIED FACT
+SRC-021,paper,"TestDistill / DeepTest / PRT — ML-based test selection (REJECTED family)","https://dl.acm.org/doi/10.1109/TSE.2020.3045914",2026-11-21T06:40:00Z,web_fetch,"why ranking cannot help a flat per-commit penalty",VERIFIED FACT
+SRC-022,docs,"pytest-xdist distribution modes","https://pytest-xdist.readthedocs.io/en/stable/distribution.html",2026-11-21T06:40:00Z,web_fetch,"map-build parallelism; memory behaviour",VERIFIED FACT
+SRC-023,docs,"Bazel affected targets","https://bazel.build/query/functions",2026-11-21T06:40:00Z,web_fetch,"history/impact selection (not usable here)",VERIFIED FACT
+SRC-024,paper,"ISSTA'23 test selection survey","https://chenbihuan.github.io/paper/issta23-bao-test-selection.pdf",2026-11-21T06:40:00Z,web_fetch,"state of the art in test selection",VERIFIED FACT
+SRC-025,repo,"sqlglot fixtures + optimizer test framework","https://github.com/tobymao/sqlglot/blob/eb11aec4be8cb2122afe713a4816662c3f0fb2fa/tests/test_optimizer.py",2026-11-21T08:00:00Z,git checkout,"check_file -> one pytest function per fixture file; ProcessPoolExecutor(spawn)",VERIFIED FACT
+SRC-026,repo,"sqlglot serde module","https://github.com/tobymao/sqlglot/blob/eb11aec4be8cb2122afe713a4816662c3f0fb2fa/sqlglot/serde.py",2026-11-21T08:40:00Z,git checkout,"the pickling path that breaks the fixture tests",VERIFIED FACT
+SRC-027,official,Competition status page,https://www.joinbuilders.org/buildathon/status,2026-11-21T06:12:00Z,curl,track opening/closing state,VERIFIED FACT
+SRC-028,experiment,P02 independent re-derivation (seat A2),verify/scoring_math_verification.md,pending,independent agent,"cross-check of the scoring maths, the 40-commit count, the worker policy",PENDING
+SRC-029,experiment,P02 independent compliance judgement (seat A3),verify/compliance_boundary.md,pending,independent agent,the allowed/prohibited boundary and the auditability design,PENDING
+SRC-030,official,Competition status page (live),https://www.joinbuilders.org/buildathon/status,2026-11-21T10:47:00Z,curl,queue depth 0 -> the hourly submission limit may be raised; worker/runs telemetry,VERIFIED FACT

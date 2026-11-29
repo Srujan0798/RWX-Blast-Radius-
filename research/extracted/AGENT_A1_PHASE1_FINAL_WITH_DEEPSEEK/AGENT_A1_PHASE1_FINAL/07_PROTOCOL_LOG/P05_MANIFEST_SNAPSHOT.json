@@ -1,0 +1,406 @@
+{
+  "agent_id": "AGENT_01",
+  "specialization": "Independent Competition Selector & Strategic Analyst",
+  "phase": "Phase 1 — Online Intelligence Collection",
+  "completed_protocols": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05"
+  ],
+  "current_protocol": "P05",
+  "status": "P05 complete; awaiting P06",
+  "scope": "RWX — Blast Radius exclusively",
+  "generated_date": "2026-11-21",
+  "file_count_excluding_manifest": 76,
+  "files": [
+    {
+      "path": "00_AGENT_PROFILE/IDENTITY.md",
+      "size_bytes": 1328,
+      "sha256": "2d5bee2787e3089300dcba4dbb62fdf270c2b86f52e34bd7f39415d09e384888"
+    },
+    {
+      "path": "00_AGENT_PROFILE/RESEARCH_CHARTER.md",
+      "size_bytes": 1600,
+      "sha256": "8969f80e34651fdf297afaf9553230f0b4dfe7650f38dbd78bae4059d2bd3dda"
+    },
+    {
+      "path": "00_AGENT_PROFILE/RESPONSIBILITIES.md",
+      "size_bytes": 2847,
+      "sha256": "0098dc11c31e0322cd87a22711d5774d3823f01645563380e8d6436f666cd02a"
+    },
+    {
+      "path": "01_OFFICIAL_SOURCES/SOURCE_REGISTER.csv",
+      "size_bytes": 17557,
+      "sha256": "78f85e940ec8fec44773f425d025f70a4904caa077fbc4f2af11b6f53adc3262"
+    },
+    {
+      "path": "01_OFFICIAL_SOURCES/SOURCE_VALIDATION.md",
+      "size_bytes": 2716,
+      "sha256": "7a84173229fe6f60f984eda890cf222292403ce198cd34bafd3c9653bdf3446b"
+    },
+    {
+      "path": "02_CAPABILITY_CONTEXT/HARDWARE_CONTEXT.md",
+      "size_bytes": 1529,
+      "sha256": "380cbcef5819840b1630cf320c1ae05afdb355adcbf019459cdaeca2c5e7f58a"
+    },
+    {
+      "path": "02_CAPABILITY_CONTEXT/NINE_PART_ARCHITECTURE.md",
+      "size_bytes": 3184,
+      "sha256": "f941380669428bd5b74d4191a84cfa8cefc594d2323c1b911a855083a9c38ac8"
+    },
+    {
+      "path": "02_CAPABILITY_CONTEXT/RELEVANT_SKILLS.md",
+      "size_bytes": 5519,
+      "sha256": "607272a405523541ac4da697d360d3ecc22daadb267747771173c690a2d586c2"
+    },
+    {
+      "path": "03_RESEARCH_METHODOLOGY/EVIDENCE_STANDARD.md",
+      "size_bytes": 1675,
+      "sha256": "690e3057a1bf709b6fb2b55cbda8d009c189726c9b4b8fe0c5a784c455540ab6"
+    },
+    {
+      "path": "03_RESEARCH_METHODOLOGY/RESEARCH_PLAN.md",
+      "size_bytes": 2693,
+      "sha256": "be5bbed809f10fa51617286cda6f7fd9480207c8ba4c90ea12689ce9ce291420"
+    },
+    {
+      "path": "03_RESEARCH_METHODOLOGY/VERIFICATION_RULES.md",
+      "size_bytes": 2260,
+      "sha256": "823c1a9ff865d55fb15659e34f9498d915566d650995002d609a129cd0fb21b4"
+    },
+    {
+      "path": "04_INTELLIGENCE_RECORDS/P01_INITIAL_OBSERVATIONS.md",
+      "size_bytes": 3963,
+      "sha256": "d220708f32975c71a1d0fdbba21ab394089c78e95ba521d020d63370cb30310d"
+    },
+    {
+      "path": "05_DECISION_LEDGER/DECISIONS.md",
+      "size_bytes": 8179,
+      "sha256": "f8023f0763769925c23206ba677edd2d591ddfc0365aa517a6841e6598faa879"
+    },
+    {
+      "path": "06_RISK_REGISTER/RISKS.md",
+      "size_bytes": 9320,
+      "sha256": "fe09f49f24fb5b6f6c5a48d50d547d4a5641f76879eb33588ae93381e5e149d4"
+    },
+    {
+      "path": "07_PROTOCOL_LOG/EXECUTION_HISTORY.md",
+      "size_bytes": 7225,
+      "sha256": "2c50588eaf465a9941392fe226210e0f726cf07668cacc63e557da6c98d8bb9c"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/00_EXECUTIVE_SUMMARY.md",
+      "size_bytes": 6687,
+      "sha256": "69a97c8973c2a947f2de2bb612e684e4bf11eb10091f06c11925ff8a2e170932"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/01_COMPETITION_WIDE_RULES.md",
+      "size_bytes": 5088,
+      "sha256": "9adf245e1433a884779d0dc5a395e5cdcb349a339d4cd582c8f0c3bce3203575"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/02_RWX_BLAST_RADIUS_SPEC.md",
+      "size_bytes": 8368,
+      "sha256": "98e518e55bc4aaec342c79ae375ba11a98e3f59974a9cf3bf3bfd0d43ac811e6"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/03_SHOPPING_SESSIONS_SPEC.md",
+      "size_bytes": 12462,
+      "sha256": "58e4d7894a28324a7bdf1e3da4dd433b4fc16ac2555a3cc8b55dc792c1c9e2f6"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/04_MECH_ROYALE_SPEC.md",
+      "size_bytes": 13131,
+      "sha256": "6d4d94aba6d81fca73894775e9bf1031446c88e4221ad81a4754b4a49638cd14"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/05_CROSS_TRACK_MATRIX.md",
+      "size_bytes": 5943,
+      "sha256": "97eacb096f8579b12305cfbbf5b5184077ed70067920ca207a7ae479238dbc0d"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/06_RUNTIME_AND_PACKAGING_MATRIX.md",
+      "size_bytes": 2527,
+      "sha256": "ac8261f8f444f9a073ac4051e463fdeefdb42e187a7d8d065ba9753df8b89219"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/07_SCORING_AND_FINAL_EVALUATION.md",
+      "size_bytes": 3206,
+      "sha256": "64f5d595809224d891832205480fb172e3922e957b8ee584f8fb02156b352225"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/08_RESTRICTIONS_AND_DISQUALIFICATION.md",
+      "size_bytes": 4344,
+      "sha256": "5ed89bacb655a6e49082c27ea140728aba2aa81069b0af2b75484d14e8ff2334"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/09_AMBIGUITIES_AND_MISSING_INFORMATION.md",
+      "size_bytes": 6741,
+      "sha256": "c24bf93eebd4f1f4be3ee04a6b70d80478359627aa10449899a2e492344f77d1"
+    },
+    {
+      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/10_SOURCE_TRACEABILITY.csv",
+      "size_bytes": 9072,
+      "sha256": "66f4cd6d579c7aa5d0a030e9105a3433fcf0740c429f11b245c92142d6a0e7a2"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/00_EXECUTIVE_SUMMARY.md",
+      "size_bytes": 4048,
+      "sha256": "8bf21ed7251b84699f604bd2ab5855da4d63ff145856cdfcd679c7493dc001da"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/01_LEADERBOARD_SNAPSHOT.md",
+      "size_bytes": 2259,
+      "sha256": "ad54e070bd7dbde81323a3dec70cfecae2973f3e52f5f90cae405b7ff253803c"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/02_COMPLETE_SCORE_REGISTER.csv",
+      "size_bytes": 17428,
+      "sha256": "a22dafa4398b428b152c4de99e8ec4e23368679d20b4123c9528c3e2adb51f01"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/03_SCORE_DISTRIBUTION.md",
+      "size_bytes": 1876,
+      "sha256": "1b80e7e4a00029da2e686f287ed0ef187a2e421edc3c437ab41138f1f422e7bf"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/04_COMPETITIVE_GAP_ANALYSIS.md",
+      "size_bytes": 3832,
+      "sha256": "cbcac943586264b9e274f11e534faff559d75d27bba7cd0dd8dd0c3e4af8c2b0"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/05_SUBMISSION_ACTIVITY.md",
+      "size_bytes": 2416,
+      "sha256": "dc217111322c015e56ff49bfecbcb09fb563ff543c8587af48f63280d24252ee"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/06_PUBLIC_COMPETITOR_INTELLIGENCE.md",
+      "size_bytes": 3117,
+      "sha256": "690c295aa90ee2ee749911be9e58d6e5d936ee266853c955dec058976ffcf539"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/07_COMPETITOR_APPROACH_CLASSIFICATION.md",
+      "size_bytes": 2955,
+      "sha256": "709f6559eb8985b126309a8da3643612b077262d9f29e5f4cdaf07b9b7a491eb"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/08_SCORE_ECONOMICS.md",
+      "size_bytes": 3641,
+      "sha256": "f40929fa1ca486d8fe04e135d902c6edff0c6c033fb1370c9201df1a4fb713ce"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/09_FINAL_EVALUATION_RISKS.md",
+      "size_bytes": 3750,
+      "sha256": "306998edecc1d2157731e04436a8998248b5f688d9bd6bffca9e0649300a56bb"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/10_STRATEGIC_OPPORTUNITIES.md",
+      "size_bytes": 3305,
+      "sha256": "90bc125e0706f31b18834689270f903b272f6b628f2f74fa32b89bc15baa5680"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/11_RED_TEAM_REPORT.md",
+      "size_bytes": 3129,
+      "sha256": "53d443e19f1730e92c4c66b7e69757f6a8ca53e87416d7f26c0636a20627602e"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/12_SOURCE_TRACEABILITY.csv",
+      "size_bytes": 2101,
+      "sha256": "6c63e0a5bf540095286ecae116675c5320c0f2850b5ef584570ca297c7ae4e96"
+    },
+    {
+      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/README.md",
+      "size_bytes": 712,
+      "sha256": "43d94c174e5d5393ebc63777942577f992c266225454231928642f7b8ad3675d"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/00_EXECUTIVE_SUMMARY.md",
+      "size_bytes": 8067,
+      "sha256": "6feb270c3db6d94334db717c5531df537c919c6e5e1547e0a22f24c42461300b"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/01_NINE_PART_ARCHITECTURE_MAPPING.md",
+      "size_bytes": 7101,
+      "sha256": "fdf2b377440c2276692f4096bdc9d6001fb17d90c59342b82430afa73feea6ec"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/02_THIRTY_SKILL_AUDIT.csv",
+      "size_bytes": 17804,
+      "sha256": "fdda9398c95bc958baa58101d9336e7b495338a2d6179bd97605d03a80afdd8d"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/03_MODEL_ALLOCATION_MATRIX.md",
+      "size_bytes": 3578,
+      "sha256": "3d3564d349e2ae417dd408c6b7d9065843a62ee67f4d9085a52d51fb42e25cd5"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/04_AGENT_RESPONSIBILITY_MATRIX.md",
+      "size_bytes": 3041,
+      "sha256": "eb1f98d725bf63df87ec610f72c37009a08fce80467dddd395f9d100a6895d1a"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/05_PLUGIN_AND_TOOL_INVENTORY.md",
+      "size_bytes": 5783,
+      "sha256": "06a025000102f99032fd499fdd787af8442cbebad14024343c613b4a10ec3d5c"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/06_HARNESS_CAPABILITY_MAP.md",
+      "size_bytes": 3466,
+      "sha256": "9ffcb33b8b8e466319b0f9eee420b1a6e7e41d1195639f71a5a52029e44f027c"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/07_GRAPH_ENGINEERING_MAP.md",
+      "size_bytes": 4678,
+      "sha256": "4a02dddb3b8aec5f1835180f04c138e70131fa60f44eb8a1a972014b209df36b"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/08_RESEARCH_RESOURCE_MAP.md",
+      "size_bytes": 4491,
+      "sha256": "f0c1cdc341abd2341c6f3a67f38d648a370f2b1a29eb78dda5cf580a9b8d05d7"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/09_HARDWARE_AND_COMPUTE_PLAN.md",
+      "size_bytes": 4078,
+      "sha256": "9e113f297d949230d7ddd6d274dfd68a1af517b9fea6e1a867954f17899803a9"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/10_DEVELOPMENT_VS_PRODUCT.md",
+      "size_bytes": 3818,
+      "sha256": "516ab7e39174b0e1385b537b33bb8d9c03e78416f1baa840c4c2fb31de4aca71"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/11_CAPABILITY_REQUIREMENT_MATRIX.csv",
+      "size_bytes": 3706,
+      "sha256": "6e1ae79648c7d2bc15b84e9d5c33d5619685de5e0b9d3534dd909e08e5dc6d03"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/12_INTEGRATION_COSTS.md",
+      "size_bytes": 2928,
+      "sha256": "13a9dd0c3311052817e8a554c4b438c42e4a4f7785d15c267c00f69d53fedaf3"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/13_RESOURCE_RISK_REGISTER.md",
+      "size_bytes": 3952,
+      "sha256": "e3f8cc3011ca0473b988d0e6783872d7fa8c7e4a26291871f885348b96f16435"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/14_PHASE2_RESOURCE_BLUEPRINT.md",
+      "size_bytes": 3939,
+      "sha256": "551010b731937e848293caad1737dd1351f7dea8a95e0f1ba5b352409430d557"
+    },
+    {
+      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/README.md",
+      "size_bytes": 1929,
+      "sha256": "d0d9ac5303b852fa6b13bbe1107eb3458e9306eca744734c3d4dd1e3a4e1ad3e"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/00_EXECUTIVE_RESEARCH_SUMMARY.md",
+      "size_bytes": 6944,
+      "sha256": "21e1b6d248b31fc09fc15d154908c19345f247899c3e2ac9f193f7a410a602bf"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/01_RESEARCH_BIBLIOGRAPHY.csv",
+      "size_bytes": 6177,
+      "sha256": "bc2c481423fe5206c67962a2fd0009c929f616245a99e554982a0adc30285c1d"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/02_REGRESSION_TEST_SELECTION_FOUNDATIONS.md",
+      "size_bytes": 3806,
+      "sha256": "58f693b73411993faadcc0f32913f9afd97b481eb5931428ee3d3ab3c3db91e8"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/03_PYTHON_REGRESSION_SELECTION.md",
+      "size_bytes": 3682,
+      "sha256": "99473372412a5380e16b5974cbddd7e0d397599b700f8bb8ea8a873639bfbe44"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/04_NAMERTS_DEEP_ANALYSIS.md",
+      "size_bytes": 8730,
+      "sha256": "d62307c0cec8c6089c229512d281d08eeb72d1de4fbf145056ce33fdf8b0c80c"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/05_DYNAMIC_DEPENDENCY_RESEARCH.md",
+      "size_bytes": 2908,
+      "sha256": "706725e4ecf9a90f441869a468c14dabcaaab58dce68813ab64f3ef98e9900e0"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/06_STATIC_ANALYSIS_RESEARCH.md",
+      "size_bytes": 3360,
+      "sha256": "3c786f77ec389c7fbf99d00a566315acee4e810e28d81424e3d14be423f90c67"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/07_GRAPH_AND_PROGRAM_SLICING_RESEARCH.md",
+      "size_bytes": 3617,
+      "sha256": "197c969285ad0b1da8806d2fc0a7e9347882a7def7f3c120bb425b24f2a4a877"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/08_COVERAGE_BASED_SELECTION.md",
+      "size_bytes": 2242,
+      "sha256": "b07ec368d6c03020d687e6fcecd611f8ce333f5964a510d0674721d6e9160b25"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/09_RISK_AND_SAFETY_MODELS.md",
+      "size_bytes": 4002,
+      "sha256": "39b934972384d033ff7ed39ab790d1225c39eec368ea9d576ea3d458dbfb1563"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/10_TEST_SCHEDULING_RESEARCH.md",
+      "size_bytes": 2639,
+      "sha256": "9d4929c5b5fe54b7604473b4f02ab7dcf83334efdb9ace630d744af3172550ac"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/11_PRIORITIZATION_VS_SELECTION.md",
+      "size_bytes": 1946,
+      "sha256": "aa4aa9e2889632027cc315f3a7f98307caec5b7de7d3f7ec46b436cf85ebdc2b"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/12_EMPIRICAL_EVIDENCE_MATRIX.md",
+      "size_bytes": 2896,
+      "sha256": "5def434c6c55454bde5340eac371cb86cc3fed6e55fdf149aa8880f99774f972"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/13_REPRODUCIBILITY_AND_LICENSE_AUDIT.md",
+      "size_bytes": 3330,
+      "sha256": "16997b4c8d47648d50781ca4df51dff834befc2bade06d654a30a59fc9d3e5fa"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/14_RWX_RESEARCH_TRANSFER_MATRIX.csv",
+      "size_bytes": 3677,
+      "sha256": "b849574b79e644c0e174f052039249bad8f74bf5380a77ebc402a25f7b016c66"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/15_ENGINEERING_HYPOTHESES.md",
+      "size_bytes": 4656,
+      "sha256": "8ef3c113c248cceff15dff6da97a08c34e4203af8123a77f31fca743534c2609"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/16_PHASE2_EXPERIMENT_QUEUE.md",
+      "size_bytes": 3078,
+      "sha256": "b590d3c72b7da5d10f57b83e1736ed46a2a58a52b41af6e826146ab32448d87e"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/17_UNRESOLVED_RESEARCH_QUESTIONS.md",
+      "size_bytes": 2501,
+      "sha256": "3f3ebf114a5bbf1472515b189019fb2789ad1edb63b091b605979a98b8de6e04"
+    },
+    {
+      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/README.md",
+      "size_bytes": 2446,
+      "sha256": "e7ccd3f0e0bd5ed9b072504232b62c3477cabe707880f6feeebe53c88bd60b66"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 1392,
+      "sha256": "35329262ff7fc459b7b4464fed6ca067ac2213e60141271bc83020382ad4e667"
+    }
+  ],
+  "limitations": [
+    "No RWX product implementation",
+    "No official starter/scorer execution",
+    "No research paper or dataset locally reproduced",
+    "NameRTS repository inspected online but not locally cloned/run",
+    "Advanced baseline metadata permission requires clarification"
+  ]
+}

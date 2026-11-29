@@ -1,0 +1,14 @@
+flowchart LR
+  subgraph A[Layer A - offline build, dev repo]
+    SRC[(sqlglot @ eb11aec)] --> B1[span/name/def/import builder]
+    SRC --> B2[coverage runner: per-test contexts, subprocess and multiprocessing aware]
+    SRC --> B3[audit-hook open/listdir tracer]
+    B1 & B2 & B3 --> PK[map packer + MANIFEST]
+  end
+  PK -->|git commit, plain files| MAPS[(product/maps)]
+  subgraph B[Layer B - grader container]
+    M1 --> M2 --> M3 --> M5 --> M6 --> M7 --> M8 --> M9
+    M4 -. queries .-> M3 & M5 & M6 & M7
+    M10 -. checks .-> M2 & M3 & M5 & M6 & M7 & M8 & M9
+  end
+  MAPS --> M4

@@ -1,0 +1,24 @@
+flowchart LR
+  subgraph DEV[Development-time intelligence system]
+    LLM[GPT / Claude / Kimi council]
+    AG[Hierarchical agents]
+    SK[Skills / MCP / CLI tools]
+    MEM[Git / SQLite / JSONL memory]
+    HAR[Harness / traces / tests]
+    LLM --> AG
+    AG --> SK
+    AG --> MEM
+    AG --> HAR
+  end
+  DEV -->|Human-reviewed, versioned artifacts only| BUILD[Offline build-time baseline analysis]
+  subgraph PROD[Scored offline product]
+    IDX[Compact permitted maps]
+    PARSE[Patch parser]
+    SELECT[Deterministic selection + fallback]
+    SCHED[Worker scheduler]
+    OUT[Exact JSON stdout]
+    IDX --> SELECT
+    PARSE --> SELECT
+    SELECT --> SCHED --> OUT
+  end
+  BUILD --> IDX

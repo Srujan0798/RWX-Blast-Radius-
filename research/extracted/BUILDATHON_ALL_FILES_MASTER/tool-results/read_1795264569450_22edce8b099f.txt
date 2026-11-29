@@ -1,0 +1,789 @@
+     1→{
+     2→  "manifest_version": "1.0",
+     3→  "agent": "A1",
+     4→  "agent_specialization": "Track Strategy and Feasibility Analysis",
+     5→  "protocol": "P01",
+     6→  "phase": "Phase 1 - Online Intelligence Collection",
+     7→  "mission": "Builders Buildathon 2026",
+     8→  "dossier_root": "PHASE1_AGENT_A1/",
+     9→  "generated_at_utc": "2026-11-21T11:59:45Z",
+    10→  "generator_script": "/home/z/my-project/scripts/build_manifest_A1.py",
+    11→  "file_count": 129,
+    12→  "total_bytes_dossier": 4556133,
+    13→  "hash_algorithm": "sha256",
+    14→  "note": "MANIFEST.json does not list itself; file_count includes it.",
+    15→  "quality_gate": {
+    16→    "passed": true,
+    17→    "problems": []
+    18→  },
+    19→  "files": [
+    20→    {
+    21→      "path": "README.md",
+    22→      "bytes": 6420,
+    23→      "sha256": "ce9947ee58e3a8c83c853dd5c29d07a5df14aec9b9f4f8a9a8788b9a3ecef56b",
+    24→      "modified_utc": "2026-11-21T11:57:15Z"
+    25→    },
+    26→    {
+    27→      "path": "00_AGENT_PROFILE/IDENTITY.md",
+    28→      "bytes": 2835,
+    29→      "sha256": "5945fbb93c2189e86a62fc11551cc19bbc2e6939b33eeb2058ad40ba2871dce8",
+    30→      "modified_utc": "2026-11-21T07:30:00Z"
+    31→    },
+    32→    {
+    33→      "path": "00_AGENT_PROFILE/RESEARCH_CHARTER.md",
+    34→      "bytes": 4476,
+    35→      "sha256": "14fd427b84b891362880d011716188626534dceace9e9bb54eae6768f33ae68a",
+    36→      "modified_utc": "2026-11-21T07:30:01Z"
+    37→    },
+    38→    {
+    39→      "path": "00_AGENT_PROFILE/RESPONSIBILITIES.md",
+    40→      "bytes": 3803,
+    41→      "sha256": "b95b9ca7406187ccc23c4eb0786f0838890f162137b602969eabb462732c26a1",
+    42→      "modified_utc": "2026-11-21T07:30:01Z"
+    43→    },
+    44→    {
+    45→      "path": "01_OFFICIAL_SOURCES/SOURCE_REGISTER.csv",
+    46→      "bytes": 15824,
+    47→      "sha256": "de57b767eeb808c6425d96485038ad6e0dc5478e2e427716519eed4d121d96ed",
+    48→      "modified_utc": "2026-11-21T11:59:19Z"
+    49→    },
+    50→    {
+    51→      "path": "01_OFFICIAL_SOURCES/SOURCE_VALIDATION.md",
+    52→      "bytes": 4633,
+    53→      "sha256": "f02bd7a95a7d3d4f3d8bb3b03999ddabd7138da0eafdd6708dae1ce2a3930196",
+    54→      "modified_utc": "2026-11-21T07:30:54Z"
+    55→    },
+    56→    {
+    57→      "path": "01_OFFICIAL_SOURCES/Snapshots_README.md",
+    58→      "bytes": 1322,
+    59→      "sha256": "05e532a35a83640acf8f5fb4dd8689a2dd7443bd372375e67729f695de4cf5fe",
+    60→      "modified_utc": "2026-11-21T07:29:10Z"
+    61→    },
+    62→    {
+    63→      "path": "01_OFFICIAL_SOURCES/snapshots/P03_all_tracks_leaderboard_2026-11-21T0942Z.json",
+    64→      "bytes": 26287,
+    65→      "sha256": "177b7c6a14742fdea84b4509850e3ca485ea56b5a6c7ab81f148d3860c92c77b",
+    66→      "modified_utc": "2026-11-21T09:43:23Z"
+    67→    },
+    68→    {
+    69→      "path": "01_OFFICIAL_SOURCES/snapshots/P03_leaderboard_page_2026-11-21T0942Z.html",
+    70→      "bytes": 131060,
+    71→      "sha256": "aadd01eda57c7efd6c97f4528c1d1b4feba3c64d42eb15b352be7330a6e8249a",
+    72→      "modified_utc": "2026-11-21T09:43:23Z"
+    73→    },
+    74→    {
+    75→      "path": "01_OFFICIAL_SOURCES/snapshots/P03_live_endpoint_2026-11-21T0945Z.json",
+    76→      "bytes": 31215,
+    77→      "sha256": "6b11a834d89b78c36fc33e7945c07005b61c5621d9e2c0d3e0a95558f06a93dc",
+    78→      "modified_utc": "2026-11-21T09:46:07Z"
+    79→    },
+    80→    {
+    81→      "path": "01_OFFICIAL_SOURCES/snapshots/P03_standings_blast_radius_FULL_2026-11-21T0945Z.json",
+    82→      "bytes": 20179,
+    83→      "sha256": "e735a876595f276c6243a65877ae3afa034c759754448210680e9166c057b45b",
+    84→      "modified_utc": "2026-11-21T09:46:07Z"
+    85→    },
+    86→    {
+    87→      "path": "01_OFFICIAL_SOURCES/snapshots/P03_standings_rwx_poll2_2026-11-21T0946Z.json",
+    88→      "bytes": 20179,
+    89→      "sha256": "e735a876595f276c6243a65877ae3afa034c759754448210680e9166c057b45b",
+    90→      "modified_utc": "2026-11-21T09:51:01Z"
+    91→    },
+    92→    {
+    93→      "path": "01_OFFICIAL_SOURCES/snapshots/P03_standings_rwx_poll3_2026-11-21T0952Z.json",
+    94→      "bytes": 20179,
+    95→      "sha256": "3da5525816076fc6f135cbe68a0047273eaa836a46be689fc24e59fadfd5af04",
+    96→      "modified_utc": "2026-11-21T09:51:01Z"
+    97→    },
+    98→    {
+    99→      "path": "01_OFFICIAL_SOURCES/snapshots/P03_status_data_2026-11-21T0945Z.json",
+   100→      "bytes": 831265,
+   101→      "sha256": "5b319a2741736b6c1b801b142379c53758be3bb3b796cde1e2c6f36594f8d72a",
+   102→      "modified_utc": "2026-11-21T09:46:07Z"
+   103→    },
+   104→    {
+   105→      "path": "01_OFFICIAL_SOURCES/snapshots/P03_status_data_t2_2026-11-21T0946Z.json",
+   106→      "bytes": 832649,
+   107→      "sha256": "df1fd8d2a769e0f24cb17bf5727f1d3b8bda95a391fbaf9c6330231de0d559d7",
+   108→      "modified_utc": "2026-11-21T09:51:01Z"
+   109→    },
+   110→    {
+   111→      "path": "01_OFFICIAL_SOURCES/snapshots/P03_status_page_2026-11-21T0942Z.html",
+   112→      "bytes": 1290093,
+   113→      "sha256": "905b75289f34342fb48d8bae514598bbed2fba758ccc0dfe62f7ed71aaa540a1",
+   114→      "modified_utc": "2026-11-21T09:51:01Z"
+   115→    },
+   116→    {
+   117→      "path": "01_OFFICIAL_SOURCES/snapshots/P03_track_page_2026-11-21T0942Z.html",
+   118→      "bytes": 130006,
+   119→      "sha256": "6918748e177c40db6c3e76b6413ea28417be73116598d9dd07f96f152a4a6418",
+   120→      "modified_utc": "2026-11-21T09:51:01Z"
+   121→    },
+   122→    {
+   123→      "path": "01_OFFICIAL_SOURCES/snapshots/S001_homepage_2026-11-21.txt",
+   124→      "bytes": 3775,
+   125→      "sha256": "01bca24d408742657ec006cbf453acf264b6d28265a76f3c08d9351a330ab726",
+   126→      "modified_utc": "2026-11-21T07:29:10Z"
+   127→    },
+   128→    {
+   129→      "path": "01_OFFICIAL_SOURCES/snapshots/S002_blast_radius_2026-11-21.txt",
+   130→      "bytes": 7523,
+   131→      "sha256": "c45021ae1265144ad286dcc8b8e6b1362a32035bf4fc81358d317661398d64af",
+   132→      "modified_utc": "2026-11-21T07:29:10Z"
+   133→    },
+   134→    {
+   135→      "path": "01_OFFICIAL_SOURCES/snapshots/S003_shopping_sessions_2026-11-21.txt",
+   136→      "bytes": 3146,
+   137→      "sha256": "bb1ed1c70c9fef68eef5b5dfc8053b57b3444412482e2fdfeb9fbd030b049a2d",
+   138→      "modified_utc": "2026-11-21T07:29:10Z"
+   139→    },
+   140→    {
+   141→      "path": "01_OFFICIAL_SOURCES/snapshots/S004_mech_royale_2026-11-21.txt",
+   142→      "bytes": 5396,
+   143→      "sha256": "d8e32831fd2ce1e29823c45d18ef0dc224ab4ef8ac539ab3f3cf15f5b2e36c89",
+   144→      "modified_utc": "2026-11-21T07:29:11Z"
+   145→    },
+   146→    {
+   147→      "path": "01_OFFICIAL_SOURCES/snapshots/S006_rules_md_full_2026-11-21.md",
+   148→      "bytes": 17202,
+   149→      "sha256": "9dc9c600fb483292de92932ab30b0d40ec626b14df92777d84451c59cc2a2437",
+   150→      "modified_utc": "2026-11-21T07:59:58Z"
+   151→    },
+   152→    {
+   153→      "path": "01_OFFICIAL_SOURCES/snapshots/S007_protocol_md_full_2026-11-21.md",
+   154→      "bytes": 33235,
+   155→      "sha256": "fa27ac191f6623d3a979e8d85389e5a18c373a41fcc832f4d08551ddcfb69e77",
+   156→      "modified_utc": "2026-11-21T07:52:48Z"
+   157→    },
+   158→    {
+   159→      "path": "01_OFFICIAL_SOURCES/snapshots/S012b_S001b_shopping_board_and_homepage_2026-11-21.txt",
+   160→      "bytes": 3150,
+   161→      "sha256": "e5dc561a340068b8e8bef4bcb38055ed594590dce3d26914fe39409edc6f71af",
+   162→      "modified_utc": "2026-11-21T07:59:58Z"
+   163→    },
+   164→    {
+   165→      "path": "01_OFFICIAL_SOURCES/snapshots/competitor_repos/github_repo_census_2026-11-21T0950Z.json",
+   166→      "bytes": 66432,
+   167→      "sha256": "07547a21d3246ded0d1e602da295484b0ed78fc7ce3c823f1053338118cbb667",
+   168→      "modified_utc": "2026-11-21T09:51:01Z"
+   169→    },
+   170→    {
+   171→      "path": "01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/AsymmetricalPBJ_Build26-Asymmetrical-RWX.md",
+   172→      "bytes": 5259,
+   173→      "sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   174→      "modified_utc": "2026-11-21T09:51:01Z"
+   175→    },
+   176→    {
+   177→      "path": "01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/StrikerX99_undertakers-blast-radius-v5.md",
+   178→      "bytes": 8826,
+   179→      "sha256": "36579e296aa741c8d016b8173444e40a3de67f69fc476c372686e66865cf06a9",
+   180→      "modified_utc": "2026-11-21T09:51:01Z"
+   181→    },
+   182→    {
+   183→      "path": "01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/aghanem007_blast-radius.md",
+   184→      "bytes": 3957,
+   185→      "sha256": "6d27534293b254861ed20973f3bfe137350ae90d4300d9d07cf7e86023f23285",
+   186→      "modified_utc": "2026-11-21T09:51:01Z"
+   187→    },
+   188→    {
+   189→      "path": "01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/anthonyteti_buildathon-blast-radius.md",
+   190→      "bytes": 7013,
+   191→      "sha256": "0a65638a44fdf39644b7c3c7509aa8790a3836bc130192fc14eef91271fe389b",
+   192→      "modified_utc": "2026-11-21T09:51:01Z"
+   193→    },
+   194→    {
+   195→      "path": "01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/arnav-goel05_rwx-blast-radius.md",
+   196→      "bytes": 2528,
+   197→      "sha256": "37b5b1c943dd5df6cd550ca47f326f51cd05bad636803c831eac902bf0753e8a",
+   198→      "modified_utc": "2026-11-21T09:51:01Z"
+   199→    },
+   200→    {
+   201→      "path": "01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/dou186f_blast-radius-dou186f.md",
+   202→      "bytes": 5259,
+   203→      "sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   204→      "modified_utc": "2026-11-21T09:51:01Z"
+   205→    },
+   206→    {
+   207→      "path": "01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/kieranbrennan1_blast-radius.md",
+   208→      "bytes": 4425,
+   209→      "sha256": "529538b1178b4682287f89a4866b64ec6c407197d4a3ce4d1c83558b45b17067",
+   210→      "modified_utc": "2026-11-21T09:51:01Z"
+   211→    },
+   212→    {
+   213→      "path": "01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/kundansai-138_ec63ea9762c1f05a5815fe38c2b79b39.md",
+   214→      "bytes": 24853,
+   215→      "sha256": "61686347cd9b2b0fc90fdb17b3bd52aedabf370726d9474b75334390b4b02b43",
+   216→      "modified_utc": "2026-11-21T09:51:01Z"
+   217→    },
+   218→    {
+   219→      "path": "01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/osunmo_blast-radius-candidate.md",
+   220→      "bytes": 5715,
+   221→      "sha256": "61bb6f5e5242935baeb81f6669ad2d05135c2515958c104957c871d940ea7cdf",
+   222→      "modified_utc": "2026-11-21T09:51:01Z"
+   223→    },
+   224→    {
+   225→      "path": "01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/shanmukha-here_eagle-eye-blast-radius.md",
+   226→      "bytes": 12428,
+   227→      "sha256": "401d792796511a9b4e04cea71348ed9cf3fa232cb8994927b5cf52fc322a3dfb",
+   228→      "modified_utc": "2026-11-21T09:51:01Z"
+   229→    },
+   230→    {
+   231→      "path": "01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/tfeng12753_shrapnel.md",
+   232→      "bytes": 10667,
+   233→      "sha256": "21d31846e4b37727d3172241b749ad656f4881063f9ed71453fbfa5cb0debb34",
+   234→      "modified_utc": "2026-11-21T09:51:01Z"
+   235→    },
+   236→    {
+   237→      "path": "01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/vs-githjk_fog-of-war.md",
+   238→      "bytes": 14,
+   239→      "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+   240→      "modified_utc": "2026-11-21T09:51:01Z"
+   241→    },
+   242→    {
+   243→      "path": "01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/youssef-jeddi_crypto-kidz-blastRadius.md",
+   244→      "bytes": 4479,
+   245→      "sha256": "63c08704941cdd82f54b1e334b5f2af35bad8d55580e5d55d394bf45155b74ec",
+   246→      "modified_utc": "2026-11-21T09:51:01Z"
+   247→    },
+   248→    {
+   249→      "path": "01_OFFICIAL_SOURCES/snapshots/competitor_repos/readmes/zaehuncho_argus-blast-radius.md",
+   250→      "bytes": 2498,
+   251→      "sha256": "1d9bbf9d5de3115f8cb6483d52f2c6d31fdcec810a015ccfa0e40c8b43ce185c",
+   252→      "modified_utc": "2026-11-21T09:51:01Z"
+   253→    },
+   254→    {
+   255→      "path": "01_OFFICIAL_SOURCES/starter_kits/blast_radius/blast-radius-sample.tar.gz",
+   256→      "bytes": 38398,
+   257→      "sha256": "81efabbc69c3c4367d928f2dba0f33ce9dccccbd080b54721b2636e5d8afab9d",
+   258→      "modified_utc": "2026-11-21T07:52:48Z"
+   259→    },
+   260→    {
+   261→      "path": "01_OFFICIAL_SOURCES/starter_kits/blast_radius/kit_Dockerfile.txt",
+   262→      "bytes": 378,
+   263→      "sha256": "3034662d4b9a90635aa13d953e5f1a33d253bd24ffdd60b48040758b46b73e06",
+   264→      "modified_utc": "2026-11-21T07:52:48Z"
+   265→    },
+   266→    {
+   267→      "path": "01_OFFICIAL_SOURCES/starter_kits/blast_radius/kit_Makefile.txt",
+   268→      "bytes": 1201,
+   269→      "sha256": "f0547fbdb512eb5e65bfb038d57c1121c711efe5601f2a0c8ab65c691a725f31",
+   270→      "modified_utc": "2026-11-21T07:52:48Z"
+   271→    },
+   272→    {
+   273→      "path": "01_OFFICIAL_SOURCES/starter_kits/blast_radius/kit_README.md",
+   274→      "bytes": 5259,
+   275→      "sha256": "ce0a2f23c3baa490ef90186d2005927e3f8a650308e0f7ba0c6b13f1e75eed71",
+   276→      "modified_utc": "2026-11-21T07:52:48Z"
+   277→    },
+   278→    {
+   279→      "path": "01_OFFICIAL_SOURCES/starter_kits/blast_radius/kit_SCORING.md",
+   280→      "bytes": 3802,
+   281→      "sha256": "26a9941ca2980d8da00bea00910a29703efac95ec79e30a15ab3482e3a9c0903",
+   282→      "modified_utc": "2026-11-21T07:52:48Z"
+   283→    },
+   284→    {
+   285→      "path": "01_OFFICIAL_SOURCES/starter_kits/blast_radius/kit_sample_answers.json",
+   286→      "bytes": 2411,
+   287→      "sha256": "f0e9ff818596dbce527d4f2c008ae934089059f255a86f102d7a2fe91b172676",
+   288→      "modified_utc": "2026-11-21T07:52:48Z"
+   289→    },
+   290→    {
+   291→      "path": "01_OFFICIAL_SOURCES/starter_kits/blast_radius/kit_sample_tests.json",
+   292→      "bytes": 268660,
+   293→      "sha256": "21257a93c58f4b0646c5122586d2141b4b340ad85b2f0bb251af3746de3f0dc2",
+   294→      "modified_utc": "2026-11-21T07:52:48Z"
+   295→    },
+   296→    {
+   297→      "path": "01_OFFICIAL_SOURCES/starter_kits/blast_radius/kit_selector.py",
+   298→      "bytes": 1142,
+   299→      "sha256": "52ed812c2fc5bdacaa33704d88a2c55b6b0439791d3826f9291be1648b726e2d",
+   300→      "modified_utc": "2026-11-21T07:52:48Z"
+   301→    },
+   302→    {
+   303→      "path": "02_CAPABILITY_CONTEXT/HARDWARE_CONTEXT.md",
+   304→      "bytes": 4471,
+   305→      "sha256": "efb1ff906051f2297a7eebf18d28c1c129a2de313823dbd9f0caa9d3052812d4",
+   306→      "modified_utc": "2026-11-21T07:30:54Z"
+   307→    },
+   308→    {
+   309→      "path": "02_CAPABILITY_CONTEXT/NINE_PART_ARCHITECTURE.md",
+   310→      "bytes": 5653,
+   311→      "sha256": "a03294cc1320958736b880962e90d70aa59a6e9ae7e1d1411500c4a90bdcfaf0",
+   312→      "modified_utc": "2026-11-21T07:30:54Z"
+   313→    },
+   314→    {
+   315→      "path": "02_CAPABILITY_CONTEXT/RELEVANT_SKILLS.md",
+   316→      "bytes": 3985,
+   317→      "sha256": "88ed99b6843e67552b12809e982d50fdbd7ef995a543f5852681e13e4b461b3f",
+   318→      "modified_utc": "2026-11-21T07:31:50Z"
+   319→    },
+   320→    {
+   321→      "path": "03_RESEARCH_METHODOLOGY/EVIDENCE_STANDARD.md",
+   322→      "bytes": 3034,
+   323→      "sha256": "5b36bb4dfbaef60e06f66c07679029fc9985b17e9b8b7096c87427533a5f2249",
+   324→      "modified_utc": "2026-11-21T07:31:50Z"
+   325→    },
+   326→    {
+   327→      "path": "03_RESEARCH_METHODOLOGY/RESEARCH_PLAN.md",
+   328→      "bytes": 5604,
+   329→      "sha256": "15eacfec6bf479ab1a933cad2c062325d2cb305877f73b1d019625affa411702",
+   330→      "modified_utc": "2026-11-21T07:31:51Z"
+   331→    },
+   332→    {
+   333→      "path": "03_RESEARCH_METHODOLOGY/VERIFICATION_RULES.md",
+   334→      "bytes": 2970,
+   335→      "sha256": "5686a9498f8882d3d3e612fbe1d6de16362aa65f2b4550b37f72f8ba5de8bd55",
+   336→      "modified_utc": "2026-11-21T07:31:50Z"
+   337→    },
+   338→    {
+   339→      "path": "04_INTELLIGENCE_RECORDS/INTEL_001_INITIAL_TRACK_SCAN.md",
+   340→      "bytes": 13974,
+   341→      "sha256": "5aa79333a24b5154cf41548c9ec6c517f0d62ec334f18f385674ce4d534950a4",
+   342→      "modified_utc": "2026-11-21T07:33:01Z"
+   343→    },
+   344→    {
+   345→      "path": "05_DECISION_LEDGER/DECISIONS.md",
+   346→      "bytes": 15981,
+   347→      "sha256": "3803d6fa2e82147b166bdea1fa3889a187df055dff0827bcb528c1b391901106",
+   348→      "modified_utc": "2026-11-21T11:57:59Z"
+   349→    },
+   350→    {
+   351→      "path": "06_RISK_REGISTER/RISKS.md",
+   352→      "bytes": 12432,
+   353→      "sha256": "65cdcb7c1138841224842a54e21ca98843c39840c1b0b477397602edf9c3840f",
+   354→      "modified_utc": "2026-11-21T11:58:22Z"
+   355→    },
+   356→    {
+   357→      "path": "07_PROTOCOL_LOG/EXECUTION_HISTORY.md",
+   358→      "bytes": 19529,
+   359→      "sha256": "0886ac4435d4b7ba14b40f33a489ad44aa7dd791fd938f0fc868de8edde52d2b",
+   360→      "modified_utc": "2026-11-21T11:59:19Z"
+   361→    },
+   362→    {
+   363→      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/00_EXECUTIVE_SUMMARY.md",
+   364→      "bytes": 4813,
+   365→      "sha256": "e897a2fe5b5987f0b25cc1f7362198f3a439fde7edf69fbccad8404ac6f2674a",
+   366→      "modified_utc": "2026-11-21T07:59:58Z"
+   367→    },
+   368→    {
+   369→      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/01_COMPETITION_WIDE_RULES.md",
+   370→      "bytes": 5154,
+   371→      "sha256": "5650f320c0b72ef2ee5f30aa334b49550a5ba4eaecd2a417aa194e0d124d94db",
+   372→      "modified_utc": "2026-11-21T07:54:58Z"
+   373→    },
+   374→    {
+   375→      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/02_RWX_BLAST_RADIUS_SPEC.md",
+   376→      "bytes": 14311,
+   377→      "sha256": "d0ea6278f16236894ca881e6b1c600610ead2ad6c8f2beebcf0c7971e552f152",
+   378→      "modified_utc": "2026-11-21T07:55:48Z"
+   379→    },
+   380→    {
+   381→      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/03_SHOPPING_SESSIONS_SPEC.md",
+   382→      "bytes": 14907,
+   383→      "sha256": "d04815b5071a2ed365e3f257f00210d82422c9dfdde16c67c7d2faaf8991e095",
+   384→      "modified_utc": "2026-11-21T07:54:58Z"
+   385→    },
+   386→    {
+   387→      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/04_MECH_ROYALE_SPEC.md",
+   388→      "bytes": 16861,
+   389→      "sha256": "e10f910a1870239d19ec0e3cf0b1f7a506673aca835af3f3d193575430f05979",
+   390→      "modified_utc": "2026-11-21T07:56:40Z"
+   391→    },
+   392→    {
+   393→      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/05_CROSS_TRACK_MATRIX.md",
+   394→      "bytes": 5951,
+   395→      "sha256": "ea9dbece8aea546423cd023c8485285aa3c8380639e2e0431ef481cd25ab4464",
+   396→      "modified_utc": "2026-11-21T07:57:49Z"
+   397→    },
+   398→    {
+   399→      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/06_RUNTIME_AND_PACKAGING_MATRIX.md",
+   400→      "bytes": 5032,
+   401→      "sha256": "dfab5387d3c6feea9e94d4921c8e0a710e0949e3106c3c7736cb410576a764b4",
+   402→      "modified_utc": "2026-11-21T07:57:50Z"
+   403→    },
+   404→    {
+   405→      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/07_SCORING_AND_FINAL_EVALUATION.md",
+   406→      "bytes": 7963,
+   407→      "sha256": "7b2b7540f445a36d6ffbb0d55e07621ddc313ad36327973c5f7959bba124eeeb",
+   408→      "modified_utc": "2026-11-21T07:57:49Z"
+   409→    },
+   410→    {
+   411→      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/08_RESTRICTIONS_AND_DISQUALIFICATION.md",
+   412→      "bytes": 6160,
+   413→      "sha256": "a6a2715b17278aea0b665f322e34db1a185818631135aa94d4af32fb023d3295",
+   414→      "modified_utc": "2026-11-21T07:59:23Z"
+   415→    },
+   416→    {
+   417→      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/09_AMBIGUITIES_AND_MISSING_INFORMATION.md",
+   418→      "bytes": 6223,
+   419→      "sha256": "8fe81d67d5d26e553632e33a347577ed3b9ed0dc77fd68b33d6ba8962f04506b",
+   420→      "modified_utc": "2026-11-21T07:59:23Z"
+   421→    },
+   422→    {
+   423→      "path": "08_OFFICIAL_COMPETITION_INTELLIGENCE/10_SOURCE_TRACEABILITY.csv",
+   424→      "bytes": 16196,
+   425→      "sha256": "e48dc65f89bc76a35c3dfd64cc72275a4e84cd3187c7373cec7d5306c14bfcf9",
+   426→      "modified_utc": "2026-11-21T07:59:23Z"
+   427→    },
+   428→    {
+   429→      "path": "08_RWX_OFFICIAL_INTELLIGENCE/00_EXECUTIVE_SUMMARY.md",
+   430→      "bytes": 4246,
+   431→      "sha256": "b029990fa8da9f107f930cfdfdbd77e2edd6102ff693596a871c5c277c840208",
+   432→      "modified_utc": "2026-11-21T08:06:02Z"
+   433→    },
+   434→    {
+   435→      "path": "08_RWX_OFFICIAL_INTELLIGENCE/01_OFFICIAL_CHALLENGE_SPEC.md",
+   436→      "bytes": 4766,
+   437→      "sha256": "224e610f8f517b74ab89b9d09fd798a9b8290ec8859a00fd9beb190cc93c195e",
+   438→      "modified_utc": "2026-11-21T08:06:02Z"
+   439→    },
+   440→    {
+   441→      "path": "08_RWX_OFFICIAL_INTELLIGENCE/02_SCORING_MATHEMATICS.md",
+   442→      "bytes": 6412,
+   443→      "sha256": "3af91a46474cda16d5b25aafae6bf65d6b76a779b99abd044caa6fd9bf6eb53a",
+   444→      "modified_utc": "2026-11-21T08:06:44Z"
+   445→    },
+   446→    {
+   447→      "path": "08_RWX_OFFICIAL_INTELLIGENCE/03_INPUT_CONTRACT.md",
+   448→      "bytes": 3659,
+   449→      "sha256": "a6d98c618fd30680f5dcf2f445d1aaa8987870cb5c97a153e7c344d77b2c9ee5",
+   450→      "modified_utc": "2026-11-21T08:06:44Z"
+   451→    },
+   452→    {
+   453→      "path": "08_RWX_OFFICIAL_INTELLIGENCE/04_OUTPUT_CONTRACT.md",
+   454→      "bytes": 3663,
+   455→      "sha256": "7c0db668a5e47ecab3089586d387978990000273cd6d71d93b016e27999b9a4d",
+   456→      "modified_utc": "2026-11-21T08:07:10Z"
+   457→    },
+   458→    {
+   459→      "path": "08_RWX_OFFICIAL_INTELLIGENCE/05_FAILURE_SEMANTICS.md",
+   460→      "bytes": 3712,
+   461→      "sha256": "479d0a7b25ab0fdebe494d695ac3f234a2803d3690ce610b36d4a8302e9bef63",
+   462→      "modified_utc": "2026-11-21T08:07:10Z"
+   463→    },
+   464→    {
+   465→      "path": "08_RWX_OFFICIAL_INTELLIGENCE/06_ALLOWED_AND_PROHIBITED_ANALYSIS.md",
+   466→      "bytes": 6217,
+   467→      "sha256": "62417e6be50f309fa44dfc787ad9ab81e3837db599a67f04c2bd28b18a0c2ef9",
+   468→      "modified_utc": "2026-11-21T08:07:46Z"
+   469→    },
+   470→    {
+   471→      "path": "08_RWX_OFFICIAL_INTELLIGENCE/07_BUILD_AND_RUNTIME_LIMITS.md",
+   472→      "bytes": 4060,
+   473→      "sha256": "c69bf5a5c7bbd4cb47a1c250a01420fb0d26c9d44d3d6aa889f8aa0e46abbba8",
+   474→      "modified_utc": "2026-11-21T08:07:47Z"
+   475→    },
+   476→    {
+   477→      "path": "08_RWX_OFFICIAL_INTELLIGENCE/08_FINAL_EVALUATION.md",
+   478→      "bytes": 3758,
+   479→      "sha256": "5fa10dba5ee475d215e309436751775a2d7fbc80d8f81d81e43765a9529547ed",
+   480→      "modified_utc": "2026-11-21T08:08:09Z"
+   481→    },
+   482→    {
+   483→      "path": "08_RWX_OFFICIAL_INTELLIGENCE/09_REQUIREMENTS_TRACEABILITY.md",
+   484→      "bytes": 2191,
+   485→      "sha256": "bdea2e0d38279a76f5218d99aee744f4934925e239b9694f17f7ae3a8242e0f3",
+   486→      "modified_utc": "2026-11-21T08:08:10Z"
+   487→    },
+   488→    {
+   489→      "path": "08_RWX_OFFICIAL_INTELLIGENCE/10_UNRESOLVED_QUESTIONS.md",
+   490→      "bytes": 4368,
+   491→      "sha256": "ef8c427401c6336896b91782c6a9832eb521b9cdcf5bcfda838e4a396d581dbf",
+   492→      "modified_utc": "2026-11-21T08:08:48Z"
+   493→    },
+   494→    {
+   495→      "path": "08_RWX_OFFICIAL_INTELLIGENCE/11_ENGINEERING_IMPLICATIONS.md",
+   496→      "bytes": 5728,
+   497→      "sha256": "017694183f0373e9e58274602718c44b8f99e0cef4cab4e906d93f6c41abbae5",
+   498→      "modified_utc": "2026-11-21T08:08:49Z"
+   499→    },
+   500→    {
+   501→      "path": "08_RWX_OFFICIAL_INTELLIGENCE/12_SOURCE_REGISTER.csv",
+   502→      "bytes": 7237,
+   503→      "sha256": "81a55bd5b75d616b4ac976c51cd891e120c85109302ee486440fde8f87ba863e",
+   504→      "modified_utc": "2026-11-21T08:09:25Z"
+   505→    },
+   506→    {
+   507→      "path": "08_RWX_OFFICIAL_INTELLIGENCE/scoring_math_reproduction.py",
+   508→      "bytes": 5359,
+   509→      "sha256": "dd3b9293aada19c17e7836f490dd4f1238d21eeaa12240c7d84217a45571b990",
+   510→      "modified_utc": "2026-11-21T08:05:22Z"
+   511→    },
+   512→    {
+   513→      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/00_EXECUTIVE_SUMMARY.md",
+   514→      "bytes": 6685,
+   515→      "sha256": "6e265fe30697581f5ac8ae0f0a606b46387157566936583df9ff925b4b2bc48b",
+   516→      "modified_utc": "2026-11-21T09:55:54Z"
+   517→    },
+   518→    {
+   519→      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/01_LEADERBOARD_SNAPSHOT.md",
+   520→      "bytes": 5032,
+   521→      "sha256": "bfc7126b847b28f880e2f31fd4fd9cf8b362f23a5cebc221b5bbbbd05a32490c",
+   522→      "modified_utc": "2026-11-21T09:51:21Z"
+   523→    },
+   524→    {
+   525→      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/02_COMPLETE_SCORE_REGISTER.csv",
+   526→      "bytes": 33511,
+   527→      "sha256": "def68c6474e81db317fe020a5177afe125f992394e9e10b0b3e052521653f6f4",
+   528→      "modified_utc": "2026-11-21T09:57:39Z"
+   529→    },
+   530→    {
+   531→      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/03_SCORE_DISTRIBUTION.md",
+   532→      "bytes": 4228,
+   533→      "sha256": "4e9c3dbc4e722b907bc08f47514a775fbae9ef4f0023c89152038c8fc3799dda",
+   534→      "modified_utc": "2026-11-21T09:52:30Z"
+   535→    },
+   536→    {
+   537→      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/04_COMPETITIVE_GAP_ANALYSIS.md",
+   538→      "bytes": 6044,
+   539→      "sha256": "6d35af08fa927261ae5d40fd1ecaf12e67cf8e1588261051d26426ebddb86f06",
+   540→      "modified_utc": "2026-11-21T09:52:34Z"
+   541→    },
+   542→    {
+   543→      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/05_SUBMISSION_ACTIVITY.md",
+   544→      "bytes": 4850,
+   545→      "sha256": "da288828a8b72b5a68b633339c9215f8e36c267b3f6027838a0d2eab7c7262c9",
+   546→      "modified_utc": "2026-11-21T09:52:54Z"
+   547→    },
+   548→    {
+   549→      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/06_PUBLIC_COMPETITOR_INTELLIGENCE.md",
+   550→      "bytes": 9800,
+   551→      "sha256": "5d86830bbc15c13252449edd84feb538524e833e133f155ab94c43cc00d87b3d",
+   552→      "modified_utc": "2026-11-21T09:53:25Z"
+   553→    },
+   554→    {
+   555→      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/07_COMPETITOR_APPROACH_CLASSIFICATION.md",
+   556→      "bytes": 5710,
+   557→      "sha256": "5a3453c095761625798b0ffba93df68fbc5377592409ce58b790d6e0d5577d74",
+   558→      "modified_utc": "2026-11-21T09:53:46Z"
+   559→    },
+   560→    {
+   561→      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/08_SCORE_ECONOMICS.md",
+   562→      "bytes": 6445,
+   563→      "sha256": "1a6f9e6fa2f33b3b49b7fcad0e3f5556c787feb731294cdadcaea4f6d7126221",
+   564→      "modified_utc": "2026-11-21T09:54:24Z"
+   565→    },
+   566→    {
+   567→      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/09_FINAL_EVALUATION_RISKS.md",
+   568→      "bytes": 6184,
+   569→      "sha256": "80d35aaf1051c54e0831a3f0c69280a8771fa3ee3660879b20160d0acc7cd51e",
+   570→      "modified_utc": "2026-11-21T09:54:49Z"
+   571→    },
+   572→    {
+   573→      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/10_STRATEGIC_OPPORTUNITIES.md",
+   574→      "bytes": 5530,
+   575→      "sha256": "0d55770ccbaf7a1c0189c9dabc93d8f22e536ef33c3a7efc6bea4750d74e2f85",
+   576→      "modified_utc": "2026-11-21T09:55:10Z"
+   577→    },
+   578→    {
+   579→      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/11_RED_TEAM_REPORT.md",
+   580→      "bytes": 5946,
+   581→      "sha256": "1301ee5bb131ac1686d9fe8f32f787dcd3a66610f0711dc1b87e67d6a3dc73e2",
+   582→      "modified_utc": "2026-11-21T09:55:32Z"
+   583→    },
+   584→    {
+   585→      "path": "09_RWX_COMPETITIVE_INTELLIGENCE/12_SOURCE_TRACEABILITY.csv",
+   586→      "bytes": 4127,
+   587→      "sha256": "03de94aaac4ecb1e9b1a5f66cec4783b5869816d17c9ddd072316467d3514854",
+   588→      "modified_utc": "2026-11-21T09:56:09Z"
+   589→    },
+   590→    {
+   591→      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/00_EXECUTIVE_SUMMARY.md",
+   592→      "bytes": 7435,
+   593→      "sha256": "ed11ab4b83ab04a64ca3bcd96b775cf3414eb2b8542204b67af3fa5f044b37f0",
+   594→      "modified_utc": "2026-11-21T10:49:41Z"
+   595→    },
+   596→    {
+   597→      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/01_NINE_PART_ARCHITECTURE_MAPPING.md",
+   598→      "bytes": 8840,
+   599→      "sha256": "dbf3120afd8afe4c32bd6c9d3916c10d742d414744c60c1062f9ece747c55954",
+   600→      "modified_utc": "2026-11-21T10:50:13Z"
+   601→    },
+   602→    {
+   603→      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/02_THIRTY_SKILL_AUDIT.csv",
+   604→      "bytes": 15067,
+   605→      "sha256": "44e99cb2ed5f31c4b0b2421c866c1c96b9f36edd8ccb4eca1b8a23aff25ee3cf",
+   606→      "modified_utc": "2026-11-21T10:53:52Z"
+   607→    },
+   608→    {
+   609→      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/03_MODEL_ALLOCATION_MATRIX.md",
+   610→      "bytes": 5238,
+   611→      "sha256": "b813f21a2e0f6c2c091a69737d29af10673704eee0178746e936d058e98eca0c",
+   612→      "modified_utc": "2026-11-21T10:50:31Z"
+   613→    },
+   614→    {
+   615→      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/04_AGENT_RESPONSIBILITY_MATRIX.md",
+   616→      "bytes": 4236,
+   617→      "sha256": "75e77fe8181f3732d7e2ab0e78de3c4b3935b3331b4e8908e3b0b4faa62ebb13",
+   618→      "modified_utc": "2026-11-21T10:50:48Z"
+   619→    },
+   620→    {
+   621→      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/05_PLUGIN_AND_TOOL_INVENTORY.md",
+   622→      "bytes": 6366,
+   623→      "sha256": "fee429db1ca5e9aea39840f217f6587479a50f289878b814f9e1beecda1f1c0f",
+   624→      "modified_utc": "2026-11-21T10:51:09Z"
+   625→    },
+   626→    {
+   627→      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/06_HARNESS_CAPABILITY_MAP.md",
+   628→      "bytes": 5350,
+   629→      "sha256": "aed2a2a7dceab49f02ef557d4c908263b68f7405e67a2519adff154749a51346",
+   630→      "modified_utc": "2026-11-21T10:51:29Z"
+   631→    },
+   632→    {
+   633→      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/07_GRAPH_ENGINEERING_MAP.md",
+   634→      "bytes": 5233,
+   635→      "sha256": "d1a930359fce7c58d9712304a965e7ea121bd9ae860e7cb3506b8185bdd9ae8f",
+   636→      "modified_utc": "2026-11-21T10:51:47Z"
+   637→    },
+   638→    {
+   639→      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/08_RESEARCH_RESOURCE_MAP.md",
+   640→      "bytes": 5614,
+   641→      "sha256": "bf72f9817a61afc3d5859ff93ee39d9125666fbc381fccd674e0fd2e925f12d5",
+   642→      "modified_utc": "2026-11-21T10:52:10Z"
+   643→    },
+   644→    {
+   645→      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/09_HARDWARE_AND_COMPUTE_PLAN.md",
+   646→      "bytes": 4656,
+   647→      "sha256": "64dbfb22a2f5da5edc38a4762893cdc117b8bc9bb767f65e6dccb0c5d69500f0",
+   648→      "modified_utc": "2026-11-21T10:52:27Z"
+   649→    },
+   650→    {
+   651→      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/10_DEVELOPMENT_VS_PRODUCT.md",
+   652→      "bytes": 4840,
+   653→      "sha256": "f74590428cd1384f1605b2c666012ab2b2a07a54c6ebe56a1c85d77a1fd796b7",
+   654→      "modified_utc": "2026-11-21T10:52:43Z"
+   655→    },
+   656→    {
+   657→      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/11_CAPABILITY_REQUIREMENT_MATRIX.csv",
+   658→      "bytes": 5791,
+   659→      "sha256": "906c0db5bb3c1f17f87e5587bf7da1b6326ece490f9fed7ba19b16dce30de07e",
+   660→      "modified_utc": "2026-11-21T11:59:39Z"
+   661→    },
+   662→    {
+   663→      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/12_INTEGRATION_COSTS.md",
+   664→      "bytes": 3454,
+   665→      "sha256": "bd18fb42851ffa207c10b4de295d182875a723d6085353f7f3e40b6dd291398a",
+   666→      "modified_utc": "2026-11-21T10:54:27Z"
+   667→    },
+   668→    {
+   669→      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/13_RESOURCE_RISK_REGISTER.md",
+   670→      "bytes": 4248,
+   671→      "sha256": "c5bae50aec6e04ec5e51f06bbf22fbd124735e6564b9e84de3a40936f9202329",
+   672→      "modified_utc": "2026-11-21T10:54:44Z"
+   673→    },
+   674→    {
+   675→      "path": "10_RWX_CAPABILITY_AND_RESOURCE_MAPPING/14_PHASE2_RESOURCE_BLUEPRINT.md",
+   676→      "bytes": 4591,
+   677→      "sha256": "19e4a4c4db2e1b96d4442788a75dde94d5cbf183e728b3de74f3c46945afcad7",
+   678→      "modified_utc": "2026-11-21T10:55:00Z"
+   679→    },
+   680→    {
+   681→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/00_EXECUTIVE_RESEARCH_SUMMARY.md",
+   682→      "bytes": 10781,
+   683→      "sha256": "029d70b91df6ca157ed08247f9fbdbb6b270379e8660a6879f9102e5d1427e2e",
+   684→      "modified_utc": "2026-11-21T11:47:46Z"
+   685→    },
+   686→    {
+   687→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/01_RESEARCH_BIBLIOGRAPHY.csv",
+   688→      "bytes": 20102,
+   689→      "sha256": "a299dc877c313b2f74a4981d6512fa818af84d68b980c861f608bd901e774b14",
+   690→      "modified_utc": "2026-11-21T11:49:05Z"
+   691→    },
+   692→    {
+   693→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/02_REGRESSION_TEST_SELECTION_FOUNDATIONS.md",
+   694→      "bytes": 10460,
+   695→      "sha256": "c140fff1eaaefb8f84495cd8a6014e11b042a9b192087f4e9ddf9c7559815929",
+   696→      "modified_utc": "2026-11-21T11:49:39Z"
+   697→    },
+   698→    {
+   699→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/03_PYTHON_REGRESSION_SELECTION.md",
+   700→      "bytes": 8494,
+   701→      "sha256": "fbba129ce42f42416d3753a35f1d756c70faf4e04ad7a8302fda4fe3d4d3de93",
+   702→      "modified_utc": "2026-11-21T11:50:06Z"
+   703→    },
+   704→    {
+   705→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/04_NAMERTS_DEEP_ANALYSIS.md",
+   706→      "bytes": 19336,
+   707→      "sha256": "01f03b3bdc78e142a0e8ad9e5ff7d224d519612ff5a7874cec34d29544f97917",
+   708→      "modified_utc": "2026-11-21T11:51:02Z"
+   709→    },
+   710→    {
+   711→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/05_DYNAMIC_DEPENDENCY_RESEARCH.md",
+   712→      "bytes": 12237,
+   713→      "sha256": "e6cef79fb7bb228661de167c5d73cfb828d374e83316cf00d10155c5e028205e",
+   714→      "modified_utc": "2026-11-21T11:51:37Z"
+   715→    },
+   716→    {
+   717→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/06_STATIC_ANALYSIS_RESEARCH.md",
+   718→      "bytes": 9763,
+   719→      "sha256": "7b2e2310ab76d58894695d3a1efca86699eef34cfda51b077d424309914b032a",
+   720→      "modified_utc": "2026-11-21T11:52:07Z"
+   721→    },
+   722→    {
+   723→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/07_GRAPH_AND_PROGRAM_SLICING_RESEARCH.md",
+   724→      "bytes": 8813,
+   725→      "sha256": "007871896077a7a5b5ffe05b9b2f5b44d6cc5201401a55a1e1798d13049c1e99",
+   726→      "modified_utc": "2026-11-21T11:52:39Z"
+   727→    },
+   728→    {
+   729→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/08_COVERAGE_BASED_SELECTION.md",
+   730→      "bytes": 7058,
+   731→      "sha256": "43d335385345fb5a1543f42951d7177195b435e352f409b286684abba33bb87c",
+   732→      "modified_utc": "2026-11-21T11:53:04Z"
+   733→    },
+   734→    {
+   735→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/09_RISK_AND_SAFETY_MODELS.md",
+   736→      "bytes": 7898,
+   737→      "sha256": "ee12165698ff45a77d78d8c4177379b1e5658a8f778f59267deaa3cdeaf6ff3c",
+   738→      "modified_utc": "2026-11-21T11:53:35Z"
+   739→    },
+   740→    {
+   741→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/10_TEST_SCHEDULING_RESEARCH.md",
+   742→      "bytes": 7441,
+   743→      "sha256": "d87c6f0e9632f91043df768ae461627e3f8765160d86aab3c1984d9ddf2afeb1",
+   744→      "modified_utc": "2026-11-21T11:54:02Z"
+   745→    },
+   746→    {
+   747→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/11_PRIORITIZATION_VS_SELECTION.md",
+   748→      "bytes": 4949,
+   749→      "sha256": "6d84d88b0f8595c6090062604c6ee73ccae7744c0d587b9f1762814985d5f446",
+   750→      "modified_utc": "2026-11-21T11:54:20Z"
+   751→    },
+   752→    {
+   753→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/12_EMPIRICAL_EVIDENCE_MATRIX.md",
+   754→      "bytes": 7016,
+   755→      "sha256": "71321c72fc2437eb16e5f38e3c5074bb4dce31c24e9f8af954a08994c23506a0",
+   756→      "modified_utc": "2026-11-21T11:54:48Z"
+   757→    },
+   758→    {
+   759→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/13_REPRODUCIBILITY_AND_LICENSE_AUDIT.md",
+   760→      "bytes": 6391,
+   761→      "sha256": "4b73934dcafa68084c8420def2016d04f386be53661dbd54d2aa4785682f33ca",
+   762→      "modified_utc": "2026-11-21T11:55:11Z"
+   763→    },
+   764→    {
+   765→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/14_RWX_RESEARCH_TRANSFER_MATRIX.csv",
+   766→      "bytes": 7647,
+   767→      "sha256": "a88d198d934bda66d68909f26deb15290803e116b589eeb3b041d05cdc496ca6",
+   768→      "modified_utc": "2026-11-21T11:58:54Z"
+   769→    },
+   770→    {
+   771→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/15_ENGINEERING_HYPOTHESES.md",
+   772→      "bytes": 13380,
+   773→      "sha256": "407ad17cc9b7f52c30c85ea0290a5ce81fcfbd7d547d9863e40fffe2344a0efe",
+   774→      "modified_utc": "2026-11-21T11:56:23Z"
+   775→    },
+   776→    {
+   777→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/16_PHASE2_EXPERIMENT_QUEUE.md",
+   778→      "bytes": 5091,
+   779→      "sha256": "c58ac92412501a3b158fa7d32ae2fdf6a7036a867a83d7781810901ac1fb46de",
+   780→      "modified_utc": "2026-11-21T11:56:42Z"
+   781→    },
+   782→    {
+   783→      "path": "11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/17_UNRESOLVED_RESEARCH_QUESTIONS.md",
+   784→      "bytes": 6189,
+   785→      "sha256": "026aef9b991322c8baebe899fd3832867b29f72280baf5fea0496642652c99aa",
+   786→      "modified_utc": "2026-11-21T11:57:04Z"
+   787→    }
+   788→  ]
+   789→}

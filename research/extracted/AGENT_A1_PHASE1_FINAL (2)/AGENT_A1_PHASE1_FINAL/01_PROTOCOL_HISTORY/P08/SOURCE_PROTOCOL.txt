@@ -1,0 +1,716 @@
+# BUILDERS BUILDATHON 2026
+# P08 — INTEGRATED RWX SYSTEM ARCHITECTURE & ENGINEERING BLUEPRINT
+
+PROTOCOL ID: P08
+VERSION: 1.0
+PHASE: Phase 1 — Architecture Consolidation
+TARGET: RWX — BLAST RADIUS
+EXECUTION: Seven independent parallel architecture investigations
+AUTHORITY: Central Protocol Orchestrator
+OUTPUT: Integrated Technical Architecture and Phase 2 Engineering Blueprint
+
+---
+
+# 1. MISSION
+
+We have completed seven intelligence-gathering protocols.
+
+Our mission now is to produce one coherent engineering architecture for the RWX competition.
+
+This architecture must integrate the strongest findings from:
+
+- P01: Agent initialization.
+- P02: Official competition intelligence.
+- P03: Competitive intelligence.
+- P04: Capability and resource mapping.
+- P05: Research and algorithm discovery.
+- P06: Agentic harness and orchestration architecture.
+- P07: Competing technical architectures.
+
+We are no longer collecting disconnected architectural ideas.
+
+We are designing the system we intend to implement.
+
+Each agent must contribute to one integrated solution while maintaining its assigned specialization.
+
+Do not generate seven unrelated final products.
+
+Do not start coding the complete solution.
+
+Produce precise component designs, interfaces, dependencies, data flows, algorithms, implementation responsibilities and acceptance criteria.
+
+---
+
+# 2. SOURCE-OF-TRUTH REQUIREMENTS
+
+Use the existing cumulative research dossiers.
+
+The central orchestrator will provide the consolidated P01–P07 findings and identified P07 architecture candidates.
+
+You must distinguish:
+
+VERIFIED:
+Supported by official documentation or reproducible evidence.
+
+RESEARCH-SUPPORTED:
+Supported by published scientific work, with applicability limitations documented.
+
+HYPOTHESIS:
+A proposed engineering method that requires experimental validation.
+
+DECISION:
+An architecture choice justified by available evidence.
+
+UNRESOLVED:
+An issue requiring Phase 2 investigation.
+
+If the consolidated P07 material is unavailable, identify the missing evidence. Do not invent another agent's conclusions or claim to have reviewed its dossier.
+
+The official RWX documentation and SCORING.md remain authoritative.
+
+---
+
+# 3. DESIGN THE COMPLETE SYSTEM
+
+Develop the architecture in two separate layers.
+
+## LAYER A — BUILD-TIME INTELLIGENCE AND METADATA GENERATION
+
+Investigate all operations performed before the final runtime starts.
+
+Potential responsibilities:
+
+1. Repository identification and verification.
+2. Pinned sqlglot source inspection.
+3. Python source parsing.
+4. AST generation.
+5. Symbol extraction.
+6. Module and import analysis.
+7. Baseline coverage analysis.
+8. Test-to-file mapping.
+9. Fixture dependency mapping.
+10. Permitted name and dependency graph construction.
+11. Metadata generation.
+12. Compact artifact serialization.
+13. Build-time validation.
+14. Reproducible packaging.
+
+For every generated artifact specify:
+
+- Filename.
+- Purpose.
+- Data structure.
+- Generation process.
+- Required inputs.
+- Size estimate or measurement plan.
+- Runtime consumer.
+- Compliance status.
+
+Do not generate patch-specific failure-test mappings.
+
+Use only permitted baseline-derived information.
+
+## LAYER B — FINAL RUNTIME ENGINE
+
+Design the actual program that processes competition inputs.
+
+Its responsibility is to handle each commit independently according to the official input/output contract.
+
+Investigate the following modules.
+
+### MODULE 1 — INPUT AND ENVIRONMENT VALIDATOR
+
+Responsibilities:
+- Validate required files.
+- Load tests.json.
+- Identify available commit patches.
+- Validate input structure.
+- Check metadata compatibility.
+- Detect missing or corrupt artifacts.
+
+Define failure behaviour.
+
+### MODULE 2 — PATCH PARSER
+
+Responsibilities:
+- Read unified diffs.
+- Identify modified files.
+- Extract added and removed lines.
+- Identify file-level changes.
+- Detect renames where relevant.
+- Extract changed symbols where supported.
+
+Determine how the parser handles malformed or unfamiliar patches.
+
+### MODULE 3 — CHANGE INTELLIGENCE ENGINE
+
+Responsibilities:
+- Interpret affected source files.
+- Identify potentially affected symbols.
+- Resolve module and import relationships.
+- Identify changes with uncertain static relationships.
+- Classify the kind of change.
+
+Design a consistent internal representation.
+
+### MODULE 4 — DEPENDENCY AND GRAPH ENGINE
+
+Investigate suitable graph structures:
+
+- File graph.
+- Module graph.
+- Symbol graph.
+- Name graph.
+- Coverage graph.
+- Fixture relationship graph.
+
+Define:
+- Nodes.
+- Edges.
+- Directions.
+- Edge meaning.
+- Construction.
+- Traversal.
+- Pruning.
+- Incremental operations.
+
+Avoid unnecessary graph frameworks.
+
+### MODULE 5 — IMPACT ANALYSIS ENGINE
+
+Responsibilities:
+- Propagate change impact.
+- Identify potentially affected tests.
+- Combine permitted evidence.
+- Expand dependencies conservatively.
+- Handle uncertainty.
+- Avoid unsafe omissions.
+
+Determine the difference between direct impact and transitive impact.
+
+### MODULE 6 — TEST SELECTION ENGINE
+
+Responsibilities:
+- Produce a candidate test set.
+- Apply safety rules.
+- Remove unnecessary duplication.
+- Apply permitted fallback strategies.
+- Validate selected test identifiers.
+
+The selection mechanism must be deterministic and auditable.
+
+### MODULE 7 — RISK AND FALLBACK ENGINE
+
+Investigate:
+- Unknown file types.
+- Dynamic Python behaviour.
+- Incomplete graph relationships.
+- Global state.
+- Dynamic imports.
+- Unresolved symbols.
+- Uncertain test relationships.
+- Unsupported change patterns.
+
+Specify when the engine should conservatively expand the candidate set or select all relevant tests.
+
+Any fallback policy must be justified using the actual scoring economics.
+
+### MODULE 8 — WORKER SCHEDULER
+
+Responsibilities:
+- Determine appropriate worker count.
+- Calculate test loads.
+- Assign selected tests to workers.
+- Reduce makespan.
+- Account for worker overhead.
+- Account for CPU consumption.
+
+Compare scheduling methods.
+
+Do not assume maximum parallelism is optimal.
+
+### MODULE 9 — OUTPUT SERIALIZER
+
+Responsibilities:
+- Produce one valid JSON output line per commit.
+- Ensure exact field names.
+- Ensure valid test identifiers.
+- Enforce worker limits.
+- Remove empty workers.
+- Enforce output ordering.
+- Prevent logging from contaminating stdout.
+
+### MODULE 10 — INTERNAL VALIDATION AND ERROR CONTROL
+
+Responsibilities:
+- Validate all module outputs.
+- Catch malformed internal results.
+- Validate final JSON.
+- Handle exceptional inputs.
+- Avoid uncontrolled failure propagation.
+
+The final program must respect every official runtime restriction.
+
+---
+
+# 4. COMPONENT CONTRACTS AND INTERFACES
+
+This is mandatory.
+
+Do not provide architecture only as descriptive prose.
+
+Define interfaces between modules.
+
+For each module specify:
+
+- Name.
+- Responsibility.
+- Input schema.
+- Output schema.
+- Required data.
+- Dependencies.
+- Error behaviour.
+- Performance considerations.
+- Acceptance criteria.
+
+Where appropriate, provide proposed Python interface signatures.
+
+Example:
+
+PatchParser.parse(patch_bytes) -> ChangeSet
+
+ChangeAnalyzer.analyze(change_set, baseline_metadata) -> ImpactEvidence
+
+TestSelector.select(impact_evidence, test_metadata) -> SelectedTests
+
+WorkerScheduler.schedule(selected_tests, durations) -> WorkerAssignments
+
+OutputSerializer.serialize(commit_id, worker_assignments) -> JSONLine
+
+These are illustrative contracts.
+
+You must refine the actual contracts.
+
+Ensure there are no circular module dependencies.
+
+---
+
+# 5. DATA STRUCTURE ARCHITECTURE
+
+Recommend precise representations.
+
+Investigate:
+
+- Python dictionaries.
+- Sets.
+- Arrays.
+- Adjacency lists.
+- Reverse indexes.
+- Integer identifiers.
+- Bitsets.
+- Compact JSON.
+- Binary serialization where permitted.
+- In-memory caches.
+
+For each important structure determine:
+
+1. Stored information.
+2. Access pattern.
+3. Construction cost.
+4. Query cost.
+5. Memory cost.
+6. Serialization cost.
+7. Expected scale.
+8. Simpler alternative.
+
+Avoid adding databases or elaborate graph infrastructure if lightweight in-memory representations suffice.
+
+---
+
+# 6. FINAL ALGORITHM ARCHITECTURE
+
+Use P07's competing designs and resolve their differences.
+
+Evaluate combinations of:
+
+A. Conservative file-level selection.
+
+B. Import-based dependency analysis.
+
+C. AST-based changed-symbol analysis.
+
+D. NameRTS-inspired name dependencies.
+
+E. Baseline coverage relationships.
+
+F. Fixture relationship analysis.
+
+G. Graph reachability.
+
+H. Context-aware pruning.
+
+I. Risk-based fallback.
+
+J. Score-aware worker scheduling.
+
+For each candidate architecture determine:
+
+- What is retained?
+- What is removed?
+- What is simplified?
+- What is added?
+- Why is that choice justified?
+- What experiment could reject it?
+
+Deliver:
+
+PRIMARY ARCHITECTURE:
+The strongest currently supported design.
+
+BACKUP ARCHITECTURE:
+A simpler or more conservative viable alternative.
+
+DO NOT PRESENT EITHER AS BENCHMARK-VALIDATED UNTIL IT IS ACTUALLY TESTED.
+
+---
+
+# 7. SCORING-AWARE SYSTEM DESIGN
+
+Integrate the exact official scoring function.
+
+Design the overall system to minimize:
+
+- Selected-test execution cost.
+- Maximum worker load.
+- Worker initialization cost.
+- CPU consumption.
+- Missed-failure penalties.
+
+Explain interactions between modules.
+
+For example:
+
+More sophisticated impact analysis may improve precision but increase CPU usage.
+
+More conservative test selection may reduce miss risk but raise worker execution costs.
+
+More workers may reduce makespan but increase worker overhead and CPU competition.
+
+The architecture must account for these trade-offs explicitly.
+
+Do not optimize one component in isolation if it worsens total score.
+
+---
+
+# 8. PERFORMANCE AND RESOURCE ARCHITECTURE
+
+Apply the actual official constraints.
+
+Investigate:
+
+- 20 MB repository limit.
+- Four CPUs and 8 GB RAM for build.
+- Ten-minute build limit.
+- Two CPUs and 4 GB RAM at runtime.
+- Three-minute practice execution limit.
+- 4.5-minute final execution limit.
+- No runtime network.
+- Read-only filesystem.
+- Restricted temporary storage.
+- Maximum process count.
+
+Determine:
+
+- Which analysis belongs at build time.
+- Which analysis must occur at runtime.
+- Memory allocation.
+- File-size budgets.
+- Expected startup cost.
+- Parsing cost.
+- Graph memory requirements.
+- Python process overhead.
+- Multiprocessing strategy.
+- Determinism.
+
+Do not assume local MacBook benchmark numbers predict the competition environment.
+
+Provide a performance-budget allocation rather than unsupported exact estimates.
+
+---
+
+# 9. DEVELOPMENT-TIME ARCHITECTURE INTEGRATION
+
+Separate the agentic development infrastructure from the final product.
+
+Our development-time architecture includes:
+
+CORE 1 — Council of Kangs.
+
+CORE 2 — Hierarchical multi-agent orchestration.
+
+CORE 3 — Research integration.
+
+CORE 4 — Specialized skills, plugins and tools.
+
+CORE 5 — Harness and evaluation loops.
+
+CORE 6 — Graph engineering.
+
+CORE 7 — Dual-layer integration.
+
+FOUNDATION 8 — Memory and state.
+
+FOUNDATION 9 — Deterministic orchestration.
+
+Design how the development environment constructs and validates each product module.
+
+Define agent ownership.
+
+Define which model tier performs architecture, implementation and review.
+
+Define relevant skills and tool assignments.
+
+Define research-to-code handoff.
+
+Define branch and worktree integration policies.
+
+Define review and approval boundaries.
+
+Do not embed the entire development-time infrastructure in the submitted product.
+
+---
+
+# 10. PROJECT MODULE AND REPOSITORY ARCHITECTURE
+
+Propose the final project directory.
+
+Include:
+
+- Runtime entrypoint.
+- Input validation.
+- Patch parsing.
+- Static-analysis utilities.
+- Dependency metadata.
+- Impact analysis.
+- Test selection.
+- Worker scheduling.
+- JSON output.
+- Tests.
+- Build files.
+- Documentation.
+
+Specify the responsibility of every directory.
+
+Ensure the architecture stays within official repository restrictions.
+
+Do not generate the final implementation.
+
+---
+
+# 11. TASK DAG AND EXECUTION DEPENDENCIES
+
+Produce a complete implementation task graph.
+
+Every task must include:
+
+- Task ID.
+- Module.
+- Owner.
+- Dependencies.
+- Model tier.
+- Relevant skill.
+- Input.
+- Output.
+- Acceptance criteria.
+- Validation requirement.
+- Integration dependency.
+
+Identify:
+
+- Parallelizable work.
+- Sequential work.
+- Critical path.
+- High-risk tasks.
+- Integration bottlenecks.
+
+The design must support independent work without creating incompatible module implementations.
+
+---
+
+# 12. FAILURE AND RECOVERY ARCHITECTURE
+
+Define what happens when:
+
+- An artifact is missing.
+- A patch cannot be parsed.
+- A symbol cannot be resolved.
+- A dependency is unknown.
+- Static analysis is incomplete.
+- The graph contains cycles.
+- A test mapping is ambiguous.
+- A scheduling operation fails.
+- JSON validation fails.
+
+The system must fail predictably.
+
+Distinguish internal errors from uncertainty in dependency analysis.
+
+Define safe fallback behaviour.
+
+Do not conceal errors by silently producing invalid output.
+
+---
+
+# 13. ARCHITECTURE DECISION REGISTER
+
+Produce a formal record of the architectural decisions.
+
+For every decision record:
+
+- Decision identifier.
+- Problem.
+- Options.
+- Selected option.
+- Evidence.
+- Rejected options.
+- Compliance implications.
+- Performance implications.
+- Unresolved questions.
+- Conditions for reconsideration.
+
+The central orchestrator will use this register for final architecture approval.
+
+---
+
+# 14. DOSSIER UPDATE
+
+Continue the P01–P07 cumulative research dossier.
+
+Add:
+
+14_INTEGRATED_RWX_SYSTEM_ARCHITECTURE/
+│
+├── 00_EXECUTIVE_ARCHITECTURE.md
+├── 01_ARCHITECTURE_DECISIONS.md
+├── 02_SYSTEM_CONTEXT_DIAGRAM.md
+├── 03_COMPONENT_ARCHITECTURE.md
+├── 04_BUILD_TIME_PIPELINE.md
+├── 05_RUNTIME_EXECUTION_PIPELINE.md
+├── 06_DATA_FLOW_DIAGRAM.md
+├── 07_MODULE_INTERFACE_CONTRACTS.md
+├── 08_DATA_STRUCTURE_DESIGN.md
+├── 09_SELECTION_AND_IMPACT_ALGORITHM.md
+├── 10_GRAPH_ARCHITECTURE.md
+├── 11_WORKER_SCHEDULING_DESIGN.md
+├── 12_SCORING_AND_PERFORMANCE_BUDGET.md
+├── 13_FALLBACK_AND_ERROR_HANDLING.md
+├── 14_COMPLIANCE_AND_SECURITY.md
+├── 15_PRODUCT_DIRECTORY_STRUCTURE.md
+├── 16_AGENT_OWNERSHIP_MATRIX.md
+├── 17_IMPLEMENTATION_TASK_DAG.md
+├── 18_PRIMARY_AND_BACKUP_ARCHITECTURE.md
+├── 19_PHASE2_INTEGRATION_BLUEPRINT.md
+└── 20_UNRESOLVED_ENGINEERING_DECISIONS.md
+
+Update:
+- README.md
+- SOURCE_REGISTER.csv
+- DECISIONS.md
+- RISKS.md
+- EXECUTION_HISTORY.md
+- MANIFEST.json
+
+Preserve all prior protocols and architecture candidates.
+
+---
+
+# 15. EVIDENCE CLASSIFICATION
+
+Use:
+
+VERIFIED:
+Established by official documents or reproducible evidence.
+
+RESEARCH-SUPPORTED:
+Supported by relevant research.
+
+ARCHITECTURAL DECISION:
+Selected based on documented evidence and constraints.
+
+HYPOTHESIS:
+Requires Phase 2 validation.
+
+UNRESOLVED:
+Insufficient evidence.
+
+REJECTED:
+Rejected with a technical or compliance justification.
+
+Do not call an untested design a winning solution.
+
+---
+
+# 16. REQUIRED DELIVERABLES
+
+Submit:
+
+1. Complete end-to-end architecture.
+2. Primary and backup technical designs.
+3. Build-time intelligence pipeline.
+4. Runtime module architecture.
+5. Component interface contracts.
+6. Graph and data structure design.
+7. Selection and fallback logic.
+8. Worker scheduling architecture.
+9. Performance budget.
+10. Error and recovery architecture.
+11. Compliance analysis.
+12. Project directory structure.
+13. Agent ownership matrix.
+14. Implementation task DAG.
+15. Formal architecture decision register.
+16. Phase 2 implementation blueprint.
+17. Updated cumulative dossier.
+18. Updated manifest.
+
+---
+
+# 17. ACCEPTANCE GATE
+
+P08 is complete only when:
+
+- All P07 candidate designs have been considered.
+- One primary and one backup architecture are justified.
+- All product modules are defined.
+- Interfaces between modules are documented.
+- Build-time and runtime responsibilities are separated.
+- Data structures are specified.
+- Test-selection logic is described.
+- Scheduling is integrated.
+- Safety and fallback are defined.
+- Official restrictions are incorporated.
+- Agent ownership is allocated.
+- The task DAG is complete.
+- Phase 2 can begin without inventing missing architecture.
+
+---
+
+# FINAL DIRECTIVE
+
+We have conducted extensive research.
+
+Now convert that research into an engineering system.
+
+Do not create another collection of disconnected ideas.
+
+Do not overengineer.
+
+Do not hide unresolved decisions.
+
+Create one coherent, deterministic, efficient and auditable RWX architecture.
+
+It must be practical to implement, easy to test, safe against missed failures and optimized for the official score.
+
+The final product must remain simple enough to execute reliably under the competition's severe runtime constraints.
+
+P08 begins now.

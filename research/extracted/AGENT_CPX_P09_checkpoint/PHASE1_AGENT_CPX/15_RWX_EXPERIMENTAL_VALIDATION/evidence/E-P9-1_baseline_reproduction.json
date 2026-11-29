@@ -1,0 +1,48 @@
+{
+ "experiment": "E-P9-1",
+ "status": "COMPLETED (Phase 1 probe; own code; kit not executed)",
+ "inputs": {
+  "tests_json_sha16": "21257a93c58f4b06",
+  "answers_sha16": "f0e9ff818596dbce",
+  "n_tests": 1620,
+  "n_skipped": 1,
+  "n_commits": 30
+ },
+ "starter_reimpl": {
+  "workers": 3,
+  "per_commit_ms": 40349,
+  "per_commit_ms_if_integer_balancing": 40349,
+  "worker_loads_ms": [
+   34349,
+   34349,
+   34349
+  ],
+  "sample_simulated_ms": 1210470,
+  "sample_misses": 0,
+  "stdout_bytes": 259440,
+  "line_bytes": 8648
+ },
+ "bounds": {
+  "run_all_ksweep_per_commit_ms": 36817,
+  "run_all_ksweep_workers": 4,
+  "oracle_sample_simulated_ms": 94351,
+  "oracle_per_commit_ms": 3145.0,
+  "commits_with_zero_failing": 12,
+  "failing_per_commit_min_median_max": [
+   0,
+   1,
+   37
+  ]
+ },
+ "practice_baseline_crosscheck": {
+  "official_practice_baseline_s": 1614.1,
+  "assumed_practice_commits": 40,
+  "simulated_s_if_40": 1613.96,
+  "implied_cpu_s_range_if_40": [
+   0.09,
+   0.19
+  ],
+  "status": "HYPOTHESIS: assumes the practice batch is 40 commits with this same tests.json (P02 IR-004)"
+ },
+ "probe_cpu_s": 0.025
+}

@@ -1,0 +1,18 @@
+tests 1620 sum_s 103.047 skipped ['tests/dialects/test_sqlite.py::TestSQLite::test_variadic_iif_execution']
+ heavy 28.817 tests/test_parser.py::TestParser::test_max_nodes
+ heavy 21.454 tests/test_executor.py::TestExecutor::test_execute_tpcds
+ heavy 6.686 tests/test_generator.py::TestGenerator::test_generator_memory
+ heavy 3.863 tests/test_executor.py::TestExecutor::test_execute_tpch
+ heavy 3.537 tests/test_executor.py::TestExecutor::test_optimized_tpch
+zero_ms 94 le5ms 1062
+run-everything per commit (LPT best w): 36.817 s with 4 workers
+  w<=1 105.047
+  w<=2 55.524
+  w<=3 40.349
+  w<=4 36.817
+  w<=5 36.817
+  w<=6 36.817
+  w<=7 36.817
+  w<=8 36.817
+break-even miss probability to add one worker: 2000/300000 = 0.667 %
+break-even per extra second on the busiest worker: 0.333 %

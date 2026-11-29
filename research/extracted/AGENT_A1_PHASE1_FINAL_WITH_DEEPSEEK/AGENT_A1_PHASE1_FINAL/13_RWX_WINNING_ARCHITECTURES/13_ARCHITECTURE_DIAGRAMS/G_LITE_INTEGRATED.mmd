@@ -1,0 +1,13 @@
+flowchart TD
+P[Patch] --> D[Diff parse]
+D --> V{Valid?}
+V -- No --> ALL[Full suite fallback]
+V -- Yes --> A[Permitted maps: coverage/import/fixtures]
+A --> U[Union positive evidence]
+U --> B[AST/name additive refinement if approved]
+B --> R[Categorical uncertainty widening]
+R --> T[Candidate validation]
+ALL --> T
+T --> S[Virtual LPT k-sweep]
+S --> J[Exact JSON validation]
+J --> O[One JSON line per commit]

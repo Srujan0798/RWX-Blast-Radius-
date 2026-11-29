@@ -1,0 +1,17 @@
+flowchart LR
+  P[patch] --> M2 --> M3
+  M3 -->|T1 proof| EMPTY[workers: empty]
+  M3 --> M5
+  subgraph Evidence
+    COV[E: function coverage]
+    NAME[D: readers + def BFS]
+    FIX[F: open/listdir traces]
+    TST[C: test spans/classes]
+    IMP[B: 1-hop imports]
+  end
+  Evidence --> M5 --> M6 --> M7
+  M7 -->|T4| ALL[RUN_ALL]
+  M7 -->|L1/L2| WID[file/package users]
+  M7 --> M8[J: k-sweep pack + fills + guard] --> OUT[JSON line]
+  WID --> M8
+  ALL --> M8

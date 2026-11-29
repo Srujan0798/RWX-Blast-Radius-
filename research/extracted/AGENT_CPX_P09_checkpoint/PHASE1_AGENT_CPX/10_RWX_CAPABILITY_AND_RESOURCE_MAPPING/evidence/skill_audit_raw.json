@@ -1,0 +1,1037 @@
+{
+ "retrieved_utc": "2026-11-21T10:35:42+00:00",
+ "entries": [
+  {
+   "n": 1,
+   "name": "Superpowers",
+   "category": "Engineering",
+   "repo": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "full_name_api": "obra/superpowers",
+   "description": "An agentic skills framework & software development methodology that works.",
+   "stars": 323261,
+   "pushed_at": "2026-11-03T23:24:58Z",
+   "license": "MIT",
+   "language": "Shell",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 14847,
+   "readme_sha256": "79f29f50c735862d2e304ea547b4c9aa67d9db6909ff6fb7b5ea922d7bcbc3e7",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode",
+    "Copilot",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Node/npm"
+   ],
+   "install_lines": [
+    "/plugin install superpowers@claude-plugins-official",
+    "/plugin marketplace add obra/superpowers-marketplace",
+    "/plugin install superpowers@superpowers-marketplace",
+    "/plugins"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Matt Pocock Skills",
+   "category": "Engineering",
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "full_name_api": "mattpocock/skills",
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "stars": 329284,
+   "pushed_at": "2026-11-19T13:35:13Z",
+   "license": "MIT",
+   "language": "Shell",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 16461,
+   "readme_sha256": "345041d56cf1411b6b3ca1cc54014d26c563890f817f4cb9e2cb193dcd771a3e",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode",
+    "Copilot",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Node/npm",
+    "Browser"
+   ],
+   "install_lines": [
+    "claude plugin install mattpocock-skills@claude-plugins-official",
+    "npx skills@latest add mattpocock/skills -a <agent>  # cursor, opencode, devin, windsurf, amp, pi; omit -a to choose"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "ECC",
+   "category": "Engineering",
+   "repo": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "full_name_api": "affaan-m/ECC",
+   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "stars": 308041,
+   "pushed_at": "2026-11-20T01:13:45Z",
+   "license": "MIT",
+   "language": "JavaScript",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 118458,
+   "readme_sha256": "aa8f45525b56829b56491585611806dcfd6aae0c414ae7da36f851260012b5a6",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode",
+    "Copilot",
+    "MCP",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Node/npm",
+    "Bun",
+    "Python/pip",
+    "Docker",
+    "Browser",
+    "API key"
+   ],
+   "install_lines": [
+    "npx ecc-universal@2.2.3 setup",
+    "npx ecc-universal@2.2.3 setup",
+    "npx ecc-universal@2.2.3 install --guided",
+    "npx ecc-universal@2.2.3 install --guided \\"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Karpathy Skills",
+   "category": "Engineering",
+   "repo": "multica-ai/andrej-karpathy-skills",
+   "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+   "full_name_api": "multica-ai/andrej-karpathy-skills",
+   "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+   "stars": 234817,
+   "pushed_at": "2026-04-20T10:05:04Z",
+   "license": null,
+   "language": null,
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 6198,
+   "readme_sha256": "daf314efb31894b86d68b67786c820bd8470bb2126e578ba9cd0e3e2667883f8",
+   "platforms": [
+    "Claude Code",
+    "Cursor"
+   ],
+   "deps": [],
+   "install_lines": [
+    "/plugin marketplace add forrestchang/andrej-karpathy-skills",
+    "/plugin install andrej-karpathy-skills@karpathy-skills"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Ponytail",
+   "category": "Engineering",
+   "repo": "DietrichGebert/ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "full_name_api": "DietrichGebert/ponytail",
+   "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "stars": 195925,
+   "pushed_at": "2026-10-29T11:59:31Z",
+   "license": "MIT",
+   "language": "JavaScript",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 14837,
+   "readme_sha256": "9608191c42ef942138857c44b54037fff7606cfda205d7320f4a3c82a7d8d41e",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "OpenCode",
+    "Copilot",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Node/npm",
+    "Browser"
+   ],
+   "install_lines": [
+    "/plugin marketplace add DietrichGebert/ponytail",
+    "/plugin install ponytail@ponytail"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Agent Skills",
+   "category": "Engineering",
+   "repo": "addyosmani/agent-skills",
+   "url": "https://github.com/addyosmani/agent-skills",
+   "full_name_api": "addyosmani/agent-skills",
+   "description": "Production-grade engineering skills for AI coding agents.",
+   "stars": 119472,
+   "pushed_at": "2026-11-18T20:06:38Z",
+   "license": "MIT",
+   "language": "JavaScript",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 26537,
+   "readme_sha256": "fc83ae2792770a3236918ee9ce42acf578411b61597b6918f726c901d3147ad0",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode",
+    "Copilot",
+    "MCP",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Node/npm",
+    "Browser"
+   ],
+   "install_lines": [
+    "npx skills add addyosmani/agent-skills            # install all 26 skills",
+    "npx skills add addyosmani/agent-skills --list     # browse before installing",
+    "npx skills add addyosmani/agent-skills --skill code-review-and-quality   # five-axis review before merge",
+    "npx skills add addyosmani/agent-skills --skill interview-me              # requirements interrogation, one question at a time"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "REA",
+   "category": "Research and understanding",
+   "repo": "morluto/rea",
+   "url": "https://github.com/morluto/rea",
+   "full_name_api": "morluto/rea",
+   "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+   "stars": 472021,
+   "pushed_at": "2026-11-21T10:30:25Z",
+   "license": "MIT",
+   "language": "TypeScript",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 33746,
+   "readme_sha256": "c128de7632f81fb19501f420fd25b6755f69247d1351a7b60f26fd5eccfa08aa",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "MCP"
+   ],
+   "deps": [
+    "Node/npm",
+    "Bun",
+    "Python/pip",
+    "Docker",
+    "Browser"
+   ],
+   "install_lines": [
+    "npx rea-agents setup",
+    "npx -y rea-agents@latest analyze-javascript-application /absolute/path/to/app --json",
+    "npm install --global rea-agents",
+    "npx rea-agents@latest setup"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Graphify",
+   "category": "Research and understanding",
+   "repo": "Graphify-Labs/graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "full_name_api": "Graphify-Labs/graphify",
+   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+   "stars": 151378,
+   "pushed_at": "2026-11-20T22:49:07Z",
+   "license": "Apache-2.0",
+   "language": "Python",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 43102,
+   "readme_sha256": "4b6398089d672018a8b9cadc856a83c28f67b09e5612392e232ef26c3f13d978",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode",
+    "Copilot",
+    "MCP",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Node/npm",
+    "Python/pip",
+    "Docker",
+    "Browser",
+    "API key"
+   ],
+   "install_lines": [
+    "uv tool install graphifyy      # install the CLI (or: pipx install graphifyy)",
+    "brew install python@3.12 uv",
+    "curl -LsSf https://astral.sh/uv/install.sh | sh",
+    "uv tool install graphifyy   # recommended, isolated env (if 'graphify' isn't found after, run: uv tool update-shell)"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "Agent Reach",
+   "category": "Research and understanding",
+   "repo": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "full_name_api": "Panniantong/Agent-Reach",
+   "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
+   "stars": 113659,
+   "pushed_at": "2026-11-08T02:17:48Z",
+   "license": "MIT",
+   "language": "Python",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 14606,
+   "readme_sha256": "a110755fc0e8279fcd299ebdc85973df215d9da1bfb34e9c6afea881225ba2cb",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "MCP",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Python/pip",
+    "Browser"
+   ],
+   "install_lines": []
+  },
+  {
+   "n": 10,
+   "name": "Understand Anything",
+   "category": "Research and understanding",
+   "repo": "Egonex-AI/Understand-Anything",
+   "url": "https://github.com/Egonex-AI/Understand-Anything",
+   "full_name_api": "Egonex-AI/Understand-Anything",
+   "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+   "stars": 93488,
+   "pushed_at": "2026-11-18T08:31:20Z",
+   "license": "MIT",
+   "language": "TypeScript",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 22509,
+   "readme_sha256": "0df07ff4dd191bbc1a50d86daa28f4e190c44aed725ef6d5999634fdfa632952",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode",
+    "Copilot",
+    "MCP"
+   ],
+   "deps": [
+    "Node/npm",
+    "Python/pip",
+    "Browser",
+    "API key"
+   ],
+   "install_lines": [
+    "/plugin marketplace add Egonex-AI/Understand-Anything",
+    "/plugin install understand-anything",
+    "/plugin marketplace add Egonex-AI/Understand-Anything",
+    "/plugin install understand-anything"
+   ]
+  },
+  {
+   "n": 11,
+   "name": "Career Ops",
+   "category": "Research and understanding",
+   "repo": "career-ops-hq/career-ops",
+   "url": "https://github.com/career-ops-hq/career-ops",
+   "full_name_api": "career-ops-hq/career-ops",
+   "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
+   "stars": 84004,
+   "pushed_at": "2026-11-21T10:18:56Z",
+   "license": "MIT",
+   "language": "JavaScript",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 46672,
+   "readme_sha256": "c64d9829647e7ecae5f1855cf0d6a10d31451d7092eb3edb4cbd8cc9a682a06b",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "OpenCode",
+    "Copilot",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Node/npm",
+    "Browser",
+    "API key"
+   ],
+   "install_lines": [
+    "npx @santifer/career-ops init",
+    "npx @santifer/career-ops init",
+    "git clone https://github.com/career-ops-hq/career-ops.git",
+    "npx playwright install chromium   # only needed for PDF generation"
+   ]
+  },
+  {
+   "n": 12,
+   "name": "Last 30 Days",
+   "category": "Research and understanding",
+   "repo": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "full_name_api": "mvanhorn/last30days-skill",
+   "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+   "stars": 71662,
+   "pushed_at": "2026-11-20T05:45:47Z",
+   "license": "MIT",
+   "language": "Python",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 34986,
+   "readme_sha256": "d2c2e51e13b636db6d0c51a24e0112e8ff03b9a9b8db516b4bfe3e4eb375c8dc",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode",
+    "Copilot",
+    "MCP",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Node/npm",
+    "Python/pip",
+    "Docker",
+    "Browser",
+    "API key"
+   ],
+   "install_lines": [
+    "/plugin marketplace add mvanhorn/last30days-skill",
+    "/plugin install last30days",
+    "npx skills add mvanhorn/last30days-skill -g",
+    "/plugin marketplace add mvanhorn/last30days-skill"
+   ]
+  },
+  {
+   "n": 13,
+   "name": "gstack",
+   "category": "Large-project engineering",
+   "repo": "garrytan/gstack",
+   "url": "https://github.com/garrytan/gstack",
+   "full_name_api": "garrytan/gstack",
+   "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
+   "stars": 142241,
+   "pushed_at": "2026-11-21T10:24:15Z",
+   "license": "MIT",
+   "language": "TypeScript",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 43183,
+   "readme_sha256": "dfe6740412a37a619bdca8c0d25209a15bd79cd16cc8b0729539649e64952a53",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode",
+    "Copilot",
+    "MCP"
+   ],
+   "deps": [
+    "Node/npm",
+    "Bun",
+    "Python/pip",
+    "Docker",
+    "Browser",
+    "ffmpeg"
+   ],
+   "install_lines": [
+    "git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/gstack"
+   ]
+  },
+  {
+   "n": 14,
+   "name": "Caveman",
+   "category": "Large-project engineering",
+   "repo": "JuliusBrussee/caveman",
+   "url": "https://github.com/JuliusBrussee/caveman",
+   "full_name_api": "JuliusBrussee/caveman",
+   "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+   "stars": 121864,
+   "pushed_at": "2026-11-20T07:32:16Z",
+   "license": "Apache-2.0",
+   "language": "Go",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 24211,
+   "readme_sha256": "ed034b65087fa3e53424d1674f298b63bc5f7df49ddaffcc9593ee5776d0e627",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Gemini CLI",
+    "OpenCode",
+    "Copilot",
+    "MCP"
+   ],
+   "deps": [
+    "Node/npm",
+    "Python/pip",
+    "Browser",
+    "API key"
+   ],
+   "install_lines": [
+    "npx @caveman-ai/cli@latest",
+    "npx skills add JuliusBrussee/caveman -g",
+    "claude plugin marketplace add JuliusBrussee/caveman && claude plugin install caveman@caveman",
+    "curl -fsSL https://raw.githubusercontent.com/JuliusBrussee/caveman/v4.1.0/install.sh | bash"
+   ]
+  },
+  {
+   "n": 15,
+   "name": "Claude-Mem",
+   "category": "Large-project engineering",
+   "repo": "thedotmack/claude-mem",
+   "url": "https://github.com/thedotmack/claude-mem",
+   "full_name_api": "thedotmack/claude-mem",
+   "description": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+   "stars": 118741,
+   "pushed_at": "2026-11-21T03:04:47Z",
+   "license": "Apache-2.0",
+   "language": "TypeScript",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 25713,
+   "readme_sha256": "89fa61a4d39a8bcc77fc5915d586ef87751aab7ca441313f576e633becbab4ab",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "OpenCode",
+    "Copilot",
+    "MCP"
+   ],
+   "deps": [
+    "Node/npm",
+    "Bun",
+    "Python/pip",
+    "Browser"
+   ],
+   "install_lines": [
+    "npx claude-mem install",
+    "/plugin marketplace add thedotmack/claude-mem",
+    "/plugin install claude-mem",
+    "npx claude-mem install --ide opencode"
+   ]
+  },
+  {
+   "n": 16,
+   "name": "Headroom",
+   "category": "Large-project engineering",
+   "repo": "headroomlabs-ai/headroom",
+   "url": "https://github.com/headroomlabs-ai/headroom",
+   "full_name_api": "headroomlabs-ai/headroom",
+   "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+   "stars": 80234,
+   "pushed_at": "2026-11-20T15:35:42Z",
+   "license": "Apache-2.0",
+   "language": "Python",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 37166,
+   "readme_sha256": "9d9d01971ac36a1052b27cf5c907fcb1bb560672b961045506c87f8fefda5fb9",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "OpenCode",
+    "Copilot",
+    "MCP"
+   ],
+   "deps": [
+    "Node/npm",
+    "Python/pip",
+    "Docker",
+    "API key"
+   ],
+   "install_lines": [
+    "pip install headroom-ai",
+    "uv tool install --python 3.13 \"headroom-ai[all]\"",
+    "uv tool install --python 3.13 \"headroom-ai[all]\"  # CLI in a self-contained env",
+    "pip install \"headroom-ai[all]\"                    # Python \u2014 ships the `headroom` CLI"
+   ]
+  },
+  {
+   "n": 17,
+   "name": "GSD",
+   "category": "Large-project engineering",
+   "repo": "gsd-build/get-shit-done",
+   "url": "https://github.com/gsd-build/get-shit-done",
+   "full_name_api": "gsd-build/get-shit-done",
+   "description": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by T\u00c2CHES.",
+   "stars": 64123,
+   "pushed_at": "2026-05-31T17:46:54Z",
+   "license": "MIT",
+   "language": "JavaScript",
+   "archived": true,
+   "api_error": null,
+   "readme_bytes": 329,
+   "readme_sha256": "6530ef6aad23383980a7c405d32c40e73c798ee4263a883f804aef31548569b6",
+   "platforms": [],
+   "deps": [],
+   "install_lines": []
+  },
+  {
+   "n": 18,
+   "name": "BMAD Method",
+   "category": "Large-project engineering",
+   "repo": "bmad-code-org/BMAD-METHOD",
+   "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+   "full_name_api": "bmad-code-org/BMAD-METHOD",
+   "description": "Breakthrough Method for Agile Ai Driven Development",
+   "stars": 55590,
+   "pushed_at": "2026-11-20T22:02:17Z",
+   "license": "NOASSERTION",
+   "language": "Python",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 8085,
+   "readme_sha256": "4f85fdd77e4e55793e54ce7ad8d6f2b89b37f049d45e7334326d007dd06c496c",
+   "platforms": [],
+   "deps": [
+    "Node/npm",
+    "Python/pip"
+   ],
+   "install_lines": [
+    "npx bmad-method install",
+    "npx skills add bmad-code-org/BMAD-METHOD/skills/core-tools --skill '*'",
+    "npx skills add bmad-code-org/BMAD-METHOD/skills/method --skill '*'"
+   ]
+  },
+  {
+   "n": 19,
+   "name": "UI UX Pro Max",
+   "category": "Design and visualization",
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "full_name_api": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "stars": 152303,
+   "pushed_at": "2026-11-19T01:04:54Z",
+   "license": "MIT",
+   "language": "Python",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 43655,
+   "readme_sha256": "f4da587ae2386f42f22ee07b4407f4f7f39639a541c8a8b42a42fd925339b5a0",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode",
+    "Copilot"
+   ],
+   "deps": [
+    "Node/npm",
+    "Bun",
+    "Python/pip",
+    "Browser",
+    "API key"
+   ],
+   "install_lines": [
+    "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill",
+    "/plugin install ui-ux-pro-max@ui-ux-pro-max-skill",
+    "npm install -g ui-ux-pro-max-cli",
+    "npm install -g ui-ux-pro-max-cli"
+   ]
+  },
+  {
+   "n": 20,
+   "name": "Taste",
+   "category": "Design and visualization",
+   "repo": "Leonxlnx/taste-skill",
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "full_name_api": "Leonxlnx/taste-skill",
+   "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+   "stars": 119513,
+   "pushed_at": "2026-11-08T21:51:50Z",
+   "license": "MIT",
+   "language": "JavaScript",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 19343,
+   "readme_sha256": "f044ee75b88772dc957b9526bde5d5229eccaca8d3caf4a3e6a4aab0c349c237",
+   "platforms": [
+    "Claude Code",
+    "Codex"
+   ],
+   "deps": [
+    "Node/npm",
+    "Browser",
+    "API key",
+    "ffmpeg"
+   ],
+   "install_lines": [
+    "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
+    "/plugin marketplace add Leonxlnx/taste-skill",
+    "/plugin install taste-skill@taste-skill",
+    "npx skills add https://github.com/Leonxlnx/taste-skill-classics --skill \"high-end-visual-design\""
+   ]
+  },
+  {
+   "n": 21,
+   "name": "Archify",
+   "category": "Design and visualization",
+   "repo": "tt-a1i/archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "full_name_api": "tt-a1i/archify",
+   "description": "Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more.",
+   "stars": 98451,
+   "pushed_at": "2026-11-21T10:25:58Z",
+   "license": "Apache-2.0",
+   "language": "JavaScript",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 36655,
+   "readme_sha256": "b27a2b23201ee9a61a0a0220f9fa9d8f271ddeb1daefb9632a83e30d56010827",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "OpenCode",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Node/npm",
+    "Browser",
+    "API key"
+   ],
+   "install_lines": [
+    "npx -y skills@latest add https://archify.si --skill archify --agent cursor --global --copy --yes",
+    "npx skills use tt-a1i/archify@archify --agent codex"
+   ]
+  },
+  {
+   "n": 22,
+   "name": "Impeccable",
+   "category": "Design and visualization",
+   "repo": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "full_name_api": "pbakaus/impeccable",
+   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "stars": 114238,
+   "pushed_at": "2026-11-21T07:54:59Z",
+   "license": "Apache-2.0",
+   "language": "Rust",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 19231,
+   "readme_sha256": "24ae9abcfbf91338ea6ae6b8ba9e3686e097f7638f99acabb7f7fa803a9c0a04",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode",
+    "Copilot",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Node/npm",
+    "Browser",
+    "API key"
+   ],
+   "install_lines": [
+    "npx impeccable install",
+    "npx impeccable detect src/                   # scan a directory",
+    "npx impeccable detect https://example.com    # scan a rendered page (uses your installed Chrome or Edge)",
+    "npx impeccable detect --json .               # machine-readable output"
+   ]
+  },
+  {
+   "n": 23,
+   "name": "PPT Master",
+   "category": "Design and visualization",
+   "repo": "hugohe3/ppt-master",
+   "url": "https://github.com/hugohe3/ppt-master",
+   "full_name_api": "hugohe3/ppt-master",
+   "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. \u00b7 by Hugo He",
+   "stars": 78986,
+   "pushed_at": "2026-11-20T08:41:50Z",
+   "license": "MIT",
+   "language": "Python",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 33670,
+   "readme_sha256": "76eed5fb16c8851026ea54de1d338986869e1943dd7f3cf5d6dbfd21ee2b2e9c",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "Copilot",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Node/npm",
+    "Python/pip",
+    "API key"
+   ],
+   "install_lines": [
+    "brew install python",
+    "brew install pandoc",
+    "git clone https://github.com/hugohe3/ppt-master.git",
+    "pip install -r requirements.txt"
+   ]
+  },
+  {
+   "n": 24,
+   "name": "Diagram Design",
+   "category": "Design and visualization",
+   "repo": "cathrynlavery/diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "full_name_api": "cathrynlavery/diagram-design",
+   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "stars": 69508,
+   "pushed_at": "2026-11-19T00:17:05Z",
+   "license": "MIT",
+   "language": "HTML",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 57481,
+   "readme_sha256": "a7ac4982ed92987862aa0547589deaff4245c1b7ba02825f102261c7cf1db1e3",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode",
+    "Copilot",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Node/npm",
+    "Python/pip",
+    "Docker",
+    "Browser"
+   ],
+   "install_lines": [
+    "npx skills add cathrynlavery/diagram-design",
+    "/plugin marketplace add cathrynlavery/diagram-design",
+    "/plugin install diagram-design@diagram-design",
+    "npx skills add cathrynlavery/diagram-design"
+   ]
+  },
+  {
+   "n": 25,
+   "name": "Anthropic Skills",
+   "category": "Other",
+   "repo": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "full_name_api": "anthropics/skills",
+   "description": "Public repository for Agent Skills",
+   "stars": 198227,
+   "pushed_at": "2026-11-16T14:22:50Z",
+   "license": null,
+   "language": "Python",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 5547,
+   "readme_sha256": "1fca448ca17ccf901bd068c661209b15300bc5be3f039ba1a616c3a13a374ccb",
+   "platforms": [
+    "Claude Code",
+    "MCP",
+    "Agent Skills spec"
+   ],
+   "deps": [],
+   "install_lines": [
+    "/plugin marketplace add anthropics/skills",
+    "/plugin install document-skills@anthropic-agent-skills",
+    "/plugin install example-skills@anthropic-agent-skills"
+   ]
+  },
+  {
+   "n": 26,
+   "name": "OpenMontage",
+   "category": "Other",
+   "repo": "OpenMontageInc/OpenMontage",
+   "url": "https://github.com/OpenMontageInc/OpenMontage",
+   "full_name_api": "OpenMontageInc/OpenMontage",
+   "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
+   "stars": 82021,
+   "pushed_at": "2026-11-16T06:55:27Z",
+   "license": "AGPL-3.0",
+   "language": "Python",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 44272,
+   "readme_sha256": "ab48b4d8899a3fd99f8ffb210171cc360c24399f7a201bba1481546aec423882",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Copilot"
+   ],
+   "deps": [
+    "Node/npm",
+    "Python/pip",
+    "API key",
+    "ffmpeg"
+   ],
+   "install_lines": [
+    "git clone https://github.com/calesthio/OpenMontage.git"
+   ]
+  },
+  {
+   "n": 27,
+   "name": "HyperFrames",
+   "category": "Other",
+   "repo": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "full_name_api": "heygen-com/hyperframes",
+   "description": "AI video you can actually edit. HyperFrames is a free, open-source AI video editor. Describe any video and get a real project you can change down to the frame.",
+   "stars": 87623,
+   "pushed_at": "2026-11-21T10:34:44Z",
+   "license": "Apache-2.0",
+   "language": "TypeScript",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 27198,
+   "readme_sha256": "409fc0b760fe1343935e4e50bb79aa0f36e244c9024bfad67d6506d657daeb82",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode",
+    "Copilot",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Node/npm",
+    "Bun",
+    "Docker",
+    "Browser",
+    "ffmpeg"
+   ],
+   "install_lines": [
+    "claude plugin marketplace add heygen-com/hyperframes",
+    "claude plugin install hyperframes@hyperframes",
+    "npx skills add heygen-com/hyperframes",
+    "npx hyperframes init my-video"
+   ]
+  },
+  {
+   "n": 28,
+   "name": "Humanizer",
+   "category": "Other",
+   "repo": "blader/humanizer",
+   "url": "https://github.com/blader/humanizer",
+   "full_name_api": "blader/humanizer",
+   "description": "Agent skill that removes signs of AI-generated writing from text",
+   "stars": 71799,
+   "pushed_at": "2026-11-19T18:53:14Z",
+   "license": "MIT",
+   "language": "Python",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 13801,
+   "readme_sha256": "21b8a7319c3b3180c410361a852a54aef641d630b962fe29807e6e98e1b27707",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Gemini CLI",
+    "Copilot",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Node/npm"
+   ],
+   "install_lines": [
+    "/plugin marketplace add blader/humanizer",
+    "/plugin install humanizer@humanizer",
+    "npx skills add blader/humanizer --global --agent codex",
+    "npx skills add blader/humanizer --global --agent '*'"
+   ]
+  },
+  {
+   "n": 29,
+   "name": "I Have ADHD",
+   "category": "Other",
+   "repo": "ayghri/i-have-adhd",
+   "url": "https://github.com/ayghri/i-have-adhd",
+   "full_name_api": "ayghri/i-have-adhd",
+   "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+   "stars": 61846,
+   "pushed_at": "2026-10-19T19:46:23Z",
+   "license": "MIT",
+   "language": "Python",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 3995,
+   "readme_sha256": "e9a043ffdcf59bc85a618d4be8ca20b2e89eca71b91408e8a51d14efe4d0225c",
+   "platforms": [
+    "Claude Code",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Node/npm"
+   ],
+   "install_lines": [
+    "claude plugin uninstall i-have-adhd            # drop the upstream copy first:",
+    "claude plugin marketplace remove i-have-adhd   # fork and upstream share both names",
+    "claude plugin marketplace add <your-username>/i-have-adhd",
+    "claude plugin install i-have-adhd@i-have-adhd"
+   ]
+  },
+  {
+   "n": 30,
+   "name": "Marketing Skills",
+   "category": "Other",
+   "repo": "coreyhaines31/marketingskills",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "full_name_api": "coreyhaines31/marketingskills",
+   "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+   "stars": 61795,
+   "pushed_at": "2026-11-20T02:15:08Z",
+   "license": "MIT",
+   "language": "JavaScript",
+   "archived": false,
+   "api_error": null,
+   "readme_bytes": 27071,
+   "readme_sha256": "fa035df272c0c66f8c9fab4382cb75c97e0933e6b1a1545e0c54a2a26c07faa9",
+   "platforms": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Copilot",
+    "MCP",
+    "Agent Skills spec"
+   ],
+   "deps": [
+    "Node/npm",
+    "Browser"
+   ],
+   "install_lines": [
+    "npx skills add coreyhaines31/marketingskills",
+    "npx skills add coreyhaines31/marketingskills --skill cro copywriting",
+    "npx skills add coreyhaines31/marketingskills --list",
+    "/plugin marketplace add coreyhaines31/marketingskills"
+   ]
+  }
+ ]
+}

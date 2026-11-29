@@ -1,0 +1,14 @@
+{
+  "id": "M4-mysql-dpipe-is-string-concat",
+  "kind": "literal-constant",
+  "symbol": "MySQL.DPIPE_IS_STRING_CONCAT",
+  "file": "sqlglot/dialects/mysql.py",
+  "rationale": "Class-level bool constant; changes || operator semantics for MySQL.",
+  "pinned_commit": "eb11aec4be8cb2122afe713a4816662c3f0fb2fa",
+  "worktree": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v29-independent-mutation-audit/worktrees/M4-mysql-dpipe-is-string-concat",
+  "patch_path": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v29-independent-mutation-audit/evidence/M4-mysql-dpipe-is-string-concat/mutation.patch",
+  "patch_sha256": "a13bb2eb6c2c1da938c01b3a8a12c59f3bb078f5ad6a896d00b8959b953f9aa3",
+  "git_status": [
+    " M sqlglot/dialects/mysql.py"
+  ]
+}

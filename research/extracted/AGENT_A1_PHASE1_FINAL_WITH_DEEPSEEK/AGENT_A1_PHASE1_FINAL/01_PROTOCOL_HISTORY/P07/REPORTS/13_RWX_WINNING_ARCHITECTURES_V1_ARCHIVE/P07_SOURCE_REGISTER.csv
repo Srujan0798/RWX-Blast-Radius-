@@ -1,0 +1,9 @@
+Source,URL,Source type,Access date,Use in P07,Status / limitation
+Official RWX SCORING.md,https://www.joinbuilders.org/buildathon/tracks/blast-radius/files/SCORING.md?inline=1,Official scoring specification,2026-11-21,"Exact score equation, validation, integer ms, miss, CPU, 3-run median",Opened directly; authoritative
+NameRTS paper,https://arxiv.org/abs/2605.25356,Original research paper / ISSTA 2026 accepted preprint,2026-11-21,Python-specific bipartite name-element RTS; evaluation and caveats,Full arXiv HTML inspected; not reproduced
+NameRTS full text,https://arxiv.org/html/2605.25356v1,Original paper HTML,2026-11-21,"Graph semantics, accessed-name metadata, pruning and threats",Sections and algorithms inspected
+Rothermel & Harrold 1997,https://www.cs.purdue.edu/homes/xyzhang/spring07/Papers/p173-rothermel.pdf,Foundational research paper,2026-11-21,Safe RTS and proof assumptions,Search result / PDF-index text; not downloaded for reproduction
+Yoo & Harman survey,https://doi.org/10.1002/stvr.430,Peer-reviewed survey,2026-11-21,"Distinguish minimization, selection and prioritization",Publisher abstract/summary inspected
+PyCG paper,https://arxiv.org/abs/2103.00587,ICSE 2021 research paper,2026-11-21,Static Python call-graph abilities and recall limitation,Abstract and publication metadata inspected
+Ekstazi paper record,https://doi.org/10.1145/2771783.2771784,ISSTA 2015 research paper,2026-11-21,Dynamic file dependency RTS principles,Publisher/author abstract inspected; Java/JUnit context
+P05 research dossier,../11_RWX_RESEARCH_AND_ALGORITHM_INTELLIGENCE/,Prior cumulative research notes,2026-11-21,Existing NameRTS/RTS analysis and experiment discipline,"Read locally; inherited, not new external source"

@@ -1,0 +1,27 @@
+requirement_id,engineering_requirement,useful_capability,resource_or_tool,responsible_agent,expected_benefit,verification_method
+REQ-A,Repository Understanding,Python AST parsing,Python ast module,A4 (Graph Engineer),Extract module/function/symbol relationships from sqlglot source,Parse all Python files and extract imports class/function definitions
+REQ-A,Repository Understanding,Import resolution,Python importlib + ast analysis,A4 (Graph Engineer),Build accurate import dependency graph,Compare extracted imports to actual module structure
+REQ-A,Repository Understanding,Codebase indexing,Custom file traversal + AST parsing,A4 (Graph Engineer),Comprehensive source file inventory,Verify all source files are indexed
+REQ-B,Static Analysis,AST parsing,Python ast module,A4 (Graph Engineer),Extract function/class definitions and call relationships,Validate against known code patterns in sqlglot
+REQ-B,Static Analysis,Import dependency extraction,Custom parser using ast + regex,A4 (Graph Engineer),Build import graph for all modules,Verify graph covers all source modules
+REQ-B,Static Analysis,Call relationship extraction,AST walk to find Call nodes,A4 (Graph Engineer),Build call graph for function-level analysis,Measure call resolution accuracy on sample functions
+REQ-C,Baseline Coverage Analysis,pytest + pytest-cov,Build-time pip install,A4 (Graph Engineer),Record per-test line coverage for sqlglot source,Verify coverage data includes all source files
+REQ-C,Baseline Coverage Analysis,Coverage.py dynamic contexts,coverage.py 5.0+ context feature,A4 (Graph Engineer),Map each source line to tests that execute it,Validate line-to-test mappings on sample lines
+REQ-C,Baseline Coverage Analysis,Coverage data processing,Custom Python script,A4 (Graph Engineer),Convert coverage database to compact JSON map,Verify JSON map loads correctly and covers all lines
+REQ-D,Impact Analysis,Reverse import traversal,Python set operations + BFS,A6 (Algorithm Engineer),Find all tests transitively importing changed modules,Test on sample commits: compare selected tests to actual failures
+REQ-D,Impact Analysis,Coverage map lookup,Dictionary lookup in coverage_map.json,A6 (Algorithm Engineer),Find all tests executing changed source lines,Test on sample commits: measure recall
+REQ-D,Impact Analysis,Reverse call traversal,Graph traversal on call_graph.json,A6 (Algorithm Engineer),Find all tests calling changed functions,Test on sample commits: measure recall
+REQ-D,Impact Analysis,Fixture dependency lookup,Dictionary lookup in fixture_map.json,A6 (Algorithm Engineer),Find all tests using changed fixtures,Test on sample commits: measure recall
+REQ-D,Impact Analysis,Risk stratification,Hand-crafted heuristics based on commit features,A6 (Algorithm Engineer),Conservative over-selection for high-risk commits,Measure miss rate vs over-selection tradeoff on sample set
+REQ-E,Test Selection,Map union operation,Python set union,A6 (Algorithm Engineer),Combine all analysis layers for maximum recall,Verify union covers all failing tests on sample commits
+REQ-E,Test Selection,Duplicate elimination,Python set deduplication,A6 (Algorithm Engineer),Ensure no duplicate test numbers in selection,Validate output against rule 7 (no repeated tests)
+REQ-E,Test Selection,Test number validation,Set intersection with valid test numbers,A6 (Algorithm Engineer),Ensure all selected tests exist in tests.json,Validate output against rule 6 (known test numbers)
+REQ-F,Test Worker Allocation,Greedy bin-packing,Python heapq + list operations,A6 (Algorithm Engineer),Minimize busiest worker load for selected tests,Compare greedy vs optimal (for small cases) vs fixed worker counts
+REQ-F,Test Worker Allocation,Dynamic worker count selection,Iterative cost calculation (1-8 workers),A6 (Algorithm Engineer),Select optimal worker count per commit,Measure cost improvement over fixed worker count
+REQ-F,Test Worker Allocation,Test duration sorting,Python sort with key,A6 (Algorithm Engineer),Improve bin-packing by processing longest tests first,Compare sorted vs unsorted greedy packing
+REQ-G,Performance and Reliability,Efficient data structures,Python dict + set (hash tables),A6 (Algorithm Engineer),O(1) lookups for map queries and test operations,Profile selector CPU usage
+REQ-G,Performance and Reliability,JSON loading optimization,Standard json module (or orjson),A6 (Algorithm Engineer),Fast map loading at runtime,Measure load time for all map files
+REQ-G,Performance and Reliability,Memory-efficient map storage,Compact JSON with integer keys/values,A4 (Graph Engineer),Fit maps in memory and repo size limit,Verify repo size < 20 MB and runtime memory < 1 GB
+REQ-G,Performance and Reliability,Output atomicity,In-memory construction + validation before print,A6 (Algorithm Engineer),Prevent partial invalid output,Test with malformed inputs and edge cases
+REQ-G,Performance and Reliability,Docker cross-platform build,Docker Desktop --platform linux/amd64,A3 (Systems Engineer),Ensure competition compatibility,Build and run on local machine with competition constraints
+REQ-G,Performance and Reliability,Build-time precomputation automation,build.sh + build_maps.py,A3 (Systems Engineer),Generate all maps within 10-minute build limit,Measure build time and verify completion

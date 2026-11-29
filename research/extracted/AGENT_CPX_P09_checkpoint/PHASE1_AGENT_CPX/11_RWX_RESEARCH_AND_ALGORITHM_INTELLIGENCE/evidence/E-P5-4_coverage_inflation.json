@@ -1,0 +1,23 @@
+{
+  "coverage_version": "7.17.4",
+  "contexts_total": 1616,
+  "test_contexts": 1615,
+  "empty_contexts": 1,
+  "source_files": 184,
+  "covered_source_lines": 53579,
+  "lines_only_in_empty_context(import_time)": 15359,
+  "fraction_only_in_empty_context": 0.2867,
+  "tests_per_covered_line": {
+    "mean": 46.61,
+    "median": 1,
+    "p90": 59,
+    "max": 1583
+  },
+  "lines_covered_by_gt_50pct_tests": 1037,
+  "lines_covered_by_gt_90pct_tests": 373,
+  "files_touched_by_gt_50pct_tests": 9,
+  "files_touched_by_gt_90pct_tests": 7,
+  "file_level_mean_tests_per_file": 140.7,
+  "mean_selected_fraction_if_one_covered_line_changes": 0.0289,
+  "mean_selected_fraction_if_one_covered_file_changes_file_level": 0.0943
+}

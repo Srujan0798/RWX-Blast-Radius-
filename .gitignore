@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+output*.jsonl
+*.log
+.DS_Store
+
+# Nested upstream clones (sqlglot @ eb11aec4b) — recoverable via
+# experiments/WORKTREE_MANIFEST.md; also present in the full-backup release asset.
+**/worktrees/*/.git/
+
+# Files above GitHub's 100 MB per-file limit. Preserved in the
+# backup-full-2026-11-29 GitHub release asset (RWX-Blast-Radius-FULL-BACKUP.tar.zst)
+# and in BACKUP/RESTORE.md restore instructions.
+experiments/candidates/v21-observation-certificate/evidence/observations.json
+experiments/candidates/v21-observation-certificate/evidence/observations_v1.json
+research/archives/BUILDATHON_ALL_FILES_MASTER.zip

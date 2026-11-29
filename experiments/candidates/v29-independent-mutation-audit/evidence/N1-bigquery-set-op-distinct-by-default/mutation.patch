@@ -1,0 +1,13 @@
+diff --git a/sqlglot/dialects/bigquery.py b/sqlglot/dialects/bigquery.py
+index b9f00ee18..ef8f24be1 100644
+--- a/sqlglot/dialects/bigquery.py
++++ b/sqlglot/dialects/bigquery.py
+@@ -114,7 +114,7 @@ class BigQuery(Dialect):
+     }
+ 
+     # All set operations require either a DISTINCT or ALL specifier
+-    SET_OP_DISTINCT_BY_DEFAULT = dict.fromkeys((exp.Except, exp.Intersect, exp.Union), None)
++    SET_OP_DISTINCT_BY_DEFAULT = dict.fromkeys((exp.Except, exp.Intersect, exp.Union), True)
+ 
+     # https://cloud.google.com/bigquery/docs/reference/standard-sql/navigation_functions#percentile_cont
+     COERCES_TO = {

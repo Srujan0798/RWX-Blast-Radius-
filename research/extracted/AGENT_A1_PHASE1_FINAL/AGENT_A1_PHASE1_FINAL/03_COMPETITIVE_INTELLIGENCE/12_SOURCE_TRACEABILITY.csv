@@ -1,0 +1,6 @@
+finding_id,claim_summary,source_id,evidence_class
+CI-01,141 teams on Blast Radius board at 11:40 IST; 139 beat 1614.1 s baseline,SRC-02,VERIFIED
+CI-02,"Top 5 at 15:02 IST: 1212 (136.1 s), fortnite pirate token (138.1 s), ND (146.3 s)",SRC-05,VERIFIED
+CI-03,"89/141 teams under 300 s; median 245.2 s, Q1 198.4 s, Q3 485.2 s",SRC-02,VERIFIED
+CI-04,No public competitor GitHub repos found in web search,SRC-15,UNKNOWN
+CI-05,Optimal worker count k* scales as sqrt(T/2) under 2s/worker penalty,SRC-02,INFERRED

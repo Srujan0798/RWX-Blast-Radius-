@@ -1,0 +1,31 @@
+flowchart TB
+subgraph DEV[Development-time only]
+LLM[Model council]
+AG[Agent hierarchy]
+SK[Skills and MCP]
+RS[Research]
+H[Harness and CI]
+MEM[Git/SQLite/JSONL state]
+TASK[Task DAG and observability]
+end
+subgraph PRODUCT[Submitted offline RWX image]
+INPUT[Patch + tests.json]
+MAPS[Approved baseline maps]
+PARSE[Diff parser]
+SEL[Deterministic selector]
+SCH[Virtual worker scheduler]
+VAL[Output validator]
+OUT[JSON lines]
+end
+LLM --> AG
+AG --> H
+SK --> H
+RS --> AG
+MEM --> TASK
+TASK --> H
+MAPS --> SEL
+INPUT --> PARSE
+PARSE --> SEL
+SEL --> SCH
+SCH --> VAL
+VAL --> OUT

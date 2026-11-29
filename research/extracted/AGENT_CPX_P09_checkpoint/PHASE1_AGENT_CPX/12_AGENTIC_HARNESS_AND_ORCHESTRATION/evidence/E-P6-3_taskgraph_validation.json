@@ -1,0 +1,222 @@
+{
+ "experiment": "E-P6-3",
+ "utc": "2026-11-21T12:48:14Z",
+ "positive": {
+  "exit": 0,
+  "wall_ms_incl_interpreter": 36.0,
+  "deterministic": true,
+  "output_sha256": "c70f0312d4c25d79",
+  "result": {
+   "graph_sha256": "aabb7b81edfb3215a115f8eb17df6d22b952dbdd74450d8ea70e678f69813e54",
+   "n_tasks": 20,
+   "active_skills": [
+    "S01",
+    "S08"
+   ],
+   "errors": [],
+   "optional_excluded_from_cpm": [
+    "N11"
+   ],
+   "latest_start_of_phase2_utc": "2026-11-21T19:15Z",
+   "latest_finish_utc": {
+    "T0": "Sat 19:45Z",
+    "N0": "Sat 20:30Z",
+    "N1": "Sat 21:00Z",
+    "N13": "Sun 04:30Z",
+    "N2": "Sat 21:30Z",
+    "N14": "Sun 05:00Z",
+    "N15": "Sun 00:00Z",
+    "N3": "Sun 00:00Z",
+    "N4": "Sun 00:00Z",
+    "N5": "Sun 03:00Z",
+    "N6": "Sun 03:00Z",
+    "N7": "Sun 03:00Z",
+    "N8": "Sun 04:30Z",
+    "G1": "Sun 05:00Z",
+    "N10": "Sun 08:00Z",
+    "N9": "Sun 08:00Z",
+    "G2": "Sun 08:30Z",
+    "N12": "Sun 09:30Z",
+    "G3": "Sun 10:00Z"
+   },
+   "topological_order": [
+    "T0",
+    "N0",
+    "N1",
+    "N13",
+    "N2",
+    "N14",
+    "N15",
+    "N3",
+    "N4",
+    "N5",
+    "N6",
+    "N7",
+    "N8",
+    "G1",
+    "N10",
+    "N9",
+    "G2",
+    "N11",
+    "N12",
+    "G3"
+   ],
+   "critical_path": [
+    "T0",
+    "N0",
+    "N1",
+    "N2",
+    "N3",
+    "N6",
+    "N8",
+    "G1",
+    "N9",
+    "G2",
+    "N12",
+    "G3"
+   ],
+   "critical_path_h": 14.75,
+   "slack_h": {
+    "N13": 6.75,
+    "N14": 7.0,
+    "N15": 1.5,
+    "N4": 1.25,
+    "N5": 2.0,
+    "N7": 4.5,
+    "N10": 2.5
+   },
+   "total_work_h": 23.75,
+   "makespan_by_cap": {
+    "1": {
+     "makespan_h": 23.75,
+     "peak_parallel": 1
+    },
+    "2": {
+     "makespan_h": 17.0,
+     "peak_parallel": 2
+    },
+    "3": {
+     "makespan_h": 16.0,
+     "peak_parallel": 3
+    },
+    "4": {
+     "makespan_h": 16.0,
+     "peak_parallel": 4
+    },
+    "5": {
+     "makespan_h": 16.0,
+     "peak_parallel": 5
+    },
+    "6": {
+     "makespan_h": 16.0,
+     "peak_parallel": 5
+    },
+    "7": {
+     "makespan_h": 16.0,
+     "peak_parallel": 5
+    }
+   }
+  }
+ },
+ "seeded_faults": {
+  "F3_cycle": {
+   "exit": 1,
+   "detected": true,
+   "errors": [
+    "F3 cycle among ['G1', 'G2', 'G3', 'N10', 'N11', 'N12', 'N14', 'N15', 'N2', 'N3', 'N4', 'N5', 'N6', 'N7', 'N8', 'N9']"
+   ]
+  },
+  "F6_overlap": {
+   "exit": 1,
+   "detected": true,
+   "errors": [
+    "F6 N15/N8: shared output selector/io.py ~ selector/",
+    "F6 N6/N8: shared output selector/decide.py ~ selector/",
+    "F6 N7/N8: shared output selector/pack.py ~ selector/"
+   ]
+  },
+  "F7_self_review": {
+   "exit": 1,
+   "detected": true,
+   "errors": [
+    "F7 N6: reviewer == owner"
+   ]
+  },
+  "F5_inactive_skill": {
+   "exit": 1,
+   "detected": true,
+   "errors": [
+    "F5 N3: skill S03 not ACTIVE in registry"
+   ]
+  },
+  "F8_retry": {
+   "exit": 1,
+   "detected": true,
+   "errors": [
+    "F8 N5: retry out of 0..3"
+   ]
+  },
+  "F1_missing_field": {
+   "exit": 1,
+   "detected": true,
+   "errors": [
+    "F1 N7: missing ['acceptance']",
+    "F7 N7: no acceptance test"
+   ]
+  }
+ },
+ "event_log_replay": {
+  "exit": 1,
+  "violations": [
+   "line 12: N1 todo->done illegal"
+  ],
+  "expected": 1
+ },
+ "what_if_N4_to_A5": {
+  "validator_errors": [],
+  "makespan_by_cap": {
+   "1": [
+    23.75,
+    1
+   ],
+   "2": [
+    15.75,
+    2
+   ],
+   "3": [
+    14.75,
+    3
+   ],
+   "4": [
+    14.75,
+    4
+   ],
+   "7": [
+    14.75,
+    5
+   ]
+  },
+  "baseline_makespan_by_cap": {
+   "1": [
+    23.75,
+    1
+   ],
+   "2": [
+    17.0,
+    2
+   ],
+   "3": [
+    16.0,
+    3
+   ],
+   "4": [
+    16.0,
+    4
+   ],
+   "7": [
+    16.0,
+    5
+   ]
+  }
+ }
+}

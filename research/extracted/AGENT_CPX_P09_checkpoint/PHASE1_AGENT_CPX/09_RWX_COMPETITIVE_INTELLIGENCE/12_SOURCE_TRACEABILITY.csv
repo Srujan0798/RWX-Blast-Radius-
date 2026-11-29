@@ -1,0 +1,38 @@
+record_type,id,title_or_claim,url_or_files,category_or_source_ids,format_or_evidence_class,retrieved_utc_or_reproduce,evidence_class,notes
+source,S-023,"RWX Blast Radius track page, rendered DOM (all rows)",https://www.joinbuilders.org/buildathon/tracks/blast-radius,official,web page (browser DOM),2026-11-21T10:16:24Z,VERIFIED,snapshots/board_rendered_20261121T101624Z.json; 229 rows
+source,S-024,Track page embedded track JSON (top 50 + metadata),https://www.joinbuilders.org/buildathon/tracks/blast-radius,official,embedded JSON,2026-11-21T10:14:24Z / 10:20:27Z,VERIFIED,snapshots/tracks_json_*.json via tools/extract_board.py
+source,S-025,Status page (P03 snapshots),https://www.joinbuilders.org/buildathon/status,official,web page,2026-11-21T10:14:24Z / 10:20:27Z,VERIFIED,"snapshots/status_*.html, status_series_*.csv"
+source,S-026,Leaderboard page incl. public chat,https://www.joinbuilders.org/buildathon/leaderboard,official (chat = participant statements),web page,2026-11-21T10:14:24Z,VERIFIED (board) / PUBLICLY DOCUMENTED (chat),snapshots/leaderboard_20261121T101424Z.html
+source,S-027,Homepage submission rules (P03 re-read),https://www.joinbuilders.org/buildathon,official,web page,2026-11-21T~10:14Z,VERIFIED,one entry in flight; rejected counts; best stays; pick final
+source,S-028,GitHub repository search API (unauthenticated),https://api.github.com/search/repositories,public index,JSON API,2026-11-21T10:19:24Z,VERIFIED (search result),public_repos/catalog.json via tools/repo_catalog.py
+source,S-029,Competitor README files (95 > 200 B),https://github.com (see public_repos/repo_register.csv),public competitor docs,markdown,2026-11-21T10:19:44Z,PUBLICLY DOCUMENTED,hashes in readme_classification.json; no text or code copied
+source,S-030,Search-engine cache of leaderboard (77 teams),https://www.joinbuilders.org/buildathon/leaderboard (cached snippet),third-party cache,snippet,undated,LOW confidence,historical state only
+source,S-031,NecritsSoup README,https://github.com/NecritsSoup/blast-radius-buildathon-2026,public competitor docs,markdown,2026-11-21T10:19:44Z,PUBLICLY DOCUMENTED; board value CROSS-VERIFIED,225.4 s board
+source,S-032,Hermes-25 README,https://github.com/Hermes-25/builders-blast-radius,public competitor docs,markdown,2026-11-21T~10:22Z,PUBLICLY DOCUMENTED,score-time dynamic verification
+source,S-033,sandeepan-bora README,https://github.com/sandeepan-bora/rwx-blast-radius-solution,public competitor docs,markdown,2026-11-21T~10:24Z,PUBLICLY DOCUMENTED,139.7 sample to 1620.7 practice
+source,S-034,yuji128 README,https://github.com/yuji128/RWX-Blast_Radius,public competitor docs,markdown,2026-11-21T~10:22Z,PUBLICLY DOCUMENTED,soundness rules; read-site narrowing
+source,S-035,buidangnguyen05 README,https://github.com/buidangnguyen05/builders-buildathon-blast-radius,public competitor docs,markdown,2026-11-21T~10:24Z,PUBLICLY DOCUMENTED,rank 19 of 91; best 168.9 then
+source,S-036,shobhit1kapoor README (quotes official README text),https://github.com/shobhit1kapoor/blast-radius-impact-selector,public competitor docs,markdown,2026-11-21T~10:22Z,PUBLICLY DOCUMENTED (quote matches P02 reading of S-004),running tests while deciding is allowed
+source,S-037,13-pieces-teen README,https://github.com/13-pieces-teen/rwx-blast-radius,public competitor docs,markdown,2026-11-21T~10:24Z,PUBLICLY DOCUMENTED,"471.7 s, one miss"
+source,S-038,kundansai-138 README,https://github.com/kundansai-138/ec63ea9762c1f05a5815fe38c2b79b39,public competitor docs,markdown,2026-11-21T~10:24Z,PUBLICLY DOCUMENTED,"328.4 s, 0 misses"
+source,S-039,sophiayuanproj README,https://github.com/sophiayuanproj/RWX---Blast-Radius,public competitor docs,markdown,2026-11-21T~10:22Z,PUBLICLY DOCUMENTED,mutation harness 70 mutants
+claim,C-01,228 teams on the Blast Radius board at 10:16:24; 230 at 10:20:27,01,S-023;S-024,VERIFIED,board_rendered json; tracks_json,,
+claim,C-02,Server HTML holds top 50 only; full rows render client-side,01,S-023;S-024,VERIFIED,tools/parse_rows.py (51 rows) vs DOM (229),,
+claim,C-03,Page order is not ranking; displayed ranks unique and monotone; 13 diffs within ties,01,S-023,VERIFIED,tools/score_stats.py,,
+claim,C-04,Top 10 scores and best-score times,01,S-023;S-024;S-026,VERIFIED / CROSS-VERIFIED (top 5 on two pages),02_COMPLETE_SCORE_REGISTER.csv,,
+claim,C-05,"Mean 435.7, median 224.4, sd 522.9, Q1 187.1, Q3 484.2",03,S-023,VERIFIED computation,tools/score_stats.py,,
+claim,C-06,"220 below, 2 equal, 6 above baseline",03,S-023,VERIFIED,tools/score_stats.py,,
+claim,C-07,Practice ≈40 commits,04;08,S-003;S-004;S-024,ESTIMATE,1614.1/40.349 (P02),,
+claim,C-08,Sample oracle 94.351 s,04;08,S-004,VERIFIED computation (P02),08_RWX_OFFICIAL_INTELLIGENCE/tools/oracle_check.py,,
+claim,C-09,"RWX status counters (74–76 scored/h, 3 rejected/h, p50 ≈53 s, p95 ≈270 s, 8 workers)",05,S-025,VERIFIED,tools/parse_status.py,,
+claim,C-10,"Submission rules (one in flight, rejected counts, best stays, pick final)",05;08,S-027,VERIFIED,homepage,,
+claim,C-11,117 public repos self-describe as entries,06,S-028,VERIFIED (search result),tools/repo_catalog.py,,
+claim,C-12,No repo linked to the top 5,06,S-028;S-023,UNKNOWN (absence of evidence),repo_register.csv,,
+claim,C-13,"Approach prevalence C 87 %, L 96 %, B 80 %",06;07,S-029,PUBLICLY DOCUMENTED (keyword signal),tools/readme_classify.py,,
+claim,C-14,Sample-clean entries missed on practice (139.7 to 1620.7),06;11,S-033;S-037,PUBLICLY DOCUMENTED,READMEs,,
+claim,C-15,Board score < 300 s implies zero misses; 146 teams,06;08;11,S-003;S-023,VERIFIED arithmetic,register,,
+claim,C-16,"Running tests while deciding is allowed, paid in CPU",06;10;11,S-004;S-036,VERIFIED (P02) / PUBLICLY DOCUMENTED quote,,,
+claim,C-17,"Tie and final rules (1 s band, top ≥5 rescored 5 runs, middle replaces)",08;09,S-002;S-024,VERIFIED,embedded tie_rule,,
+claim,C-18,NecritsSoup 225.4 on board equals README claim,06,S-031;S-023,CROSS-VERIFIED,,,
+claim,C-19,Leader's approach and first-place probability,00;11,—,UNKNOWN (not estimated),,,
+claim,C-20,Final ≈60 commits; final projections,08;09,S-004,ESTIMATE,×1.5,,

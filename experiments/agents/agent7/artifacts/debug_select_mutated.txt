@@ -1,0 +1,11 @@
+source now mutated; git diff lines: 13
+commit M01
+parse_status ok
+parse_errors []
+parse_warnings []
+changed_paths {'sqlglot/dialects/postgres.py'}
+analysis_status change_analysis_uncertainty
+fallback_level FallbackLevel.FULL
+uncertainty_level UncertaintyLevel.U3_STRUCTURAL
+selected_count 1620
+total_tests 1620

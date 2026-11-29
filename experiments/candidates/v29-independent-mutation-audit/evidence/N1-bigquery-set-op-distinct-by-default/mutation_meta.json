@@ -1,0 +1,14 @@
+{
+  "id": "N1-bigquery-set-op-distinct-by-default",
+  "kind": "non-literal-call",
+  "symbol": "BigQuery.SET_OP_DISTINCT_BY_DEFAULT",
+  "file": "sqlglot/dialects/bigquery.py",
+  "rationale": "Class-level dict built with a call (dict.fromkeys); gate must NOT fire. Changes default DISTINCT emission for BigQuery set ops.",
+  "pinned_commit": "eb11aec4be8cb2122afe713a4816662c3f0fb2fa",
+  "worktree": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v29-independent-mutation-audit/worktrees/N1-bigquery-set-op-distinct-by-default",
+  "patch_path": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v29-independent-mutation-audit/evidence/N1-bigquery-set-op-distinct-by-default/mutation.patch",
+  "patch_sha256": "c50d31bb3fc07a16e7e280a5a720035205debe534500b68d2354cb2e5ee94e97",
+  "git_status": [
+    " M sqlglot/dialects/bigquery.py"
+  ]
+}

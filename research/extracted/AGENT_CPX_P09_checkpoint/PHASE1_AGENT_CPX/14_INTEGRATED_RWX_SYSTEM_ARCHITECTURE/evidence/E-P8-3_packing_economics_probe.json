@@ -1,0 +1,24 @@
+{
+ "tests": 1620,
+ "zero_ms_tests": 94,
+ "sum_ms": 103047,
+ "max_ms": 28817,
+ "run_all_cost_ms_best_k": 36817,
+ "run_all_best_k": 4,
+ "subset_trials": 2000,
+ "lpt_superset_anomalies(cost(S)>cost(ALL))": 0,
+ "widening_premium_ms_quantiles": {
+  "0.05": 4000,
+  "0.25": 28060,
+  "0.5": 34214,
+  "0.75": 34781,
+  "0.95": 34815
+ },
+ "break_even_miss_probability_at_median_premium": 0.114,
+ "slack_ms_quantiles": {
+  "0.05": 0,
+  "0.5": 0,
+  "0.95": 14178
+ },
+ "note": "Random subsets are NOT a model of real candidate sets; (c)/(d) only show the arithmetic range."
+}

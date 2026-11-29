@@ -1,0 +1,125 @@
+{
+  "tests": 1620,
+  "skipped": 1,
+  "T_s": 103.047,
+  "p_max_s": 28.817,
+  "top5_s": [
+    28.817,
+    21.454,
+    6.686,
+    3.863,
+    3.537
+  ],
+  "run_all_profile": [
+    {
+      "k": 1,
+      "lpt_makespan": 103.047,
+      "lpt_cost": 105.047,
+      "lower_bound_cost": 105.047,
+      "graham_ratio_bound": 1.0
+    },
+    {
+      "k": 2,
+      "lpt_makespan": 51.524,
+      "lpt_cost": 55.524,
+      "lower_bound_cost": 55.523,
+      "graham_ratio_bound": 1.1667
+    },
+    {
+      "k": 3,
+      "lpt_makespan": 34.349,
+      "lpt_cost": 40.349,
+      "lower_bound_cost": 40.349,
+      "graham_ratio_bound": 1.2222
+    },
+    {
+      "k": 4,
+      "lpt_makespan": 28.817,
+      "lpt_cost": 36.817,
+      "lower_bound_cost": 36.817,
+      "graham_ratio_bound": 1.25
+    },
+    {
+      "k": 5,
+      "lpt_makespan": 28.817,
+      "lpt_cost": 38.817,
+      "lower_bound_cost": 38.817,
+      "graham_ratio_bound": 1.2667
+    },
+    {
+      "k": 6,
+      "lpt_makespan": 28.817,
+      "lpt_cost": 40.817,
+      "lower_bound_cost": 40.817,
+      "graham_ratio_bound": 1.2778
+    },
+    {
+      "k": 7,
+      "lpt_makespan": 28.817,
+      "lpt_cost": 42.817,
+      "lower_bound_cost": 42.817,
+      "graham_ratio_bound": 1.2857
+    },
+    {
+      "k": 8,
+      "lpt_makespan": 28.817,
+      "lpt_cost": 44.817,
+      "lower_bound_cost": 44.817,
+      "graham_ratio_bound": 1.2917
+    }
+  ],
+  "run_all_best_k": 4,
+  "run_all_best_cost": 36.817,
+  "continuous_optimum_k_ignoring_pmax": 7.18,
+  "optimal_k_histogram_200_random_selections": {
+    "all|frac=0.01": {
+      "1": 198,
+      "2": 2
+    },
+    "excluding_tests_>=5s|frac=0.01": {
+      "1": 200
+    },
+    "all|frac=0.05": {
+      "1": 177,
+      "2": 23
+    },
+    "excluding_tests_>=5s|frac=0.05": {
+      "1": 188,
+      "2": 12
+    },
+    "all|frac=0.1": {
+      "1": 73,
+      "2": 127
+    },
+    "excluding_tests_>=5s|frac=0.1": {
+      "1": 105,
+      "2": 95
+    },
+    "all|frac=0.25": {
+      "2": 128,
+      "3": 71,
+      "4": 1
+    },
+    "excluding_tests_>=5s|frac=0.25": {
+      "2": 114,
+      "3": 86
+    },
+    "all|frac=0.5": {
+      "2": 65,
+      "3": 104,
+      "4": 31
+    },
+    "excluding_tests_>=5s|frac=0.5": {
+      "3": 130,
+      "4": 70
+    },
+    "all|frac=1.0": {
+      "4": 200
+    },
+    "excluding_tests_>=5s|frac=1.0": {
+      "5": 200
+    }
+  },
+  "seed": 20261121,
+  "lpt_vs_bruteforce_worst_ratio_300_instances_n9": 1.0556
+}

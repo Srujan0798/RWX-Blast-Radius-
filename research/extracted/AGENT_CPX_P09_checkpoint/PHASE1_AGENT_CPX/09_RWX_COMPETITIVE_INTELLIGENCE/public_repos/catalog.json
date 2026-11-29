@@ -1,0 +1,2271 @@
+{
+ "retrieved_utc": "2026-11-21T10:19:24+00:00",
+ "filter": "created:>=2026-11-20",
+ "queries": [
+  "blast-radius sqlglot",
+  "buildathon blast radius",
+  "blast radius rwx",
+  "sqlglot test selection",
+  "buildathon sqlglot",
+  "joinbuilders",
+  "rwx blast",
+  "sqlglot patches tests",
+  "sqlglot selector workers",
+  "blast radius selector",
+  "blast-radius buildathon 2026"
+ ],
+ "repos": [
+  {
+   "full_name": "13-pieces-teen/rwx-blast-radius",
+   "html_url": "https://github.com/13-pieces-teen/rwx-blast-radius",
+   "description": "Coverage-guided SQLGlot test selection for RWX Blast Radius Buildathon 2026",
+   "created_at": "2026-11-21T08:31:05Z",
+   "pushed_at": "2026-11-21T08:37:12Z",
+   "size": 835,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "buildathon blast radius",
+    "blast radius rwx",
+    "sqlglot test selection",
+    "buildathon sqlglot",
+    "rwx blast",
+    "blast-radius buildathon 2026"
+   ]
+  },
+  {
+   "full_name": "13shreyansh/builders-blast-radius",
+   "html_url": "https://github.com/13shreyansh/builders-blast-radius",
+   "description": "Regression test selection and worker scheduling for the RWX Blast Radius track.",
+   "created_at": "2026-11-21T08:23:37Z",
+   "pushed_at": "2026-11-21T10:14:39Z",
+   "size": 711,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "AbhirajTiwari12/blast-radius-selector",
+   "html_url": "https://github.com/AbhirajTiwari12/blast-radius-selector",
+   "description": "Test selection for sqlglot patches from coverage maps",
+   "created_at": "2026-11-20T23:19:37Z",
+   "pushed_at": "2026-11-21T03:19:36Z",
+   "size": 1228,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "sqlglot test selection",
+    "sqlglot patches tests",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "aghanem007/blast-radius",
+   "html_url": "https://github.com/aghanem007/blast-radius",
+   "description": "Buildathon: RWX Blast Radius test selector (team 2696)",
+   "created_at": "2026-11-20T23:41:07Z",
+   "pushed_at": "2026-11-21T09:52:53Z",
+   "size": 2568,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "akshayagg18/builders-blast-radius",
+   "html_url": "https://github.com/akshayagg18/builders-blast-radius",
+   "description": "Coverage-guided test selection and cost-aware scheduling for RWX Blast Radius",
+   "created_at": "2026-11-21T06:11:39Z",
+   "pushed_at": "2026-11-21T06:42:46Z",
+   "size": 395,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "Aman-Goswami2510/rwx-blast-radius",
+   "html_url": "https://github.com/Aman-Goswami2510/rwx-blast-radius",
+   "description": null,
+   "created_at": "2026-11-21T06:35:32Z",
+   "pushed_at": "2026-11-21T07:04:40Z",
+   "size": 60,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "andrew-zhouu/builders-rwx-blast-radius-2026",
+   "html_url": "https://github.com/andrew-zhouu/builders-rwx-blast-radius-2026",
+   "description": null,
+   "created_at": "2026-11-21T07:39:20Z",
+   "pushed_at": "2026-11-21T08:16:12Z",
+   "size": 1248,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "ankraj1234/blast-radius-selector",
+   "html_url": "https://github.com/ankraj1234/blast-radius-selector",
+   "description": "Targeted test selector for SQLGlot patches, optimizing CI worker assignments for the Blast Radius challenge",
+   "created_at": "2026-11-21T09:57:56Z",
+   "pushed_at": "2026-11-21T09:58:59Z",
+   "size": 0,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "sqlglot patches tests",
+    "sqlglot selector workers",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "anthonyteti/buildathon-blast-radius",
+   "html_url": "https://github.com/anthonyteti/buildathon-blast-radius",
+   "description": "Blast Radius test selector for the Builders Buildathon (RWX track)",
+   "created_at": "2026-11-21T03:44:00Z",
+   "pushed_at": "2026-11-21T05:11:50Z",
+   "size": 1395,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "aqeelabpro/blast-radius-fast",
+   "html_url": "https://github.com/aqeelabpro/blast-radius-fast",
+   "description": "RWX Blast Radius test selector for Builders Buildathon",
+   "created_at": "2026-11-21T09:36:19Z",
+   "pushed_at": "2026-11-21T09:36:48Z",
+   "size": 0,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "aqeelabpro/rwx-blast-radius-fast",
+   "html_url": "https://github.com/aqeelabpro/rwx-blast-radius-fast",
+   "description": null,
+   "created_at": "2026-11-21T07:59:16Z",
+   "pushed_at": "2026-11-21T08:04:02Z",
+   "size": 6,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "arnabxero/xero-blast-radius",
+   "html_url": "https://github.com/arnabxero/xero-blast-radius",
+   "description": "Team-Xero entry for the RWX Blast Radius track (Builders Buildathon 2026)",
+   "created_at": "2026-11-21T00:59:54Z",
+   "pushed_at": "2026-11-21T07:13:46Z",
+   "size": 4232,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "master",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast",
+    "blast-radius buildathon 2026"
+   ]
+  },
+  {
+   "full_name": "arnav-goel05/rwx-blast-radius",
+   "html_url": "https://github.com/arnav-goel05/rwx-blast-radius",
+   "description": "Error_404 team entry for the RWX Blast Radius Buildathon track",
+   "created_at": "2026-11-21T07:32:06Z",
+   "pushed_at": "2026-11-21T10:03:28Z",
+   "size": 1231,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "AsymmetricalPBJ/Build26-Asymmetrical-RWX",
+   "html_url": "https://github.com/AsymmetricalPBJ/Build26-Asymmetrical-RWX",
+   "description": "Public repo for Team Asymmetrical's taking on of the RWX Blast Radius challenge for Builders Buildathon 2026.",
+   "created_at": "2026-11-21T00:18:56Z",
+   "pushed_at": "2026-11-21T01:57:55Z",
+   "size": 57,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast",
+    "blast-radius buildathon 2026"
+   ]
+  },
+  {
+   "full_name": "BarsbekU/blast-radius",
+   "html_url": "https://github.com/BarsbekU/blast-radius",
+   "description": "RWX Blast Radius buildathon: test selection for sqlglot changes",
+   "created_at": "2026-11-21T03:40:46Z",
+   "pushed_at": "2026-11-21T08:00:47Z",
+   "size": 12455,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "buildathon blast radius",
+    "blast radius rwx",
+    "sqlglot test selection",
+    "buildathon sqlglot",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "Borovail/rwx-blast-radius",
+   "html_url": "https://github.com/Borovail/rwx-blast-radius",
+   "description": "Test selection and scheduling for SQLGlot \u2014 RWX Blast Radius, Builders Buildathon 2026",
+   "created_at": "2026-11-21T00:06:46Z",
+   "pushed_at": "2026-11-21T10:14:00Z",
+   "size": 2695,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast-radius sqlglot",
+    "buildathon blast radius",
+    "blast radius rwx",
+    "sqlglot test selection",
+    "buildathon sqlglot",
+    "rwx blast",
+    "blast-radius buildathon 2026"
+   ]
+  },
+  {
+   "full_name": "BSV22/RWX-Blast-Radius",
+   "html_url": "https://github.com/BSV22/RWX-Blast-Radius",
+   "description": null,
+   "created_at": "2026-11-21T01:25:19Z",
+   "pushed_at": "2026-11-21T10:00:37Z",
+   "size": 43,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "buidangnguyen05/builders-buildathon-blast-radius",
+   "html_url": "https://github.com/buidangnguyen05/builders-buildathon-blast-radius",
+   "description": "Test-selection entry for RWX Blast Radius (Builders buildathon): pick which sqlglot tests a patch can break. Includes eval harness, mutant generator and Colab labeling.",
+   "created_at": "2026-11-21T00:20:03Z",
+   "pushed_at": "2026-11-21T09:11:29Z",
+   "size": 2220,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "buildathon blast radius",
+    "blast radius rwx",
+    "sqlglot test selection",
+    "buildathon sqlglot",
+    "rwx blast",
+    "sqlglot patches tests"
+   ]
+  },
+  {
+   "full_name": "ByteForge1729/blast-radius",
+   "html_url": "https://github.com/ByteForge1729/blast-radius",
+   "description": "Coverage-guided test selection for sqlglot patches (RWX Blast Radius, Builders Buildathon 2026).",
+   "created_at": "2026-11-21T04:40:00Z",
+   "pushed_at": "2026-11-21T08:10:43Z",
+   "size": 2573,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast-radius sqlglot",
+    "buildathon blast radius",
+    "blast radius rwx",
+    "sqlglot test selection",
+    "buildathon sqlglot",
+    "rwx blast",
+    "sqlglot patches tests",
+    "blast-radius buildathon 2026"
+   ]
+  },
+  {
+   "full_name": "CalvinChristofan/blast-radius-selector",
+   "html_url": "https://github.com/CalvinChristofan/blast-radius-selector",
+   "description": "Test selector for sqlglot patches",
+   "created_at": "2026-11-21T09:39:21Z",
+   "pushed_at": "2026-11-21T09:39:29Z",
+   "size": 0,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "sqlglot patches tests",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "CandyOre/Buildathon-RWX-Blast-Radius",
+   "html_url": "https://github.com/CandyOre/Buildathon-RWX-Blast-Radius",
+   "description": null,
+   "created_at": "2026-11-21T05:49:36Z",
+   "pushed_at": "2026-11-21T08:52:01Z",
+   "size": 9837,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "cet3res/blast-radius",
+   "html_url": "https://github.com/cet3res/blast-radius",
+   "description": "RWX Blast Radius track entry (Builders Buildathon 2026): test selection for sqlglot patches",
+   "created_at": "2026-11-21T08:37:35Z",
+   "pushed_at": "2026-11-21T08:57:26Z",
+   "size": 1898,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast-radius sqlglot",
+    "buildathon blast radius",
+    "blast radius rwx",
+    "sqlglot test selection",
+    "buildathon sqlglot",
+    "rwx blast",
+    "sqlglot patches tests",
+    "blast-radius buildathon 2026"
+   ]
+  },
+  {
+   "full_name": "chenmingxiao938-boop/rwx-blast-radius-2026",
+   "html_url": "https://github.com/chenmingxiao938-boop/rwx-blast-radius-2026",
+   "description": null,
+   "created_at": "2026-11-21T00:15:13Z",
+   "pushed_at": "2026-11-21T04:19:50Z",
+   "size": 74,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "colinbenaissa/blast-radius-selector",
+   "html_url": "https://github.com/colinbenaissa/blast-radius-selector",
+   "description": "Test selector for sqlglot changes (Builders Buildathon, RWX Blast Radius track)",
+   "created_at": "2026-11-21T01:54:22Z",
+   "pushed_at": "2026-11-21T10:08:56Z",
+   "size": 14784,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast-radius sqlglot",
+    "buildathon blast radius",
+    "blast radius rwx",
+    "buildathon sqlglot",
+    "rwx blast",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "dennis711/Buildathon",
+   "html_url": "https://github.com/dennis711/Buildathon",
+   "description": "RWX - Blast Radius",
+   "created_at": "2026-11-21T05:33:18Z",
+   "pushed_at": "2026-11-21T05:47:14Z",
+   "size": 7281,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "dennis711us/Buildathon",
+   "html_url": "https://github.com/dennis711us/Buildathon",
+   "description": "RWX - Blast Radius",
+   "created_at": "2026-11-21T05:29:55Z",
+   "pushed_at": "2026-11-21T05:29:56Z",
+   "size": 0,
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "EkagraAgarwal/boilerbuild-blast-radius",
+   "html_url": "https://github.com/EkagraAgarwal/boilerbuild-blast-radius",
+   "description": "RWX Blast Radius track entry (Builders Buildathon)",
+   "created_at": "2026-11-21T01:13:26Z",
+   "pushed_at": "2026-11-21T10:16:50Z",
+   "size": 4328,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "ela57/RWX",
+   "html_url": "https://github.com/ela57/RWX",
+   "description": "blast radius",
+   "created_at": "2026-11-21T04:27:59Z",
+   "pushed_at": "2026-11-21T04:28:01Z",
+   "size": 0,
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "ElMehdi02/rwx-blast-radius",
+   "html_url": "https://github.com/ElMehdi02/rwx-blast-radius",
+   "description": null,
+   "created_at": "2026-11-21T01:22:12Z",
+   "pushed_at": "2026-11-21T05:46:59Z",
+   "size": 10,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "ErikUmble/buildathon-blast-radius",
+   "html_url": "https://github.com/ErikUmble/buildathon-blast-radius",
+   "description": "Buildathon 2026 - blast-radius entry",
+   "created_at": "2026-11-21T03:57:20Z",
+   "pushed_at": "2026-11-21T03:57:22Z",
+   "size": 0,
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast-radius buildathon 2026"
+   ]
+  },
+  {
+   "full_name": "explorer-skp/buildathon-blast-radius",
+   "html_url": "https://github.com/explorer-skp/buildathon-blast-radius",
+   "description": "Builders Buildathon: RWX Blast Radius entry",
+   "created_at": "2026-11-21T09:51:49Z",
+   "pushed_at": "2026-11-21T09:51:56Z",
+   "size": 0,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "f20230006-sketch/rwx-blast-radius",
+   "html_url": "https://github.com/f20230006-sketch/rwx-blast-radius",
+   "description": "SQLGlot test selection and worker scheduling for RWX Blast Radius",
+   "created_at": "2026-11-21T07:56:56Z",
+   "pushed_at": "2026-11-21T09:45:50Z",
+   "size": 507,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "blast radius rwx",
+    "sqlglot test selection",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "FatihBerkeInan/pulselogic-blast-radius",
+   "html_url": "https://github.com/FatihBerkeInan/pulselogic-blast-radius",
+   "description": "PulseLogic original test-impact selector for Builders Buildathon Blast Radius",
+   "created_at": "2026-11-21T08:22:58Z",
+   "pushed_at": "2026-11-21T10:08:34Z",
+   "size": 1239,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "buildathon blast radius",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "fernando-ace/Buildathon_RWX_Blast_Radius",
+   "html_url": "https://github.com/fernando-ace/Buildathon_RWX_Blast_Radius",
+   "description": null,
+   "created_at": "2026-11-21T00:48:24Z",
+   "pushed_at": "2026-11-21T08:43:18Z",
+   "size": 4122,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "master",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "gatlegames97/Blast-Radius",
+   "html_url": "https://github.com/gatlegames97/Blast-Radius",
+   "description": "Blast Radius Repository for Buildathon 2026",
+   "created_at": "2026-11-20T23:49:26Z",
+   "pushed_at": "2026-11-20T23:49:28Z",
+   "size": 0,
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast-radius buildathon 2026"
+   ]
+  },
+  {
+   "full_name": "h-ardy/buildathon-blast-radius",
+   "html_url": "https://github.com/h-ardy/buildathon-blast-radius",
+   "description": null,
+   "created_at": "2026-11-21T02:14:46Z",
+   "pushed_at": "2026-11-21T07:54:13Z",
+   "size": 7072,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "buildathon blast radius"
+   ]
+  },
+  {
+   "full_name": "Hermes-25/builders-blast-radius",
+   "html_url": "https://github.com/Hermes-25/builders-blast-radius",
+   "description": "Coverage-guided regression-test selection for the Builders Buildathon",
+   "created_at": "2026-11-21T00:24:06Z",
+   "pushed_at": "2026-11-21T09:49:18Z",
+   "size": 9061,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "buildathon blast radius"
+   ]
+  },
+  {
+   "full_name": "himagna16/blast-radius-selector",
+   "html_url": "https://github.com/himagna16/blast-radius-selector",
+   "description": "Test selector for the RWX Blast Radius track",
+   "created_at": "2026-11-21T04:08:01Z",
+   "pushed_at": "2026-11-21T09:37:31Z",
+   "size": 4859,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "himanshu-thalor/blast-radius",
+   "html_url": "https://github.com/himanshu-thalor/blast-radius",
+   "description": "Coverage-based SQLGlot test selection for the RWX Blast Radius Buildathon track",
+   "created_at": "2026-11-20T23:38:12Z",
+   "pushed_at": "2026-11-21T08:02:17Z",
+   "size": 2658,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast-radius sqlglot",
+    "buildathon blast radius",
+    "blast radius rwx",
+    "sqlglot test selection",
+    "buildathon sqlglot",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "Hiresh2007/buildathon-rwx-blast-radius",
+   "html_url": "https://github.com/Hiresh2007/buildathon-rwx-blast-radius",
+   "description": "SQLGlot impact analysis and CI test scheduling for the RWX track.",
+   "created_at": "2026-11-21T08:09:00Z",
+   "pushed_at": "2026-11-21T09:56:46Z",
+   "size": 1811,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast-radius sqlglot",
+    "buildathon blast radius",
+    "blast radius rwx",
+    "buildathon sqlglot",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "hrishitaa-p/blast-radius",
+   "html_url": "https://github.com/hrishitaa-p/blast-radius",
+   "description": "Test selection and scheduling for the Builders Buildathon RWX Blast Radius track.",
+   "created_at": "2026-11-21T00:02:01Z",
+   "pushed_at": "2026-11-21T02:56:00Z",
+   "size": 2151,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "jacobcorbett/buildathon-blast-radius",
+   "html_url": "https://github.com/jacobcorbett/buildathon-blast-radius",
+   "description": null,
+   "created_at": "2026-11-20T23:20:10Z",
+   "pushed_at": "2026-11-20T23:51:31Z",
+   "size": 23,
+   "language": "Rust",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius"
+   ]
+  },
+  {
+   "full_name": "Jaelucard/joinbuilders-mech-royale",
+   "html_url": "https://github.com/Jaelucard/joinbuilders-mech-royale",
+   "description": null,
+   "created_at": "2026-11-21T03:46:19Z",
+   "pushed_at": "2026-11-21T07:37:12Z",
+   "size": 73,
+   "language": "Rust",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "master",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "joinbuilders"
+   ]
+  },
+  {
+   "full_name": "jklein07/blast-radius",
+   "html_url": "https://github.com/jklein07/blast-radius",
+   "description": "Change-aware test selection for sqlglot (Builders Buildathon, RWX Blast Radius)",
+   "created_at": "2026-11-21T00:00:28Z",
+   "pushed_at": "2026-11-21T08:46:55Z",
+   "size": 15772,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "master",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast-radius sqlglot",
+    "buildathon blast radius",
+    "blast radius rwx",
+    "sqlglot test selection",
+    "buildathon sqlglot",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "joshuamuellenbach25/RWX---Blast-Radius",
+   "html_url": "https://github.com/joshuamuellenbach25/RWX---Blast-Radius",
+   "description": "Blast Radius test selector: reads each sqlglot patch and lists only the tests it can break, split across CI workers. Team BackwardsDeployeds.",
+   "created_at": "2026-11-20T23:57:02Z",
+   "pushed_at": "2026-11-21T10:17:42Z",
+   "size": 1037,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "blast radius rwx",
+    "rwx blast",
+    "sqlglot patches tests",
+    "sqlglot selector workers",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "JuanQuenga/buildathon-blast-radius",
+   "html_url": "https://github.com/JuanQuenga/buildathon-blast-radius",
+   "description": "Builders Buildathon entry",
+   "created_at": "2026-11-20T23:59:08Z",
+   "pushed_at": "2026-11-21T10:11:14Z",
+   "size": 19431,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "buildathon blast radius"
+   ]
+  },
+  {
+   "full_name": "jvenkumahanthi-coder/blast-radius",
+   "html_url": "https://github.com/jvenkumahanthi-coder/blast-radius",
+   "description": "Coverage-based test selection for sqlglot (Builders Buildathon, RWX Blast Radius)",
+   "created_at": "2026-11-20T23:45:57Z",
+   "pushed_at": "2026-11-21T07:26:52Z",
+   "size": 1092,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast-radius sqlglot",
+    "buildathon blast radius",
+    "blast radius rwx",
+    "sqlglot test selection",
+    "buildathon sqlglot",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "JWHaan/shrapnel",
+   "html_url": "https://github.com/JWHaan/shrapnel",
+   "description": "Blast Radius: coverage-guided test selection for sqlglot patches",
+   "created_at": "2026-11-21T06:57:11Z",
+   "pushed_at": "2026-11-21T07:30:11Z",
+   "size": 3984,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "sqlglot test selection",
+    "sqlglot patches tests"
+   ]
+  },
+  {
+   "full_name": "Kalyan-Lankireddy/buildathon-blast-radius",
+   "html_url": "https://github.com/Kalyan-Lankireddy/buildathon-blast-radius",
+   "description": null,
+   "created_at": "2026-11-21T00:09:57Z",
+   "pushed_at": "2026-11-21T03:02:06Z",
+   "size": 3389,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius"
+   ]
+  },
+  {
+   "full_name": "kcv1379/blast-radius-rwx",
+   "html_url": "https://github.com/kcv1379/blast-radius-rwx",
+   "description": null,
+   "created_at": "2026-11-20T23:53:46Z",
+   "pushed_at": "2026-11-21T04:20:06Z",
+   "size": 93,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "KennethLei1492/RWX---Blast-Radius",
+   "html_url": "https://github.com/KennethLei1492/RWX---Blast-Radius",
+   "description": null,
+   "created_at": "2026-11-20T23:38:49Z",
+   "pushed_at": "2026-11-21T06:01:22Z",
+   "size": 7798,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "kieranbrennan1/blast-radius",
+   "html_url": "https://github.com/kieranbrennan1/blast-radius",
+   "description": "Blast Radius (RWX, Builders Buildathon 2026): pick the sqlglot tests a patch can break",
+   "created_at": "2026-11-21T00:48:32Z",
+   "pushed_at": "2026-11-21T09:34:15Z",
+   "size": 1983,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast-radius sqlglot",
+    "buildathon blast radius",
+    "blast radius rwx",
+    "buildathon sqlglot",
+    "rwx blast",
+    "sqlglot patches tests",
+    "blast-radius buildathon 2026"
+   ]
+  },
+  {
+   "full_name": "kkilborn25/RWX-BlastRadius",
+   "html_url": "https://github.com/kkilborn25/RWX-BlastRadius",
+   "description": null,
+   "created_at": "2026-11-21T03:58:48Z",
+   "pushed_at": "2026-11-21T03:58:49Z",
+   "size": 0,
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "koillea/rwx-blast-radius-v1",
+   "html_url": "https://github.com/koillea/rwx-blast-radius-v1",
+   "description": null,
+   "created_at": "2026-11-20T23:37:33Z",
+   "pushed_at": "2026-11-21T10:00:07Z",
+   "size": 4370,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "kundansai-138/ec63ea9762c1f05a5815fe38c2b79b39",
+   "html_url": "https://github.com/kundansai-138/ec63ea9762c1f05a5815fe38c2b79b39",
+   "description": "Baseline coverage selection and cost-aware scheduling for the Blast Radius sqlglot challenge.",
+   "created_at": "2026-11-20T23:59:12Z",
+   "pushed_at": "2026-11-21T06:55:14Z",
+   "size": 13816,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast-radius sqlglot"
+   ]
+  },
+  {
+   "full_name": "Kushal343/blast-radius",
+   "html_url": "https://github.com/Kushal343/blast-radius",
+   "description": "Coverage-guided SQLGlot test selection for RWX Blast Radius",
+   "created_at": "2026-11-21T09:25:05Z",
+   "pushed_at": "2026-11-21T10:11:13Z",
+   "size": 0,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "blast radius rwx",
+    "sqlglot test selection",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "LAPR17/rwx-blast-radius",
+   "html_url": "https://github.com/LAPR17/rwx-blast-radius",
+   "description": null,
+   "created_at": "2026-11-21T05:15:25Z",
+   "pushed_at": "2026-11-21T10:16:31Z",
+   "size": 43,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "loveconnor/blast-radius",
+   "html_url": "https://github.com/loveconnor/blast-radius",
+   "description": "RWX Blast Radius entry: test selection and worker split for sqlglot patches",
+   "created_at": "2026-11-21T01:14:56Z",
+   "pushed_at": "2026-11-21T07:26:26Z",
+   "size": 10330,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast-radius sqlglot",
+    "blast radius rwx",
+    "sqlglot test selection",
+    "rwx blast",
+    "sqlglot patches tests"
+   ]
+  },
+  {
+   "full_name": "MahnoorKhan-1/blast-radius",
+   "html_url": "https://github.com/MahnoorKhan-1/blast-radius",
+   "description": "Python-based test selection and worker optimization for the RWX Blast Radius Buildathon challenge",
+   "created_at": "2026-11-21T01:09:14Z",
+   "pushed_at": "2026-11-21T01:12:46Z",
+   "size": 4,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "Masudali23/blast-radius",
+   "html_url": "https://github.com/Masudali23/blast-radius",
+   "description": "Test selection for sqlglot patches: run what a change can reach, select what fails",
+   "created_at": "2026-11-21T05:25:09Z",
+   "pushed_at": "2026-11-21T09:23:31Z",
+   "size": 3220,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "sqlglot test selection",
+    "sqlglot patches tests"
+   ]
+  },
+  {
+   "full_name": "MeeksonJr/rwx-blast-radius",
+   "html_url": "https://github.com/MeeksonJr/rwx-blast-radius",
+   "description": null,
+   "created_at": "2026-11-21T00:30:41Z",
+   "pushed_at": "2026-11-21T02:42:44Z",
+   "size": 544,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "master",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "michal-matusik/blast-radius",
+   "html_url": "https://github.com/michal-matusik/blast-radius",
+   "description": "Blast Radius: coverage-driven sqlglot test selection",
+   "created_at": "2026-11-21T00:48:28Z",
+   "pushed_at": "2026-11-21T03:50:14Z",
+   "size": 1539,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "claude",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "sqlglot test selection"
+   ]
+  },
+  {
+   "full_name": "mike200004/blast-radius-sel",
+   "html_url": "https://github.com/mike200004/blast-radius-sel",
+   "description": "Builders Buildathon 2026",
+   "created_at": "2026-11-21T01:29:41Z",
+   "pushed_at": "2026-11-21T04:06:12Z",
+   "size": 1212,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "buildathon blast radius",
+    "blast-radius buildathon 2026"
+   ]
+  },
+  {
+   "full_name": "MilkteaMon/rwx-blast-radius",
+   "html_url": "https://github.com/MilkteaMon/rwx-blast-radius",
+   "description": "SQLGlot test selection and worker scheduling for RWX Blast Radius.",
+   "created_at": "2026-11-21T05:57:54Z",
+   "pushed_at": "2026-11-21T06:53:01Z",
+   "size": 1109,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "blast radius rwx",
+    "sqlglot test selection",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "muha-0/rwx-blast-radius",
+   "html_url": "https://github.com/muha-0/rwx-blast-radius",
+   "description": null,
+   "created_at": "2026-11-21T07:52:41Z",
+   "pushed_at": "2026-11-21T10:02:49Z",
+   "size": 80,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "master",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "nave-neptunus/databricksTrack-Joinbuilders",
+   "html_url": "https://github.com/nave-neptunus/databricksTrack-Joinbuilders",
+   "description": null,
+   "created_at": "2026-11-20T23:23:29Z",
+   "pushed_at": "2026-11-21T06:48:59Z",
+   "size": 492,
+   "language": "Rust",
+   "stargazers_count": 0,
+   "forks_count": 1,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "joinbuilders"
+   ]
+  },
+  {
+   "full_name": "NecritsSoup/blast-radius-buildathon-2026",
+   "html_url": "https://github.com/NecritsSoup/blast-radius-buildathon-2026",
+   "description": "Coverage-based sqlglot test selection for Builders Buildathon 2026.",
+   "created_at": "2026-11-21T02:50:21Z",
+   "pushed_at": "2026-11-21T05:26:43Z",
+   "size": 2001,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "buildathon blast radius",
+    "sqlglot test selection",
+    "buildathon sqlglot",
+    "blast-radius buildathon 2026"
+   ]
+  },
+  {
+   "full_name": "NhatUndeath/blast-radius-rwx",
+   "html_url": "https://github.com/NhatUndeath/blast-radius-rwx",
+   "description": "RWX Blast Radius test selector",
+   "created_at": "2026-11-21T04:00:52Z",
+   "pushed_at": "2026-11-21T09:21:06Z",
+   "size": 10624,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "niranjankumarnk/blast-radius",
+   "html_url": "https://github.com/niranjankumarnk/blast-radius",
+   "description": "Builders Buildathon, RWX track: Blast Radius",
+   "created_at": "2026-11-20T23:29:10Z",
+   "pushed_at": "2026-11-21T06:16:35Z",
+   "size": 1295,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "NotACheeto/blast-radius",
+   "html_url": "https://github.com/NotACheeto/blast-radius",
+   "description": "Blast Radius test selector and worker scheduler for sqlglot",
+   "created_at": "2026-11-21T07:28:25Z",
+   "pushed_at": "2026-11-21T10:14:50Z",
+   "size": 4705,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "sqlglot selector workers",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "orbitautomation/buildathon-blast-radius",
+   "html_url": "https://github.com/orbitautomation/buildathon-blast-radius",
+   "description": null,
+   "created_at": "2026-11-20T23:27:10Z",
+   "pushed_at": "2026-11-21T08:43:17Z",
+   "size": 4218,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "buildathon blast radius"
+   ]
+  },
+  {
+   "full_name": "osunmo/blast-radius-candidate",
+   "html_url": "https://github.com/osunmo/blast-radius-candidate",
+   "description": "Blast Radius conservative SQLGlot test selection and scheduling candidate",
+   "created_at": "2026-11-21T07:45:10Z",
+   "pushed_at": "2026-11-21T08:43:30Z",
+   "size": 2032,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "sqlglot test selection"
+   ]
+  },
+  {
+   "full_name": "ourux/RWX-Blast-Radius",
+   "html_url": "https://github.com/ourux/RWX-Blast-Radius",
+   "description": null,
+   "created_at": "2026-11-21T00:39:57Z",
+   "pushed_at": "2026-11-21T01:10:41Z",
+   "size": 1774,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "Peezy0/blast-radius-buildathon",
+   "html_url": "https://github.com/Peezy0/blast-radius-buildathon",
+   "description": "RWX Blast Radius buildathon \u2014 test selection, worker scheduling, and reproducible evaluation",
+   "created_at": "2026-11-20T23:33:18Z",
+   "pushed_at": "2026-11-21T10:05:26Z",
+   "size": 7845,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "claude/bootstrap-coverage",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "PhoebeY05/blast-radius-selector",
+   "html_url": "https://github.com/PhoebeY05/blast-radius-selector",
+   "description": null,
+   "created_at": "2026-11-21T04:42:52Z",
+   "pushed_at": "2026-11-21T09:58:40Z",
+   "size": 1902,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "Prakprogrammer/blast-radius-apk",
+   "html_url": "https://github.com/Prakprogrammer/blast-radius-apk",
+   "description": "Builders Buildathon - RWX Blast Radius entry (team APK)",
+   "created_at": "2026-11-21T09:28:01Z",
+   "pushed_at": "2026-11-21T09:28:16Z",
+   "size": 0,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "PRANAW2004/RWX---Blast-Radius---Team-Worst-Case",
+   "html_url": "https://github.com/PRANAW2004/RWX---Blast-Radius---Team-Worst-Case",
+   "description": null,
+   "created_at": "2026-11-21T03:36:07Z",
+   "pushed_at": "2026-11-21T05:06:27Z",
+   "size": 860,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "master",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "Qua5eyeNimbl/rwx-blast-radius",
+   "html_url": "https://github.com/Qua5eyeNimbl/rwx-blast-radius",
+   "description": "RWX Blast Radius \u2014 intelligent test-impact analysis and optimized CI test selection",
+   "created_at": "2026-11-20T23:17:28Z",
+   "pushed_at": "2026-11-21T06:30:59Z",
+   "size": 2487,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "rafigmammadov/rwx-blast-radius",
+   "html_url": "https://github.com/rafigmammadov/rwx-blast-radius",
+   "description": null,
+   "created_at": "2026-11-21T05:00:08Z",
+   "pushed_at": "2026-11-21T05:19:47Z",
+   "size": 2334,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "RagsNPaul/RWX-BlastRadius",
+   "html_url": "https://github.com/RagsNPaul/RWX-BlastRadius",
+   "description": null,
+   "created_at": "2026-11-20T23:28:00Z",
+   "pushed_at": "2026-11-21T03:45:01Z",
+   "size": 1156,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "Raiaaa17/blast-radius",
+   "html_url": "https://github.com/Raiaaa17/blast-radius",
+   "description": "Blast Radius buildathon entry",
+   "created_at": "2026-11-21T08:24:57Z",
+   "pushed_at": "2026-11-21T10:02:08Z",
+   "size": 192,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius"
+   ]
+  },
+  {
+   "full_name": "ramsha-codes/rwx-blast-radius",
+   "html_url": "https://github.com/ramsha-codes/rwx-blast-radius",
+   "description": "RWX Blast Radius buildathon entry",
+   "created_at": "2026-11-21T00:10:50Z",
+   "pushed_at": "2026-11-21T05:53:58Z",
+   "size": 875,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "Rebecca922/rwx-blast-radius",
+   "html_url": "https://github.com/Rebecca922/rwx-blast-radius",
+   "description": null,
+   "created_at": "2026-11-21T03:51:54Z",
+   "pushed_at": "2026-11-21T04:18:37Z",
+   "size": 4070,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "master",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "Rishi2005cs/blast-radius",
+   "html_url": "https://github.com/Rishi2005cs/blast-radius",
+   "description": "Buildathon - Blast-Radius",
+   "created_at": "2026-11-21T06:58:19Z",
+   "pushed_at": "2026-11-21T09:37:53Z",
+   "size": 488,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius"
+   ]
+  },
+  {
+   "full_name": "Rizwanzaman70/Bizz01-BlastRadius",
+   "html_url": "https://github.com/Rizwanzaman70/Bizz01-BlastRadius",
+   "description": "Coverage-aware test impact analysis for RWX Builders Buildathon",
+   "created_at": "2026-11-21T06:48:01Z",
+   "pushed_at": "2026-11-21T06:49:20Z",
+   "size": 23,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "roro2006/blast-radius",
+   "html_url": "https://github.com/roro2006/blast-radius",
+   "description": "Test selection for sqlglot patches (Blast Radius track)",
+   "created_at": "2026-11-21T01:33:45Z",
+   "pushed_at": "2026-11-21T10:10:00Z",
+   "size": 1429,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "feat/coverage-selector",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "sqlglot test selection",
+    "sqlglot patches tests"
+   ]
+  },
+  {
+   "full_name": "russel-gandhi/blast-radius",
+   "html_url": "https://github.com/russel-gandhi/blast-radius",
+   "description": "Coverage-based test selection for the RWX Blast Radius track",
+   "created_at": "2026-11-21T07:57:14Z",
+   "pushed_at": "2026-11-21T10:16:39Z",
+   "size": 1582,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "SachinBudania781/blast-radius",
+   "html_url": "https://github.com/SachinBudania781/blast-radius",
+   "description": "RWX Blast Radius test selector",
+   "created_at": "2026-11-21T08:05:56Z",
+   "pushed_at": "2026-11-21T10:06:55Z",
+   "size": 825,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "sandeepan-bora/rwx-blast-radius-solution",
+   "html_url": "https://github.com/sandeepan-bora/rwx-blast-radius-solution",
+   "description": "Coverage-guided static test selector for the RWX Blast Radius Buildathon track.",
+   "created_at": "2026-11-21T06:22:05Z",
+   "pushed_at": "2026-11-21T09:35:27Z",
+   "size": 670,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "shanmukha-here/eagle-eye-blast-radius",
+   "html_url": "https://github.com/shanmukha-here/eagle-eye-blast-radius",
+   "description": "Eagle Eye entry, Builders Buildathon 2026",
+   "created_at": "2026-11-20T23:17:57Z",
+   "pushed_at": "2026-11-21T08:46:27Z",
+   "size": 1721,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast-radius buildathon 2026"
+   ]
+  },
+  {
+   "full_name": "ShayonDhar/blast-radius-buildathon",
+   "html_url": "https://github.com/ShayonDhar/blast-radius-buildathon",
+   "description": null,
+   "created_at": "2026-11-20T23:20:08Z",
+   "pushed_at": "2026-11-21T07:26:48Z",
+   "size": 3168,
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius"
+   ]
+  },
+  {
+   "full_name": "shobhit1kapoor/blast-radius-impact-selector",
+   "html_url": "https://github.com/shobhit1kapoor/blast-radius-impact-selector",
+   "description": "Source-based test selection for the JoinBuilders Blast Radius buildathon",
+   "created_at": "2026-11-21T08:48:32Z",
+   "pushed_at": "2026-11-21T08:50:22Z",
+   "size": 28,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "joinbuilders",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "shravan-del/pinpoint-blast-radius",
+   "html_url": "https://github.com/shravan-del/pinpoint-blast-radius",
+   "description": "Pinpoint's entry to the RWX Blast Radius track, Builders Buildathon 2026",
+   "created_at": "2026-11-21T00:16:17Z",
+   "pushed_at": "2026-11-21T07:44:39Z",
+   "size": 2405,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast",
+    "blast-radius buildathon 2026"
+   ]
+  },
+  {
+   "full_name": "shubham-jadhav-FiatLux/blast-radius-selector",
+   "html_url": "https://github.com/shubham-jadhav-FiatLux/blast-radius-selector",
+   "description": null,
+   "created_at": "2026-11-21T02:39:24Z",
+   "pushed_at": "2026-11-21T08:42:07Z",
+   "size": 9866,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "ShukunZhang/blast-radius",
+   "html_url": "https://github.com/ShukunZhang/blast-radius",
+   "description": "Select which sqlglot tests to run for each commit.",
+   "created_at": "2026-11-20T23:51:13Z",
+   "pushed_at": "2026-11-21T10:16:51Z",
+   "size": 472,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot"
+   ]
+  },
+  {
+   "full_name": "skbgp/buildathon-rwx",
+   "html_url": "https://github.com/skbgp/buildathon-rwx",
+   "description": "Test selection and worker scheduling for the Builders Buildathon RWX Blast Radius track",
+   "created_at": "2026-11-21T02:30:24Z",
+   "pushed_at": "2026-11-21T07:38:13Z",
+   "size": 1549,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "solace4me/RWX_Blast_Radius",
+   "html_url": "https://github.com/solace4me/RWX_Blast_Radius",
+   "description": null,
+   "created_at": "2026-11-21T00:05:12Z",
+   "pushed_at": "2026-11-21T08:47:56Z",
+   "size": 2295,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "master",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "sophiayuanproj/RWX---Blast-Radius",
+   "html_url": "https://github.com/sophiayuanproj/RWX---Blast-Radius",
+   "description": "Building at the Buildathon",
+   "created_at": "2026-11-21T01:36:57Z",
+   "pushed_at": "2026-11-21T09:10:25Z",
+   "size": 15690,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "Srujan0798/RWX-Blast-Radius-",
+   "html_url": "https://github.com/Srujan0798/RWX-Blast-Radius-",
+   "description": "Harness the \u0101tman",
+   "created_at": "2026-11-21T07:39:27Z",
+   "pushed_at": "2026-11-21T07:39:29Z",
+   "size": 0,
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "SsjRaz/rwx-blast-radius",
+   "html_url": "https://github.com/SsjRaz/rwx-blast-radius",
+   "description": null,
+   "created_at": "2026-11-21T05:42:36Z",
+   "pushed_at": "2026-11-21T06:19:06Z",
+   "size": 40,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "SteveWilsonK/blast-radius-selector",
+   "html_url": "https://github.com/SteveWilsonK/blast-radius-selector",
+   "description": "Test selection for the Builders Buildathon Blast Radius track",
+   "created_at": "2026-11-21T06:32:57Z",
+   "pushed_at": "2026-11-21T09:45:55Z",
+   "size": 6656,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "buildathon blast radius",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "sumtingrong/rwx-blast-radius",
+   "html_url": "https://github.com/sumtingrong/rwx-blast-radius",
+   "description": null,
+   "created_at": "2026-11-21T08:32:25Z",
+   "pushed_at": "2026-11-21T08:54:45Z",
+   "size": 91,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "tfeng12753/shrapnel",
+   "html_url": "https://github.com/tfeng12753/shrapnel",
+   "description": "Change-aware test selection for sqlglot. Maps each commit\u2019s blast radius to the tests it can affect, runs only those, and schedules them across workers to cut CI time.",
+   "created_at": "2026-11-21T06:18:04Z",
+   "pushed_at": "2026-11-21T09:59:41Z",
+   "size": 1426,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "sqlglot test selection"
+   ]
+  },
+  {
+   "full_name": "Vahkhach/blast-radius-selector",
+   "html_url": "https://github.com/Vahkhach/blast-radius-selector",
+   "description": null,
+   "created_at": "2026-11-21T08:55:47Z",
+   "pushed_at": "2026-11-21T09:47:15Z",
+   "size": 2146,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "vid19/blast-radius-selector",
+   "html_url": "https://github.com/vid19/blast-radius-selector",
+   "description": null,
+   "created_at": "2026-11-21T00:08:12Z",
+   "pushed_at": "2026-11-21T05:47:04Z",
+   "size": 7565,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "viktor-lorentz/blast-radius",
+   "html_url": "https://github.com/viktor-lorentz/blast-radius",
+   "description": "RWX Blast Radius track entry (Builders Buildathon): test selection for sqlglot patches",
+   "created_at": "2026-11-21T01:27:56Z",
+   "pushed_at": "2026-11-21T08:40:10Z",
+   "size": 4462,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast-radius sqlglot",
+    "buildathon blast radius",
+    "blast radius rwx",
+    "sqlglot test selection",
+    "buildathon sqlglot",
+    "rwx blast",
+    "sqlglot patches tests"
+   ]
+  },
+  {
+   "full_name": "vineetsista/rwx-blast-radius",
+   "html_url": "https://github.com/vineetsista/rwx-blast-radius",
+   "description": null,
+   "created_at": "2026-11-21T01:55:16Z",
+   "pushed_at": "2026-11-21T01:56:39Z",
+   "size": 10,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "vs-githjk/fog-of-war",
+   "html_url": "https://github.com/vs-githjk/fog-of-war",
+   "description": "Blast Radius test selector (Builders Buildathon 2026, RWX track)",
+   "created_at": "2026-11-20T23:36:37Z",
+   "pushed_at": "2026-11-21T09:37:15Z",
+   "size": 1927,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast",
+    "blast radius selector",
+    "blast-radius buildathon 2026"
+   ]
+  },
+  {
+   "full_name": "Warrior-hound/blast-radius",
+   "html_url": "https://github.com/Warrior-hound/blast-radius",
+   "description": "Blast Radius (RWX) test selector for the Builders Buildathon",
+   "created_at": "2026-11-20T23:34:28Z",
+   "pushed_at": "2026-11-21T04:58:44Z",
+   "size": 3968,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "whyMiso/buildathon-blast-radius",
+   "html_url": "https://github.com/whyMiso/buildathon-blast-radius",
+   "description": null,
+   "created_at": "2026-11-21T00:06:44Z",
+   "pushed_at": "2026-11-21T00:06:54Z",
+   "size": 1025,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius"
+   ]
+  },
+  {
+   "full_name": "yahya3867/buildathon-blast-radius",
+   "html_url": "https://github.com/yahya3867/buildathon-blast-radius",
+   "description": null,
+   "created_at": "2026-11-21T06:56:19Z",
+   "pushed_at": "2026-11-21T07:06:45Z",
+   "size": 1451,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius"
+   ]
+  },
+  {
+   "full_name": "yakbas3/blast-radius",
+   "html_url": "https://github.com/yakbas3/blast-radius",
+   "description": "Blast Radius buildathon entry",
+   "created_at": "2026-11-20T23:34:30Z",
+   "pushed_at": "2026-11-21T00:23:21Z",
+   "size": 1,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius"
+   ]
+  },
+  {
+   "full_name": "yashchoudhary14/blast-radius-selector",
+   "html_url": "https://github.com/yashchoudhary14/blast-radius-selector",
+   "description": "Test selection for the Builders Buildathon Blast Radius track",
+   "created_at": "2026-11-21T05:37:51Z",
+   "pushed_at": "2026-11-21T10:05:50Z",
+   "size": 2527,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius selector"
+   ]
+  },
+  {
+   "full_name": "youngestbillionaire/billions",
+   "html_url": "https://github.com/youngestbillionaire/billions",
+   "description": "RWX Blast Radius Buildathon submission",
+   "created_at": "2026-11-21T06:00:36Z",
+   "pushed_at": "2026-11-21T09:36:54Z",
+   "size": 1283,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "mech-royale",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "yuji128/RWX-Blast_Radius",
+   "html_url": "https://github.com/yuji128/RWX-Blast_Radius",
+   "description": null,
+   "created_at": "2026-11-21T01:54:06Z",
+   "pushed_at": "2026-11-21T05:43:03Z",
+   "size": 2070,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "zaehuncho/argus-blast-radius",
+   "html_url": "https://github.com/zaehuncho/argus-blast-radius",
+   "description": "Team Argus - Builders Buildathon 2026, RWX Blast Radius track",
+   "created_at": "2026-11-20T23:24:15Z",
+   "pushed_at": "2026-11-21T07:41:39Z",
+   "size": 6394,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": "MIT",
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast",
+    "blast-radius buildathon 2026"
+   ]
+  },
+  {
+   "full_name": "zahiruk2/blast-radius-sqlglot",
+   "html_url": "https://github.com/zahiruk2/blast-radius-sqlglot",
+   "description": "Buildathon Stuff",
+   "created_at": "2026-11-21T05:24:38Z",
+   "pushed_at": "2026-11-21T05:42:11Z",
+   "size": 53,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "blast-radius sqlglot",
+    "buildathon blast radius",
+    "buildathon sqlglot"
+   ]
+  },
+  {
+   "full_name": "zayantauseef786/Builders-Buildathon---RWX_Blast-Radius",
+   "html_url": "https://github.com/zayantauseef786/Builders-Buildathon---RWX_Blast-Radius",
+   "description": null,
+   "created_at": "2026-11-21T00:53:23Z",
+   "pushed_at": "2026-11-21T00:56:15Z",
+   "size": 45,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  },
+  {
+   "full_name": "zonia7867/zonomaly_RWX---Blast-Radius",
+   "html_url": "https://github.com/zonia7867/zonomaly_RWX---Blast-Radius",
+   "description": "This repo is part of the builders buildathon RWX - Blast Radius",
+   "created_at": "2026-11-21T09:11:13Z",
+   "pushed_at": "2026-11-21T09:12:51Z",
+   "size": 81,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": "main",
+   "fork": false,
+   "license": null,
+   "queries": [
+    "buildathon blast radius",
+    "blast radius rwx",
+    "rwx blast"
+   ]
+  }
+ ]
+}

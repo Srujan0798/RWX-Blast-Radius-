@@ -1,0 +1,53 @@
+requirement_id,track,requirement_description,source_id,source_url,section,quote,verification_status
+BR-001,Blast Radius,One JSON line per commit to stdout,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,What to hand in,"Print one JSON line per commit to stdout",VERIFIED
+BR-002,Blast Radius,At most 8 workers per commit,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,What to hand in,"workers": [] runs nothing,VERIFIED
+BR-003,Blast Radius,No duplicate tests in a commit,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,Rules,"no duplicate test in a commit",VERIFIED
+BR-004,Blast Radius,Only test numbers from tests.json,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,Rules,"only test numbers from tests.json",VERIFIED
+BR-005,Blast Radius,Logs to stderr only,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,What to hand in,"Send logs to stderr",VERIFIED
+BR-006,Blast Radius,Max 2 MB stdout,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,What to hand in,"more than 2 MB on stdout rejects the run",VERIFIED
+BR-007,Blast Radius,Scoring formula,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,How it is scored,"busiest worker test seconds plus 2 seconds for every worker... adds 300 seconds",VERIFIED
+BR-008,Blast Radius,Middle of 3 runs counts,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,How it is scored,"Your image runs 3 times and the middle total counts",VERIFIED
+BR-009,Blast Radius,Baseline 1614.1s,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,Scoring,"Baseline to beat: 1614.1 s",VERIFIED
+BR-010,Blast Radius,Repo limit 20 MB,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,Limits,"Your repository may hold at most 20 MB",VERIFIED
+BR-011,Blast Radius,No submodules/LFS fetched,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,Limits,"Git submodules and Git LFS files are not fetched",VERIFIED
+BR-012,Blast Radius,Build 4 CPU 8 GB 10 min network ON,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,Limits,"Builds have network access 4 cores 8 GB of memory and 10 minutes",VERIFIED
+BR-013,Blast Radius,Runtime 2 CPU 4 GB no network 3 min,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,Limits,"Runs have no network access 2 cores 4 GB of memory and 3 minutes",VERIFIED
+BR-014,Blast Radius,No patch-to-test lookup tables,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,Rules,"No answers worked out ahead of time and looked up by patch",VERIFIED
+BR-015,Blast Radius,Coverage/import/fixture maps allowed,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,Rules,"Maps built from the pinned commit are allowed",VERIFIED
+BR-016,Blast Radius,Final ~1.5x commits 4.5 min,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,The final,"about 1.5x as many commits... 4.5 minutes in the final",VERIFIED
+BR-017,Blast Radius,Top 5 rescored 5x on idle machine,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,The final,"top 5 entries are then scored again... 5 runs each",VERIFIED
+BR-018,Blast Radius,Target commit eb11aec...,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,What to hand in,"sqlglot at commit eb11aec4be8cb2122afe713a4816662c3f0fb2fa",VERIFIED
+BR-019,Blast Radius,Submit 1/hour,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,Rules,"Your team may submit once an hour to start",VERIFIED
+BR-020,Blast Radius,Tie earlier submission wins,SRC-002,https://www.joinbuilders.org/buildathon/tracks/blast-radius,Scoring,"Equal scores rank the earlier submission first",VERIFIED
+SS-001,Shopping Sessions,CSV dialect UTF-8 comma newline,SRC-003-RULES,https://www.joinbuilders.org/buildathon/tracks/shopping-sessions/files/rules.md?inline=1,CSV dialect,"Comma-separated UTF-8 \n line endings",VERIFIED
+SS-002,Shopping Sessions,Timestamp three forms F1 F2 F3,SRC-003-RULES,https://www.joinbuilders.org/buildathon/tracks/shopping-sessions/files/rules.md?inline=1,Timestamps,"ts takes three forms... F1 F2 F3",VERIFIED
+SS-003,Shopping Sessions,Linked IDs transitive closure,SRC-003-RULES,https://www.joinbuilders.org/buildathon/tracks/shopping-sessions/files/rules.md?inline=1,Linked IDs,"joining is transitive",VERIFIED
+SS-004,Shopping Sessions,Event dedup before validation,SRC-003-RULES,https://www.joinbuilders.org/buildathon/tracks/shopping-sessions/files/rules.md?inline=1,Events,"Dedup comes before validation",VERIFIED
+SS-005,Shopping Sessions,Session gap 30 minutes,SRC-003-RULES,https://www.joinbuilders.org/buildathon/tracks/shopping-sessions/files/rules.md?inline=1,Events,"gap from the previous event is over 30 minutes",VERIFIED
+SS-006,Shopping Sessions,Click attribution latest within 7 days,SRC-003-RULES,https://www.joinbuilders.org/buildathon/tracks/shopping-sessions/files/rules.md?inline=1,Clicks,"take the one with the latest ts... tie smallest click_id",VERIFIED
+SS-007,Shopping Sessions,Assists count once per campaign,SRC-003-RULES,https://www.joinbuilders.org/buildathon/tracks/shopping-sessions/files/rules.md?inline=1,Clicks,"Each such campaign assists the session once",VERIFIED
+SS-008,Shopping Sessions,Output Parquet DATE type required,SRC-003-RULES,https://www.joinbuilders.org/buildathon/tracks/shopping-sessions/files/rules.md?inline=1,Outputs,"day must be a Parquet DATE",VERIFIED
+SS-009,Shopping Sessions,Runtime 8 vCPU 24 GB no network,SRC-003,https://www.joinbuilders.org/buildathon/tracks/shopping-sessions,Container limits,"8 pinned vCPUs 24 GB of memory and no swap",VERIFIED
+SS-010,Shopping Sessions,Final 60M events 3 min cap,SRC-003,https://www.joinbuilders.org/buildathon/tracks/shopping-sessions,The final,"about 60 million new events... capped at 3 minutes",VERIFIED
+SS-011,Shopping Sessions,Binary correctness wrong table = 0,SRC-003,https://www.joinbuilders.org/buildathon/tracks/shopping-sessions,The problem,"a fast answer that is almost right scores nothing",VERIFIED
+SS-012,Shopping Sessions,Submit 2/hour,SRC-003,https://www.joinbuilders.org/buildathon/tracks/shopping-sessions,Rules,"Your team may submit 2 times an hour",VERIFIED
+MR-001,Mech Royale,50 ms decision deadline,SRC-004,https://www.joinbuilders.org/buildathon/tracks/builders,Bot interface,"You have 50 ms to answer each observation",VERIFIED
+MR-002,Mech Royale,1 CPU 512 MB RAM no network,SRC-004,https://www.joinbuilders.org/buildathon/tracks/builders,Bot interface,"Your container gets 1 CPU 512 MB of memory",VERIFIED
+MR-003,Mech Royale,Practice 48 matches vs 15 house bots,SRC-004,https://www.joinbuilders.org/buildathon/tracks/builders,Rules,"Practice plays 48 matches against 15 house bots",VERIFIED
+MR-004,Mech Royale,House bots share vision never fight each other,SRC-004,https://www.joinbuilders.org/buildathon/tracks/builders,Rules,"they share vision never fight each other and hunt you weakest first",VERIFIED
+MR-005,Mech Royale,Final 64-match series new seeds,SRC-004,https://www.joinbuilders.org/buildathon/tracks/builders,The final,"64-match series... on new seeds",VERIFIED
+MR-006,Mech Royale,Placement points formula 16 - place,SRC-004,https://www.joinbuilders.org/buildathon/tracks/builders,Scoring,"Each match gives 16 - place points",VERIFIED
+MR-007,Mech Royale,Submit 4/hour,SRC-004,https://www.joinbuilders.org/buildathon/tracks/builders,Rules,"Your team may submit 4 times an hour",VERIFIED
+MR-008,Mech Royale,JSON lines stdin stdout,SRC-004-PROTO,https://www.joinbuilders.org/buildathon/tracks/builders/files/protocol.md?inline=1,Transport,"JSON lines on stdin and stdout",VERIFIED
+MR-009,Mech Royale,Uid 65534 read-only disk,SRC-004-PROTO,https://www.joinbuilders.org/buildathon/tracks/builders/files/protocol.md?inline=1,Container sandbox,"uid 65534 no capabilities... read-only filesystem",VERIFIED
+MR-010,Mech Royale,Config contains complete rule set,SRC-004-PROTO,https://www.joinbuilders.org/buildathon/tracks/builders/files/protocol.md?inline=1,hello,"config is the complete rule set the server uses",VERIFIED
+CW-001,All,MIT License required,SRC-001,https://www.joinbuilders.org/buildathon,License,"Anything built in this hackathon must be released under the MIT License",VERIFIED
+CW-002,All,Team size up to 2,SRC-001,https://www.joinbuilders.org/buildathon,Teams,"Up to two people or enter on your own",VERIFIED
+CW-003,All,One person one team only,SRC-001,https://www.joinbuilders.org/buildathon,Teams,"Each person is on one team",VERIFIED
+CW-004,All,One team can enter multiple tracks,SRC-001,https://www.joinbuilders.org/buildathon,Tracks,"Enter as many tracks as you like",VERIFIED
+CW-005,All,Remote participation permitted,SRC-001,https://www.joinbuilders.org/buildathon,Where you build,"You can be virtual for the whole thing",VERIFIED
+CW-006,All,AI tools allowed,SRC-001,https://www.joinbuilders.org/buildathon,Tools,"Use any tools you like AI included",VERIFIED
+CW-007,All,Deadline Sun 11 AM EST,SRC-001,https://www.joinbuilders.org/buildathon,The final,"Submissions close at 11 AM Eastern on Nov 22",VERIFIED
+CW-008,All,First place $5000 second nothing,SRC-001,https://www.joinbuilders.org/buildathon,Prizes,"The best final score in each track wins $5,000 and second place gets nothing",VERIFIED
+CW-009,All,No code sharing between teams,SRC-001,https://www.joinbuilders.org/buildathon,Rules,"No sharing code between teams",VERIFIED
+CW-010,All,Repository must stay public until results,SRC-001,https://www.joinbuilders.org/buildathon,Rules,"Keep your repository public... until results are published",VERIFIED

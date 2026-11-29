@@ -1,0 +1,644 @@
+# BUILDERS BUILDATHON 2026
+# P07 — RWX WINNING TECHNICAL HYPOTHESES & ALGORITHMIC ARCHITECTURE DESIGN
+
+PROTOCOL ID: P07
+VERSION: 1.0
+PHASE: Phase 1 — Online Intelligence Collection
+TARGET: RWX — BLAST RADIUS
+EXECUTION: Seven independent parallel investigations
+AUTHORITY: Central Protocol Orchestrator
+OUTPUT: Competing Technical Architectures and Winning Hypotheses
+
+---
+
+# 1. MISSION
+
+We have completed the initial intelligence-gathering and research protocols.
+
+Now we must determine the actual engineering solution.
+
+Our objective is to design the strongest technically defensible RWX submission.
+
+We are not interested in building an unnecessarily complicated system.
+
+We are interested in constructing an algorithmic architecture that:
+
+1. Correctly identifies potentially affected tests.
+2. Minimizes unnecessary test execution.
+3. Avoids missed failing tests.
+4. Allocates tests efficiently across workers.
+5. Minimizes CPU overhead.
+6. Generalizes to unseen code changes.
+7. Complies with every competition restriction.
+8. Fits within the official runtime environment.
+
+Develop competing technical architectures.
+
+Do not prematurely commit to one design.
+
+Do not implement the complete product during this protocol.
+
+---
+
+# 2. SOURCE MATERIAL
+
+Use the cumulative findings from P01–P06.
+
+Official challenge:
+https://www.joinbuilders.org/buildathon/tracks/blast-radius
+
+Official scoring:
+https://www.joinbuilders.org/buildathon/tracks/blast-radius/files/SCORING.md?inline=1
+
+NameRTS research:
+https://arxiv.org/abs/2605.25356
+
+NameRTS implementation:
+https://github.com/ZJU-CTAG/NameRTS
+
+Relevant research includes:
+- Safe regression-test selection.
+- Python static analysis.
+- AST and symbol analysis.
+- Bipartite dependency graphs.
+- Dynamic dependency analysis.
+- Coverage-guided selection.
+- Program slicing.
+- Test scheduling.
+- Risk-aware selection.
+
+Use the actual P02 and P05 findings where available.
+
+If an earlier research finding is unsupported, reverify it.
+
+---
+
+# 3. RECONSTRUCT THE OPTIMIZATION PROBLEM
+
+Begin by deriving the exact official scoring objective.
+
+Identify:
+
+- Set of tests.
+- Test durations.
+- Set of workers.
+- Selected tests.
+- Assignment of tests to workers.
+- Worker execution loads.
+- Worker initialization costs.
+- CPU consumption.
+- Missed-failure penalties.
+
+Define the mathematical variables.
+
+Reconstruct the official scoring function using the original SCORING.md.
+
+Do not replace official scoring semantics with a simplified objective.
+
+Develop mathematical interpretations for:
+
+A. Test selection.
+
+B. Test-to-worker assignment.
+
+C. Worker count selection.
+
+D. CPU overhead management.
+
+E. Miss-risk minimization.
+
+F. Aggregate score optimization.
+
+Study the interaction between all six.
+
+Determine which decisions can be optimized independently and which must be jointly optimized.
+
+---
+
+# 4. ARCHITECTURE FAMILY A — BASELINE AND CONSERVATIVE SELECTION
+
+Design a robust conventional architecture.
+
+Investigate:
+
+- Changed-file extraction.
+- Test file mapping.
+- Import dependencies.
+- Coverage maps.
+- Fixture relationships.
+- Conservative test inclusion.
+- Full-test fallback.
+
+The goal is to establish a reliable reference architecture.
+
+Identify:
+
+- Expected selection behaviour.
+- Known false-positive sources.
+- Potential false-negative sources.
+- Preprocessing overhead.
+- Runtime overhead.
+- Compliance risks.
+
+Do not assume the simplest approach is competitive.
+
+However, preserve it as a potential safe fallback.
+
+---
+
+# 5. ARCHITECTURE FAMILY B — STATIC ANALYSIS AND SYMBOL-LEVEL IMPACT
+
+Develop a more precise Python static-analysis architecture.
+
+Investigate:
+
+- Python AST.
+- Module imports.
+- Function definitions.
+- Class definitions.
+- Symbol definitions.
+- Symbol references.
+- Method relationships.
+- Inheritance.
+- Global variables.
+- Scope resolution.
+- Decorators.
+- Changed symbol identification.
+
+Design the pipeline:
+
+PATCH
+→ CHANGED FILES
+→ CHANGED SYMBOLS
+→ DEPENDENCY ANALYSIS
+→ AFFECTED TEST CANDIDATES
+→ FINAL TEST SELECTION
+
+Investigate the limits imposed by dynamic Python behaviour.
+
+Determine when symbol-level precision is trustworthy and when conservative file-level expansion is necessary.
+
+---
+
+# 6. ARCHITECTURE FAMILY C — NAMERTS-INSPIRED NAME-DEPENDENCY ANALYSIS
+
+Investigate how NameRTS can inspire an RWX-specific architecture.
+
+Paper:
+https://arxiv.org/abs/2605.25356
+
+Repository:
+https://github.com/ZJU-CTAG/NameRTS
+
+Study its bipartite graph:
+
+CODE ELEMENTS ↔ NAMES
+
+Potential code elements:
+
+- Modules.
+- Classes.
+- Functions.
+- Shared variables.
+
+Potential relationships:
+
+- Definitions.
+- Usages.
+- Dependencies.
+- Test-accessed names.
+
+Investigate:
+
+- Graph construction.
+- Name binding.
+- Dependency propagation.
+- Reachability.
+- Critical-function handling.
+- Context-aware pruning.
+- Bytecode and import analysis.
+- Incremental metadata.
+
+Answer:
+
+1. Which aspects of NameRTS are transferable?
+2. Which aspects are unsuitable?
+3. Which features are computationally expensive?
+4. What simplifications would work for sqlglot?
+5. What risks exist with dynamic language features?
+6. Can the graph fit comfortably within the repository and runtime limits?
+7. What official rules govern its precomputed metadata?
+
+Do not blindly reproduce the paper's architecture.
+
+Design a possible lightweight adaptation.
+
+---
+
+# 7. ARCHITECTURE FAMILY D — COVERAGE AND GRAPH HYBRID
+
+Develop a hybrid architecture using permitted baseline-derived information.
+
+Potential components:
+
+- Test-to-file coverage graph.
+- Test-to-symbol coverage.
+- Import dependency graph.
+- Name-use graph.
+- Fixture relationships.
+- Reverse indexes.
+- Changed-file propagation.
+- Reachability.
+
+Study how multiple evidence sources can reinforce one another.
+
+Determine:
+
+- Whether coverage should be authoritative or supporting.
+- Whether import dependencies should expand coverage matches.
+- Whether symbol relationships improve precision.
+- How to handle incomplete coverage.
+- Whether graph propagation should be directional.
+- How to prevent excessive transitive expansion.
+- How to identify unknown dependencies.
+
+Develop at least two distinct hybrid designs.
+
+One should prioritize safety.
+
+The other should investigate higher selectivity while maintaining a defensible safety strategy.
+
+---
+
+# 8. ARCHITECTURE FAMILY E — UNCERTAINTY-AWARE SELECTION
+
+This is a particularly important research direction.
+
+Our scoring function imposes a significant penalty for missed failing tests.
+
+Therefore, investigate selection under uncertainty.
+
+Potential evidence:
+
+- Direct changed-file overlap.
+- AST-derived dependencies.
+- Import relationships.
+- Baseline coverage.
+- Symbol relationships.
+- Fixture dependencies.
+- Indirect propagation.
+
+Develop a method for assigning confidence or evidence strength to each test candidate.
+
+Investigate:
+
+- Conservative dependency closure.
+- Confidence thresholds.
+- Evidence combination.
+- Risk-aware selection.
+- Safe fallback.
+- Full-test execution for uncertain changes.
+- Selective expansion.
+
+Do not invent probabilities.
+
+Any score or confidence model must be supported by a calibration methodology.
+
+Important:
+
+A probabilistic prediction is not a formal safety guarantee.
+
+Distinguish empirical confidence from guaranteed test inclusion.
+
+Evaluate the cost of missing even one failure against the cost of running more tests.
+
+---
+
+# 9. ARCHITECTURE FAMILY F — TEST SCHEDULING AND WORKER OPTIMIZATION
+
+Once a test set is selected, optimize its assignment.
+
+Investigate:
+
+- Number of workers.
+- Test duration estimates.
+- Longest-processing-time-first.
+- Greedy load balancing.
+- Bin packing.
+- Worker startup cost.
+- Parallelism overhead.
+- CPU contention.
+- Unequal worker loads.
+- Empty worker elimination.
+- Deterministic worker assignment.
+
+The maximum supported worker count is eight.
+
+Do not assume eight workers always produce the minimum score.
+
+Develop alternatives:
+
+A. One worker.
+
+B. Fixed worker count.
+
+C. Adaptive worker count.
+
+D. Cost-aware worker allocation.
+
+E. Greedy load balancing.
+
+F. Improved duration-aware scheduling.
+
+For each calculate the theoretical consequences using the official scoring formula.
+
+Do not claim performance improvements without actual measurements.
+
+---
+
+# 10. ARCHITECTURE FAMILY G — CPU AND RUNTIME OPTIMIZATION
+
+Investigate how to reduce the submitted program's own CPU consumption.
+
+Potential improvements:
+
+- Precomputed general metadata.
+- Compact data structures.
+- Efficient parsing.
+- Incremental patch processing.
+- Reverse indexes.
+- Bitsets.
+- Memory-efficient graphs.
+- Avoiding unnecessary process creation.
+- Caching within permitted execution boundaries.
+- Efficient serialization.
+
+Investigate the trade-off between:
+
+Preprocessing time, runtime selection quality, memory, execution overhead and aggregate CPU cost.
+
+A sophisticated analysis engine that consumes excessive CPU may worsen the final score.
+
+Determine where engineering complexity actually pays off.
+
+---
+
+# 11. DEVELOP COMPETING END-TO-END ARCHITECTURES
+
+Each agent must investigate at least four fundamentally different approaches and propose at least two hybrid combinations.
+
+Use the following as starting categories, not mandatory final designs:
+
+1. Conservative file/coverage-based selector.
+2. Static AST and symbol-based selector.
+3. NameRTS-inspired graph selector.
+4. Coverage and dependency hybrid.
+5. Risk-aware selector with fallback.
+6. Optimized selector with scheduling layer.
+
+You may propose entirely different architectures if research and technical evidence justify them.
+
+For every candidate architecture provide:
+
+- Name.
+- Core concept.
+- Processing pipeline.
+- Data structures.
+- Inputs.
+- Outputs.
+- Algorithms.
+- Precomputed artifacts.
+- Runtime computation.
+- CPU cost.
+- Memory cost.
+- Potential selection efficiency.
+- Safety properties.
+- Generalization risk.
+- Official-rule compatibility.
+- Implementation complexity.
+
+Avoid merely renaming variations of the same design.
+
+# 12. COMPETITIVE SCORING COMPARISON
+
+Create a common evaluation framework.
+
+Score each architecture from 1–10 across:
+
+| Criterion | Weight |
+|---|---:|
+| Failure-detection safety | 30% |
+| Expected reduction in simulated test execution | 25% |
+| Runtime and CPU efficiency | 15% |
+| Generalization to unseen changes | 15% |
+| Implementation feasibility | 10% |
+| Auditability and compliance | 5% |
+
+Provide evidence and confidence for every score.
+
+These are architecture-selection scores, not actual competition scores.
+
+Do not fabricate a leaderboard result or first-place probability.
+
+Explain how an architecture with very high test-selection precision could still lose if it misses one failing test.
+
+# 13. COMPLIANCE CHECK
+
+Every architecture must be checked against official restrictions.
+
+In particular:
+
+- Precomputed coverage maps are permitted where documented.
+- Import maps are permitted where documented.
+- Fixture maps are permitted where documented.
+- Patch-to-failure-test lookup tables are prohibited.
+- No runtime network access.
+- Final code must satisfy resource limits.
+- All repository and source licensing requirements apply.
+
+For every precomputed artifact specify:
+
+- What it contains.
+- How it was generated.
+- Whether it depends only on permitted baseline information.
+- Whether it contains any patch-specific failure answer.
+- Why it is compliant.
+
+If uncertain, mark it unresolved.
+
+# 14. RESEARCH-TO-ARCHITECTURE INTEGRATION
+
+Use findings from P05.
+
+Potential research concepts:
+
+- NameRTS bipartite dependency propagation.
+- Ekstazi-style dynamic dependency concepts.
+- Safe regression-test selection theory.
+- Static program analysis.
+- Program slicing.
+- Coverage-driven selection.
+- Scheduling and makespan optimization.
+- Uncertainty-aware conservative selection.
+
+For each research-derived technique identify:
+
+- Original research.
+- Adaptation.
+- Why the adaptation might work.
+- What must be simplified.
+- What should not be copied.
+- What experiment is required.
+
+Do not claim that combining multiple papers automatically produces a better solution.
+
+# 15. SEVEN-MODE DEVELOPMENT INTEGRATION
+
+Our seven core modes and two supporting foundations must support the engineering architecture.
+
+Determine how:
+
+1. Council of Kangs compares candidate architectures.
+2. Hierarchical agents independently design modules.
+3. Research agents provide algorithmic evidence.
+4. Skills and plugins support specific implementation jobs.
+5. Harnesses run evaluation and debugging loops.
+6. Graph engineering represents software and task dependencies.
+7. Dual-layer integration separates development from the product.
+8. Memory maintains architectural continuity.
+9. Deterministic orchestration manages execution and integration.
+
+Keep this distinct from the actual product architecture.
+
+# 16. FIRST IMPLEMENTATION HYPOTHESES
+
+For the best candidate architectures, define the first minimal Phase 2 experiments.
+
+Each must specify:
+
+- Experiment objective.
+- Required official files.
+- Required permitted metadata.
+- Algorithm under test.
+- Expected output.
+- Official evaluator.
+- Measurement.
+- Pass condition.
+- Failure condition.
+- Next decision.
+
+At least one experiment must test the safety of the candidate selection policy.
+
+Another must investigate worker scheduling.
+
+Another must measure CPU overhead.
+
+Do not invent results.
+
+Only propose experiments at this stage.
+
+# 17. REQUIRED ARCHITECTURE DELIVERABLES
+
+For every candidate provide:
+
+A. System architecture diagram.
+
+B. Data-flow diagram.
+
+C. Algorithm pipeline.
+
+D. Pseudocode.
+
+E. Data-structure proposal.
+
+F. Precomputation strategy.
+
+G. Runtime execution strategy.
+
+H. Worker scheduling approach.
+
+I. Safety analysis.
+
+J. Compliance audit.
+
+K. Computational complexity.
+
+L. Phase 2 validation experiment.
+
+M. Advantages and limitations.
+
+N. Conditions under which the architecture should be rejected.
+
+# 18. DOSSIER UPDATE
+
+Continue the cumulative P01–P06 dossier.
+
+Add:
+
+13_RWX_WINNING_ARCHITECTURES/
+│
+├── 00_EXECUTIVE_SUMMARY.md
+├── 01_OPTIMIZATION_PROBLEM_FORMALIZATION.md
+├── 02_ARCHITECTURE_CANDIDATES.md
+├── 03_CONSERVATIVE_SELECTION_ARCHITECTURE.md
+├── 04_STATIC_ANALYSIS_ARCHITECTURE.md
+├── 05_NAME_GRAPH_ARCHITECTURE.md
+├── 06_COVERAGE_GRAPH_HYBRID.md
+├── 07_UNCERTAINTY_AWARE_SELECTION.md
+├── 08_WORKER_SCHEDULING_ARCHITECTURE.md
+├── 09_CPU_AND_RUNTIME_OPTIMIZATION.md
+├── 10_RESEARCH_TO_ARCHITECTURE_MAPPING.md
+├── 11_ARCHITECTURE_SCORECARD.md
+├── 12_COMPLIANCE_AND_SAFETY_AUDIT.md
+├── 13_PSEUDOCODE_AND_DATA_STRUCTURES.md
+├── 14_PHASE2_EXPERIMENT_QUEUE.md
+├── 15_RED_TEAM_AND_FAILURE_SCENARIOS.md
+└── 16_FINAL_RECOMMENDATION.md
+
+Update:
+- README.md
+- DECISIONS.md
+- RISKS.md
+- EXECUTION_HISTORY.md
+- SOURCE_REGISTER.csv
+- MANIFEST.json
+
+Preserve all earlier protocols.
+
+# 19. ACCEPTANCE GATE
+
+P07 is complete only when:
+
+- The scoring problem is formally understood.
+- Multiple genuinely different architectures are proposed.
+- Static and dynamic techniques are compared.
+- NameRTS is critically evaluated.
+- Coverage and dependency graphs are investigated.
+- Safety and uncertainty are addressed.
+- Worker scheduling is separately optimized.
+- CPU cost is considered.
+- Every design is checked for competition compliance.
+- Pseudocode and data structures are supplied.
+- Phase 2 experiments are explicitly defined.
+- A primary recommendation and backup architecture are justified.
+- The red-team assessment identifies ways the preferred architecture could fail.
+
+# FINAL DIRECTIVE
+
+Do not construct an architecture merely because it sounds sophisticated.
+
+Do not assume the largest graph or the most advanced model wins.
+
+Do not maximize the number of selected technologies.
+
+Find the simplest architecture that can achieve the strongest verified combination of safety, selectivity, execution efficiency and generalization.
+
+Build multiple competing hypotheses.
+
+Explain them precisely.
+
+Challenge them scientifically.
+
+Prepare them for actual testing in Phase 2.
+
+P07 begins now.

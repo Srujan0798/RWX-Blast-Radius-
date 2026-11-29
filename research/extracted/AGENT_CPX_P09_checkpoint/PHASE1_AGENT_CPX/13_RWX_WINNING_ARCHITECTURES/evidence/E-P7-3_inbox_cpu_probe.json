@@ -1,0 +1,336 @@
+{
+ "env": {
+  "python": "3.14.8",
+  "machine": "x86_64",
+  "cpus": 2,
+  "note": "sandbox; target is python:3.13-slim linux/amd64, 2 cores - re-measure there (Phase 2)"
+ },
+ "reps": 5,
+ "copied_pkg_bytes_with_pycache": 8240179,
+ "median_cpu_s": {
+  "S1_python_pass": 0.0121,
+  "S2_import_sqlglot": 0.1206,
+  "S3_import_pytest": 0.15,
+  "S4_pytest_1_cheap_id": 0.4822,
+  "S5_pytest_1_cheap_file": 0.5212,
+  "S6_pytest_10_cheap_ids_3_files": 0.5611,
+  "S7_fork_child_1_cheap_id_pycache": 0.3069,
+  "S8_copytree_sqlglot_pkg": 0.03,
+  "S9_fork_child_1_cheap_id_no_pycache": 0.3037,
+  "S10_fork_child_unittest_direct_1_cheap_id": 0.1733
+ },
+ "median_wall_s": {
+  "S1_python_pass": 0.0125,
+  "S2_import_sqlglot": 0.1216,
+  "S3_import_pytest": 0.1504,
+  "S4_pytest_1_cheap_id": 0.4828,
+  "S5_pytest_1_cheap_file": 0.5228,
+  "S6_pytest_10_cheap_ids_3_files": 0.5625,
+  "S7_fork_child_1_cheap_id_pycache": 0.3099,
+  "S9_fork_child_1_cheap_id_no_pycache": 0.3114,
+  "S10_fork_child_unittest_direct_1_cheap_id": 0.1758
+ },
+ "exit_codes": {
+  "S1_python_pass": [
+   0
+  ],
+  "S2_import_sqlglot": [
+   0
+  ],
+  "S3_import_pytest": [
+   0
+  ],
+  "S4_pytest_1_cheap_id": [
+   0
+  ],
+  "S5_pytest_1_cheap_file": [
+   0
+  ],
+  "S6_pytest_10_cheap_ids_3_files": [
+   0
+  ],
+  "S7_fork_child_1_cheap_id_pycache": [
+   0
+  ],
+  "S8_copytree_sqlglot_pkg": [
+   null
+  ],
+  "S9_fork_child_1_cheap_id_no_pycache": [
+   0
+  ],
+  "S10_fork_child_unittest_direct_1_cheap_id": [
+   0
+  ]
+ },
+ "raw": {
+  "S1_python_pass": [
+   {
+    "cpu_s": 0.012428999999999999,
+    "wall_s": 0.012963941999259987,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.014797999999999999,
+    "wall_s": 0.015268740999090369,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.011915,
+    "wall_s": 0.012415399000019534,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.011741,
+    "wall_s": 0.012069469999914872,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.012119,
+    "wall_s": 0.01251536999916425,
+    "exit": 0
+   }
+  ],
+  "S2_import_sqlglot": [
+   {
+    "cpu_s": 0.122847,
+    "wall_s": 0.12368531299944152,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.120568,
+    "wall_s": 0.12164502500127128,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.11682899999999999,
+    "wall_s": 0.11719371400067757,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.11985199999999999,
+    "wall_s": 0.12023111399867048,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.138171,
+    "wall_s": 0.13858116100163897,
+    "exit": 0
+   }
+  ],
+  "S3_import_pytest": [
+   {
+    "cpu_s": 0.149969,
+    "wall_s": 0.15039604000048712,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.146801,
+    "wall_s": 0.14730599900030938,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.148069,
+    "wall_s": 0.14861997600019095,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.16678500000000002,
+    "wall_s": 0.16731211099977372,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.18464699999999998,
+    "wall_s": 0.18532221899840806,
+    "exit": 0
+   }
+  ],
+  "S4_pytest_1_cheap_id": [
+   {
+    "cpu_s": 0.515608,
+    "wall_s": 0.5163593540000875,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.47959799999999997,
+    "wall_s": 0.4802154490007524,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.490472,
+    "wall_s": 0.4913901669988263,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.46779499999999996,
+    "wall_s": 0.4684804750013427,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.4821909999999999,
+    "wall_s": 0.4827914249999594,
+    "exit": 0
+   }
+  ],
+  "S5_pytest_1_cheap_file": [
+   {
+    "cpu_s": 0.5400659999999999,
+    "wall_s": 0.5407997699985572,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.521154,
+    "wall_s": 0.522768676000851,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.515925,
+    "wall_s": 0.5173755810010334,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.554772,
+    "wall_s": 0.555914501001098,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.520512,
+    "wall_s": 0.521505584998522,
+    "exit": 0
+   }
+  ],
+  "S6_pytest_10_cheap_ids_3_files": [
+   {
+    "cpu_s": 0.561108,
+    "wall_s": 0.5623126549999142,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.562055,
+    "wall_s": 0.5624907370001893,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.5322359999999999,
+    "wall_s": 0.5327448369989725,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.5817309999999999,
+    "wall_s": 0.5849407780006004,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.5599500000000001,
+    "wall_s": 0.5638097370010655,
+    "exit": 0
+   }
+  ],
+  "S7_fork_child_1_cheap_id_pycache": [
+   {
+    "cpu_s": 0.31016299999999997,
+    "wall_s": 0.31718809499943745,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.30690599999999996,
+    "wall_s": 0.30987361100051203,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.305872,
+    "wall_s": 0.30962002299929736,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.29682899999999995,
+    "wall_s": 0.30372442200132355,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.33175499999999997,
+    "wall_s": 0.33429643499948725,
+    "exit": 0
+   }
+  ],
+  "S8_copytree_sqlglot_pkg": [
+   {
+    "cpu_s": 0.049999999999999996
+   },
+   {
+    "cpu_s": 0.03
+   },
+   {
+    "cpu_s": 0.030000000000000013
+   },
+   {
+    "cpu_s": 0.01999999999999999
+   },
+   {
+    "cpu_s": 0.03
+   }
+  ],
+  "S9_fork_child_1_cheap_id_no_pycache": [
+   {
+    "cpu_s": 0.299218,
+    "wall_s": 0.3012102800003049,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.30368,
+    "wall_s": 0.31136112499916635,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.291207,
+    "wall_s": 0.29420067299906805,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.324529,
+    "wall_s": 0.3404625869989104,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.31838,
+    "wall_s": 0.32098126100027,
+    "exit": 0
+   }
+  ],
+  "S10_fork_child_unittest_direct_1_cheap_id": [
+   {
+    "cpu_s": 0.17623899999999998,
+    "wall_s": 0.17918601999917882,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.17332299999999998,
+    "wall_s": 0.1758382369989704,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.167482,
+    "wall_s": 0.16950874400026805,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.16934,
+    "wall_s": 0.1707761070010747,
+    "exit": 0
+   },
+   {
+    "cpu_s": 0.19314599999999998,
+    "wall_s": 0.19511683500059007,
+    "exit": 0
+   }
+  ]
+ },
+ "E-P7-3b_overlay_shadowing_check": {
+  "script": "tools/e_p7_3b_overlay_shadowing_check.py",
+  "observed": [
+   "PYTEST child sqlglot from: /tmp/p7/sqc/sqlglot/__init__.py",
+   "UNITTEST child sqlglot from: /tmp/p7/ovl/sqlglot/__init__.py"
+  ],
+  "interpretation": "S7 and S9 (pytest.main in a fork child with the copy first on sys.path) imported the ORIGINAL sqlglot, not the copy: pytest's default 'prepend' import mode inserts the rootdir. S7/S9 CPU is therefore the cost of running unpatched code; it is still a valid overhead estimate but proves nothing about the overlay. S10 (unittest) imported the overlay. Any execute-at-decision design must assert sqlglot.__file__ inside the child."
+ },
+ "discarded_first_run": "a first run without PYTEST_DISABLE_PLUGIN_AUTOLOAD was dominated by the sandbox-only ddtrace pytest plugin (S4 1.84 s CPU) and was discarded (kept outside the dossier)"
+}

@@ -1,0 +1,7 @@
+diff --git a/sqlglot/zz_mutation_unknown.py b/sqlglot/zz_mutation_unknown.py
+new file mode 100644
+index 000000000..c440d6d7f
+--- /dev/null
++++ b/sqlglot/zz_mutation_unknown.py
+@@ -0,0 +1 @@
++def broken(:

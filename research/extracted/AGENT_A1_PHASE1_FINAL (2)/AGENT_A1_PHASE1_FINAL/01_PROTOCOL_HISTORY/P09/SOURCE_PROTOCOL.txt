@@ -1,0 +1,788 @@
+# BUILDERS BUILDATHON 2026
+# P09 — RWX PROOF-OF-WORK, BENCHMARK ENGINEERING & EXPERIMENTAL VALIDATION
+
+PROTOCOL ID: P09
+VERSION: 1.0
+PHASE: Phase 1 — Experimental Planning and Validation Architecture
+TARGET: RWX — BLAST RADIUS
+EXECUTION: Seven independent investigations
+AUTHORITY: Central Protocol Orchestrator
+OUTPUT: Complete Phase 2 Experimental and Benchmark Validation Blueprint
+
+---
+
+# 1. MISSION
+
+Our objective is to design the complete experimental methodology for validating our RWX implementation.
+
+We have already investigated:
+- Official competition requirements.
+- Competitive intelligence.
+- Our available resources.
+- Research papers and algorithms.
+- Agentic infrastructure.
+- Competing technical architectures.
+- Integrated product architecture.
+
+Now we must determine how to prove that our engineering decisions actually work.
+
+The system must be tested against the official requirements rather than subjective architectural judgments.
+
+Your task is to define:
+
+1. What must be tested.
+2. How it must be tested.
+3. What metrics must be collected.
+4. Which experiments should be conducted first.
+5. What constitutes success.
+6. What constitutes failure.
+7. How we compare competing implementations.
+8. How we prevent overfitting.
+9. How we validate compliance.
+10. When an architecture should be rejected.
+
+This protocol designs experiments and evaluation infrastructure.
+
+It does not authorize pretending to have performed experiments that have not occurred.
+
+---
+
+# 2. PHASE BOUNDARY
+
+We remain in Phase 1.
+
+The complete official starter archive, sample datasets, scorer and local project will be introduced during Phase 2.
+
+Therefore:
+
+DO NOT:
+- Claim to have executed the official starter.
+- Claim to have reproduced a benchmark without actually running it.
+- Invent test failure labels.
+- Invent official evaluator output.
+- Fabricate runtime measurements.
+- Modify the competition submission.
+- Create prohibited patch-to-failing-test lookup tables.
+
+You MAY:
+- Study official evaluation documentation.
+- Design benchmark methodology.
+- Define experiment inputs and outputs.
+- Specify testing tools.
+- Design scoring verification.
+- Construct test plans.
+- Research evaluation metrics.
+- Develop experimental pseudocode.
+- Specify how Phase 2 will execute and record results.
+
+Clearly distinguish an experiment specification from an experimental result.
+
+---
+
+# 3. EXPERIMENTAL GOVERNANCE
+
+All experiments must have:
+
+- Experiment ID.
+- Hypothesis.
+- Objective.
+- Independent variable.
+- Controlled variables.
+- Required input.
+- Procedure.
+- Expected output.
+- Measurement.
+- Acceptance threshold.
+- Failure condition.
+- Compliance check.
+- Reproducibility record.
+
+Every experiment must answer a concrete engineering question.
+
+Avoid running benchmarks without a hypothesis.
+
+Maintain one central experiment ledger.
+
+Recommended structure:
+
+EXPERIMENT_ID:
+ARCHITECTURE:
+HYPOTHESIS:
+INPUT:
+CONFIGURATION:
+PROCEDURE:
+EXPECTED_OUTPUT:
+METRICS:
+RESULT:
+INTERPRETATION:
+DECISION:
+SOURCE_OR_COMMIT:
+REPRODUCTION_COMMAND:
+
+Unexecuted experiments must have status PLANNED, not COMPLETED.
+
+---
+
+# 4. VALIDATION STAGE A — OFFICIAL BASELINE REPRODUCTION
+
+Design the procedure for reproducing the official baseline.
+
+Official reference score:
+1,614.1 simulated seconds.
+
+Investigate:
+
+1. How the baseline is generated.
+2. What exact input it processes.
+3. What exact output it returns.
+4. Which tests it selects.
+5. How worker assignments are constructed.
+6. How CPU overhead is measured.
+7. How missed failures are evaluated.
+8. How the aggregate score is produced.
+9. How repeated scoring works.
+10. How environmental differences affect reproducibility.
+
+Define a procedure that confirms our local evaluator interpretation matches the official scoring rules.
+
+The objective is to establish a trusted measurement environment before evaluating new architectures.
+
+Do not assume that our local MacBook execution time will match the competition environment.
+
+Separate:
+- Wall-clock time.
+- Simulated test execution time.
+- CPU time.
+- Memory usage.
+
+---
+
+# 5. VALIDATION STAGE B — OUTPUT AND CONTRACT CORRECTNESS
+
+Design tests for the complete input/output interface.
+
+Include:
+
+### Input validation
+- Missing commit patches.
+- Empty patches.
+- Malformed unified diffs.
+- Unexpected file paths.
+- Multiple changed files.
+- File additions.
+- File deletions.
+- Renames.
+- Binary or unsupported changes where relevant.
+
+### Test metadata
+- Valid test identifiers.
+- Duplicate identifiers.
+- Missing duration values.
+- Invalid durations.
+- Large test lists.
+- Empty test suites.
+- Missing metadata.
+
+### Output validation
+- Exactly one line per commit.
+- Correct JSON.
+- Exact field names.
+- Correct commit identifiers.
+- Valid test identifiers.
+- Maximum eight workers.
+- No empty workers.
+- Duplicate prevention.
+- Valid ordering.
+- Stdout size.
+- No diagnostic logging in stdout.
+
+### Execution robustness
+- Process termination.
+- Timeout.
+- Missing files.
+- Memory pressure.
+- Corrupt metadata.
+- Unexpected exceptions.
+
+Define the exact acceptance criteria for each category.
+
+---
+
+# 6. VALIDATION STAGE C — TEST-SELECTION CORRECTNESS
+
+This is the most important correctness stage.
+
+Design experiments to evaluate whether the selected test set includes the required failing tests.
+
+Use the official practice evaluator and any official ground-truth information supplied with the challenge.
+
+Do not fabricate failing-test labels.
+
+Define:
+
+A. Selected test set.
+
+B. Ground-truth failing tests, where officially available.
+
+C. Missed failing tests.
+
+D. Unnecessary selected tests.
+
+E. Per-commit selection correctness.
+
+F. Aggregate correctness.
+
+Investigate standard metrics:
+
+Precision:
+Relevant selected tests / all selected tests.
+
+Recall:
+Relevant selected tests / all relevant tests.
+
+False positives:
+Selected tests that are not relevant to the change.
+
+False negatives:
+Relevant failing tests that are omitted.
+
+However, do not allow generic precision and recall to replace the official score.
+
+A missed failing test is particularly dangerous because the official scoring function penalizes the entire commit.
+
+Calculate the official penalty separately from ordinary classification metrics.
+
+Required outputs:
+
+- Miss count.
+- Missed commits.
+- False-positive count.
+- Candidate selection count.
+- Selection ratio.
+- Official miss penalty.
+- Per-commit cost.
+- Aggregate score.
+
+---
+
+# 7. VALIDATION STAGE D — SAFETY EXPERIMENTS
+
+Investigate the safety of every proposed selection technique.
+
+Candidate methods:
+
+1. File-level dependency selection.
+2. Import-map analysis.
+3. AST-based symbol selection.
+4. NameRTS-inspired dependency propagation.
+5. Coverage-based selection.
+6. Fixture-aware expansion.
+7. Hybrid graph analysis.
+8. Conservative fallback.
+9. Uncertainty-aware selection.
+
+For each approach define experiments that establish:
+
+- Which dependencies are discovered.
+- Which are missed.
+- How dynamic Python features affect completeness.
+- Whether transitive relationships are captured.
+- Whether cross-module relationships are preserved.
+- Whether uncertain relationships trigger appropriate expansion.
+
+Study the effects of:
+
+- Dynamic imports.
+- Inheritance.
+- Shared variables.
+- Decorators.
+- Reflection.
+- Monkey patching.
+- Import-time side effects.
+- Global state.
+- Incomplete call graphs.
+- Dynamic dispatch.
+
+Determine which scenarios need broader test selection.
+
+Do not claim formal safety unless the method has a defensible formal basis.
+
+Distinguish:
+- Static safety argument.
+- Empirical safety evidence.
+- Statistical confidence.
+- Untested assumption.
+
+---
+
+# 8. VALIDATION STAGE E — ARCHITECTURE COMPARISON
+
+Design controlled experiments comparing at least these architectures:
+
+A. Conservative file and coverage selector.
+
+B. Import-based dependency selector.
+
+C. AST and symbol-level selector.
+
+D. NameRTS-inspired graph selector.
+
+E. Coverage and dependency hybrid.
+
+F. Risk-aware hybrid with fallback.
+
+G. Any additional architecture recommended by P07/P08.
+
+Keep the following constant when comparing implementations:
+
+- Input patch set.
+- Test metadata.
+- Scoring implementation.
+- Hardware configuration.
+- Worker constraints.
+- Runtime restrictions.
+- Evaluation repetitions.
+
+Record the difference between architectural improvements and implementation optimizations.
+
+Produce an experiment matrix.
+
+---
+
+# 9. VALIDATION STAGE F — ABLATION STUDIES
+
+Ablation studies must establish which components actually produce improvements.
+
+Design experiments that selectively remove:
+
+- AST analysis.
+- Symbol-level analysis.
+- Name dependency relationships.
+- Import graph.
+- Coverage graph.
+- Fixture relationships.
+- Dependency propagation.
+- Context-aware pruning.
+- Uncertainty fallback.
+- Worker scheduling optimization.
+- Caching.
+- Precomputed metadata.
+
+Compare:
+
+Full architecture versus architecture without component X.
+
+Measure:
+- Official score.
+- Misses.
+- Selection size.
+- Simulated execution time.
+- CPU time.
+- Memory.
+- Preprocessing cost.
+
+An expensive component that does not materially improve the official score should be considered for removal.
+
+---
+
+# 10. VALIDATION STAGE G — WORKER SCHEDULING
+
+Investigate scheduling independently of test selection.
+
+Compare:
+
+1. One worker.
+2. Fixed two workers.
+3. Fixed four workers.
+4. Fixed eight workers.
+5. Adaptive worker count.
+6. Greedy load balancing.
+7. Longest-processing-time-first.
+8. Alternative cost-aware scheduling.
+
+Respect:
+- Two-second overhead per nonempty worker.
+- Maximum eight workers.
+- Test durations.
+- CPU constraints.
+- Aggregate CPU cost.
+
+Evaluate:
+
+- Maximum worker load.
+- Total simulated time.
+- Worker overhead.
+- Load imbalance.
+- CPU usage.
+- Scheduling computation cost.
+- Final aggregate score.
+
+Do not assume more workers mean a better score.
+
+Determine whether worker count should depend on the selected test set's size and duration distribution.
+
+---
+
+# 11. VALIDATION STAGE H — PERFORMANCE AND RESOURCE PROFILING
+
+Design instrumentation for:
+
+### CPU
+- Total user CPU time.
+- System CPU time.
+- Process CPU time.
+- Parallel execution overhead.
+- Graph construction cost.
+- Selection computation cost.
+- Serialization cost.
+
+### Memory
+- Peak resident memory.
+- Graph storage.
+- Metadata footprint.
+- Temporary allocations.
+- Python interpreter overhead.
+
+### Storage
+- Final repository size.
+- Metadata size.
+- Dependency footprint.
+- Build artifacts.
+- Temporary files.
+
+### Execution
+- Startup.
+- Initialization.
+- Parsing.
+- Impact analysis.
+- Selection.
+- Scheduling.
+- Serialization.
+
+Determine how to establish reproducible benchmark environments.
+
+Avoid mixing MacBook measurements with official x86 container measurements.
+
+---
+
+# 12. VALIDATION STAGE I — GENERALIZATION AND UNSEEN CHANGES
+
+The final evaluation contains unseen changes.
+
+Design experiments that test whether the architecture generalizes beyond known practice examples.
+
+Investigate change categories:
+
+- Simple function modifications.
+- Class method modifications.
+- Import changes.
+- Shared-variable changes.
+- Inheritance changes.
+- Refactoring.
+- Multiple-file modifications.
+- Deletions.
+- Renames.
+- New modules.
+- Changes crossing module boundaries.
+- Unsupported or uncertain syntax patterns.
+
+Use official practice evidence where available and carefully designed generalization scenarios.
+
+Do not create prohibited patch-to-failure lookup tables.
+
+Do not overfit to the 30 sample commits.
+
+Use structural testing to examine generalization.
+
+Propose:
+- Holdout experiments.
+- Leave-one-change-category-out experiments.
+- Synthetic structural scenarios.
+- Adversarial dependency cases.
+- Conservative fallback validation.
+
+If an experiment cannot be executed under official rules during competition work, explicitly identify it as offline research only.
+
+---
+
+# 13. VALIDATION STAGE J — DETERMINISM AND REPRODUCIBILITY
+
+Investigate:
+
+- Repeated runs.
+- Stable ordering.
+- Deterministic graph traversal.
+- Stable worker assignment.
+- Consistent JSON serialization.
+- Dependency version pinning.
+- Reproducible Docker builds.
+- Stable CPU measurements.
+- Random seed control, where relevant.
+
+Design an experiment to identify nondeterministic behaviour.
+
+Assess whether output differences affect the official scoring function.
+
+The final submission should be reproducible and auditable.
+
+---
+
+# 14. VALIDATION STAGE K — ADVERSARIAL FAILURE INJECTION
+
+Create an adversarial test catalogue.
+
+Examples:
+
+- Malformed diff.
+- Empty commit.
+- File renamed across modules.
+- Deleted function.
+- Shared variable modified.
+- Import changed.
+- Cyclic imports.
+- Unknown symbol.
+- Missing coverage entry.
+- Dynamically resolved attribute.
+- Unexpected test duration.
+- Extremely long-running test.
+- All tests selected.
+- No tests selected.
+- Scheduling imbalance.
+- Eight-worker boundary.
+- Output serialization failure.
+- Missing precomputed artifact.
+- Memory pressure.
+- Runtime timeout.
+
+For each case specify:
+
+- Failure mechanism.
+- Expected system behaviour.
+- Correct fallback.
+- Expected acceptance test.
+- Compliance implication.
+
+Do not assume the system handles a case unless it passes the corresponding experiment.
+
+---
+
+# 15. VALIDATION STAGE L — FINAL ACCEPTANCE GATES
+
+Design formal gates for Phase 2.
+
+### GATE 1 — Environment
+
+- Container builds successfully.
+- Runtime user and permissions are correct.
+- No prohibited network dependency.
+- Repository limits are satisfied.
+
+### GATE 2 — Contract
+
+- Exact input contract.
+- Exact output contract.
+- Correct serialization.
+- No invalid worker assignments.
+
+### GATE 3 — Correctness
+
+- Official fixtures pass where supplied.
+- Sample evaluation behaves as expected.
+- No unsupported assumptions are hidden.
+
+### GATE 4 — Safety
+
+- No known missed failing tests in evaluated cases.
+- Uncertainty is handled conservatively.
+- Fallback logic is validated.
+
+### GATE 5 — Performance
+
+- CPU cost is measured.
+- Memory is within the limit.
+- Runtime is within the official deadline.
+- Simulated score improves over baseline.
+
+### GATE 6 — Generalization
+
+- Structural holdout scenarios pass.
+- No dependence on prohibited lookup tables.
+- Multiple types of changes are handled.
+
+### GATE 7 — Final submission
+
+- Final repository passes the official conformance checks.
+- MIT license and required attribution are correct.
+- Public repository is available.
+- Final submission uses the selected implementation.
+
+Each gate must have explicit acceptance criteria.
+
+---
+
+# 16. EXPERIMENT PRIORITIZATION
+
+Prioritize experiments by expected value and time.
+
+P0 — Immediately essential:
+- Baseline reproduction.
+- Official evaluator compatibility.
+- Output correctness.
+- Missed-test detection.
+- Runtime compliance.
+
+P1 — High-value:
+- Candidate architecture comparison.
+- Worker scheduling.
+- CPU profiling.
+- Safety fallback.
+- Generalization experiments.
+
+P2 — Optimization:
+- Graph pruning.
+- Bitsets.
+- Incremental analysis.
+- Parsing improvements.
+- Fine-grained symbol analysis.
+- Memory improvements.
+
+P3 — Optional:
+- Advanced learned prediction.
+- Expensive automated search.
+- Complex agent self-improvement systems.
+
+Do not let P2 or P3 experiments delay P0 correctness.
+
+---
+
+# 17. EXPERIMENT DATA AND REPORTING FORMAT
+
+Design a central benchmark ledger.
+
+Required fields:
+
+EXPERIMENT_ID
+COMMIT
+ARCHITECTURE_VERSION
+SOURCE_REVISION
+DATASET
+CONFIGURATION
+WORKER_COUNT
+SELECTED_TEST_COUNT
+MISSED_TEST_COUNT
+FALSE_POSITIVE_COUNT
+SIMULATED_TEST_SECONDS
+WORKER_OVERHEAD_SECONDS
+CPU_SECONDS
+WALL_CLOCK_SECONDS
+PEAK_MEMORY
+OFFICIAL_SCORE
+VALIDATION_STATUS
+RESULT_TIMESTAMP
+REPRODUCTION_COMMAND
+NOTES
+
+Do not populate measurements with invented values.
+
+Provide schemas and sample rows only when clearly marked as illustrative.
+
+---
+
+# 18. DOSSIER UPDATE
+
+Continue the P01–P08 cumulative dossier.
+
+Add:
+
+15_RWX_EXPERIMENTAL_VALIDATION/
+│
+├── 00_EXECUTIVE_SUMMARY.md
+├── 01_BASELINE_REPRODUCTION_PLAN.md
+├── 02_INPUT_OUTPUT_TEST_PLAN.md
+├── 03_SELECTION_CORRECTNESS_PLAN.md
+├── 04_SAFETY_VALIDATION.md
+├── 05_ARCHITECTURE_COMPARISON_MATRIX.csv
+├── 06_ABLATION_EXPERIMENTS.md
+├── 07_WORKER_SCHEDULING_BENCHMARKS.md
+├── 08_CPU_MEMORY_AND_RUNTIME_PROFILING.md
+├── 09_GENERALIZATION_TEST_PLAN.md
+├── 10_DETERMINISM_AND_REPRODUCIBILITY.md
+├── 11_ADVERSARIAL_TEST_CATALOGUE.md
+├── 12_ACCEPTANCE_GATES.md
+├── 13_EXPERIMENT_PRIORITY_QUEUE.md
+├── 14_BENCHMARK_LEDGER_SCHEMA.csv
+├── 15_EXPERIMENTAL_DECISION_RULES.md
+└── 16_PHASE2_VALIDATION_RUNBOOK.md
+
+Update:
+- README.md
+- SOURCE_REGISTER.csv
+- DECISIONS.md
+- RISKS.md
+- EXECUTION_HISTORY.md
+- MANIFEST.json
+
+Preserve all previous protocols.
+
+---
+
+# 19. REQUIRED DELIVERABLES
+
+Return:
+
+1. Complete experiment architecture.
+2. Baseline reproduction plan.
+3. Correctness and contract test plan.
+4. Safety and miss-detection methodology.
+5. Candidate architecture comparison plan.
+6. Ablation study matrix.
+7. Worker scheduling experiments.
+8. Performance profiling plan.
+9. Generalization validation plan.
+10. Reproducibility requirements.
+11. Adversarial test catalogue.
+12. Seven final acceptance gates.
+13. Experiment prioritization.
+14. Benchmark ledger schema.
+15. Phase 2 validation runbook.
+16. Updated cumulative dossier.
+17. Updated manifest.
+
+---
+
+# 20. ACCEPTANCE GATE
+
+P09 is complete only when:
+
+- Baseline reproduction is specified.
+- Official scoring is represented accurately.
+- Input/output correctness is covered.
+- Test-selection safety is covered.
+- Worker scheduling is evaluated independently.
+- CPU and memory profiling are planned.
+- Competing architectures can be compared fairly.
+- Ablation studies are defined.
+- Generalization testing is defined.
+- Adversarial failure cases are documented.
+- Final acceptance gates are measurable.
+- The entire methodology can be executed locally in Phase 2.
+
+---
+
+# FINAL DIRECTIVE
+
+Do not tell us that the architecture is correct because it looks correct.
+
+Design experiments that could prove it wrong.
+
+Every important module must have an acceptance criterion.
+
+Every optimization must demonstrate measurable improvement.
+
+Every safety assumption must have evidence.
+
+Every benchmark must be reproducible.
+
+Our winning solution must be technically defensible, compliant, reliable and demonstrably better under the official evaluation system.
+
+P09 begins now.

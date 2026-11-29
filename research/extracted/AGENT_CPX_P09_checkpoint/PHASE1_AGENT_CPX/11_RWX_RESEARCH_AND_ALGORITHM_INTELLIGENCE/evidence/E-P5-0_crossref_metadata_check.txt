@@ -1,0 +1,16 @@
+10.1109/ISSRE.2018.00022 | NOT FOUND 
+10.1109/ICSE.2019.00056 | NOT FOUND 
+10.1109/ASE.2017.8115710 | STARTS: STAtic regression test selection | 2017 32nd IEEE/ACM International Confere | [[2017, 10]] | ['Legunsen', 'Shi', 'Marinov']
+10.1109/TSE.1984.5010248 | Program Slicing | IEEE Transactions on Software Engineerin | [[1984, 7]] | ['Weiser']
+10.1109/TSE.2010.62 | An Analysis and Survey of the Development of Mutation Testing | IEEE Transactions on Software Engineerin | [[2011, 9]] | ['Jia', 'Harman']
+10.1145/1041685.1029928 | Scaling regression testing to large software systems | ACM SIGSOFT Software Engineering Notes | [[2004, 10, 31]] | ['Orso', 'Shi', 'Harrold']
+10.1109/ICSE.2003.1201210 | Whole program path-based dynamic impact analysis | 25th International Conference on Softwar | [[2003]] | ['Law', 'Rothermel']
+10.1109/32.962562 | Prioritizing test cases for regression testing | IEEE Transactions on Software Engineerin | [[2001, 10]] | ['Rothermel', 'Untch', 'Chengyun Chu', 'Harrold']
+10.1145/3691620.3695525 | Hybrid Regression Test Selection by Integrating File and Method Dependences | Proceedings of the 39th IEEE/ACM Interna | [[2024, 10, 27]] | ['Zhang', 'Liu', 'Chen', 'Wang']
+10.1145/3643742 | NOT FOUND 
+10.1145/2635868.2635920 | An empirical analysis of flaky tests | Proceedings of the 22nd ACM SIGSOFT Inte | [[2014, 11, 11]] | ['Luo', 'Hariri', 'Eloussi', 'Marinov']
+10.1145/351240.351266 | QuickCheck | Proceedings of the fifth ACM SIGPLAN int | [[2000, 9]] | ['Claessen', 'Hughes']
+10.1145/3180155.3180198 | Hybrid regression test selection | Proceedings of the 40th International Co | [[2018, 5, 27]] | ['Zhang']
+10.1109/ICSE-SEIP.2019.00018 | Predictive Test Selection | 2019 IEEE/ACM 41st International Confere | [[2019, 5]] | ['Machalica', 'Samylkin', 'Porth', 'Chandra']
+10.1109/SANER50967.2021.00077 | Regression Test Selection Tool for Python in Continuous Integration Process | 2021 IEEE International Conference on So | [[2021, 3]] | ['Kauhanen', 'Nurminen', 'Mikkonen', 'Pashkovskiy']
+10.1145/960116.53994 | Interprocedural slicing using dependence graphs | ACM SIGPLAN Notices | [[1988, 6]] | ['Horwitz', 'Reps', 'Binkley']

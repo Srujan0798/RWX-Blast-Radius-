@@ -1,0 +1,10 @@
+diff --git a/sqlglot/serde.py b/sqlglot/serde.py
+index 4c6afe4f2..7aa05505e 100644
+--- a/sqlglot/serde.py
++++ b/sqlglot/serde.py
+@@ -122,3 +122,5 @@ def _load(payload: dict[str, t.Any]) -> exp.Expr | exp.DType:
+     expression.comments = payload.get(COMMENTS)
+     expression._meta = payload.get(META)
+     return expression
++
++# mutation: comment only, AST unchanged

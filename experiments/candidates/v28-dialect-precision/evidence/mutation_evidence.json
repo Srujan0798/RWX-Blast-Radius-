@@ -1,0 +1,40 @@
+{
+  "all_ok": true,
+  "mutations": {
+    "A7C1": {
+      "missing": [],
+      "ok": true,
+      "required": [
+        91
+      ],
+      "selected_count": 12
+    },
+    "A7C2": {
+      "missing": [],
+      "ok": true,
+      "required": [
+        563,
+        1601
+      ],
+      "selected_count": 22
+    },
+    "A7C3": {
+      "missing": [],
+      "ok": true,
+      "required": [
+        476
+      ],
+      "selected_count": 31
+    },
+    "M01": {
+      "missing": [],
+      "ok": true,
+      "required": [
+        563,
+        617
+      ],
+      "selected_count": 21
+    }
+  },
+  "selector": "v28 HG: class-literal gate + adaptive symbol-reference/name-token AST-dialect narrowing"
+}

@@ -1,0 +1,677 @@
+# BUILDERS BUILDATHON 2026
+# PHASE 1 — P02: OFFICIAL COMPETITION INTELLIGENCE
+
+PROTOCOL ID: P02
+VERSION: 1.0
+STATUS: READY
+PHASE: Online Intelligence Collection
+AGENTS: A1–A7
+MODE: Independent parallel investigation
+OUTPUT: Verified technical specification and evidence dossier
+
+---
+
+# 1. MISSION
+
+Your mission is to reverse-engineer the three remaining Builders Buildathon challenges using official documentation and publicly available authoritative information.
+
+This is not a general research exercise.
+
+You must understand precisely what the organizers expect us to build, how the system receives our solution, how it evaluates our solution, what causes failure, and what determines first place.
+
+Do not assume that the challenge's introductory description contains the complete specification.
+
+Find and examine every publicly available official technical document.
+
+The three candidates are:
+
+A. RWX — Blast Radius
+https://www.joinbuilders.org/buildathon/tracks/blast-radius
+
+B. Databricks — Shopping Sessions
+https://www.joinbuilders.org/buildathon/tracks/shopping-sessions
+
+C. Builders — Mech Royale
+https://www.joinbuilders.org/buildathon/tracks/builders
+
+Machina — CAD De-ID is excluded.
+
+# 2. OFFICIAL SOURCE HIERARCHY
+
+Use the following source hierarchy:
+
+1. Official individual track pages.
+2. Official downloadable technical specifications.
+3. Official scoring documents.
+4. Official protocol definitions and schemas.
+5. Official starter README files and public documentation.
+6. Official event rules and organizer clarifications.
+7. Reputable external sources only when they explain an official technical requirement.
+
+Maintain a register of every source.
+
+For each source record:
+
+- Document name.
+- Original URL.
+- Source category.
+- Retrieval date and time.
+- Relevant section.
+- Exact technical information obtained.
+- Whether the source is complete or partially accessible.
+
+If the official page links to downloadable material that cannot be accessed, document the missing material. Never invent its contents.
+
+When official sources conflict, identify the conflict, quote the relevant sections and establish which document has authority.
+
+# 3. COMPETITION-WIDE RULES
+
+Extract the exact official answers for:
+
+1. Who can enter?
+2. What student eligibility is required?
+3. What email verification is required?
+4. What is the permitted team size?
+5. Can a person belong to multiple teams?
+6. Can one team enter multiple tracks?
+7. Is remote participation permitted?
+8. Which tools and AI models are permitted?
+9. What are the open-source requirements?
+10. What is the required code license?
+11. Can previously written code be used?
+12. What code and documentation must be made public?
+13. What exactly constitutes a valid submission?
+14. Which submission is selected for the final?
+15. What is the exact final deadline in UTC and IST?
+16. How is the prize awarded?
+
+Record the original source supporting each answer.
+
+# 4. TRACK A — RWX BLAST RADIUS
+
+Official page:
+https://www.joinbuilders.org/buildathon/tracks/blast-radius
+
+Reverse-engineer the entire challenge.
+
+## A. Problem definition
+
+Identify:
+- What input the program receives.
+- What information each patch contains.
+- What tests are available.
+- What the program must return.
+- What constitutes a failing test.
+- Whether a patch can break zero tests.
+- Whether multiple tests can fail.
+- How independent commits are treated.
+
+## B. Input and output specification
+
+Document:
+- Directory structure.
+- Patch file format.
+- tests.json schema.
+- Test identification.
+- Runtime information.
+- Exact JSON output format.
+- Worker representation.
+- Stdout and stderr restrictions.
+- Maximum output size.
+- Invalid output conditions.
+
+Provide valid and invalid examples when officially supported.
+
+## C. Scoring mechanics
+
+Extract:
+- Exact scoring equation.
+- Cost of every worker.
+- Maximum worker count.
+- Missed-test penalty.
+- CPU time accounting.
+- Number of scoring repetitions.
+- Median calculation.
+- Baseline.
+- Tie-breaking.
+- Scorer version.
+
+Explain mathematically how score improvements are achieved.
+
+## D. Runtime and packaging
+
+Identify:
+- Docker requirements.
+- Repository size limit.
+- Build CPU and memory.
+- Build time.
+- Runtime CPU and memory.
+- Runtime duration.
+- Network restrictions.
+- Filesystem restrictions.
+- User permissions.
+- Process restrictions.
+- Permitted package downloads.
+- Dependency restrictions.
+
+## E. Restrictions and fairness
+
+Investigate carefully:
+- Prohibition on patch-to-failing-test lookup tables.
+- Permitted static coverage maps.
+- Permitted import maps.
+- Permitted fixture maps.
+- Build-time test execution.
+- Repository ownership.
+- Code-sharing restrictions.
+- Public repository requirement.
+- Final unseen commit evaluation.
+
+Explain exactly where the boundary lies between permitted analysis and prohibited answer memorization.
+
+## F. Final evaluation
+
+Identify:
+- Final dataset characteristics if officially disclosed.
+- Number of additional commits.
+- Final execution duration.
+- Additional reruns for leading entries.
+- How the final score differs from practice.
+
+## G. Official source extraction
+
+Examine the official page, SCORING.md and starter documentation.
+
+Produce a requirement-by-requirement traceability table.
+
+Do not yet prescribe our final winning algorithm. That belongs in P07.
+
+# 5. TRACK B — DATABRICKS SHOPPING SESSIONS
+
+Official page:
+https://www.joinbuilders.org/buildathon/tracks/shopping-sessions
+
+Official rules:
+https://www.joinbuilders.org/buildathon/tracks/shopping-sessions/files/rules.md?inline=1
+
+This challenge requires exceptionally precise rule extraction.
+
+## A. Input architecture
+
+Document all files:
+
+- events/
+- clicks/
+- links/
+- products.csv
+- campaigns.csv
+- manifest.json
+
+Extract exact columns, formats, types, directory behaviour and data-window rules.
+
+## B. CSV parsing
+
+Document:
+- UTF-8 requirements.
+- Field quotation.
+- Delimiter behaviour.
+- Newline behaviour.
+- Carriage-return implications.
+- Malformed line rules.
+- Field count.
+- Empty fields.
+- Whitespace preservation.
+- Case sensitivity.
+- ASCII digit restrictions.
+
+Include officially documented corner cases.
+
+## C. Timestamp semantics
+
+Extract:
+- F1 timestamp format.
+- F2 offset format.
+- F3 epoch-millisecond format.
+- UTC conversion.
+- Calendar validity.
+- Offset validity.
+- Millisecond precision.
+- Window boundaries.
+- Click lookback window.
+- Invalid timestamp handling.
+
+## D. Identity resolution
+
+This is an important section.
+
+Document:
+- Linked-ID input rules.
+- Transitive relationships.
+- Duplicate links.
+- Self-links.
+- Empty links.
+- Canonical person naming.
+- Byte-wise string comparisons.
+- IDs that appear only in link records.
+- Identity resolution ordering.
+
+Distinguish simple two-ID matching from complete connected-component resolution.
+
+## E. Event processing
+
+Extract the exact order of:
+
+1. Parsing.
+2. Deduplication.
+3. Validation.
+4. Late-event rejection.
+5. Sessionization.
+6. Session date assignment.
+7. Product categorization.
+
+Document every threshold, equality condition and exception.
+
+## F. Session semantics
+
+Document:
+- Session inactivity threshold.
+- Equal-timestamp handling.
+- Person-level grouping.
+- Events crossing midnight.
+- Session start timestamp.
+- Session date.
+- Purchase aggregation.
+
+## G. Click attribution
+
+Document:
+- Click parsing.
+- Deduplication.
+- Validation.
+- Seven-day eligibility.
+- Session attribution.
+- Latest eligible click selection.
+- Tie-breaking.
+- Organic attribution.
+- Multiple sessions per click.
+- Campaign assistance.
+- Assisted-session deduplication.
+
+## H. Output tables
+
+Produce the complete schemas for:
+
+/output/user_daily/
+
+/output/campaign_daily/
+
+For each column record:
+- Name.
+- Type.
+- Nullability.
+- Definition.
+- Aggregation rule.
+- Tie-breaking.
+- Required output behaviour.
+
+Document all consistency invariants.
+
+## I. Data generator and edge cases
+
+Extract all officially documented data-generation characteristics.
+
+Include:
+- Data partitioning.
+- Whale users.
+- Whale campaigns.
+- Shared devices.
+- Long identity chains.
+- Duplicate records.
+- Timestamp distributions.
+- Late events.
+- Invalid inputs.
+- Cross-midnight sessions.
+- Boundary cases.
+- Window variation.
+
+## J. Scoring, runtime and submission
+
+Document:
+- Baseline.
+- Correctness checker.
+- 36 edge-case fixtures.
+- 1M-event development set.
+- Hidden practice dataset size.
+- Final dataset size.
+- Final time limit.
+- Practice time limit.
+- CPU count.
+- Memory.
+- Scratch and output disk limits.
+- Repository limit.
+- Image limit.
+- Architecture requirements.
+- Output and logging limits.
+- Submission frequency.
+- Exact final evaluation procedure.
+
+## K. Engine compatibility
+
+Document which official starter implementations are supplied.
+
+Identify officially supplied options:
+- PySpark.
+- DuckDB.
+- Polars.
+
+Do not claim one is faster without a reproducible comparison.
+
+# 6. TRACK C — MECH ROYALE
+
+Official page:
+https://www.joinbuilders.org/buildathon/tracks/builders
+
+Official protocol:
+https://www.joinbuilders.org/buildathon/tracks/builders/files/protocol.md?inline=1
+
+This is a real-time autonomous decision system.
+
+## A. Game environment
+
+Extract:
+- Game objective.
+- Arena.
+- Number of mechs.
+- Match duration.
+- Zone behaviour.
+- Weapons.
+- Pickups.
+- Upgrades.
+- Survival and placement rules.
+- Opponent behaviour.
+
+## B. Bot communication protocol
+
+Document:
+- mechfight/1.
+- hello message.
+- ready message.
+- Observation message.
+- Action message.
+- End message.
+- JSON line requirements.
+- Tick handling.
+- Required action fields.
+- Schema validation.
+- stdout/stderr requirements.
+
+## C. Observation and world model
+
+Document every observation category:
+
+- Self state.
+- Other mechs.
+- NPCs.
+- Projectiles.
+- Crates.
+- Cubes.
+- Pickups.
+- Sounds.
+- Arena map.
+- Zone.
+- Weapons.
+- Configuration.
+
+Identify available information versus information the bot must infer.
+
+## D. Action interface
+
+Document:
+- Movement.
+- Aim.
+- Firing.
+- Weapon selection.
+- Jumping.
+- Reloading.
+- Pickup actions.
+- Upgrade actions.
+- Boosting.
+- Any relevant action constraints.
+
+Use the official JSON Schema.
+
+## E. Runtime restrictions
+
+Extract:
+- 50 ms decision budget.
+- CPU.
+- RAM.
+- Filesystem.
+- Network.
+- UID.
+- Temporary storage.
+- Process/thread restrictions.
+- Map access.
+- Build environment.
+- Maximum repository size.
+- Final linux/amd64 requirement.
+
+## F. Conformance check
+
+Explain exactly what check/check.py verifies.
+
+Distinguish:
+- Protocol validity.
+- Response timing.
+- Observation handling.
+- Match simulation.
+- Strategic effectiveness.
+
+Do not mistake a passing conformance check for a competitive bot.
+
+## G. Scoring
+
+Extract:
+- Placement-point formula.
+- Baseline.
+- Number of practice matches.
+- House-bot composition.
+- House-bot coordination.
+- Practice seed rules.
+- Submission frequency.
+- Final qualification.
+- Number of finalists.
+- Final match count.
+- Final ranking and tie rules.
+
+## H. Game mechanics
+
+Examine the complete protocol document and identify relevant sections covering:
+- Coordinates.
+- Units.
+- Mech geometry.
+- Aim calculations.
+- Weapon properties.
+- Projectile mechanics.
+- Vision.
+- Sound.
+- NPCs.
+- Zone behaviour.
+- Pickups and upgrades.
+
+Do not yet design a complete policy. P07 will do that.
+
+# 7. CROSS-TRACK COMPARISON
+
+Create a unified three-track specification matrix.
+
+Required columns:
+
+- Category.
+- RWX.
+- Shopping Sessions.
+- Mech Royale.
+- Official source.
+- Critical constraint.
+- Failure consequence.
+- Verification status.
+
+Compare:
+
+1. Problem structure.
+2. Inputs.
+3. Outputs.
+4. Core computation.
+5. Scoring metric.
+6. Baseline.
+7. Runtime.
+8. Memory.
+9. CPU.
+10. Storage.
+11. Build conditions.
+12. Network restrictions.
+13. Packaging.
+14. Practice evaluation.
+15. Final evaluation.
+16. Hidden tests.
+17. Submission frequency.
+18. Restrictions.
+19. Tie-breaking.
+20. Eligibility and licensing.
+
+Do not score which track we should choose here.
+
+# 8. CRITICAL REQUIREMENTS AND CONTRADICTIONS
+
+Create a separate register of:
+
+- Ambiguous requirements.
+- Conflicting documentation.
+- Missing files.
+- Inaccessible starter assets.
+- Undocumented assumptions.
+- Possible disqualification conditions.
+- High-consequence technical requirements.
+
+For every ambiguity:
+
+1. Quote the official text.
+2. Cite its exact source.
+3. Explain what cannot be established.
+4. Identify how it could affect implementation.
+5. Determine whether an organizer clarification is needed.
+
+Do not silently resolve ambiguity using assumptions.
+
+# 9. P02 DOSSIER UPDATE
+
+Continue your existing P01 workspace.
+
+Update:
+
+PHASE1_AGENT_[ID]/
+
+Add:
+
+08_OFFICIAL_COMPETITION_INTELLIGENCE/
+│
+├── 00_EXECUTIVE_SUMMARY.md
+├── 01_COMPETITION_WIDE_RULES.md
+├── 02_RWX_BLAST_RADIUS_SPEC.md
+├── 03_SHOPPING_SESSIONS_SPEC.md
+├── 04_MECH_ROYALE_SPEC.md
+├── 05_CROSS_TRACK_MATRIX.md
+├── 06_RUNTIME_AND_PACKAGING_MATRIX.md
+├── 07_SCORING_AND_FINAL_EVALUATION.md
+├── 08_RESTRICTIONS_AND_DISQUALIFICATION.md
+├── 09_AMBIGUITIES_AND_MISSING_INFORMATION.md
+└── 10_SOURCE_TRACEABILITY.csv
+
+Update:
+- SOURCE_REGISTER.csv
+- DECISIONS.md
+- RISKS.md
+- EXECUTION_HISTORY.md
+- MANIFEST.json
+
+Every important statement must be traceable to its original source.
+
+# 10. EVIDENCE RULES
+
+Classify all findings:
+
+VERIFIED FACT:
+Directly supported by official documentation.
+
+CROSS-VERIFIED:
+Confirmed against multiple official sources.
+
+UNRESOLVED:
+Official source is incomplete or inaccessible.
+
+INFERENCE:
+A conclusion derived from official requirements, not stated directly.
+
+Never invent a rule.
+
+Never describe an inaccessible starter archive as inspected.
+
+Never fabricate benchmark measurements.
+
+Preserve exact numerical limits and boundary conditions.
+
+# 11. AGENT-SPECIFIC EXECUTION ADDENDUM
+
+Your individual specialization has additional duties.
+
+[INSERT YOUR AGENT-SPECIFIC ASSIGNMENT HERE]
+
+You must not neglect the cross-track technical matrix, but your specialization should determine where you provide the greatest depth.
+
+# 12. DELIVERABLE
+
+Submit:
+
+1. P02 executive summary.
+2. Updated cumulative dossier.
+3. Cross-track specification matrix.
+4. Official source register.
+5. Critical ambiguities and risks.
+6. P02 completion report.
+7. Updated manifest.
+
+Create a ZIP checkpoint only if the cumulative dossier is ready to package. Preserve the previous P01 version.
+
+Do not delete or overwrite earlier research.
+
+The final complete Phase 1 ZIP will be produced at P11.
+
+# 13. ACCEPTANCE CRITERIA
+
+P02 is complete only when:
+
+- All three official track pages have been examined.
+- The applicable technical documents have been examined.
+- Competition-wide rules are extracted.
+- Exact scoring formulas are recorded.
+- Exact runtime restrictions are recorded.
+- Submission specifications are recorded.
+- Final evaluation mechanics are understood.
+- Cross-track differences are documented.
+- All important findings are source-traceable.
+- Missing information is explicitly reported.
+- The P01 dossier has been updated.
+
+# FINAL DIRECTIVE
+
+Do not build the competition project.
+
+Do not prematurely select the winning track.
+
+Do not begin designing an elaborate technical solution.
+
+First understand the competition exactly as the organizers defined it.
+
+Our later architecture and implementation must be derived from this verified specification.
+
+P02 starts now.

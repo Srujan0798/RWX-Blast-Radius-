@@ -1,0 +1,12 @@
+flowchart TD
+P[Patch] --> H[Changed files and hunks]
+H --> C[Coverage]
+H --> I[Imports]
+H --> X[Fixtures]
+H --> A[AST/name evidence]
+C --> U[Union]
+I --> U
+X --> U
+A --> U
+U --> R[Uncertainty widening]
+R --> O[Candidate set]

@@ -1,0 +1,55 @@
+commit M01
+parse_status ok
+parse_errors []
+parse_warnings []
+changed_paths {'sqlglot/dialects/postgres.py'}
+analysis_status coverage_hybrid
+fallback_level FallbackLevel.NONE
+uncertainty_level UncertaintyLevel.U0_NONE
+selected_count 9
+total_tests 1620
+---
+commit M03
+parse_status ok
+parse_errors []
+parse_warnings []
+changed_paths {'sqlglot/optimizer/scope.py'}
+analysis_status coverage_hybrid
+fallback_level FallbackLevel.NONE
+uncertainty_level UncertaintyLevel.U0_NONE
+selected_count 738
+total_tests 1620
+---
+commit M05
+parse_status ok
+parse_errors []
+parse_warnings []
+changed_paths {'sqlglot/optimizer/scope.py'}
+analysis_status coverage_hybrid
+fallback_level FallbackLevel.NONE
+uncertainty_level UncertaintyLevel.U0_NONE
+selected_count 582
+total_tests 1620
+---
+commit M11
+parse_status ok
+parse_errors []
+parse_warnings []
+changed_paths {'tests/test_optimizer.py'}
+analysis_status coverage_hybrid
+fallback_level FallbackLevel.NONE
+uncertainty_level UncertaintyLevel.U0_NONE
+selected_count 167
+total_tests 1620
+---
+commit M14
+parse_status ok
+parse_errors []
+parse_warnings []
+changed_paths {'sqlglot/optimizer/eliminate_joins.py'}
+analysis_status coverage_hybrid
+fallback_level FallbackLevel.NONE
+uncertainty_level UncertaintyLevel.U0_NONE
+selected_count 79
+total_tests 1620
+---

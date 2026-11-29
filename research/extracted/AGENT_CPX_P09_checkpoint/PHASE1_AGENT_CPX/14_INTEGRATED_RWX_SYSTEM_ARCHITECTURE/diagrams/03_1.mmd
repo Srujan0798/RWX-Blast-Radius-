@@ -1,0 +1,16 @@
+flowchart BT
+  model[model.py L0]
+  env[M1 env] --> model
+  pp[M2 patchparse] --> model
+  maps[M4 maps] --> model
+  pack[M8 pack] --> model
+  emit[M9 emit] --> model
+  change[M3 change] --> pp
+  change --> maps
+  impact[M5 impact] --> maps
+  select[M6 select] --> maps
+  risk[M7 risk] --> pack
+  risk --> maps
+  guard[M10 guard] --> pack
+  guard --> emit
+  main[M0 main] --> env & pp & change & impact & select & risk & pack & emit & guard & maps

@@ -1,0 +1,8 @@
+req_id,track,requirement_summary,source_id,evidence_class
+REQ-01,All,"Student eligibility, 1-2 team, MIT license, Nov 22 16:00 UTC cutoff",SRC-01,VERIFIED FACT
+REQ-02,Blast Radius,"sqlglot@eb11aec, 2 CPU, 4 GB, 8 workers, 300s miss penalty, 1/hr",SRC-02,VERIFIED FACT
+REQ-03,Blast Radius,tests.json schema & starter internals,"SRC-06,SRC-07",UNRESOLVED
+REQ-04,Shopping Sessions,"8 vCPU, 24 GB, 3m final cap (~60M events), exact match, 2/hr",SRC-03,VERIFIED FACT
+REQ-05,Shopping Sessions,"CSV dialect, F1/F2/F3 timestamps, DSU tie-breaks, Parquet schema",SRC-08..10,UNRESOLVED
+REQ-06,Mech Royale,"1 CPU, 512 MB, 50ms tick, mean(16-place), 4/hr, 64-match FFA final",SRC-04,VERIFIED FACT
+REQ-07,Mech Royale,"mechfight/1 JSON schema, /arena map, check.py assertions","SRC-11,SRC-12",UNRESOLVED

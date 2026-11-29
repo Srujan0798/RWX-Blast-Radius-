@@ -1,0 +1,6 @@
+flowchart LR
+CE[Changed code element] --> DN[Defined name]
+DN --> UE[Elements using name]
+UE --> DN2[Names used by dependent elements]
+DN2 --> UE2[Further dependent elements]
+UE2 --> TX[Test links via allowed coverage/access metadata]

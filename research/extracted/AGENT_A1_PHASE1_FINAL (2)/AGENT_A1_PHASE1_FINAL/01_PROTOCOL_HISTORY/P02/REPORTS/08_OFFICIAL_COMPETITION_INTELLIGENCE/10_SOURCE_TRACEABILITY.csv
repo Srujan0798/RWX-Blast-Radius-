@@ -1,0 +1,48 @@
+REQ_ID,AREA,EXTRACTED_REQUIREMENT_OR_VALUE,SOURCE_ID,SOURCE_SECTION_OR_LINES,STATUS,NOTES
+CW-001,Eligibility,Any current student at any school in any country,SRC-001,Homepage Rules > Who can enter (lines 140-142),VERIFIED,School email required; exact verification method not specified
+CW-002,Team,Solo or up to two people; each person is on one team,SRC-001,Homepage Rules > Teams (lines 144-146),VERIFIED,
+CW-003,Remote,Remote participation permitted end-to-end; attendance at Ohio State not required,SRC-001,Homepage Rules > Where you build (lines 148-150),VERIFIED,
+CW-004,Multi-track,One team can enter as many tracks as it likes and can win more than one,SRC-001,Homepage Rules > Tracks (lines 155-157),VERIFIED,
+CW-005,Tools,Any tools incl AI unless track says otherwise,SRC-001,Homepage Rules > Tools (lines 159-161),VERIFIED,All three candidate pages independently allow AI
+CW-006,License,Anything built in hackathon must be MIT licensed,SRC-001,Homepage Rules > License (lines 173-175),VERIFIED,Scope around pre-existing proprietary components not fully detailed
+CW-007,Prior code,Open-source libraries and pre-weekend code allowed; name them in README if repo taken,SRC-001,Homepage Rules > Code you bring (lines 177-178),VERIFIED,
+CW-008,Deadline,2026-11-22 11:00 AM ET / EST = 16:00 UTC = 21:30 IST,SRC-001;SRC-002;SRC-004,"Homepage lines 19-22, 166-180; track pages close 11 AM EST",VERIFIED,12 PM ET is ceremony; timezone conversion arithmetic
+CW-009,Prize,"Winner of each track $5,000; second gets nothing; paid online even when remote",SRC-001,"Homepage Prize/Prizes (lines 89-97, 170-171)",VERIFIED,Payment rails and payout date unspecified
+CW-010,Submission selection,Choose final entry before cutoff; otherwise best-scoring entry goes through,SRC-001,Homepage submission flow (lines 217-219),VERIFIED,Track final mechanics differ
+CW-011,Submission queue,"One in-flight entry per team per track; every submission counts against hourly limit, including rejected",SRC-001,Homepage submission limits (lines 208-210),VERIFIED,
+RWX-001,Input,Unified diff per commit against sqlglot pinned commit eb11aec4be8cb2122afe713a4816662c3f0fb2fa; tests.json includes number/id/file/seconds and skipped,SRC-002;SRC-009,Track page lines 33-39; SCORING.md lines 3-8,VERIFIED,
+RWX-002,Output,"One UTF-8 JSON line per commit, exactly commit/workers; every commit covered",SRC-002;SRC-009,SCORING.md lines 9-26,VERIFIED,Exact validation includes unique commits/tests and <=8 nonempty workers
+RWX-003,Worker cost,Sum test durations rounded to whole ms; largest worker load plus 2s per active worker; no workers = 0,SRC-002;SRC-009,SCORING.md lines 27-35,VERIFIED,
+RWX-004,Miss penalty,Omitting any failing test creates one commit miss and adds 300 sec,SRC-002;SRC-009,SCORING.md lines 36-43,VERIFIED,"Penalty is per missed commit, not per missed test"
+RWX-005,CPU and repeat,Add container user+system CPU; image runs 3 times; median total rounded 0.1s half-up,SRC-002;SRC-009,SCORING.md lines 40-50,VERIFIED,
+RWX-006,Failure definition,pytest failure/error/timeout or test file import failure; subtests are one test,SRC-002;SRC-009,Track page lines 48-52; SCORING lines 36-38,VERIFIED,
+RWX-007,Runtime,"Build 4 CPU/8GB/10min; runtime 2 CPU/4GB/3min, no network; final 4.5min",SRC-002,"Track page lines 53-58, 91-95",VERIFIED,
+RWX-008,Packaging,Public GitHub repo Dockerfile root; repo <=20MB; public package registries/fixed-tag GitHub release/pinned sqlglot only,SRC-002,"Track page lines 29-31, 53-58, 85-88",VERIFIED,Submodules/LFS not fetched
+RWX-009,Fairness,Patch-to-failing-tests or edit-kind lookup prohibited; pinned-base coverage/import/fixture maps allowed,SRC-002,Track page lines 85-89,VERIFIED,Top entries reviewed
+RWX-010,Final,"Unseen commits incl new change kinds; final ~1.5x set, 4.5min; top 5 rescore 5 times idle machine",SRC-002,Track page lines 91-95,VERIFIED,Within 1 sec of best grouped as tie and ranked by submission time
+RWX-011,Baseline,1614.1 simulated seconds; scorer blast-radius-1,SRC-002,Track page lines 63-77,VERIFIED,
+SHOP-001,Input,"events, clicks, links, products, campaigns, manifest file paths and columns as documented",SRC-010;SRC-011,rules.md lines 3-14,VERIFIED,Read all *.csv partitions; count varies
+SHOP-002,CSV,"UTF-8, comma, LF only; CR is field data; whole-field quoting; malformed lines dropped; spaces preserved; ASCII digits only",SRC-011,rules.md lines 15-17,VERIFIED,
+SHOP-003,Timestamp,F1 UTC Z whole seconds; F2 +/-HH:MM; F3 epoch ms digits; strict calendar and offset validity; event/click half-open windows,SRC-011,rules.md lines 18-28,VERIFIED,ingest_ts F1 valid
+SHOP-004,Identity,Transitive links; duplicate/reverse/self neutral; bytewise smallest ID canonical; unobserved linked ID may be smallest,SRC-011,rules.md lines 29-35,VERIFIED,Identity resolution before event/click processing
+SHOP-005,Event order,Parse -> dedup earliest ingest_ts -> validate -> late-event filter -> sessionize -> date assign -> category,SRC-011,rules.md lines 36-43,VERIFIED,"Dedup before validation, no later-row rescue"
+SHOP-006,Session semantics,Person-level sessionization; new session only gap >30min; equal timestamps same session; day is UTC session start,SRC-011,rules.md lines 40-43,VERIFIED,Cross-midnight events attributed to start day
+SHOP-007,Click attribution,"Latest valid prior click in inclusive 7-day range; tie smallest click_id bytewise; click at start counts, +1ms does not; assists distinct campaigns",SRC-011,rules.md lines 44-52,VERIFIED,"Organic credited only, never assists"
+SHOP-008,Output,Two Parquet dirs with exact columns; day DATE; no extras; row/file order arbitrary; table invariants,SRC-011,rules.md lines 53-76,VERIFIED,Full schemas in 03_SHOPPING_SESSIONS_SPEC.md
+SHOP-009,Generator,"Seed-dependent data, whales, long ID chains, shared devices, boundary times, 14-day windows, variable partitions and dirt rates",SRC-011,rules.md lines 77-109,VERIFIED,Hardcoding data not valid
+SHOP-010,Runtime,linux/amd64 image <=8GB; 8 pinned vCPU; 24GB RAM; no swap/network; scratch/output <=50GB; uid 1000,SRC-010;SRC-011,Track page lines 29-36,VERIFIED,
+SHOP-011,Practice/final,36 fixtures; 1M dev set; ~20M practice; ~60M final; 3-minute final run cap; top 10 re-timed 7 times,SRC-010;SRC-011,"Track page lines 24-26, 44-77",VERIFIED,Any final run over 3min => no final score
+SHOP-012,Baseline,172.00 sec PySpark local-mode; scorer shopping-sessions-4,SRC-010;SRC-011,Track page lines 44-61,VERIFIED,
+MECH-001,Game,16-mech FFA; placement score mean 16-place; match max 8min; zone closes ~6:55,SRC-004;SRC-007,"Track page lines 12-16; protocol lines 72-76, 348-361",VERIFIED,
+MECH-002,Protocol,"mechfight/1 JSON lines; hello/ready/obs/action/end; echo tick; 50ms decisions, hello ready 20s",SRC-007,protocol.md lines 0-55,VERIFIED,
+MECH-003,Observation,"self, visible mechs/NPCs, projectiles, crates/cubes, pickups, sounds, beams, events, drops, zone, offer",SRC-007,protocol.md lines 113-181,VERIFIED,Partial visibility and 5s enemy memory
+MECH-004,Action,"move, boost, jump, aim, fire, reload, pick, take, drop, optional debug; action covers 2 ticks",SRC-007,protocol.md lines 185-234,VERIFIED,Exact JSON Schema not separately inspected
+MECH-005,Conformance,"check feeds recorded hello +300 obs; schema, tick, timing (>2% late fail), newest obs, debug caps, clean exit; not simulation",SRC-007,protocol.md lines 20-36,VERIFIED,Checker source code remains inside uninspected kit
+MECH-006,Runtime,1 CPU/512MB; uid65534; read-only except tmp 64MB; no network; <=128 processes/threads,SRC-004;SRC-007,Track page lines 32-35; protocol lines 59-69,VERIFIED,
+MECH-007,Weapons/mechanics,"Gun/mortar/laser/lightning, damage/rates, weapon triangle, NPCs, crates, loot, drops, vision, sound, zone and cubes",SRC-007,protocol.md sections 7–10 (lines 235-378),VERIFIED,Detailed values documented in track spec
+MECH-008,Map,Static v2/world.json + v2/terrain.i16; grid 1070x724 at 1m; random spawns/crates/NPC/loot/zone/drops,SRC-007,protocol.md lines 379-389,VERIFIED,Map assets not downloaded
+MECH-009,Practice/final,"48 matches vs 15 squad house bots; fixed secret practice seeds; top32 qualify, top16 final 64-match series on new seeds",SRC-004;SRC-007,Track page lines 58-69,VERIFIED,
+MECH-010,Baseline,1.15 placement points; scorer builders-3,SRC-004;SRC-007,Track page lines 40-57,VERIFIED,
+ASSET-001,Binary assets,"RWX archive, Shopping starter bundles/dev-answer/generator and Mech kit are linked but not inspected",SRC-012;SRC-013;SRC-014,Track docs/starter links; retrieval notes,UNRESOLVED,README/schema/checker contents await local Phase 2 inspection
+ASSET-002,Status page,Homepage-linked status page could not be opened via available browser retrieval,SRC-001;SRC-008,Homepage line 27; failed open,UNRESOLVED,Retry in P03 via event site / signed-in interface
+CW-012,Payment details,"Only online payout at a high level; payment channel, tax and payment timing not stated",SRC-001,Homepage line 171,UNRESOLVED,Organizer clarification needed only if necessary

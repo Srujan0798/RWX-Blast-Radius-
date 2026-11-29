@@ -1,0 +1,19 @@
+{
+ "python": "3.14.8",
+ "commits": 30,
+ "tests": 1620,
+ "cpu_s_tests_json_load": 0.0,
+ "cpu_s_totals_30_commits": {
+  "read_split": 0.0,
+  "apply": 0.0,
+  "parse": 0.14,
+  "dump_eq": 0.15,
+  "compile": 0.15
+ },
+ "cpu_s_total_all_primitives": 0.44,
+ "max_bytes_parsed_one_commit": 231628,
+ "max_commit": "2haz",
+ "ast_equal_commits": 5,
+ "syntax_error_files": 0,
+ "note": "Sandbox CPU; post-image built by a minimal hunk applier (no fuzz/offset); not the product parser."
+}

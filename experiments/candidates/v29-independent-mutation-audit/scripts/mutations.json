@@ -1,0 +1,74 @@
+[
+  {
+    "id": "M1-postgres-null-ordering",
+    "kind": "literal-constant",
+    "file": "sqlglot/dialects/postgres.py",
+    "old": "    NULL_ORDERING = \"nulls_are_large\"",
+    "new": "    NULL_ORDERING = \"nulls_are_small\"",
+    "symbol": "Postgres.NULL_ORDERING",
+    "rationale": "Class-level string constant; flips generated NULLS FIRST/LAST clauses for Postgres ORDER BY."
+  },
+  {
+    "id": "M2-duckdb-index-offset",
+    "kind": "literal-constant",
+    "file": "sqlglot/dialects/duckdb.py",
+    "old": "    INDEX_OFFSET = 1",
+    "new": "    INDEX_OFFSET = 2",
+    "symbol": "DuckDB.INDEX_OFFSET",
+    "rationale": "Class-level int constant; shifts array bracket offsets parsed/generated for DuckDB."
+  },
+  {
+    "id": "M3-snowflake-try-cast-requires-string",
+    "kind": "literal-constant",
+    "file": "sqlglot/dialects/snowflake.py",
+    "old": "    TRY_CAST_REQUIRES_STRING = True",
+    "new": "    TRY_CAST_REQUIRES_STRING = False",
+    "symbol": "Snowflake.TRY_CAST_REQUIRES_STRING",
+    "rationale": "Class-level bool constant; changes TRY_CAST parsing/generation for Snowflake."
+  },
+  {
+    "id": "M4-mysql-dpipe-is-string-concat",
+    "kind": "literal-constant",
+    "file": "sqlglot/dialects/mysql.py",
+    "old": "    DPIPE_IS_STRING_CONCAT = False",
+    "new": "    DPIPE_IS_STRING_CONCAT = True",
+    "symbol": "MySQL.DPIPE_IS_STRING_CONCAT",
+    "rationale": "Class-level bool constant; changes || operator semantics for MySQL."
+  },
+  {
+    "id": "M5-hive-regexp-extract-default-group",
+    "kind": "literal-constant",
+    "file": "sqlglot/dialects/hive.py",
+    "old": "    REGEXP_EXTRACT_DEFAULT_GROUP = 1",
+    "new": "    REGEXP_EXTRACT_DEFAULT_GROUP = 2",
+    "symbol": "Hive.REGEXP_EXTRACT_DEFAULT_GROUP",
+    "rationale": "Class-level int constant; changes REGEXP_EXTRACT default group for Hive."
+  },
+  {
+    "id": "M6-starrocks-index-offset",
+    "kind": "literal-constant",
+    "file": "sqlglot/dialects/starrocks.py",
+    "old": "    INDEX_OFFSET = 1",
+    "new": "    INDEX_OFFSET = 2",
+    "symbol": "StarRocks.INDEX_OFFSET",
+    "rationale": "Class-level int constant; shifts array bracket offsets parsed/generated for StarRocks."
+  },
+  {
+    "id": "N1-bigquery-set-op-distinct-by-default",
+    "kind": "non-literal-call",
+    "file": "sqlglot/dialects/bigquery.py",
+    "old": "    SET_OP_DISTINCT_BY_DEFAULT = dict.fromkeys((exp.Except, exp.Intersect, exp.Union), None)",
+    "new": "    SET_OP_DISTINCT_BY_DEFAULT = dict.fromkeys((exp.Except, exp.Intersect, exp.Union), True)",
+    "symbol": "BigQuery.SET_OP_DISTINCT_BY_DEFAULT",
+    "rationale": "Class-level dict built with a call (dict.fromkeys); gate must NOT fire. Changes default DISTINCT emission for BigQuery set ops."
+  },
+  {
+    "id": "N2-clickhouse-unescaped-sequences",
+    "kind": "non-literal-dictcomp",
+    "file": "sqlglot/dialects/clickhouse.py",
+    "old": "        \"\\\\0\": \"\\0\",",
+    "new": "        \"\\\\0\": \"\",",
+    "symbol": "ClickHouse.UNESCAPED_SEQUENCES",
+    "rationale": "Class-level dict containing a dict comprehension (**{... for i in range(1,32)}); gate must NOT fire. Changes how the \\0 escape unescapes for ClickHouse."
+  }
+]

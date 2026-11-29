@@ -1,0 +1,626 @@
+{
+ "freeze_utc": "2026-11-22T10:00:00Z",
+ "cutoff_utc": "2026-11-22T16:00:00Z",
+ "roster": [
+  "A1",
+  "A2",
+  "A3",
+  "A4",
+  "A5",
+  "A6",
+  "A7"
+ ],
+ "tasks": [
+  {
+   "id": "T0",
+   "name": "harness verification",
+   "owner": "A1",
+   "objective": "prove the dev harness works before engineering",
+   "deps": [],
+   "tier": "T1",
+   "skills": [],
+   "tools": [
+    "claude",
+    "codex",
+    "docker",
+    "git"
+   ],
+   "inputs": [
+    "P04/14 T0 table"
+   ],
+   "outputs": [
+    "ops/t0_report.md"
+   ],
+   "acceptance": "all 7 T0 checks pass or fallback recorded",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 1,
+   "review": "A2",
+   "est_h": 0.5,
+   "source": "P04",
+   "optional": false
+  },
+  {
+   "id": "N0",
+   "name": "control-plane setup",
+   "owner": "A1",
+   "objective": "CLAUDE.md, AGENTS.md, 4 project skills, 2 hooks, taskgraph.json",
+   "deps": [
+    "T0"
+   ],
+   "tier": "T1",
+   "skills": [],
+   "tools": [
+    "claude",
+    "git"
+   ],
+   "inputs": [
+    "12/10, 12/07"
+   ],
+   "outputs": [
+    ".claude/",
+    "CLAUDE.md",
+    "AGENTS.md",
+    "ops/taskgraph.json",
+    "ops/events.jsonl"
+   ],
+   "acceptance": "taskgraph.py exit 0; deny-hook blocks a write to kit/",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 1,
+   "review": "A2",
+   "est_h": 0.75,
+   "source": "P06",
+   "optional": false
+  },
+  {
+   "id": "N1",
+   "name": "repo scaffold + Dockerfile",
+   "owner": "A7",
+   "objective": "image builds under scorer limits",
+   "deps": [
+    "N0"
+   ],
+   "tier": "T3",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "docker"
+   ],
+   "inputs": [
+    "08/07"
+   ],
+   "outputs": [
+    "Dockerfile",
+    "README.md",
+    "COMPLIANCE.md"
+   ],
+   "acceptance": "CI job green on linux/amd64",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A1",
+   "est_h": 0.5,
+   "source": "P04",
+   "optional": false
+  },
+  {
+   "id": "N2",
+   "name": "freeze interfaces",
+   "owner": "A1",
+   "objective": "map schemas, selector I/O, label format",
+   "deps": [
+    "N1"
+   ],
+   "tier": "T1",
+   "skills": [],
+   "tools": [
+    "claude"
+   ],
+   "inputs": [
+    "08/03-04"
+   ],
+   "outputs": [
+    "contracts/"
+   ],
+   "acceptance": "A2 review passed; schema hash recorded",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 1,
+   "review": "A2",
+   "est_h": 0.5,
+   "source": "P04",
+   "optional": false
+  },
+  {
+   "id": "N15",
+   "name": "selector I/O parse/validate/emit",
+   "owner": "A7",
+   "objective": "contract-exact I/O",
+   "deps": [
+    "N2"
+   ],
+   "tier": "T3",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "pytest"
+   ],
+   "inputs": [
+    "contracts/"
+   ],
+   "outputs": [
+    "selector/io.py",
+    "tests_dev/test_io.py"
+   ],
+   "acceptance": "golden I/O tests pass",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 1.0,
+   "source": "P04/04",
+   "optional": false
+  },
+  {
+   "id": "N3",
+   "name": "import+symbol+fixture map builder",
+   "owner": "A3",
+   "objective": "deterministic static maps",
+   "deps": [
+    "N2"
+   ],
+   "tier": "T2",
+   "skills": [
+    "S01",
+    "S08"
+   ],
+   "tools": [
+    "claude",
+    "graphify"
+   ],
+   "inputs": [
+    "sqlglot@eb11aec"
+   ],
+   "outputs": [
+    "tools/build_maps/static/",
+    "maps/static/"
+   ],
+   "acceptance": "byte-identical rebuild; <= 2 s CPU",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 2.5,
+   "source": "P04",
+   "optional": false
+  },
+  {
+   "id": "N4",
+   "name": "coverage map at eb11aec",
+   "owner": "A3",
+   "objective": "line/file -> tests",
+   "deps": [
+    "N2"
+   ],
+   "tier": "T2",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "coverage"
+   ],
+   "inputs": [
+    "sqlglot@eb11aec"
+   ],
+   "outputs": [
+    "tools/build_maps/coverage/",
+    "maps/coverage/"
+   ],
+   "acceptance": "every test id mapped or explained",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 1.25,
+   "source": "P04",
+   "optional": false
+  },
+  {
+   "id": "N14",
+   "name": "checksum-rule safety (E-P5-Q8)",
+   "owner": "A3",
+   "objective": "docstring/line-number sensitivity",
+   "deps": [
+    "N2"
+   ],
+   "tier": "T2",
+   "skills": [],
+   "tools": [
+    "claude",
+    "rg"
+   ],
+   "inputs": [
+    "sqlglot tests"
+   ],
+   "outputs": [
+    "analysis/checksum_rule.md"
+   ],
+   "acceptance": "0 failing tests on checksum-equal edits",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 1,
+   "review": "A2",
+   "est_h": 0.5,
+   "source": "P05",
+   "optional": false
+  },
+  {
+   "id": "N5",
+   "name": "corpus generator + blind split (E-P5-Q1)",
+   "owner": "A6",
+   "objective": ">= 200 mutants, >= 12 kinds, labelled",
+   "deps": [
+    "N2"
+   ],
+   "tier": "T3",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "pytest"
+   ],
+   "inputs": [
+    "sqlglot@eb11aec"
+   ],
+   "outputs": [
+    "corpus/"
+   ],
+   "acceptance": "double-label agreement 100 %",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 3.5,
+   "source": "P04/P05",
+   "optional": false
+  },
+  {
+   "id": "N13",
+   "name": "suite determinism (E-P5-Q6)",
+   "owner": "A5",
+   "objective": "list nondeterministic tests incl. test_generator_memory",
+   "deps": [
+    "N1"
+   ],
+   "tier": "T3",
+   "skills": [],
+   "tools": [
+    "docker",
+    "pytest"
+   ],
+   "inputs": [
+    "image"
+   ],
+   "outputs": [
+    "bench/determinism/"
+   ],
+   "acceptance": "5 runs + 2 orders; list published",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 1,
+   "review": "A2",
+   "est_h": 0.75,
+   "source": "P05+P06",
+   "optional": false
+  },
+  {
+   "id": "N6",
+   "name": "selector rules",
+   "owner": "A4",
+   "objective": "diff -> entities -> tests, conservative fallback",
+   "deps": [
+    "N3",
+    "N4",
+    "N15"
+   ],
+   "tier": "T2",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "pytest"
+   ],
+   "inputs": [
+    "maps/"
+   ],
+   "outputs": [
+    "selector/decide.py"
+   ],
+   "acceptance": "0 misses on sample + practice",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 3.0,
+   "source": "P04",
+   "optional": false
+  },
+  {
+   "id": "N7",
+   "name": "packer LPT + fill + exact small-n (E-P5-Q3)",
+   "owner": "A4",
+   "objective": "optimal packing",
+   "deps": [
+    "N2"
+   ],
+   "tier": "T2",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "pytest"
+   ],
+   "inputs": [
+    "contracts/"
+   ],
+   "outputs": [
+    "selector/pack.py"
+   ],
+   "acceptance": "= brute force for n <= 10",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 1.0,
+   "source": "P04",
+   "optional": false
+  },
+  {
+   "id": "N8",
+   "name": "eval harness + regression table (E-P5-Q2)",
+   "owner": "A6",
+   "objective": "score every candidate identically",
+   "deps": [
+    "N5",
+    "N6",
+    "N7"
+   ],
+   "tier": "T3",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "pytest"
+   ],
+   "inputs": [
+    "corpus/",
+    "selector/"
+   ],
+   "outputs": [
+    "eval/"
+   ],
+   "acceptance": "results JSON in git, reproducible",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 1.5,
+   "source": "P04",
+   "optional": false
+  },
+  {
+   "id": "G1",
+   "name": "gate G1",
+   "owner": "A2",
+   "objective": "0 held-out misses + compliance review",
+   "deps": [
+    "N8",
+    "N13"
+   ],
+   "tier": "T4",
+   "skills": [],
+   "tools": [
+    "codex"
+   ],
+   "inputs": [
+    "eval/",
+    "COMPLIANCE.md"
+   ],
+   "outputs": [
+    "reviews/G1.md"
+   ],
+   "acceptance": "pass/fail recorded with evidence",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 0,
+   "review": "A1",
+   "est_h": 0.5,
+   "source": "P04",
+   "optional": false
+  },
+  {
+   "id": "N9",
+   "name": "refinements (E-P4-4, E-P3-2)",
+   "owner": "A4",
+   "objective": "fewer seconds at 0 misses",
+   "deps": [
+    "G1",
+    "N14"
+   ],
+   "tier": "T2",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude",
+    "pytest"
+   ],
+   "inputs": [
+    "eval/"
+   ],
+   "outputs": [
+    "selector/decide.py"
+   ],
+   "acceptance": "dseconds < 0 at dmisses = 0 on held-out",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 2,
+   "review": "A2",
+   "est_h": 3.0,
+   "source": "P04",
+   "optional": false
+  },
+  {
+   "id": "N10",
+   "name": "native x86 CPU profile (E-P5-Q4)",
+   "owner": "A5",
+   "objective": "selector CPU ms per commit",
+   "deps": [
+    "N8"
+   ],
+   "tier": "T3",
+   "skills": [],
+   "tools": [
+    "gh-actions"
+   ],
+   "inputs": [
+    "image"
+   ],
+   "outputs": [
+    "bench/cpu/"
+   ],
+   "acceptance": "median of 5 recorded",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 1,
+   "review": "A2",
+   "est_h": 1.0,
+   "source": "P04/P05",
+   "optional": false
+  },
+  {
+   "id": "G2",
+   "name": "gate G2 practice submission",
+   "owner": "A1",
+   "objective": "practice score + misses",
+   "deps": [
+    "N9",
+    "N10"
+   ],
+   "tier": "T1",
+   "skills": [],
+   "tools": [
+    "git"
+   ],
+   "inputs": [
+    "eval/"
+   ],
+   "outputs": [
+    "ops/submissions.md"
+   ],
+   "acceptance": "board read with UTC time",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 0,
+   "review": "A2",
+   "est_h": 0.5,
+   "source": "P04",
+   "optional": false
+  },
+  {
+   "id": "N11",
+   "name": "dynamic verification (optional, E-P3-3)",
+   "owner": "A4",
+   "objective": "only if time",
+   "deps": [
+    "G2"
+   ],
+   "tier": "T2",
+   "skills": [
+    "S01"
+   ],
+   "tools": [
+    "claude"
+   ],
+   "inputs": [
+    "D-17"
+   ],
+   "outputs": [
+    "selector/verify_dynamic.py"
+   ],
+   "acceptance": "identical selections 5/5",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 1,
+   "review": "A2",
+   "est_h": 2.0,
+   "source": "P04",
+   "optional": true
+  },
+  {
+   "id": "N12",
+   "name": "final pick + docs",
+   "owner": "A1",
+   "objective": "freeze ~Sun 10:00 UTC",
+   "deps": [
+    "G2"
+   ],
+   "tier": "T1",
+   "skills": [],
+   "tools": [
+    "git"
+   ],
+   "inputs": [
+    "ops/submissions.md"
+   ],
+   "outputs": [
+    "ops/final_pick.md"
+   ],
+   "acceptance": "chosen commit recorded",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 0,
+   "review": "A2",
+   "est_h": 1.0,
+   "source": "P04",
+   "optional": false
+  },
+  {
+   "id": "G3",
+   "name": "gate G3 cross-family final review",
+   "owner": "A2",
+   "objective": "0 open findings",
+   "deps": [
+    "N12"
+   ],
+   "tier": "T4",
+   "skills": [],
+   "tools": [
+    "codex"
+   ],
+   "inputs": [
+    "final diff"
+   ],
+   "outputs": [
+    "reviews/G3.md"
+   ],
+   "acceptance": "sign-off",
+   "deadline": "derived: CPM latest finish vs freeze_utc",
+   "status": "todo",
+   "retry": 0,
+   "review": "A1",
+   "est_h": 0.5,
+   "source": "P04",
+   "optional": false
+  }
+ ]
+}

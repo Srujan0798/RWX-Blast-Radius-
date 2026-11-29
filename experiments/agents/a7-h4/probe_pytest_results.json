@@ -1,0 +1,42 @@
+[
+  {
+    "label": "A7_CONTROL_CLEAN",
+    "targets": [
+      "tests/dialects/test_clickhouse.py::TestClickhouse::test_array_offset",
+      "tests/dialects/test_clickhouse.py::TestClickhouse::test_clickhouse",
+      "tests/dialects/test_mysql.py::TestMySQL::test_safe_div",
+      "tests/dialects/test_postgres.py::TestPostgres::test_array_offset",
+      "tests/dialects/test_presto.py::TestPresto::test_presto",
+      "tests/test_transpile.py::TestTranspile::test_index_offset"
+    ],
+    "rc": 0,
+    "log": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/agents/a7-h4/pytest/A7_CONTROL_CLEAN.log"
+  },
+  {
+    "label": "A7C1",
+    "targets": [
+      "tests/dialects/test_clickhouse.py::TestClickhouse::test_array_offset",
+      "tests/dialects/test_clickhouse.py::TestClickhouse::test_clickhouse"
+    ],
+    "rc": 1,
+    "log": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/agents/a7-h4/pytest/A7C1.log"
+  },
+  {
+    "label": "A7C2",
+    "targets": [
+      "tests/dialects/test_presto.py::TestPresto::test_presto",
+      "tests/dialects/test_postgres.py::TestPostgres::test_array_offset",
+      "tests/test_transpile.py::TestTranspile::test_index_offset"
+    ],
+    "rc": 1,
+    "log": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/agents/a7-h4/pytest/A7C2.log"
+  },
+  {
+    "label": "A7C3",
+    "targets": [
+      "tests/dialects/test_mysql.py::TestMySQL::test_safe_div"
+    ],
+    "rc": 1,
+    "log": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/agents/a7-h4/pytest/A7C3.log"
+  }
+]

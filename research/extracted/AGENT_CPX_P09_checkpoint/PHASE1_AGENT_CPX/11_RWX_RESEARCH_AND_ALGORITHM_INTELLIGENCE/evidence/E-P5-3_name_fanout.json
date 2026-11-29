@@ -1,0 +1,135 @@
+{
+  "python": "3.14.8",
+  "elements_total": 9184,
+  "source_elements": 7016,
+  "def_names": 6559,
+  "skipped_code_objects": {
+    "__annotate__": 3541
+  },
+  "use_edges": 73022,
+  "def_edges": 10770,
+  "build_wall_s": 2.656,
+  "top_fanout_names_in_source": [
+    [
+      "arg_types",
+      779
+    ],
+    [
+      "_sql_names",
+      90
+    ],
+    [
+      "is_var_len_args",
+      53
+    ],
+    [
+      "__init__",
+      41
+    ],
+    [
+      "Generator",
+      36
+    ],
+    [
+      "Parser",
+      34
+    ],
+    [
+      "Tokenizer",
+      34
+    ],
+    [
+      "TRANSFORMS",
+      31
+    ],
+    [
+      "EXPRESSION_METADATA",
+      30
+    ],
+    [
+      "KEYWORDS",
+      29
+    ],
+    [
+      "FUNCTIONS",
+      26
+    ],
+    [
+      "_builder",
+      25
+    ],
+    [
+      "TYPE_MAPPING",
+      24
+    ],
+    [
+      "AFTER_HAVING_MODIFIER_TRANSFORMS",
+      22
+    ],
+    [
+      "PROPERTIES_LOCATION",
+      22
+    ],
+    [
+      "FUNCTION_PARSERS",
+      22
+    ],
+    [
+      "SUPPORTS_DECODE_CASE",
+      21
+    ],
+    [
+      "output_name",
+      19
+    ],
+    [
+      "_hash_raw_args",
+      19
+    ],
+    [
+      "TIME_MAPPING",
+      19
+    ],
+    [
+      "SELECT_KINDS",
+      18
+    ],
+    [
+      "NO_PAREN_FUNCTIONS",
+      18
+    ],
+    [
+      "SUPPORTS_UESCAPE",
+      17
+    ],
+    [
+      "JOIN_HINTS",
+      17
+    ],
+    [
+      "TRY_SUPPORTED",
+      17
+    ]
+  ],
+  "names_with_fanout_ge_10": 59,
+  "parse_star_methods": 693,
+  "graph_json_bytes": 1873034,
+  "visible=static_import_closure": {
+    "reachable_source_element_fraction": {
+      "mean": 0.503,
+      "median": 0.5386,
+      "min": 0.0,
+      "max": 0.5429
+    },
+    "total_propagation_s": 0.208
+  },
+  "visible=all_source_modules": {
+    "reachable_source_element_fraction": {
+      "mean": 0.5733,
+      "median": 0.6742,
+      "min": 0.0,
+      "max": 0.6804
+    },
+    "total_propagation_s": 0.223
+  }
+}

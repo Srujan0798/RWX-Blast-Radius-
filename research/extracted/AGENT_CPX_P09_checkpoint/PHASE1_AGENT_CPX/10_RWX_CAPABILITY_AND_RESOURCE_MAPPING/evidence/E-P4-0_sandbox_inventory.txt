@@ -1,0 +1,20 @@
+E-P4-0 sandbox tool inventory — retrieved 2026-11-21T10:44Z
+uname -m => x86_64
+nproc => 2
+python3 --version => Python 3.14.8
+uv --version => uv 0.13.4 (x86_64-unknown-linux-gnu)
+node --version => v20.20.2
+npm --version => 10.8.2
+git --version => git version 2.53.0
+gh --version => gh version 2.103.3 (2026-10-26)
+pytest --version => pytest 9.2.0
+coverage --version => Coverage.py, version 7.17.4 with C extension
+graphify --version => graphify 0.9.114
+docker --version => bash: line 1: docker: command not found
+podman --version => bash: line 1: podman: command not found
+bun --version => bash: line 1: bun: command not found
+cargo --version => bash: line 1: cargo: command not found
+gh auth => You are not logged into any GitHub hosts. To log in, run: gh auth login
+mem => Mem:            7957         749        5807          41        1704        7208
+disk => /dev/root        20G  7.3G   13G  38% /
+NOTE: graphify was installed by me in P04 (uv tool install graphifyy) for E-P4-2. pytest/coverage were present from pre-P01 work.

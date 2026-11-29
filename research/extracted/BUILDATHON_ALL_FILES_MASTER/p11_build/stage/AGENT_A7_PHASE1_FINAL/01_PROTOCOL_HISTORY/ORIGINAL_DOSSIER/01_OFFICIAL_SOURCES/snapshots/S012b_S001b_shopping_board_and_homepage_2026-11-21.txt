@@ -1,0 +1,59 @@
+EVIDENCE SNAPSHOT — S012b + S001b extracts
+CAPTURED: 2026-11-21 (UTC access window ~07:49)
+METHOD: automated page fetch. Extracts verbatim from the Shopping Sessions track page
+(leaderboard + final text) and the homepage (guide/rules mechanics additions since P01).
+
+=== SHOPPING SESSIONS — EMBEDDED LEADERBOARD (S012b) ===
+Track header: "Shopping Sessions — by Databricks - $5,000 prize - 163 teams"
+Row 1: Baseline 172.00 s
+Visible listing (alphabetical; scores shown per team; submission count first):
+  120 @GMUNVIS 2.63 s
+  153 [team name in exotic Unicode] 23.62 s
+  14 [emoji-only team name] 6.22 s
+  20 1212 0.89 s
+  6 7 - 2.3% 1.29 s
+  10 3085 1.94 s
+  8 3085-J 1.48 s
+  7 5-hour limit reached 1.37 s
+  12 67 3.56 s
+  11 Absolute Cinema 2.34 s
+  11 AdaLoop 2.09 s
+  10 ALGORithm 1.80 s
+  16 Anika! 87.51 s
+  29 Anthony Teti 1.01 s
+LOWEST (best) scores visible: 0.89, 1.01, 1.29, 1.37, 1.48, 1.80, 1.94, 2.09, 2.34, 2.63
+NOTE: extraction tool claimed "score-ranked" but the ordering shown is alphabetical
+(same pattern as the other boards); treat as alphabetical + derived ranking.
+
+=== SHOPPING SESSIONS — FINAL/SCORING TEXT (verbatim from page) ===
+"We build your Dockerfile, check it on the dev set, and time it once in a fresh
+container on hidden practice data (about 20 million events). Runs under 20 seconds
+are timed 3 times and scored on the median."
+"At the cutoff, we rebuild your chosen commit (your best, unless you pick another)
+and time it 3 times on about 60 million new events made after submissions close,
+each run capped at 3 minutes. If any run goes over 3 minutes, you get no final
+score; otherwise your score is the median."
+"Your team may submit 2 times an hour. Rejected submissions never change your best
+score." / "The cutoff is Sun 4:00 PM UTC"
+
+=== HOMEPAGE — ADDITIONS RELEVANT TO P02 (S001b) ===
+"Submission limits: Each track accepts one entry per team at a time, including
+entries waiting in line. Every submission counts toward the track's hourly limit,
+even a rejected one. The form shows how many you have left and when the next one
+frees up."
+"Practice standings update every few seconds. Only the final decides the prize."
+"The Baseline row is a simple reference entry's score. Teams above it have beaten
+it. Once a track publishes its final results, its practice standings fold beneath
+them."
+Shopping track summary (homepage): "Your chosen commit is rebuilt and timed 3 times
+on about 60 million new events, and the fastest entries are retimed alone on one
+idle machine. Aim for under about 60 seconds in practice: if any final run goes
+over 3 minutes, you get no final score."
+Mech track summary (homepage): "The top 32 teams on the practice board play a
+qualifying round, and the top 16 play a 64-match final series on new seeds (last 4
+live). The series alone decides."
+Blast Radius summary (homepage): "Your chosen commit is scored on unseen changes,
+and the top entries are rescored one at a time on one idle machine. Only the final
+counts."
+Side prize: "$100 for the best video about your weekend. Upload it to YouTube as
+Unlisted and enter it from your team page by Nov 22 at 11 AM ET."

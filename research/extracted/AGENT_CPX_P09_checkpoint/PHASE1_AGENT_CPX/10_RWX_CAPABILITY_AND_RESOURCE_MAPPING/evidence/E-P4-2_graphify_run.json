@@ -1,0 +1,97 @@
+{
+  "experiment": "E-P4-2 Graphify AST-only run on sqlglot/ at eb11aec (copy of /tmp/br/sq/sqlglot)",
+  "retrieved_utc": "2026-11-21T~10:45Z",
+  "tool": "graphifyy 0.9.114 via `uv tool install graphifyy`",
+  "command": "graphify update . --no-cluster",
+  "host": "sandbox x86_64 Linux, 2 vCPU, Python 3.14.8",
+  "runs": [
+    {
+      "wall_s": 10.54,
+      "cpu_s_children": 5.72,
+      "maxrss_MB": 149
+    },
+    {
+      "wall_s": 9.38,
+      "cpu_s_children": 4.77,
+      "maxrss_MB": 131
+    }
+  ],
+  "files_extracted": 184,
+  "nodes": 5838,
+  "edges": 21658,
+  "graph_json_bytes": 6858947,
+  "sha256_prefix_both_runs": "a68a62b9a2e84df1",
+  "deterministic_same_dir": true,
+  "edge_relations_top": [
+    [
+      "calls",
+      5003
+    ],
+    [
+      "references",
+      4518
+    ],
+    [
+      "method",
+      2554
+    ],
+    [
+      "contains",
+      2269
+    ],
+    [
+      "uses",
+      2208
+    ],
+    [
+      "inherits",
+      1932
+    ],
+    [
+      "imports",
+      1416
+    ],
+    [
+      "imports_from",
+      1005
+    ],
+    [
+      "rationale_for",
+      559
+    ],
+    [
+      "indirect_call",
+      164
+    ],
+    [
+      "re_exports",
+      30
+    ]
+  ],
+  "edge_confidence": [
+    [
+      "EXTRACTED",
+      19026
+    ],
+    [
+      "INFERRED",
+      2632
+    ]
+  ],
+  "node_kinds_top": [
+    [
+      "code",
+      5233
+    ],
+    [
+      "rationale",
+      570
+    ],
+    [
+      "concept",
+      35
+    ]
+  ],
+  "llm_used": false,
+  "notes": "tests/ not included in this run; 6 files yielded no symbols; tool prints a tip about GEMINI_API_KEY for semantic extraction (not used)."
+}

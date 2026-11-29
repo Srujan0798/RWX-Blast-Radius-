@@ -1,0 +1,898 @@
+{
+  "test_files": 60,
+  "files_with_no_sqlglot_import": [
+    "tests.test_integration_loader",
+    "tests.test_sqlglotc"
+  ],
+  "files_where_static_toplevel_misses_import_time_modules": 38,
+  "files_where_even_static_all_misses": 35,
+  "most_commonly_missed_by_static_toplevel": [
+    [
+      "sqlglot.dialects.bigquery",
+      35
+    ],
+    [
+      "sqlglot.generators.bigquery",
+      35
+    ],
+    [
+      "sqlglot.parsers.bigquery",
+      35
+    ],
+    [
+      "sqlglot.typing.bigquery",
+      35
+    ],
+    [
+      "sqlglot.dialects.hive",
+      34
+    ],
+    [
+      "sqlglot.dialects.snowflake",
+      34
+    ],
+    [
+      "sqlglot.dialects.spark2",
+      34
+    ],
+    [
+      "sqlglot.generators.hive",
+      34
+    ],
+    [
+      "sqlglot.generators.snowflake",
+      34
+    ],
+    [
+      "sqlglot.generators.spark2",
+      34
+    ],
+    [
+      "sqlglot.parsers.hive",
+      34
+    ],
+    [
+      "sqlglot.parsers.spark2",
+      34
+    ]
+  ],
+  "per_file": {
+    "tests.dialects.test_athena": {
+      "dynamic": 66,
+      "static_toplevel": 51,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 15,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_bigquery": {
+      "dynamic": 66,
+      "static_toplevel": 51,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 15,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_clickhouse": {
+      "dynamic": 70,
+      "static_toplevel": 51,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 19,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.clickhouse",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.clickhouse",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.clickhouse",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.clickhouse",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_databricks": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_dax": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_dialect": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_doris": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_dremio": {
+      "dynamic": 59,
+      "static_toplevel": 44,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 15,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_drill": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_druid": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_duckdb": {
+      "dynamic": 59,
+      "static_toplevel": 44,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 15,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_dune": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_exasol": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 90,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_fabric": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_hive": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_materialize": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_mysql": {
+      "dynamic": 63,
+      "static_toplevel": 48,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 15,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_oracle": {
+      "dynamic": 66,
+      "static_toplevel": 51,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 15,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_pipe_syntax": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_postgres": {
+      "dynamic": 79,
+      "static_toplevel": 45,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 34,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_presto": {
+      "dynamic": 59,
+      "static_toplevel": 44,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 15,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_prql": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_redshift": {
+      "dynamic": 59,
+      "static_toplevel": 44,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 15,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_risingwave": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_singlestore": {
+      "dynamic": 66,
+      "static_toplevel": 51,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 15,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_snowflake": {
+      "dynamic": 66,
+      "static_toplevel": 51,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 15,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_solr": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_spark": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_sqlite": {
+      "dynamic": 59,
+      "static_toplevel": 44,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 15,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_starrocks": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_tableau": {
+      "dynamic": 59,
+      "static_toplevel": 43,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 16,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_teradata": {
+      "dynamic": 59,
+      "static_toplevel": 44,
+      "static_all": 88,
+      "dynamic_not_in_static_toplevel": 15,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_trino": {
+      "dynamic": 59,
+      "static_toplevel": 44,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 15,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.dialects.test_tsql": {
+      "dynamic": 66,
+      "static_toplevel": 51,
+      "static_all": 87,
+      "dynamic_not_in_static_toplevel": 15,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.dialects.snowflake",
+        "sqlglot.dialects.spark2",
+        "sqlglot.generators.bigquery",
+        "sqlglot.generators.snowflake",
+        "sqlglot.generators.spark2",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.parsers.spark2",
+        "sqlglot.typing.bigquery",
+        "sqlglot.typing.snowflake",
+        "sqlglot.typing.spark2"
+      ]
+    },
+    "tests.test_anonymize": {
+      "dynamic": 37,
+      "static_toplevel": 37,
+      "static_all": 83,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_build": {
+      "dynamic": 36,
+      "static_toplevel": 36,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_dialect_entry_points": {
+      "dynamic": 36,
+      "static_toplevel": 36,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_dialect_imports": {
+      "dynamic": 36,
+      "static_toplevel": 36,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_diff": {
+      "dynamic": 36,
+      "static_toplevel": 36,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_docs": {
+      "dynamic": 36,
+      "static_toplevel": 36,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_errors": {
+      "dynamic": 36,
+      "static_toplevel": 36,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_executor": {
+      "dynamic": 65,
+      "static_toplevel": 48,
+      "static_all": 89,
+      "dynamic_not_in_static_toplevel": 17,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_expressions": {
+      "dynamic": 36,
+      "static_toplevel": 36,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_generator": {
+      "dynamic": 37,
+      "static_toplevel": 37,
+      "static_all": 83,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_helper": {
+      "dynamic": 36,
+      "static_toplevel": 36,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_integration_loader": {
+      "dynamic": 0,
+      "static_toplevel": 0,
+      "static_all": 0,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_jsonpath": {
+      "dynamic": 36,
+      "static_toplevel": 36,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_lineage": {
+      "dynamic": 45,
+      "static_toplevel": 45,
+      "static_all": 83,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_optimize_cross_joins": {
+      "dynamic": 57,
+      "static_toplevel": 45,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 12,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_optimizer": {
+      "dynamic": 47,
+      "static_toplevel": 47,
+      "static_all": 83,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_parser": {
+      "dynamic": 36,
+      "static_toplevel": 36,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_schema": {
+      "dynamic": 44,
+      "static_toplevel": 44,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_serde": {
+      "dynamic": 37,
+      "static_toplevel": 37,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_simplify_between": {
+      "dynamic": 57,
+      "static_toplevel": 38,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 19,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_sqlglotc": {
+      "dynamic": 0,
+      "static_toplevel": 0,
+      "static_all": 0,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_time": {
+      "dynamic": 39,
+      "static_toplevel": 39,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_tokens": {
+      "dynamic": 43,
+      "static_toplevel": 36,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 7,
+      "dynamic_not_in_static_all": [
+        "sqlglot.dialects.bigquery",
+        "sqlglot.generators.bigquery",
+        "sqlglot.parsers.bigquery",
+        "sqlglot.typing.bigquery"
+      ]
+    },
+    "tests.test_transforms": {
+      "dynamic": 37,
+      "static_toplevel": 37,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_transpile": {
+      "dynamic": 36,
+      "static_toplevel": 36,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    },
+    "tests.test_typing": {
+      "dynamic": 36,
+      "static_toplevel": 36,
+      "static_all": 82,
+      "dynamic_not_in_static_toplevel": 0,
+      "dynamic_not_in_static_all": []
+    }
+  }
+}

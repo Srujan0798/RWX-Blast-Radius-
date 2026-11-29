@@ -1,0 +1,36 @@
+e_id,claim,evidence_class,sources,notes_and_limits
+E01,Competition is RWX — Blast Radius; optimize CI test selection for sqlglot; JSON lines per commit,VERIFIED FACT,S01;S009,Scope locked by P11 §2
+E02,"Baseline 1,614.1 s = starter (run every test, LPT, 3 workers) on the practice board",VERIFIED FACT,S001;S009,Board row; decomposition resolved below
+E03,"Cost per commit = largest worker load + 2 s per non-empty worker; 0 with no workers; whole-ms; dur = floor(s*1000+0.5)",VERIFIED FACT,S005;S009,score.py implements exactly
+E04,Miss = commit with ≥1 failing test not selected; +300 s once per affected commit,VERIFIED FACT,S005;S009,
+E05,"total = simulated + CPU (all processes user+sys start→exit); build not charged; CPU 1:1",VERIFIED FACT,S005;S009,Drives ADR-004
+E06,"Score = median of 3 valid runs; 0.1 s rounding halves-up; ties → earlier submission",VERIFIED FACT,S005;S009,
+E07,"Repo ≤ 20 MB public GitHub + Dockerfile at top; no submodules/LFS; commits retained",VERIFIED FACT,S001;S009,
+E08,"Suite ground truth [KIT]: 1,620 tests (+1 skipped), 58 files, 103.047 s; max test 28.817 s (#1490)",VERIFIED ARITHMETIC,S009,p09_kit_arithmetic.py reproducible
+E09,"Heavy-4 test files (executor 31.6 + parser 29.1 + optimizer 19.8 + generator 6.8 s) = 84.7% of suite time",VERIFIED ARITHMETIC,S009,Precision only pays inside these
+E10,"Full-suite W-sweep [KIT]: W=1 105.047 / W=2 55.524 / W=3 40.349 / W=4 36.817 (best) / W=8 44.817 s per commit",VERIFIED ARITHMETIC,S009,'Always 8 workers' is false
+E11,"Starter per-commit cost 40.349 s (W=3); ×40 = 1,613.96 ≈ board 1,614.1 → practice ≈ 40 commits",VERIFIED ARITHMETIC + INFERENCE,S009;S022,H-B1 identity check; final ≈ 1.5× practice [official]
+E12,"Sample: 30 commits; kinds code 16/fixture 8/multi 3/comment 3; 12 zero-fail; fixture commits break exactly 1 optimizer test",VERIFIED ARITHMETIC,S009,
+E13,"Select-all floor [KIT]: 36.817 s/commit at best W → ≈ 1,473 s/40; safe but not competitive",VERIFIED ARITHMETIC + INFERENCE,S009,Frontier 131.5 s proves selection dominates
+E14,"Test-level oracle ≈ 94.4 s/30 → ~125.8 s/40; file-oracle ≈ 256.5 s/30 → ~342 s/40; intra-file worth ≈ 216 s/40",VERIFIED ARITHMETIC + INFERENCE,S009,Sample-mix assumption stated
+E15,"Practice board snapshot: 225 teams; best 131.5; top-5 131.5/136.1/138.1/144.9/151.5; median 225.4; 96.9% beat baseline",VERIFIED FACT (timestamped snapshot),S022;S023,Practice only; time-varying
+E16,"LPT not exact [KIT]: counterexample; 65 realistic selections → 25 gaps > 0; max 2,000 ms/commit; ≈ 18.4 s/40 upper bound; 21 W-flips",VERIFIED ARITHMETIC,S009,COR-02
+E17,"Empty-plan gate break-even depends on actual defensive-plan cost: corrected band θ0 0.33–1.67% (was 6.15%)",VERIFIED ARITHMETIC,S009,COR-03; gate OFF by default
+E18,"Contract hazards: missing_commit (directory enumeration) and unknown_test (renumbering) void runs",VERIFIED FACT (semantics) + mechanism analysis,S005;score.py,COR-05/COR-06
+E19,"Runtime limits [KIT]: 2 CPU; 4 GB; ≤256 pids; read-only disk; /tmp 64 MB; nobody user; stdout ≤ 2 MB; 3 min batch (4.5 final)",VERIFIED FACT,S009,Makefile + README
+E20,"Build rules [KIT]: 10 min; 4 cores; 8 GB; network via public registries only; may run sqlglot's tests for maps; final rebuilds images",VERIFIED FACT,S009,Resolves Q3/Q13
+E21,"Legality: no patch→tests and no edit-kind→tests tables; pinned-commit maps allowed; top entries are read",VERIFIED FACT,S009,Scopes ADR-008
+E22,"Failure semantics: pytest failure/error/timeout OR import failure; subtest failure = test failure; comment-only not promised harmless",VERIFIED FACT,S009,
+E23,"Submission: enter repo+commit; final scores chosen commit; else best practice counts; same repo/commit/archive as another team → DQ",VERIFIED FACT,S009,
+E24,"NameRTS name-based over-approximation does not transfer numerically to sqlglot (string-registry idioms adversarial)",RESEARCH-SUPPORTED + mechanism analysis,S055;ORIGINAL 03_/04_,Earn-in via E-12/E-14 only
+E25,"LPT worst-case ratio (4/3 − 1/(3m)) bounds scheduling loss",RESEARCH-SUPPORTED,S063,Kit data confirms practical gaps small
+E26,"Slicing/reachability is a sound basis for impact propagation",RESEARCH-SUPPORTED,S061;S062,Over-approximation required
+E27,"Analysis-based RTS core beats learned-only approaches on small data",RESEARCH-SUPPORTED,S066;S058,Supports ADR-006
+E28,"PRIMARY (corrected INTEGRAL) meets all gates",HYPOTHESIS,architecture docs,No experiments; E0..E8 pending
+E29,"Runtime CPU budget ≤ ~2 s per run sufficient",HYPOTHESIS,proposed,Recalibrate after E0 CPU measurement
+E30,"30-repository catalogue exists with nine-field audit and activation matrix",VERIFIED FACT (recovered),S024,Gap closed at P11
+E31,"P10 dossier complete: 10 lanes; 48-row FMEA; XD-01..12 (7 resolved/4 unresolved/1 hardened); COR-01..12; zero reproduced failures declared",VERIFIED FACT (recovered),S024,Gap closed at P11
+E32,"Phase 1 executed zero experiments/benchmarks; desk arithmetic only",VERIFIED FACT (process),S024;scripts,Honest boundary maintained
+E33,"Order of tests/workers does not affect score (loads are sums)",INFERENCE,E03,Determinism for reproducibility only
+E34,"MEDIAN-of-3 rewards deterministic CPU-light programs",INFERENCE,E06,Low variance preserves median advantage
+E35,"P11-layer reconstructions that conflicted with recovered originals were corrected transparently (SCORING_MODEL §2; sourcebook §11)",PROCESS FACT,this package's §4 discipline,No silent corrections

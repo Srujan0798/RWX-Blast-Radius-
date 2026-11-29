@@ -1,0 +1,1314 @@
+{
+ "builders": {
+  "key": "builders",
+  "open": true,
+  "unit": "",
+  "final": null,
+  "title": "Builders - Mech Royale",
+  "closed": false,
+  "metric": "Placement points",
+  "paused": false,
+  "opens_at": "2026-11-20T23:00:00+00:00",
+  "tie_rule": "Equal scores rank the earlier submission first.",
+  "cutoff_at": "2026-11-22T16:00:00+00:00",
+  "direction": "higher",
+  "locked_at": null,
+  "max_bytes": 20000000,
+  "standings": [
+   {
+    "at": "2026-11-21T08:17:23.28751+00:00",
+    "rank": 1,
+    "team": "azing",
+    "score": 5.96
+   },
+   {
+    "at": "2026-11-21T09:13:34.933853+00:00",
+    "rank": 2,
+    "team": "2.3%",
+    "score": 5.85
+   },
+   {
+    "at": "2026-11-21T08:59:49.6025+00:00",
+    "rank": 3,
+    "team": "kyoto-max",
+    "score": 5.83
+   },
+   {
+    "at": "2026-11-21T09:38:52.956383+00:00",
+    "rank": 4,
+    "team": "giddygiddyboy",
+    "score": 5.83
+   },
+   {
+    "at": "2026-11-21T07:52:53.808058+00:00",
+    "rank": 5,
+    "team": "2696",
+    "score": 5.75
+   },
+   {
+    "at": "2026-11-21T09:37:59.246904+00:00",
+    "rank": 6,
+    "team": "BackwardsDeployeds",
+    "score": 5.71
+   },
+   {
+    "at": "2026-11-21T09:26:11.063847+00:00",
+    "rank": 7,
+    "team": "benchmaster",
+    "score": 5.67
+   },
+   {
+    "at": "2026-11-21T03:37:53.615643+00:00",
+    "rank": 8,
+    "team": "A-bot LLC",
+    "score": 5.58
+   },
+   {
+    "at": "2026-11-21T05:17:03.676293+00:00",
+    "rank": 9,
+    "team": "scorpion",
+    "score": 5.58
+   },
+   {
+    "at": "2026-11-21T09:06:26.965275+00:00",
+    "rank": 10,
+    "team": "Kanyaraasi",
+    "score": 5.56
+   },
+   {
+    "at": "2026-11-21T03:43:50.598749+00:00",
+    "rank": 11,
+    "team": "AT",
+    "score": 5.52
+   },
+   {
+    "at": "2026-11-21T08:43:44.318002+00:00",
+    "rank": 12,
+    "team": "Mahalas",
+    "score": 5.52
+   },
+   {
+    "at": "2026-11-21T08:30:18.192361+00:00",
+    "rank": 13,
+    "team": "TigerTown27",
+    "score": 5.46
+   },
+   {
+    "at": "2026-11-21T09:35:48.952485+00:00",
+    "rank": 14,
+    "team": "1212",
+    "score": 5.44
+   },
+   {
+    "at": "2026-11-21T08:17:35.921379+00:00",
+    "rank": 15,
+    "team": "sonion",
+    "score": 5.38
+   },
+   {
+    "at": "2026-11-21T09:02:45.413199+00:00",
+    "rank": 16,
+    "team": "r1ver",
+    "score": 5.38
+   },
+   {
+    "at": "2026-11-21T04:58:47.681433+00:00",
+    "rank": 17,
+    "team": "tigerbyte",
+    "score": 5.33
+   },
+   {
+    "at": "2026-11-21T08:44:53.326362+00:00",
+    "rank": 18,
+    "team": "not even close",
+    "score": 5.31
+   },
+   {
+    "at": "2026-11-21T08:57:11.690634+00:00",
+    "rank": 19,
+    "team": "Hackermen",
+    "score": 5.29
+   },
+   {
+    "at": "2026-11-21T03:03:29.154734+00:00",
+    "rank": 20,
+    "team": "BobBuildIt",
+    "score": 5.27
+   },
+   {
+    "at": "2026-11-21T09:29:33.104875+00:00",
+    "rank": 21,
+    "team": "poteto",
+    "score": 5.25
+   },
+   {
+    "at": "2026-11-21T05:49:29.738689+00:00",
+    "rank": 22,
+    "team": "Huss Huss Husss",
+    "score": 5.23
+   },
+   {
+    "at": "2026-11-21T06:32:25.289689+00:00",
+    "rank": 23,
+    "team": "Hacktoolz",
+    "score": 5.23
+   },
+   {
+    "at": "2026-11-21T08:45:00.303863+00:00",
+    "rank": 24,
+    "team": "Antalos",
+    "score": 5.23
+   },
+   {
+    "at": "2026-11-21T09:30:55.946881+00:00",
+    "rank": 25,
+    "team": "Kuki",
+    "score": 5.23
+   },
+   {
+    "at": "2026-11-21T05:31:17.479708+00:00",
+    "rank": 26,
+    "team": "Wolverines",
+    "score": 5.21
+   },
+   {
+    "at": "2026-11-21T09:06:09.828898+00:00",
+    "rank": 27,
+    "team": "RN SUS",
+    "score": 5.21
+   },
+   {
+    "at": "2026-11-21T08:49:08.685662+00:00",
+    "rank": 28,
+    "team": "Eagle Eye",
+    "score": 5.17
+   },
+   {
+    "at": "2026-11-21T06:58:41.245296+00:00",
+    "rank": 29,
+    "team": "Team Inventors",
+    "score": 5.15
+   },
+   {
+    "at": "2026-11-21T08:50:02.841496+00:00",
+    "rank": 30,
+    "team": "Hidden Test Cases",
+    "score": 5.15
+   },
+   {
+    "at": "2026-11-21T07:55:15.424516+00:00",
+    "rank": 31,
+    "team": "Larpers",
+    "score": 5.13
+   },
+   {
+    "at": "2026-11-21T08:31:51.811528+00:00",
+    "rank": 32,
+    "team": "ManiFest",
+    "score": 5.13
+   },
+   {
+    "at": "2026-11-21T09:06:02.442561+00:00",
+    "rank": 33,
+    "team": "Gradient Zero",
+    "score": 5.13
+   },
+   {
+    "at": "2026-11-21T09:07:24.846712+00:00",
+    "rank": 34,
+    "team": "hamsters",
+    "score": 5.08
+   },
+   {
+    "at": "2026-11-21T07:14:03.350619+00:00",
+    "rank": 35,
+    "team": "Team Elektros",
+    "score": 5.06
+   },
+   {
+    "at": "2026-11-21T07:31:36.25892+00:00",
+    "rank": 36,
+    "team": "Tark305",
+    "score": 5.06
+   },
+   {
+    "at": "2026-11-21T02:30:59.35803+00:00",
+    "rank": 37,
+    "team": "ImagineLosing",
+    "score": 5.04
+   },
+   {
+    "at": "2026-11-21T04:28:27.888861+00:00",
+    "rank": 38,
+    "team": "404 Competition Not Found",
+    "score": 5.02
+   },
+   {
+    "at": "2026-11-21T07:40:37.707578+00:00",
+    "rank": 39,
+    "team": "who dey",
+    "score": 5.02
+   },
+   {
+    "at": "2026-11-21T09:12:01.274181+00:00",
+    "rank": 40,
+    "team": "AeroplaneTataBangarappanShata",
+    "score": 5.02
+   },
+   {
+    "at": "2026-11-21T07:54:49.386153+00:00",
+    "rank": 41,
+    "team": "today is yesterday's tomorrow",
+    "score": 4.98
+   },
+   {
+    "at": "2026-11-21T07:09:07.564771+00:00",
+    "rank": 42,
+    "team": "Hachimi",
+    "score": 4.96
+   },
+   {
+    "at": "2026-11-21T07:53:31.157151+00:00",
+    "rank": 43,
+    "team": "Urban-Ers",
+    "score": 4.96
+   },
+   {
+    "at": "2026-11-21T02:10:49.761979+00:00",
+    "rank": 44,
+    "team": "314159265",
+    "score": 4.92
+   },
+   {
+    "at": "2026-11-21T07:07:14.27543+00:00",
+    "rank": 45,
+    "team": "WolfieHacks",
+    "score": 4.92
+   },
+   {
+    "at": "2026-11-21T05:12:51.992599+00:00",
+    "rank": 46,
+    "team": "N4n0byt3",
+    "score": 4.9
+   },
+   {
+    "at": "2026-11-21T06:25:01.611263+00:00",
+    "rank": 47,
+    "team": "Huskies",
+    "score": 4.88
+   },
+   {
+    "at": "2026-11-21T08:10:57.945274+00:00",
+    "rank": 48,
+    "team": "droptable",
+    "score": 4.88
+   },
+   {
+    "at": "2026-11-21T08:57:20.101746+00:00",
+    "rank": 49,
+    "team": "oneteam",
+    "score": 4.85
+   },
+   {
+    "at": "2026-11-21T07:51:40.062202+00:00",
+    "rank": 50,
+    "team": "Buildmaxx",
+    "score": 4.83
+   }
+  ],
+  "team_count": 207,
+  "final_count": null,
+  "queue_depth": 0,
+  "published_at": null,
+  "active_workers": 24,
+  "baseline_score": 1.15,
+  "practice_limit": 4,
+  "scorer_version": "builders-3",
+  "max_queue_depth": 1000,
+  "submission_kind": "repo"
+ },
+ "shopping-sessions": {
+  "key": "shopping-sessions",
+  "open": true,
+  "unit": "s",
+  "final": null,
+  "title": "Databricks - Shopping Sessions",
+  "closed": false,
+  "metric": "Run time",
+  "paused": false,
+  "opens_at": "2026-11-20T23:00:00+00:00",
+  "tie_rule": "Equal scores rank the earlier submission first.",
+  "cutoff_at": "2026-11-22T16:00:00+00:00",
+  "direction": "lower",
+  "locked_at": null,
+  "max_bytes": 50000000,
+  "standings": [
+   {
+    "at": "2026-11-21T08:34:32.909609+00:00",
+    "rank": 1,
+    "team": "67",
+    "score": 0.36
+   },
+   {
+    "at": "2026-11-21T08:16:16.96643+00:00",
+    "rank": 2,
+    "team": "Tark305",
+    "score": 0.56
+   },
+   {
+    "at": "2026-11-21T07:59:09.076864+00:00",
+    "rank": 3,
+    "team": "Mahalas",
+    "score": 0.58
+   },
+   {
+    "at": "2026-11-21T09:17:15.290914+00:00",
+    "rank": 4,
+    "team": "Unlimited PTO",
+    "score": 0.61
+   },
+   {
+    "at": "2026-11-21T09:13:37.929829+00:00",
+    "rank": 5,
+    "team": "ND",
+    "score": 0.61
+   },
+   {
+    "at": "2026-11-21T07:12:54.928204+00:00",
+    "rank": 6,
+    "team": "low tide",
+    "score": 0.63
+   },
+   {
+    "at": "2026-11-21T09:05:06.957624+00:00",
+    "rank": 7,
+    "team": "Tyke",
+    "score": 0.64
+   },
+   {
+    "at": "2026-11-21T06:13:45.423061+00:00",
+    "rank": 8,
+    "team": "Sher-E-Umiam",
+    "score": 0.64
+   },
+   {
+    "at": "2026-11-21T07:39:17.4682+00:00",
+    "rank": 9,
+    "team": "Fraun",
+    "score": 0.64
+   },
+   {
+    "at": "2026-11-21T08:47:53.521924+00:00",
+    "rank": 10,
+    "team": "Jabbas",
+    "score": 0.66
+   },
+   {
+    "at": "2026-11-21T09:09:30.121122+00:00",
+    "rank": 11,
+    "team": "Wix",
+    "score": 0.69
+   },
+   {
+    "at": "2026-11-21T05:08:24.816504+00:00",
+    "rank": 12,
+    "team": "Euphoria",
+    "score": 0.7
+   },
+   {
+    "at": "2026-11-21T09:39:30.341799+00:00",
+    "rank": 13,
+    "team": "pikkerof",
+    "score": 0.7
+   },
+   {
+    "at": "2026-11-21T09:04:42.324442+00:00",
+    "rank": 14,
+    "team": "Hachimi",
+    "score": 0.73
+   },
+   {
+    "at": "2026-11-21T09:27:22.791402+00:00",
+    "rank": 15,
+    "team": "2.3%",
+    "score": 0.74
+   },
+   {
+    "at": "2026-11-21T08:11:43.237911+00:00",
+    "rank": 16,
+    "team": "LSU_i_Bosna_Najbolja",
+    "score": 0.75
+   },
+   {
+    "at": "2026-11-21T07:14:34.050466+00:00",
+    "rank": 17,
+    "team": "Hidden Test Cases",
+    "score": 0.75
+   },
+   {
+    "at": "2026-11-21T09:01:34.854817+00:00",
+    "rank": 18,
+    "team": "2696",
+    "score": 0.76
+   },
+   {
+    "at": "2026-11-21T08:23:42.890999+00:00",
+    "rank": 19,
+    "team": "VibDiv",
+    "score": 0.76
+   },
+   {
+    "at": "2026-11-21T07:26:08.270291+00:00",
+    "rank": 20,
+    "team": "Pink Fluffy Unicorns",
+    "score": 0.79
+   },
+   {
+    "at": "2026-11-21T08:56:09.977823+00:00",
+    "rank": 21,
+    "team": "TigerTown27",
+    "score": 0.8
+   },
+   {
+    "at": "2026-11-21T05:36:24.876166+00:00",
+    "rank": 22,
+    "team": "mztv",
+    "score": 0.8
+   },
+   {
+    "at": "2026-11-21T09:13:50.100993+00:00",
+    "rank": 23,
+    "team": "tigerbyte",
+    "score": 0.81
+   },
+   {
+    "at": "2026-11-21T09:35:17.673796+00:00",
+    "rank": 24,
+    "team": "SHjoshi",
+    "score": 0.82
+   },
+   {
+    "at": "2026-11-21T06:15:31.935835+00:00",
+    "rank": 25,
+    "team": "Larp",
+    "score": 0.83
+   },
+   {
+    "at": "2026-11-21T07:21:31.666202+00:00",
+    "rank": 26,
+    "team": "Junsung Hwang",
+    "score": 0.84
+   },
+   {
+    "at": "2026-11-21T09:23:00.913013+00:00",
+    "rank": 27,
+    "team": "1212",
+    "score": 0.84
+   },
+   {
+    "at": "2026-11-21T04:52:02.956438+00:00",
+    "rank": 28,
+    "team": "BobBuildIt",
+    "score": 0.84
+   },
+   {
+    "at": "2026-11-21T08:38:30.639796+00:00",
+    "rank": 29,
+    "team": "hillclimbers",
+    "score": 0.85
+   },
+   {
+    "at": "2026-11-21T09:25:25.756666+00:00",
+    "rank": 30,
+    "team": "today is yesterday's tomorrow",
+    "score": 0.85
+   },
+   {
+    "at": "2026-11-21T07:41:25.195238+00:00",
+    "rank": 31,
+    "team": "umbracine",
+    "score": 0.85
+   },
+   {
+    "at": "2026-11-21T09:12:13.045757+00:00",
+    "rank": 32,
+    "team": "JustOneGuy",
+    "score": 0.85
+   },
+   {
+    "at": "2026-11-21T07:13:14.415874+00:00",
+    "rank": 33,
+    "team": "azing",
+    "score": 0.85
+   },
+   {
+    "at": "2026-11-21T08:18:42.746296+00:00",
+    "rank": 34,
+    "team": "prompt-gods",
+    "score": 0.86
+   },
+   {
+    "at": "2026-11-21T09:39:15.248132+00:00",
+    "rank": 35,
+    "team": "Carter Core",
+    "score": 0.87
+   },
+   {
+    "at": "2026-11-21T08:05:08.654821+00:00",
+    "rank": 36,
+    "team": "Team-Xero",
+    "score": 0.87
+   },
+   {
+    "at": "2026-11-21T05:06:08.682215+00:00",
+    "rank": 37,
+    "team": "poteto",
+    "score": 0.88
+   },
+   {
+    "at": "2026-11-21T09:36:18.275378+00:00",
+    "rank": 38,
+    "team": "weixiao",
+    "score": 0.89
+   },
+   {
+    "at": "2026-11-21T09:18:58.469258+00:00",
+    "rank": 39,
+    "team": "oneteam",
+    "score": 0.9
+   },
+   {
+    "at": "2026-11-21T07:57:20.813019+00:00",
+    "rank": 40,
+    "team": "AscendingJabbas",
+    "score": 0.92
+   },
+   {
+    "at": "2026-11-21T07:47:49.289435+00:00",
+    "rank": 41,
+    "team": "3085",
+    "score": 0.92
+   },
+   {
+    "at": "2026-11-21T05:43:00.968281+00:00",
+    "rank": 42,
+    "team": "Empir",
+    "score": 0.92
+   },
+   {
+    "at": "2026-11-21T08:43:34.268562+00:00",
+    "rank": 43,
+    "team": "Uhhh",
+    "score": 0.93
+   },
+   {
+    "at": "2026-11-21T06:22:12.589589+00:00",
+    "rank": 44,
+    "team": "Anthony Teti",
+    "score": 0.93
+   },
+   {
+    "at": "2026-11-21T04:55:12.676795+00:00",
+    "rank": 45,
+    "team": "Eagle Eye",
+    "score": 0.94
+   },
+   {
+    "at": "2026-11-21T06:42:15.15993+00:00",
+    "rank": 46,
+    "team": "electrum",
+    "score": 0.94
+   },
+   {
+    "at": "2026-11-21T07:55:25.471171+00:00",
+    "rank": 47,
+    "team": "Bob the builder",
+    "score": 0.94
+   },
+   {
+    "at": "2026-11-21T08:09:50.071436+00:00",
+    "rank": 48,
+    "team": "Hackermen",
+    "score": 0.94
+   },
+   {
+    "at": "2026-11-21T09:00:25.142071+00:00",
+    "rank": 49,
+    "team": "BackwardsDeployeds",
+    "score": 0.96
+   },
+   {
+    "at": "2026-11-21T08:44:14.821364+00:00",
+    "rank": 50,
+    "team": "Slightly Desaturated Orange",
+    "score": 0.96
+   }
+  ],
+  "team_count": 219,
+  "final_count": null,
+  "queue_depth": 0,
+  "published_at": null,
+  "active_workers": 14,
+  "baseline_score": 172,
+  "practice_limit": 2,
+  "scorer_version": "shopping-sessions-4",
+  "max_queue_depth": 1000,
+  "submission_kind": "repo"
+ },
+ "machina-deid": {
+  "key": "machina-deid",
+  "open": true,
+  "unit": "",
+  "final": null,
+  "title": "Machina - CAD De-ID",
+  "closed": false,
+  "metric": "Checks passed",
+  "paused": false,
+  "opens_at": "2026-11-20T23:00:00+00:00",
+  "tie_rule": "Equal scores rank the earlier attempt first.",
+  "cutoff_at": "2026-11-22T16:00:00+00:00",
+  "direction": "higher",
+  "locked_at": null,
+  "max_bytes": 256,
+  "standings": [
+   {
+    "at": "2026-11-21T05:36:16.980702+00:00",
+    "rank": 1,
+    "team": "67",
+    "score": 760
+   },
+   {
+    "at": "2026-11-21T08:58:45.676331+00:00",
+    "rank": 2,
+    "team": "ND",
+    "score": 632
+   },
+   {
+    "at": "2026-11-21T06:27:48.185271+00:00",
+    "rank": 3,
+    "team": "Monsters",
+    "score": 577
+   },
+   {
+    "at": "2026-11-21T06:51:03.468432+00:00",
+    "rank": 4,
+    "team": "poteto",
+    "score": 567
+   },
+   {
+    "at": "2026-11-21T09:16:10.815874+00:00",
+    "rank": 5,
+    "team": "1212",
+    "score": 554
+   },
+   {
+    "at": "2026-11-21T05:50:50.337603+00:00",
+    "rank": 6,
+    "team": "putabuilderon",
+    "score": 536
+   },
+   {
+    "at": "2026-11-21T08:27:41.580831+00:00",
+    "rank": 7,
+    "team": "Person",
+    "score": 535
+   },
+   {
+    "at": "2026-11-21T09:05:19.484341+00:00",
+    "rank": 8,
+    "team": "TigerTown27",
+    "score": 530
+   },
+   {
+    "at": "2026-11-21T08:14:52.357512+00:00",
+    "rank": 9,
+    "team": "roasteduck",
+    "score": 498
+   },
+   {
+    "at": "2026-11-21T08:04:43.253399+00:00",
+    "rank": 10,
+    "team": "Team-Xero",
+    "score": 458
+   },
+   {
+    "at": "2026-11-21T08:23:19.859496+00:00",
+    "rank": 11,
+    "team": "W squad",
+    "score": 456
+   },
+   {
+    "at": "2026-11-21T06:05:29.618228+00:00",
+    "rank": 12,
+    "team": "404 Competition Not Found",
+    "score": 454
+   },
+   {
+    "at": "2026-11-21T08:50:17.006687+00:00",
+    "rank": 13,
+    "team": "vivarium",
+    "score": 453
+   },
+   {
+    "at": "2026-11-21T08:13:54.242875+00:00",
+    "rank": 14,
+    "team": "JusCAD_devs",
+    "score": 452
+   },
+   {
+    "at": "2026-11-21T08:42:07.841464+00:00",
+    "rank": 15,
+    "team": "JISHNU",
+    "score": 452
+   },
+   {
+    "at": "2026-11-21T07:40:41.935497+00:00",
+    "rank": 16,
+    "team": "Wolverines",
+    "score": 442
+   },
+   {
+    "at": "2026-11-21T06:51:03.221864+00:00",
+    "rank": 17,
+    "team": "Hackermen",
+    "score": 440
+   },
+   {
+    "at": "2026-11-21T05:41:07.167026+00:00",
+    "rank": 18,
+    "team": "Hidden Test Cases",
+    "score": 431
+   },
+   {
+    "at": "2026-11-21T04:17:54.013821+00:00",
+    "rank": 19,
+    "team": "We Asked ChatGPT",
+    "score": 427
+   },
+   {
+    "at": "2026-11-21T06:25:54.211784+00:00",
+    "rank": 20,
+    "team": "BingBU",
+    "score": 424
+   },
+   {
+    "at": "2026-11-21T09:06:06.125388+00:00",
+    "rank": 21,
+    "team": "ManiFest",
+    "score": 421
+   },
+   {
+    "at": "2026-11-21T06:58:48.203162+00:00",
+    "rank": 22,
+    "team": "NecritsSoup",
+    "score": 420
+   },
+   {
+    "at": "2026-11-21T09:05:38.050043+00:00",
+    "rank": 23,
+    "team": "Eagle Eye",
+    "score": 414
+   },
+   {
+    "at": "2026-11-21T07:34:37.352213+00:00",
+    "rank": 24,
+    "team": "2696",
+    "score": 413
+   },
+   {
+    "at": "2026-11-21T03:55:42.192798+00:00",
+    "rank": 25,
+    "team": "BobBuildIt",
+    "score": 399
+   },
+   {
+    "at": "2026-11-21T08:59:32.154867+00:00",
+    "rank": 26,
+    "team": "5-hour limit reached",
+    "score": 399
+   },
+   {
+    "at": "2026-11-21T08:32:17.67089+00:00",
+    "rank": 27,
+    "team": "Overcooked",
+    "score": 397
+   },
+   {
+    "at": "2026-11-21T08:19:57.043339+00:00",
+    "rank": 28,
+    "team": "Tark305",
+    "score": 381
+   },
+   {
+    "at": "2026-11-21T02:22:17.053292+00:00",
+    "rank": 29,
+    "team": "sirPeasALot",
+    "score": 374
+   },
+   {
+    "at": "2026-11-21T08:28:22.853576+00:00",
+    "rank": 30,
+    "team": "Dream Team",
+    "score": 371
+   },
+   {
+    "at": "2026-11-21T08:01:56.116619+00:00",
+    "rank": 31,
+    "team": "Stop sign",
+    "score": 370
+   },
+   {
+    "at": "2026-11-21T08:08:21.895851+00:00",
+    "rank": 32,
+    "team": "unos",
+    "score": 356
+   },
+   {
+    "at": "2026-11-21T06:17:43.539383+00:00",
+    "rank": 33,
+    "team": "WuWuWaWaWuWa",
+    "score": 354
+   },
+   {
+    "at": "2026-11-21T09:15:05.422875+00:00",
+    "rank": 34,
+    "team": "azing",
+    "score": 338
+   },
+   {
+    "at": "2026-11-21T08:33:31.202506+00:00",
+    "rank": 35,
+    "team": "LSU_i_Bosna_Najbolja",
+    "score": 332
+   },
+   {
+    "at": "2026-11-21T08:43:43.507782+00:00",
+    "rank": 36,
+    "team": "Figs For All",
+    "score": 324
+   },
+   {
+    "at": "2026-11-21T07:40:34.123857+00:00",
+    "rank": 37,
+    "team": "dawgs",
+    "score": 314
+   },
+   {
+    "at": "2026-11-21T03:33:53.804674+00:00",
+    "rank": 38,
+    "team": "Big Bird's Speed",
+    "score": 300
+   },
+   {
+    "at": "2026-11-21T06:25:54.612714+00:00",
+    "rank": 39,
+    "team": "ItsCentipede",
+    "score": 293
+   },
+   {
+    "at": "2026-11-21T03:11:20.682471+00:00",
+    "rank": 40,
+    "team": "yoookay",
+    "score": 292
+   },
+   {
+    "at": "2026-11-21T05:50:41.049811+00:00",
+    "rank": 41,
+    "team": "KO",
+    "score": 292
+   },
+   {
+    "at": "2026-11-21T08:39:49.261209+00:00",
+    "rank": 42,
+    "team": "SausageDOG",
+    "score": 292
+   },
+   {
+    "at": "2026-11-21T08:47:32.590349+00:00",
+    "rank": 43,
+    "team": "RN SUS",
+    "score": 292
+   },
+   {
+    "at": "2026-11-21T05:50:03.740027+00:00",
+    "rank": 44,
+    "team": "Gocool",
+    "score": 289
+   },
+   {
+    "at": "2026-11-21T05:32:59.125466+00:00",
+    "rank": 45,
+    "team": "VenTox",
+    "score": 278
+   },
+   {
+    "at": "2026-11-21T08:16:14.98031+00:00",
+    "rank": 46,
+    "team": "LarpNation67",
+    "score": 277
+   },
+   {
+    "at": "2026-11-21T07:15:29.702812+00:00",
+    "rank": 47,
+    "team": "SophiaOmri",
+    "score": 264
+   },
+   {
+    "at": "2026-11-21T09:04:28.969716+00:00",
+    "rank": 48,
+    "team": "oneteam",
+    "score": 250
+   },
+   {
+    "at": "2026-11-21T06:17:08.061913+00:00",
+    "rank": 49,
+    "team": "RamEaters",
+    "score": 245
+   },
+   {
+    "at": "2026-11-21T07:32:22.65629+00:00",
+    "rank": 50,
+    "team": "who dey",
+    "score": 241
+   }
+  ],
+  "team_count": 62,
+  "final_count": null,
+  "queue_depth": 0,
+  "published_at": null,
+  "active_workers": 16,
+  "baseline_score": 292,
+  "practice_limit": 2,
+  "scorer_version": "machina-deid-1",
+  "max_queue_depth": 48,
+  "submission_kind": "file"
+ },
+ "blast-radius": {
+  "key": "blast-radius",
+  "open": true,
+  "unit": "s",
+  "final": null,
+  "title": "RWX - Blast Radius",
+  "closed": false,
+  "metric": "Simulated CI seconds",
+  "paused": false,
+  "opens_at": "2026-11-20T23:00:00+00:00",
+  "tie_rule": "Equal scores rank the earlier submission first. In the final, a score at most 1 second behind the best counts as equal to it: those entries rank by when each was submitted, earliest first, and the rest are ranked the same way, starting from the best of them. The final board shows this order, and first place wins.",
+  "cutoff_at": "2026-11-22T16:00:00+00:00",
+  "direction": "lower",
+  "locked_at": null,
+  "max_bytes": 20000000,
+  "standings": [
+   {
+    "at": "2026-11-21T09:26:55.256898+00:00",
+    "rank": 1,
+    "team": "67",
+    "score": 131.5
+   },
+   {
+    "at": "2026-11-21T08:12:28.244917+00:00",
+    "rank": 2,
+    "team": "1212",
+    "score": 136.1
+   },
+   {
+    "at": "2026-11-21T07:28:57.090073+00:00",
+    "rank": 3,
+    "team": "fortnite pirate token",
+    "score": 138.1
+   },
+   {
+    "at": "2026-11-21T06:18:01.175023+00:00",
+    "rank": 4,
+    "team": "ND",
+    "score": 146.3
+   },
+   {
+    "at": "2026-11-21T08:36:15.720995+00:00",
+    "rank": 5,
+    "team": "Flare",
+    "score": 151.5
+   },
+   {
+    "at": "2026-11-21T08:18:24.949826+00:00",
+    "rank": 6,
+    "team": "azing",
+    "score": 151.8
+   },
+   {
+    "at": "2026-11-21T07:23:01.67407+00:00",
+    "rank": 7,
+    "team": "Slightly Desaturated Orange",
+    "score": 152.2
+   },
+   {
+    "at": "2026-11-21T02:43:58.024751+00:00",
+    "rank": 8,
+    "team": "SophiaOmri",
+    "score": 153.7
+   },
+   {
+    "at": "2026-11-21T08:25:47.3243+00:00",
+    "rank": 9,
+    "team": "today is yesterday's tomorrow",
+    "score": 154.9
+   },
+   {
+    "at": "2026-11-21T09:35:26.602415+00:00",
+    "rank": 10,
+    "team": "Steve WK",
+    "score": 158
+   },
+   {
+    "at": "2026-11-21T07:59:26.515192+00:00",
+    "rank": 11,
+    "team": "VibDiv",
+    "score": 160.4
+   },
+   {
+    "at": "2026-11-21T08:37:55.152374+00:00",
+    "rank": 12,
+    "team": "Unlimited PTO",
+    "score": 160.7
+   },
+   {
+    "at": "2026-11-21T09:40:32.539974+00:00",
+    "rank": 13,
+    "team": "Trust the Process",
+    "score": 162.3
+   },
+   {
+    "at": "2026-11-21T09:01:57.295941+00:00",
+    "rank": 14,
+    "team": "Undertaker",
+    "score": 164.5
+   },
+   {
+    "at": "2026-11-21T02:28:04.25652+00:00",
+    "rank": 15,
+    "team": "Larp",
+    "score": 165.5
+   },
+   {
+    "at": "2026-11-21T08:44:14.145744+00:00",
+    "rank": 16,
+    "team": "LSU_i_Bosna_Najbolja",
+    "score": 167.9
+   },
+   {
+    "at": "2026-11-21T07:54:35.926421+00:00",
+    "rank": 17,
+    "team": "who dey",
+    "score": 168.6
+   },
+   {
+    "at": "2026-11-21T06:46:29.08713+00:00",
+    "rank": 18,
+    "team": "Advanced",
+    "score": 172.2
+   },
+   {
+    "at": "2026-11-21T05:54:45.990403+00:00",
+    "rank": 19,
+    "team": "JstD",
+    "score": 172.5
+   },
+   {
+    "at": "2026-11-21T09:08:54.116299+00:00",
+    "rank": 20,
+    "team": "Boilerbuild",
+    "score": 173.1
+   },
+   {
+    "at": "2026-11-21T09:10:45.479968+00:00",
+    "rank": 21,
+    "team": "NeiKos496",
+    "score": 173.9
+   },
+   {
+    "at": "2026-11-21T08:05:31.032836+00:00",
+    "rank": 22,
+    "team": "hillclimbers",
+    "score": 174.4
+   },
+   {
+    "at": "2026-11-21T03:02:19.835289+00:00",
+    "rank": 23,
+    "team": "sirPeasALot",
+    "score": 174.5
+   },
+   {
+    "at": "2026-11-21T08:08:19.249682+00:00",
+    "rank": 24,
+    "team": "ERror 404",
+    "score": 174.5
+   },
+   {
+    "at": "2026-11-21T07:30:01.725885+00:00",
+    "rank": 25,
+    "team": "poteto",
+    "score": 174.6
+   },
+   {
+    "at": "2026-11-21T06:04:11.614729+00:00",
+    "rank": 26,
+    "team": "Anthony Teti",
+    "score": 175.5
+   },
+   {
+    "at": "2026-11-21T09:16:53.967274+00:00",
+    "rank": 27,
+    "team": "Tark305",
+    "score": 175.5
+   },
+   {
+    "at": "2026-11-21T03:20:01.039468+00:00",
+    "rank": 28,
+    "team": "Overcooked",
+    "score": 175.6
+   },
+   {
+    "at": "2026-11-21T07:04:56.20191+00:00",
+    "rank": 29,
+    "team": "matchaluvrs39",
+    "score": 175.9
+   },
+   {
+    "at": "2026-11-21T05:52:05.997991+00:00",
+    "rank": 30,
+    "team": "geuuu",
+    "score": 176.9
+   },
+   {
+    "at": "2026-11-21T06:39:35.8147+00:00",
+    "rank": 31,
+    "team": "claudebots",
+    "score": 177.5
+   },
+   {
+    "at": "2026-11-21T05:24:53.781666+00:00",
+    "rank": 32,
+    "team": "NP",
+    "score": 178.2
+   },
+   {
+    "at": "2026-11-21T04:54:59.005995+00:00",
+    "rank": 33,
+    "team": "Ain's Team",
+    "score": 178.6
+   },
+   {
+    "at": "2026-11-21T06:31:26.714497+00:00",
+    "rank": 34,
+    "team": "Twintato",
+    "score": 178.7
+   },
+   {
+    "at": "2026-11-21T08:59:38.64691+00:00",
+    "rank": 35,
+    "team": "Seven Duce",
+    "score": 178.8
+   },
+   {
+    "at": "2026-11-21T09:25:53.334016+00:00",
+    "rank": 36,
+    "team": "cw18",
+    "score": 179.5
+   },
+   {
+    "at": "2026-11-21T06:28:12.677307+00:00",
+    "rank": 37,
+    "team": "RoboM",
+    "score": 180.8
+   },
+   {
+    "at": "2026-11-21T06:28:48.55364+00:00",
+    "rank": 38,
+    "team": "sparkling coffee",
+    "score": 180.9
+   },
+   {
+    "at": "2026-11-21T02:28:26.683759+00:00",
+    "rank": 39,
+    "team": "W.E.C",
+    "score": 181.4
+   },
+   {
+    "at": "2026-11-21T08:42:21.870954+00:00",
+    "rank": 40,
+    "team": "Green Bay Hackers",
+    "score": 184.1
+   },
+   {
+    "at": "2026-11-21T05:45:50.921045+00:00",
+    "rank": 41,
+    "team": "Yuki",
+    "score": 184.3
+   },
+   {
+    "at": "2026-11-21T03:41:26.023658+00:00",
+    "rank": 42,
+    "team": "BingBU",
+    "score": 184.4
+   },
+   {
+    "at": "2026-11-21T07:28:49.967113+00:00",
+    "rank": 43,
+    "team": "TTYJDAM",
+    "score": 184.7
+   },
+   {
+    "at": "2026-11-21T03:37:06.445149+00:00",
+    "rank": 44,
+    "team": "AT",
+    "score": 184.8
+   },
+   {
+    "at": "2026-11-21T04:07:17.018945+00:00",
+    "rank": 45,
+    "team": "Solo dodo",
+    "score": 184.8
+   },
+   {
+    "at": "2026-11-21T08:55:52.527983+00:00",
+    "rank": 46,
+    "team": "Mustikas",
+    "score": 184.8
+   },
+   {
+    "at": "2026-11-21T04:59:59.409307+00:00",
+    "rank": 47,
+    "team": "Emmanuel Addo Addae",
+    "score": 185.1
+   },
+   {
+    "at": "2026-11-21T02:04:57.617489+00:00",
+    "rank": 48,
+    "team": "@GMUNVIS",
+    "score": 185.6
+   },
+   {
+    "at": "2026-11-21T09:35:24.408324+00:00",
+    "rank": 49,
+    "team": "Error_404",
+    "score": 185.6
+   },
+   {
+    "at": "2026-11-21T05:40:58.838787+00:00",
+    "rank": 50,
+    "team": "Vaathi",
+    "score": 186
+   }
+  ],
+  "team_count": 224,
+  "final_count": null,
+  "queue_depth": 0,
+  "published_at": null,
+  "active_workers": 8,
+  "baseline_score": 1614.1,
+  "practice_limit": 1,
+  "scorer_version": "blast-radius-1",
+  "max_queue_depth": 1000,
+  "submission_kind": "repo"
+ }
+}

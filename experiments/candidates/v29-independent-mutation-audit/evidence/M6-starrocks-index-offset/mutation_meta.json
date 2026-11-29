@@ -1,0 +1,14 @@
+{
+  "id": "M6-starrocks-index-offset",
+  "kind": "literal-constant",
+  "symbol": "StarRocks.INDEX_OFFSET",
+  "file": "sqlglot/dialects/starrocks.py",
+  "rationale": "Class-level int constant; shifts array bracket offsets parsed/generated for StarRocks.",
+  "pinned_commit": "eb11aec4be8cb2122afe713a4816662c3f0fb2fa",
+  "worktree": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v29-independent-mutation-audit/worktrees/M6-starrocks-index-offset",
+  "patch_path": "/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/v29-independent-mutation-audit/evidence/M6-starrocks-index-offset/mutation.patch",
+  "patch_sha256": "a31fcaebd2f853dce47eca58b48e140189617c685f8061aa8cb898e0eeb3736c",
+  "git_status": [
+    " M sqlglot/dialects/starrocks.py"
+  ]
+}

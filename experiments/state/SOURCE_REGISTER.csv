@@ -1,0 +1,23 @@
+source_id,source_type,origin,protocol,file_path,claim,evidence,confidence,official_compatibility,implementation_implications,unresolved_questions
+SRC-001,official_starter,competition_organizer,L01,README.md,Build/run commands,Verified by execution,HIGH,DIRECT,Use make sample for baseline,None
+SRC-002,official_starter,competition_organizer,L01,SCORING.md,Exact scoring rules,Verified against score.py,HIGH,DIRECT,Implement exact formula in validator,None
+SRC-003,official_starter,competition_organizer,L01,selector.py,Baseline implementation (3-worker LPT all tests),Executed and scored,HIGH,DIRECT,Reference for output format,None
+SRC-004,official_starter,competition_organizer,L01,score.py,Official scorer implementation,Read and verified,HIGH,DIRECT,Replicate logic for local validation,Build CPU charging confirmed not charged
+SRC-005,official_starter,competition_organizer,L01,Makefile,Docker run flags,Executed successfully,HIGH,DIRECT,Use for all benchmarking,None
+SRC-006,official_starter,competition_organizer,L01,Dockerfile,Base image python:3.13-slim@sha256:e48f59cd...,Built successfully,HIGH,DIRECT,Must use same base for submission,None
+SRC-007,official_starter,competition_organizer,L01,tests.json,1620 tests with durations,Loaded and validated,HIGH,DIRECT,Input for all selection logic,None
+SRC-008,official_starter,competition_organizer,L01,answers.json,30 sample commits with failing tests,Loaded and validated,HIGH,DIRECT,Ground truth for validation (C-06: only for counting misses),None
+SRC-009,official_starter,competition_organizer,L01,commits/*.patch,30 unified diffs,Loaded and validated,HIGH,DIRECT,Input for patch parsing,None
+SRC-010,agent_archive,A1,P01-P11,EXECUTIVE_SUMMARY.md,A+E+F default architecture,P10 verdict,MEDIUM,INDIRECT,Guides L02-L06 design,Conditional H2 upgrade
+SRC-011,agent_archive,A1,P01-P11,MANIFEST.json,59 files across 11 protocols,File count verified,MEDIUM,INDIRECT,Reference for all A1 intelligence,None
+SRC-012,agent_archive,A1,P10,ARCHITECTURES.md,Architecture comparison,A+E+F vs H2,MEDIUM,INDIRECT,Default A+E+F, H2 conditional,H2 criteria: E1b pass + 20% advantage + Tier 3/4 < 30%
+SRC-013,agent_archive,A1,P10,RECOMMENDATION.md,Default + conditional upgrade,A1 final verdict,MEDIUM,INDIRECT,Implementation sequence,E1b before E7
+SRC-014,agent_archive,A1,P07,P08,GRAPH_ARCHITECTURES.md,Graph family A/B/C/D design,Research investigation,MEDIUM,INDIRECT,L04 graph engineering,Need L03 interfaces first
+SRC-015,agent_archive,A1,P05,NAMERTS_ANALYSIS.md,NameRTS-inspired name/definition/usage,Paper: arXiv:2605.25356,MEDIUM,INDIRECT,L03 symbol intelligence,Don't assume 99.6% safety transfers
+SRC-016,agent_archive,A1,P04,AST_ANALYSIS.md,Python AST extraction capabilities,Standard library AST,MEDIUM,INDIRECT,L03 static analyzer,Use stdlib before deps
+SRC-017,agent_archive,A1,P11,ENGINEERING_HANDOFF/BASELINE_REPRODUCTION.md,E1/E1b procedure,Verified by execution,HIGH,DIRECT,L01 baseline complete,None
+SRC-018,agent_archive,A1,P11,ENGINEERING_HANDOFF/ENVIRONMENT_SETUP.md,Environment requirements,Proposed - verify against starter,MEDIUM,INDIRECT,L01 environment,Python version per starter
+SRC-019,agent_archive,A1,P11,ENGINEERING_HANDOFF/STARTER_INSPECTION_PLAN.md,Inspection order,Completed, HIGH,DIRECT,L01 inspection done,None
+SRC-020,agent_archive,A1,P10,CORRECTIONS.md,10 mandatory corrections C-01 to C-10,Adversarial audit,MEDIUM,INDIRECT,All L02-L06 implementation,Apply before E4
+p12-v24-hybrid,/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/p12-v24-hybrid,release-ready,main
+p12-v23-concurrent-frozen,/Users/srujansai/Desktop/RWX - Blast Radius/experiments/candidates/p12-v23-concurrent-frozen,verified,backup

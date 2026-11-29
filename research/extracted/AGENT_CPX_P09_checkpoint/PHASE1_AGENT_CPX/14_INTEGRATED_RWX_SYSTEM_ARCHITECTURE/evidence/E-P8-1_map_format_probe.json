@@ -1,0 +1,27 @@
+{
+ "python": "3.14.8",
+ "db": "/tmp/br/cov.db",
+ "tests_in_json": 1620,
+ "contexts_total": 1616,
+ "contexts_matched_to_tests_json": 1614,
+ "contexts_unmatched_examples": [
+  "tests.dialects.test_sqlite.TestSQLite.test_variadic_iif_execution"
+ ],
+ "contexts_unmatched_count": 1,
+ "source_files_with_coverage": 170,
+ "covered_source_lines_attributed": 38220,
+ "line_hits_only_in_empty_context_rows": 18721,
+ "unique_bitsets_line_level": 6958,
+ "function_keys": 3386,
+ "unique_bitsets_function_level": 2414,
+ "bitset_bytes_each": 203,
+ "size_json_bytes": 12127959,
+ "size_json_zlib9_bytes": 487353,
+ "size_binary_bytes": 1718234,
+ "size_binary_zlib9_bytes": 221463,
+ "cpu_s_build_json_sandbox": 3.63,
+ "cpu_s_decode_binary_zlib_median": 0.01,
+ "cpu_s_decode_json_zlib_median": 0.24,
+ "cpu_s_query_100_lines_union_and_expand": 0.0,
+ "note": "Sandbox x86 CPU, Python version above (the product targets python:3.13-slim amd64). Coverage DB from P05 on 3.14 in /tmp/br/sq. Map shape only; not a validated product map."
+}

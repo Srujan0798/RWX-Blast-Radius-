@@ -1,0 +1,11 @@
+flowchart TD
+P[Patch] --> H[Hunks and changed spans]
+H --> A[Baseline AST interval lookup]
+A --> E[Changed elements]
+E --> G[Symbol/import dependencies]
+G --> T[Test candidate postings]
+T --> R{Dynamic or unresolved?}
+R -- Yes --> B[Broaden file/module scope]
+R -- No --> C[Use candidates]
+B --> O[Final candidates]
+C --> O

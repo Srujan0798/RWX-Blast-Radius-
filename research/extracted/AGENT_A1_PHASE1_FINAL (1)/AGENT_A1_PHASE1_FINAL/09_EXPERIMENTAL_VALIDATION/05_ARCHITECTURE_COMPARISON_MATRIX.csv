@@ -1,0 +1,11 @@
+Architecture,Components,Expected_Recall,Expected_Precision_Proxy,Expected_Score_Range,Build_Time_Risk,Runtime_Risk,Safety_Confidence,Overall_Rating,Status
+A_Conservative,File coverage + import,0.75,0.50,600-900,LOW,LOW,MEDIUM,6.0,BACKUP
+B_AST_Symbol,AST symbol analysis + import,0.80,0.55,550-800,LOW,LOW,MEDIUM,6.5,BACKUP
+C_NameRTS,NameRTS bipartite graph,0.90,0.60,500-700,LOW,LOW,HIGH,7.5,BACKUP
+D_Hybrid_Coverage_Graph,Coverage + import + NameRTS + call,0.92,0.65,400-600,MEDIUM,LOW,HIGH,8.5,PRIMARY
+E_Risk_Aware,D + uncertainty fallback,0.95,0.60,400-550,MEDIUM,LOW,VERY_HIGH,9.0,PRIMARY
+F_Dynamic_Schedule,E + greedy LPT scheduling,0.95,0.60,350-500,MEDIUM,LOW,VERY_HIGH,9.5,PRIMARY
+G_Incremental,D + incremental updates,0.93,0.65,380-550,HIGH,MEDIUM,HIGH,8.0,REJECTED
+A_E_F_Simplified,Coverage + import + fallback + schedule,0.88,0.58,450-650,LOW,LOW,HIGH,8.0,BACKUP
+C_F_NameRTS_Only,NameRTS + schedule only,0.85,0.55,500-750,LOW,LOW,HIGH,7.0,BACKUP
+All_Tests_1W,All tests + 1 worker,1.00,0.00,~1600,VERY_LOW,VERY_LOW,ABSOLUTE,3.0,EMERGENCY

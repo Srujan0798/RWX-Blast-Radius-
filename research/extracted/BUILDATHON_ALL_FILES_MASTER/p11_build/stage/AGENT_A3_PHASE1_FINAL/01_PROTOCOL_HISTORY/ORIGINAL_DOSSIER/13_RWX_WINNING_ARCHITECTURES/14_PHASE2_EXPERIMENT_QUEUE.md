@@ -1,0 +1,28 @@
+# 14 — PHASE 2 EXPERIMENT QUEUE (E-11 .. E-20)
+
+P07 FILE 14 | AGENT A1 | 2026-11-21 | Protocol refined §16 + first list §13. Extends the P05 queue
+(E-00..E-10, 11_/16) — numbering continues; E-00..E-10 are NOT restated here and remain in force.
+Non-claim: nothing below has been performed; these are designs only. Ordering principle unchanged
+(artifacts → safety → economics); timeboxes respect the compressed window (D-021).
+
+| ID | Experiment | Tests | Depends | Hypothesis | Input | Method | Control | Measured output | Correctness criterion | Performance criterion | Failure interpretation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| E-11 | Coverage-map build + validation | H-01, A1/A2 | E-00 | one labeled run yields a behaviorally complete file→tests map | pin + kit env | coverage.py dynamic_context=test_function + branch; join with AST function ranges; integrity checks (magic header, counts) | line- vs function-level table; kit replay | map + per-test set stats | every non-skipped test has non-empty record; spot-check 20 tests against manual trace | build ≤ 10 min; artifact ≤ 1 MB | capture semantics bug → fix before ANY layer depends on A1 |
+| E-12 | Name-graph build + replay | H-02, A5 | E-00 | static-core name-graph reaches the paper's ablation band on sqlglot | pin bytecode+AST + labeled run | build A5; replay 30 samples; ablate string-literal edges | E-01 config; EkstaP 7.42% / BabelRTS 28.36% bands | skipping %, per-commit costs, collision stats | misses=0 on replay | ≥ 30% duration-weighted skipping; graph ≤ 8 MB | < 15% skipping → drop L2 to module granularity (16 §8 trigger) |
+| E-13 | Oracle reconciliation (bounds) | new | E-01, E-12 | our selector's efficiency is measurable against test-/file-oracle bounds | sample answers (DEV-ONLY) | compute bounds per commit (01 §6.2 procedure); compare stack output | bounds; full-suite | efficiency ratio per commit | n/a (measurement) | stack ≤ 1.5× file-oracle on ≥ 90% of commits | ratio > 2× → over-selection layer identified via E-18 |
+| E-14 | Mutation-corpus safety (THE safety experiment) | all selection layers | E-01, E-04 | stack misses=0 on behavior-breaking mutations | n ≥ 100 synthetic mutation patches with full-suite ground truth | mutmut-class operators on sqlglot sources; run full suite per patch (build-time, free) to get truth; replay selector | full-suite (trivially safe) | miss count, per-class misses | **misses = 0 on the entire corpus** | corpus build within build budget | ANY miss → failing class demoted: LANCE→BULWARK, tier boundary tightened, or layer disabled (16 §8) |
+| E-15 | Scheduler sweep (THE scheduling experiment) | H-08, PIVOT | E-01 | exact-W + best-of-3 beats fixed-W on replay | kit durations + replay selections | compare PIVOT vs W∈{1,2,3,4,8} fixed vs naive round-robin per commit | fixed-W baselines | per-commit cost deltas, W* distribution | emitted cost ≤ LPT bound on synthetic adversarial loads | scheduler < 5 ms/commit | cost > bound → harness bug (deterministic arithmetic; no statistical excuse) |
+| E-16 | CPU overhead measurement (THE CPU experiment) | THRIFT, all | E-09 | full-stack CPU ≤ 10 s per 60-commit batch | INTEGRAL config | container-instrumented run (user+sys, µs); 3 repetitions; report median | empty-plan-only run (floor) | CPU seconds, per-stage attribution | deterministic outputs, identical bytes ×3 | ≤ 10 s target / 20 s hard cap | > 20 s → artifact downgrade ladder (09 §7); > 4.5-min wall → architecture review |
+| E-17 | Unseen-change stress | AEGIS tiers, import-safety rule | E-04, E-05 | zero misses on change kinds outside the sample distribution | synthetic corpus: rename/move/signature/decorator/new-module/dialect-add/conftest-edit/registry-string/import-cycle/docstring/binary-file | generate + ground-truth + replay | BULWARK vs LANCE vs SENTINEL on same corpus | miss count per kind; cost per kind | misses=0 (BULWARK) | no kind forces full-suite on > 20% of commits | kind-specific miss → tier boundary or trigger added; re-run until clean or demoted |
+| E-18 | Ablation ladder | E-09 stack | E-11..E-17 | each layer adds ≥ its marginal cost in value | replay + corpus | L1 / +L1b / +L2 / +L2b / +L3 / +gate / +PIVOT; per-layer deltas | previous rung | score delta per rung | no rung increases misses | monotone score improvement; drop any rung with ≤ 0 delta | non-monotone rung → layer demoted (documented) |
+| E-19 | Batch-scale dry run | THRIFT, emitter | E-09, E-16 | 60-commit batch fits 4.5-min wall with ≥ 20% margin | 60 synthetic commits (sample-shaped + stress kinds) | full container run, timing instrumented | 30-commit run | wall-clock, peak RSS, stdout bytes | all outputs valid (scorer) | wall ≤ 3.6 min; RSS ≤ 1 GB; stdout ≤ 0.5 MB | breach → CPU downgrade + batch partitioning review |
+| E-20 | Batch-size validation (H-B1) | C-01 refinement | E-00 | practice batch n = 40 | one practice submission of instrumented full-run starter | reported_simulated / 40.349 = n | board feedback | n, misses reported | n integer, matches board residual | one submission slot (1/h budget) | n ≠ 40 → recalibrate all ×n estimates (R-030) |
+
+## Cross-cutting gates
+
+- **Gate discipline (unchanged from P05)**: no experiment proceeds past FAIL without a fixed harness or
+  a documented downgrade decision in DECISIONS.
+- **New decision hooks created by P07** (16 §8): E-12 < 15% skipping → L2 demotion; E-14 any miss →
+  LANCE demotion; E-16 > 20 s → artifact downgrade; E-20 n ≠ 40 → recalibration.
+- All experiments run inside the official container flags on linux/amd64 (R-004); only scorer/practice
+  numbers validate absolute claims.

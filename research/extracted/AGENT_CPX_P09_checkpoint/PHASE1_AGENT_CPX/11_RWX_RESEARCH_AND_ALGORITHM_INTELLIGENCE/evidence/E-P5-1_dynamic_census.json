@@ -1,0 +1,225 @@
+{
+  "python": "3.14.8",
+  "source": {
+    "scope": "sqlglot",
+    "files": 184,
+    "totals": {
+      "call___import__": 1,
+      "call_compile": 1,
+      "call_eval": 1,
+      "call_getattr": 22,
+      "call_globals": 2,
+      "call_hasattr": 8,
+      "call_importlib.import_module": 5,
+      "call_setattr": 1,
+      "call_type": 81,
+      "call_vars": 1,
+      "class_level_table_assign": 2343,
+      "decorated_defs": 340,
+      "def___getattr__": 2,
+      "metaclass_kw": 1,
+      "module_level_assign": 234,
+      "module_level_call_stmt": 9
+    },
+    "top_decorators": [
+      [
+        "property",
+        179
+      ],
+      [
+        "t.overload",
+        33
+      ],
+      [
+        "unsupported_args",
+        33
+      ],
+      [
+        "classmethod",
+        29
+      ],
+      [
+        "trait",
+        18
+      ],
+      [
+        "annotate_types_on_change",
+        15
+      ],
+      [
+        "null_if_any",
+        8
+      ],
+      [
+        "dataclass",
+        6
+      ],
+      [
+        "wraps",
+        4
+      ],
+      [
+        "abc.abstractmethod",
+        4
+      ],
+      [
+        "catch",
+        3
+      ],
+      [
+        "staticmethod",
+        2
+      ],
+      [
+        "type.setter",
+        2
+      ],
+      [
+        "generator.unsupported_args",
+        2
+      ],
+      [
+        "functools.wraps",
+        1
+      ]
+    ],
+    "metaclasses": {
+      "_Dialect": 1
+    },
+    "module___getattr___lazy_loaders": [
+      "sqlglot/dialects/__init__.py",
+      "sqlglot/optimizer/__init__.py"
+    ],
+    "__init_subclass__defs": [
+      "sqlglot/expressions/core.py",
+      "sqlglot/tokens.py"
+    ],
+    "top_files_by_reflection_calls": [
+      [
+        "sqlglot/expressions/core.py",
+        25
+      ],
+      [
+        "sqlglot/dialects/dialect.py",
+        17
+      ],
+      [
+        "sqlglot/generator.py",
+        9
+      ],
+      [
+        "sqlglot/optimizer/simplify.py",
+        8
+      ],
+      [
+        "sqlglot/optimizer/scope.py",
+        7
+      ],
+      [
+        "sqlglot/serde.py",
+        5
+      ],
+      [
+        "sqlglot/transforms.py",
+        5
+      ],
+      [
+        "sqlglot/diff.py",
+        4
+      ],
+      [
+        "sqlglot/generators/presto.py",
+        4
+      ],
+      [
+        "sqlglot/optimizer/__init__.py",
+        4
+      ]
+    ]
+  },
+  "tests": {
+    "scope": "tests",
+    "files": 66,
+    "totals": {
+      "call_getattr": 4,
+      "call_hasattr": 5,
+      "call_importlib.import_module": 4,
+      "call_type": 9,
+      "class_level_table_assign": 7,
+      "decorated_defs": 30,
+      "module_level_assign": 20,
+      "module_level_call_stmt": 2
+    },
+    "top_decorators": [
+      [
+        "unittest.skipIf",
+        7
+      ],
+      [
+        "patch",
+        7
+      ],
+      [
+        "mock.patch",
+        6
+      ],
+      [
+        "classmethod",
+        5
+      ],
+      [
+        "unittest.skipUnless",
+        3
+      ],
+      [
+        "property",
+        2
+      ]
+    ],
+    "metaclasses": {},
+    "module___getattr___lazy_loaders": [],
+    "__init_subclass__defs": [],
+    "top_files_by_reflection_calls": [
+      [
+        "tests/test_typing.py",
+        4
+      ],
+      [
+        "tests/dialects/test_teradata.py",
+        3
+      ],
+      [
+        "tests/leakcheck.py",
+        3
+      ],
+      [
+        "tests/test_dialect_imports.py",
+        3
+      ],
+      [
+        "tests/helpers.py",
+        2
+      ],
+      [
+        "tests/dialects/test_databricks.py",
+        1
+      ],
+      [
+        "tests/dialects/test_mysql.py",
+        1
+      ],
+      [
+        "tests/test_diff.py",
+        1
+      ],
+      [
+        "tests/test_docs.py",
+        1
+      ],
+      [
+        "tests/test_executor.py",
+        1
+      ]
+    ]
+  }
+}

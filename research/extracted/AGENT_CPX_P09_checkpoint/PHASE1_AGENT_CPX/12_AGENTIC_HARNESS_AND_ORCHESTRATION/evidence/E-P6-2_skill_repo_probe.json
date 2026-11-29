@@ -1,0 +1,929 @@
+{
+ "experiment": "E-P6-2",
+ "started_utc": "2026-11-21T12:21:49Z",
+ "finished_utc": "2026-11-21T12:22:09Z",
+ "method": "treeless shallow git clone; metadata blobs only; nothing executed",
+ "repos": [
+  {
+   "n": 1,
+   "skill": "Superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+   "commit_date": "2026-11-03T14:17:07-08:00",
+   "remote_head_url": "https://github.com/obra/superpowers",
+   "n_files": 236,
+   "skill_md_count": 15,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md"
+   ],
+   "hook_files": [
+    "hooks/hooks-cursor.json",
+    "hooks/hooks.json"
+   ],
+   "hook_events": [
+    "SessionStart"
+   ],
+   "mcp_files": [],
+   "exec_files": 78,
+   "install_scripts": [
+    "tests/opencode/setup.sh"
+   ],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 2,
+   "skill": "Matt Pocock Skills",
+   "url": "https://github.com/mattpocock/skills",
+   "commit": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+   "commit_date": "2026-11-19T13:34:58Z",
+   "remote_head_url": "https://github.com/mattpocock/skills",
+   "n_files": 187,
+   "skill_md_count": 39,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md",
+    "CLAUDE.md"
+   ],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 8,
+   "install_scripts": [],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 3,
+   "skill": "ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+   "commit_date": "2026-11-19T20:13:45-05:00",
+   "remote_head_url": "https://github.com/affaan-m/ECC",
+   "n_files": 4951,
+   "skill_md_count": 1089,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    ".codex/AGENTS.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "docs/es/AGENTS.md",
+    "docs/es/CLAUDE.md"
+   ],
+   "hook_files": [
+    ".antigravity-plugin/hooks.json",
+    ".cursor/hooks.json",
+    "hooks/antigravity-hooks.json",
+    "hooks/codex-hooks.json",
+    "hooks/hooks.json",
+    "hooks/hooks.metadata.json",
+    "hooks/memory-persistence/hooks.json",
+    "hooks/qoder-hooks.json",
+    "scaffolds/cursor/hooks.json"
+   ],
+   "hook_events": [
+    "PostToolUse",
+    "PostToolUseFailure",
+    "PreCompact",
+    "PreToolUse",
+    "SessionEnd",
+    "SessionStart",
+    "Stop",
+    "UserPromptSubmit"
+   ],
+   "mcp_files": [
+    ".mcp.json"
+   ],
+   "exec_files": 1462,
+   "install_scripts": [
+    ".codebuddy/install.sh",
+    ".kiro/install.sh",
+    ".trae/install.sh",
+    "install.ps1",
+    "install.sh"
+   ],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 4,
+   "skill": "Karpathy Skills",
+   "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+   "commit": "2c606141936f1eeef17fa3043a72095b4765b9c2",
+   "commit_date": "2026-04-20T18:05:04+08:00",
+   "remote_head_url": "https://github.com/multica-ai/andrej-karpathy-skills",
+   "n_files": 9,
+   "skill_md_count": 1,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "CLAUDE.md"
+   ],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 0,
+   "install_scripts": [],
+   "npm_lifecycle": [],
+   "license_files": [],
+   "license_file_head": ""
+  },
+  {
+   "n": 5,
+   "skill": "Ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "commit": "96608e078b2d5ea607c5c3b8b5a54d1c1fba6846",
+   "commit_date": "2026-10-29T12:59:31+01:00",
+   "remote_head_url": "https://github.com/DietrichGebert/ponytail",
+   "n_files": 216,
+   "skill_md_count": 12,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md"
+   ],
+   "hook_files": [
+    "hooks/claude-band.json",
+    "hooks/claude-codex-hooks.json",
+    "hooks/copilot-hooks.json",
+    "hooks/cursor-hooks.json",
+    "hooks/qoder-hooks.json"
+   ],
+   "hook_events": [
+    "PreToolUse",
+    "SessionStart",
+    "SubagentStart",
+    "UserPromptSubmit"
+   ],
+   "mcp_files": [],
+   "exec_files": 60,
+   "install_scripts": [],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 6,
+   "skill": "Agent Skills",
+   "url": "https://github.com/addyosmani/agent-skills",
+   "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee",
+   "commit_date": "2026-11-18T12:06:37-08:00",
+   "remote_head_url": "https://github.com/addyosmani/agent-skills",
+   "n_files": 262,
+   "skill_md_count": 26,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md",
+    "CLAUDE.md"
+   ],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 57,
+   "install_scripts": [],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 7,
+   "skill": "REA",
+   "url": "https://github.com/morluto/rea",
+   "commit": "cc24a0b4c0416f4643967398f8c7dfb6a298de8f",
+   "commit_date": "2026-11-21T12:19:01Z",
+   "remote_head_url": "https://github.com/morluto/rea",
+   "n_files": 9144,
+   "skill_md_count": 6,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md",
+    "website/AGENTS.md"
+   ],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [
+    ".codex-plugin/mcp.json",
+    "mcp.json"
+   ],
+   "exec_files": 7829,
+   "install_scripts": [
+    "install.sh"
+   ],
+   "npm_lifecycle": [
+    "package.json:prepare"
+   ],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 8,
+   "skill": "Graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "commit": "b582ad401aaef4378935ec6620e3b165ae8e03c1",
+   "commit_date": "2026-11-20T22:49:02Z",
+   "remote_head_url": "https://github.com/Graphify-Labs/graphify",
+   "n_files": 1279,
+   "skill_md_count": 0,
+   "has_claude_plugin": false,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md"
+   ],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 748,
+   "install_scripts": [
+    "graphify/install.py"
+   ],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "Apache License"
+  },
+  {
+   "n": 9,
+   "skill": "Agent Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "commit": "c70ae6da5d39bc90e09ad2ae0575ccc89f31e284",
+   "commit_date": "2026-11-08T10:17:47+08:00",
+   "remote_head_url": "https://github.com/Panniantong/Agent-Reach",
+   "n_files": 124,
+   "skill_md_count": 1,
+   "has_claude_plugin": false,
+   "has_agents_md_or_claude_md": [],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 89,
+   "install_scripts": [],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 10,
+   "skill": "Understand Anything",
+   "url": "https://github.com/Egonex-AI/Understand-Anything",
+   "commit": "bb70fdb0489f8839ce55bf99dae0125ea067f712",
+   "commit_date": "2026-11-18T16:30:52+08:00",
+   "remote_head_url": "https://github.com/Egonex-AI/Understand-Anything",
+   "n_files": 537,
+   "skill_md_count": 9,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "CLAUDE.md"
+   ],
+   "hook_files": [
+    "understand-anything-plugin/hooks/hooks.json"
+   ],
+   "hook_events": [
+    "PostToolUse",
+    "SessionStart"
+   ],
+   "mcp_files": [],
+   "exec_files": 289,
+   "install_scripts": [
+    "install.ps1",
+    "install.sh"
+   ],
+   "npm_lifecycle": [
+    "package.json:prepare"
+   ],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 11,
+   "skill": "Career Ops",
+   "url": "https://github.com/career-ops-hq/career-ops",
+   "commit": "26df5f505eeda5aed1fd4eb7473db06d3f431067",
+   "commit_date": "2026-11-21T11:17:09Z",
+   "remote_head_url": "https://github.com/career-ops-hq/career-ops",
+   "n_files": 4400,
+   "skill_md_count": 11,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    ".omp/AGENTS.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "web/AGENTS.md"
+   ],
+   "hook_files": [
+    "hooks/hooks.json"
+   ],
+   "hook_events": [
+    "SessionStart"
+   ],
+   "mcp_files": [],
+   "exec_files": 2678,
+   "install_scripts": [],
+   "npm_lifecycle": [
+    "package.json:postinstall"
+   ],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 12,
+   "skill": "Last 30 Days",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "commit": "bb2f1ed2b9f6d07b90557c5eebd736b566533fec",
+   "commit_date": "2026-11-19T21:45:34-08:00",
+   "remote_head_url": "https://github.com/mvanhorn/last30days-skill",
+   "n_files": 771,
+   "skill_md_count": 1,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md",
+    "CLAUDE.md"
+   ],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 549,
+   "install_scripts": [],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 13,
+   "skill": "gstack",
+   "url": "https://github.com/garrytan/gstack",
+   "commit": "df4d0bd0b159f245a084d4dfbe2703838455a0b6",
+   "commit_date": "2026-11-21T11:23:30Z",
+   "remote_head_url": "https://github.com/garrytan/gstack",
+   "n_files": 5253,
+   "skill_md_count": 71,
+   "has_claude_plugin": false,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "captain/templates/AGENTS.md"
+   ],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 3043,
+   "install_scripts": [
+    "capy/skill/gstack/scripts/install.sh",
+    "setup.ps1"
+   ],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 14,
+   "skill": "Caveman",
+   "url": "https://github.com/JuliusBrussee/caveman",
+   "commit": "a192894723a8f47e7f504c7b5041967ff1f18e55",
+   "commit_date": "2026-11-17T14:18:19-08:00",
+   "remote_head_url": "https://github.com/JuliusBrussee/caveman",
+   "n_files": 1825,
+   "skill_md_count": 28,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "browse/AGENTS.md",
+    "browse/CLAUDE.md",
+    "engine/AGENTS.md"
+   ],
+   "hook_files": [
+    ".codex/hooks.json",
+    "hooks/hooks-cursor.json",
+    "src/hooks/package.json"
+   ],
+   "hook_events": [
+    "SessionStart"
+   ],
+   "mcp_files": [],
+   "exec_files": 580,
+   "install_scripts": [
+    "install.ps1",
+    "install.sh",
+    "src/hooks/install.ps1",
+    "src/hooks/install.sh"
+   ],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "Apache License"
+  },
+  {
+   "n": 15,
+   "skill": "Claude-Mem",
+   "url": "https://github.com/thedotmack/claude-mem",
+   "commit": "f1bb834527637231e23575e2a70c57375efdac04",
+   "commit_date": "2026-11-20T11:17:50-08:00",
+   "remote_head_url": "https://github.com/thedotmack/claude-mem",
+   "n_files": 3975,
+   "skill_md_count": 47,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    ".claude/CLAUDE.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "integrations/eve/template/AGENTS.md",
+    "integrations/eve/template/CLAUDE.md"
+   ],
+   "hook_files": [
+    ".claude/settings.json",
+    "claude-mem-cursor/hooks/hooks.json",
+    "cowork/hooks/hooks.json",
+    "plugin/hooks.json",
+    "plugin/hooks/codex-hooks.json",
+    "plugin/hooks/codex-no-bundled-hooks.json",
+    "plugin/hooks/hooks.json",
+    "plugin/hooks/qoder-hooks.json",
+    "plugin/hooks/qoder-repo-hooks.json"
+   ],
+   "hook_events": [
+    "PostCompact",
+    "PostToolUse",
+    "PostToolUseFailure",
+    "PreToolUse",
+    "SessionEnd",
+    "SessionStart",
+    "Stop",
+    "SubagentStart",
+    "SubagentStop",
+    "UserPromptSubmit"
+   ],
+   "mcp_files": [
+    "claude-mem-cursor/mcp.json",
+    "claude-mem-grok-bot/mcp.json",
+    "cowork/.mcp.json",
+    "plugin/.mcp.json"
+   ],
+   "exec_files": 3084,
+   "install_scripts": [
+    "install/public/install.sh",
+    "integrations/eve/template/scripts/setup.sh",
+    "openclaw/install.sh"
+   ],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "Apache License"
+  },
+  {
+   "n": 16,
+   "skill": "Headroom",
+   "url": "https://github.com/headroomlabs-ai/headroom",
+   "commit": "e27f0d96cc3032d5f2c510ac97545553b867a697",
+   "commit_date": "2026-11-20T09:34:20-06:00",
+   "remote_head_url": "https://github.com/headroomlabs-ai/headroom",
+   "n_files": 2872,
+   "skill_md_count": 2,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md"
+   ],
+   "hook_files": [
+    "plugins/headroom-agent-hooks/hooks/hooks.json",
+    "plugins/headroom-snip/hooks/hooks.json"
+   ],
+   "hook_events": [
+    "PreToolUse",
+    "SessionStart"
+   ],
+   "mcp_files": [],
+   "exec_files": 2024,
+   "install_scripts": [
+    "examples/deployment/macos-launchagent/install.sh",
+    "headroom/cli/install.py",
+    "headroom/mcp_registry/install.py",
+    "headroom/providers/aider/install.py",
+    "headroom/providers/antigravity/install.py",
+    "headroom/providers/claude/install.py",
+    "headroom/providers/codex/install.py",
+    "headroom/providers/copilot/install.py",
+    "headroom/providers/cortex_code/install.py",
+    "headroom/providers/cursor/install.py"
+   ],
+   "npm_lifecycle": [
+    "docs/package.json:postinstall"
+   ],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "Apache License"
+  },
+  {
+   "n": 17,
+   "skill": "GSD",
+   "url": "https://github.com/gsd-build/get-shit-done",
+   "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815",
+   "commit_date": "2026-05-31T08:34:35-05:00",
+   "remote_head_url": "https://github.com/gsd-build/get-shit-done",
+   "n_files": 1854,
+   "skill_md_count": 0,
+   "has_claude_plugin": false,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md",
+    "docs/AGENTS.md",
+    "docs/ja-JP/AGENTS.md",
+    "docs/ko-KR/AGENTS.md",
+    "docs/pt-BR/AGENTS.md"
+   ],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 1006,
+   "install_scripts": [],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 18,
+   "skill": "BMAD Method",
+   "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+   "commit": "e435a22574fe55722841086e5566420178b98df3",
+   "commit_date": "2026-11-12T05:41:46-06:00",
+   "remote_head_url": "https://github.com/bmad-code-org/BMAD-METHOD",
+   "n_files": 694,
+   "skill_md_count": 36,
+   "has_claude_plugin": false,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md"
+   ],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 126,
+   "install_scripts": [
+    "skills/core-tools/bmad/scripts/setup.py"
+   ],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 19,
+   "skill": "UI UX Pro Max",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "commit": "2de1134dc4d1cfe112934611ae5803ae17a1bd7e",
+   "commit_date": "2026-11-19T02:04:54+01:00",
+   "remote_head_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "n_files": 742,
+   "skill_md_count": 13,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "CLAUDE.md",
+    "stack/CLAUDE.md"
+   ],
+   "hook_files": [
+    "stack/.claude/settings.json"
+   ],
+   "hook_events": [],
+   "mcp_files": [
+    "stack/.mcp.json"
+   ],
+   "exec_files": 192,
+   "install_scripts": [
+    "stack/scripts/setup.sh"
+   ],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 20,
+   "skill": "Taste",
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "commit": "f6b76575f949707b4e3c37cd86cb44b0b98643e8",
+   "commit_date": "2026-11-07T13:33:21+01:00",
+   "remote_head_url": "https://github.com/Leonxlnx/taste-skill",
+   "n_files": 1663,
+   "skill_md_count": 1,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 157,
+   "install_scripts": [
+    "install.sh"
+   ],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 21,
+   "skill": "Archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "commit": "8509a3d63e763b4d454ea9aafa1f939545fcb1ea",
+   "commit_date": "2026-11-21T08:50:00+08:00",
+   "remote_head_url": "https://github.com/tt-a1i/archify",
+   "n_files": 1206,
+   "skill_md_count": 5,
+   "has_claude_plugin": false,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md",
+    "CLAUDE.md"
+   ],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 487,
+   "install_scripts": [],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "Apache License"
+  },
+  {
+   "n": 22,
+   "skill": "Impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "commit": "b49177d32788f2dc585c42831d845dacf1ebed2c",
+   "commit_date": "2026-11-18T13:58:19-08:00",
+   "remote_head_url": "https://github.com/pbakaus/impeccable",
+   "n_files": 4943,
+   "skill_md_count": 26,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md",
+    "CLAUDE.md"
+   ],
+   "hook_files": [
+    ".agents/hooks.json",
+    ".claude/settings.json",
+    ".codex/hooks.json",
+    ".cursor/hooks.json",
+    ".github/hooks/impeccable.json",
+    ".grok/hooks/impeccable.json",
+    "cursor-plugin/hooks/hooks.json",
+    "plugin/hooks/hooks.json"
+   ],
+   "hook_events": [
+    "PostToolUse",
+    "SessionStart",
+    "Stop"
+   ],
+   "mcp_files": [],
+   "exec_files": 444,
+   "install_scripts": [],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "Apache License"
+  },
+  {
+   "n": 23,
+   "skill": "PPT Master",
+   "url": "https://github.com/hugohe3/ppt-master",
+   "commit": "63a03673d5c3c928e7f52983a2c8ec65bac30002",
+   "commit_date": "2026-11-20T08:41:49Z",
+   "remote_head_url": "https://github.com/hugohe3/ppt-master",
+   "n_files": 13183,
+   "skill_md_count": 1,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md",
+    "CLAUDE.md"
+   ],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 386,
+   "install_scripts": [],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 24,
+   "skill": "Diagram Design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "commit": "d74d8c2d0c78a9e1efd43137f6a9a51182a8b5f0",
+   "commit_date": "2026-11-19T00:17:04Z",
+   "remote_head_url": "https://github.com/cathrynlavery/diagram-design",
+   "n_files": 776,
+   "skill_md_count": 1,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md",
+    "CLAUDE.md"
+   ],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 116,
+   "install_scripts": [],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 25,
+   "skill": "Anthropic Skills",
+   "url": "https://github.com/anthropics/skills",
+   "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+   "commit_date": "2026-11-16T09:22:47-05:00",
+   "remote_head_url": "https://github.com/anthropics/skills",
+   "n_files": 448,
+   "skill_md_count": 20,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 79,
+   "install_scripts": [],
+   "npm_lifecycle": [],
+   "license_files": [],
+   "license_file_head": ""
+  },
+  {
+   "n": 26,
+   "skill": "OpenMontage",
+   "url": "https://github.com/OpenMontageInc/OpenMontage",
+   "commit": "2e003e65fa99a0f329478a2c1cdcf26bc481933a",
+   "commit_date": "2026-11-15T22:55:20-08:00",
+   "remote_head_url": "https://github.com/OpenMontageInc/OpenMontage",
+   "n_files": 2285,
+   "skill_md_count": 141,
+   "has_claude_plugin": false,
+   "has_agents_md_or_claude_md": [
+    ".agents/skills/flux-best-practices/AGENTS.md",
+    ".agents/skills/vercel-composition-patterns/AGENTS.md",
+    ".agents/skills/vercel-react-best-practices/AGENTS.md",
+    ".claude/skills/flux-best-practices/AGENTS.md",
+    ".claude/skills/vercel-composition-patterns/AGENTS.md"
+   ],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 737,
+   "install_scripts": [
+    ".agents/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/setup.sh",
+    "setup.py"
+   ],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "n": 27,
+   "skill": "HyperFrames",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "commit": "f74e1545c06e32b5f0c0722b4a46b7e628d04a31",
+   "commit_date": "2026-11-21T11:33:20Z",
+   "remote_head_url": "https://github.com/heygen-com/hyperframes",
+   "n_files": 10625,
+   "skill_md_count": 29,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "docs/AGENTS.md",
+    "packages/cli/AGENTS.md",
+    "packages/cli/src/templates/_shared/AGENTS.md"
+   ],
+   "hook_files": [
+    ".claude/settings.json",
+    ".codex/hooks.json"
+   ],
+   "hook_events": [
+    "PreToolUse"
+   ],
+   "mcp_files": [],
+   "exec_files": 5301,
+   "install_scripts": [
+    "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/setup.sh"
+   ],
+   "npm_lifecycle": [
+    "package.json:prepare"
+   ],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "Apache License"
+  },
+  {
+   "n": 28,
+   "skill": "Humanizer",
+   "url": "https://github.com/blader/humanizer",
+   "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+   "commit_date": "2026-11-19T10:53:14-08:00",
+   "remote_head_url": "https://github.com/blader/humanizer",
+   "n_files": 15,
+   "skill_md_count": 1,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md"
+   ],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 1,
+   "install_scripts": [],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 29,
+   "skill": "I Have ADHD",
+   "url": "https://github.com/ayghri/i-have-adhd",
+   "commit": "1ecea1993b7fce257ffbd686c070948b5e07eda6",
+   "commit_date": "2026-10-11T11:03:54-05:00",
+   "remote_head_url": "https://github.com/ayghri/i-have-adhd",
+   "n_files": 74,
+   "skill_md_count": 2,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md"
+   ],
+   "hook_files": [
+    "hooks/hooks.json"
+   ],
+   "hook_events": [
+    "SessionStart"
+   ],
+   "mcp_files": [],
+   "exec_files": 20,
+   "install_scripts": [],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  },
+  {
+   "n": 30,
+   "skill": "Marketing Skills",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "commit": "5b2b400eec1e7e1cec76245a715d0b0d4fd2a9c1",
+   "commit_date": "2026-11-19T18:14:51-08:00",
+   "remote_head_url": "https://github.com/coreyhaines31/marketingskills",
+   "n_files": 900,
+   "skill_md_count": 53,
+   "has_claude_plugin": true,
+   "has_agents_md_or_claude_md": [
+    "AGENTS.md",
+    "CLAUDE.md"
+   ],
+   "hook_files": [],
+   "hook_events": [],
+   "mcp_files": [],
+   "exec_files": 277,
+   "install_scripts": [],
+   "npm_lifecycle": [],
+   "license_files": [
+    "LICENSE"
+   ],
+   "license_file_head": "MIT License"
+  }
+ ]
+}
