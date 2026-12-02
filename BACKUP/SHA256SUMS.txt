@@ -1,5 +1,6 @@
-# SHA-256 checksums for every file in the backup tree
+# SHA-256 checksums for every regular file in the backup tree
 # verify with: shasum -a 256 -c BACKUP/SHA256SUMS.txt
+# symlinks and nested .git directories are listed in BACKUP/FILE-INVENTORY.txt
 bf52dee2715af81f1ccfcb44cc3327611cfe009ff0e6ef5f66aa3294553d364a  .dockerignore
 240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d  .ecc/memory/project/.gitignore
 29004569b9e556f87b5c93ccf759cb245c89cda33501e3323b1c5fca01eff977  .ecc/memory/project/handoffs/mem_20261122_43a945911407455c9d24.md
@@ -8,13 +9,11 @@ da8a2852a07d3e7db0ee284f6cd2b6a75bfa69b1c69156337d07581819ee9501  .gitignore
 11f397ba1d814b1b7a443f185f367ad5ff43a131ba732f8846b60108e9cfc7d3  .playwright-mcp/console-2026-11-22T14-41-44-613Z.log
 de6e70f7e48a4f47486b4594bd15d1baf109dbb75b9b093a559ac383612d3495  .playwright-mcp/page-2026-11-22T14-40-30-333Z.yml
 29e09f721aec29ef1f8e4e1ee73c4f60795056ade6c85f5906cc643d6176a098  .playwright-mcp/page-2026-11-22T14-41-45-780Z.yml
-1f9385fae13430b515d8a79b1dddf5955d257e5c6eb3683440c651303d7e00b5  BACKUP/FILE-INVENTORY.txt
-34bb0b5ae458d2feaf4cd5b660d760dd9b68e2869334b5b859aa43a0c0923ef1  BACKUP/RESTORE.md
-cbe9a0537b478be04a8edde6d29445a53a3e645b3ca3fe7ac4d2049803aa17e3  BACKUP/SHA256SUMS.txt
+ee329faccda9599fd355bc6069d72f137e6baa6f6a1329cc9150a456b0cc195e  BACKUP/RESTORE.md
 6a7046b5c0ed2b2e806196332fe144071106b57a039a194937b318a015112e1b  Dockerfile
 dd3dc30cf686717e2f66753ac50c617c75027ef0ddc47705e26094b71022d5f8  HANDOFF.md
 bec756f4d6ed52e40d34638580381f98d9c78fb0039f5bbb3419f4779a3772f0  Makefile
-d06c1168822b77e4202230a7e8de3fcb6d77ae30cafa5b3e80de8b640b25a6c0  README.md
+211d6e218d83c9f823e0dc0ddc2636211f6bf27ced4537c2d5e69e624f6c9fb2  README.md
 4aed45467d66b0f0e23473fc5e046ec6971e428607464875204ec756db237c22  RWX_BLAST_RADIUS_FINAL.SHA256.txt
 f0e9ff818596dbce527d4f2c008ae934089059f255a86f102d7a2fe91b172676  RWX_BUILDATHON/00_INPUTS/OFFICIAL_STARTER/sample/answers.json
 0630e2bc13b2f706261e5be18a3ea4fdf00df5aed1065397fa2a60ddf1a3818b  RWX_BUILDATHON/00_INPUTS/OFFICIAL_STARTER/sample/commits/2haz.patch
@@ -1093,7 +1092,6 @@ d9c760aeba127e556d241e13353b896bea8e34ae376fc863c82d0b60e04f0a59  experiments/ca
 355825ef67e7cac2a7bbe8fe5b3e1222f5c7496bebecf81357e4ee2ef42aa026  experiments/candidates/v29-independent-mutation-audit/evidence/baseline/pytest.exitcode
 eacb03e49caa71daf1e3e2df0310bef3dba8e13dd6534a235608d079cae7b0d4  experiments/candidates/v29-independent-mutation-audit/evidence/baseline/pytest.log
 411e4090ae4e3ffd9d1494d88a702c85c187cc09f0670015193dde8a80fb5ca0  experiments/candidates/v29-independent-mutation-audit/scripts/analyze.py
-1192b994fbb50303c9df2cc97c9d63797d454c7f57f20ca682877c9e770429aa  experiments/candidates/v29-independent-mutation-audit/scripts/bin/python
 33a470777146d350d340d860a6812d2428e22265a2db288a03ad7f6b57a5c569  experiments/candidates/v29-independent-mutation-audit/scripts/make_mutations.py
 c3914792b6e8b2b920ced54b4b850c3eb4c7bd7c4947b0bf30d61b2f584c8397  experiments/candidates/v29-independent-mutation-audit/scripts/mutations.json
 85a24a0bbcae27d499f572762a967b779e256b2ad7e040544e19474d821c54a8  experiments/candidates/v29-independent-mutation-audit/scripts/run_suites.sh
@@ -1111,7 +1109,6 @@ b7d0a1594dd5e0c9b76f307097b3f2cad41383ef57eaaaa89637da8371362fd1  experiments/ca
 bea24c4a12b9d322dee8973a5c69a731562e6034a64c2143b53edcd471b94a80  experiments/candidates/v29-independent-mutation-audit/worktrees/M1-postgres-null-ordering/.pre-commit-config.yaml
 dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/M1-postgres-null-ordering/AGENTS.md
 62f8a061b62921f6bf39314952a3b4100a6eafe3f8d429262773bea219914259  experiments/candidates/v29-independent-mutation-audit/worktrees/M1-postgres-null-ordering/CHANGELOG.md
-dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/M1-postgres-null-ordering/CLAUDE.md
 d68f81a1e5e63febdce28b2caadb5c46a6499ac3ae381a00efc9d22e4facd91e  experiments/candidates/v29-independent-mutation-audit/worktrees/M1-postgres-null-ordering/CONTRIBUTING.md
 b0bf909b472ddf9bd4eab30f6e6fd8b33bf3997ce038b882fe0663f291958d2d  experiments/candidates/v29-independent-mutation-audit/worktrees/M1-postgres-null-ordering/LICENSE
 22639357775f3d3aceaf23e9f3bce13dea030a2c7cb672f3f3781e46d0d37d45  experiments/candidates/v29-independent-mutation-audit/worktrees/M1-postgres-null-ordering/MANIFEST.in
@@ -1475,7 +1472,6 @@ b7d0a1594dd5e0c9b76f307097b3f2cad41383ef57eaaaa89637da8371362fd1  experiments/ca
 bea24c4a12b9d322dee8973a5c69a731562e6034a64c2143b53edcd471b94a80  experiments/candidates/v29-independent-mutation-audit/worktrees/M2-duckdb-index-offset/.pre-commit-config.yaml
 dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/M2-duckdb-index-offset/AGENTS.md
 62f8a061b62921f6bf39314952a3b4100a6eafe3f8d429262773bea219914259  experiments/candidates/v29-independent-mutation-audit/worktrees/M2-duckdb-index-offset/CHANGELOG.md
-dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/M2-duckdb-index-offset/CLAUDE.md
 d68f81a1e5e63febdce28b2caadb5c46a6499ac3ae381a00efc9d22e4facd91e  experiments/candidates/v29-independent-mutation-audit/worktrees/M2-duckdb-index-offset/CONTRIBUTING.md
 b0bf909b472ddf9bd4eab30f6e6fd8b33bf3997ce038b882fe0663f291958d2d  experiments/candidates/v29-independent-mutation-audit/worktrees/M2-duckdb-index-offset/LICENSE
 22639357775f3d3aceaf23e9f3bce13dea030a2c7cb672f3f3781e46d0d37d45  experiments/candidates/v29-independent-mutation-audit/worktrees/M2-duckdb-index-offset/MANIFEST.in
@@ -1839,7 +1835,6 @@ b7d0a1594dd5e0c9b76f307097b3f2cad41383ef57eaaaa89637da8371362fd1  experiments/ca
 bea24c4a12b9d322dee8973a5c69a731562e6034a64c2143b53edcd471b94a80  experiments/candidates/v29-independent-mutation-audit/worktrees/M3-snowflake-try-cast-requires-string/.pre-commit-config.yaml
 dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/M3-snowflake-try-cast-requires-string/AGENTS.md
 62f8a061b62921f6bf39314952a3b4100a6eafe3f8d429262773bea219914259  experiments/candidates/v29-independent-mutation-audit/worktrees/M3-snowflake-try-cast-requires-string/CHANGELOG.md
-dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/M3-snowflake-try-cast-requires-string/CLAUDE.md
 d68f81a1e5e63febdce28b2caadb5c46a6499ac3ae381a00efc9d22e4facd91e  experiments/candidates/v29-independent-mutation-audit/worktrees/M3-snowflake-try-cast-requires-string/CONTRIBUTING.md
 b0bf909b472ddf9bd4eab30f6e6fd8b33bf3997ce038b882fe0663f291958d2d  experiments/candidates/v29-independent-mutation-audit/worktrees/M3-snowflake-try-cast-requires-string/LICENSE
 22639357775f3d3aceaf23e9f3bce13dea030a2c7cb672f3f3781e46d0d37d45  experiments/candidates/v29-independent-mutation-audit/worktrees/M3-snowflake-try-cast-requires-string/MANIFEST.in
@@ -2203,7 +2198,6 @@ b7d0a1594dd5e0c9b76f307097b3f2cad41383ef57eaaaa89637da8371362fd1  experiments/ca
 bea24c4a12b9d322dee8973a5c69a731562e6034a64c2143b53edcd471b94a80  experiments/candidates/v29-independent-mutation-audit/worktrees/M4-mysql-dpipe-is-string-concat/.pre-commit-config.yaml
 dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/M4-mysql-dpipe-is-string-concat/AGENTS.md
 62f8a061b62921f6bf39314952a3b4100a6eafe3f8d429262773bea219914259  experiments/candidates/v29-independent-mutation-audit/worktrees/M4-mysql-dpipe-is-string-concat/CHANGELOG.md
-dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/M4-mysql-dpipe-is-string-concat/CLAUDE.md
 d68f81a1e5e63febdce28b2caadb5c46a6499ac3ae381a00efc9d22e4facd91e  experiments/candidates/v29-independent-mutation-audit/worktrees/M4-mysql-dpipe-is-string-concat/CONTRIBUTING.md
 b0bf909b472ddf9bd4eab30f6e6fd8b33bf3997ce038b882fe0663f291958d2d  experiments/candidates/v29-independent-mutation-audit/worktrees/M4-mysql-dpipe-is-string-concat/LICENSE
 22639357775f3d3aceaf23e9f3bce13dea030a2c7cb672f3f3781e46d0d37d45  experiments/candidates/v29-independent-mutation-audit/worktrees/M4-mysql-dpipe-is-string-concat/MANIFEST.in
@@ -2567,7 +2561,6 @@ b7d0a1594dd5e0c9b76f307097b3f2cad41383ef57eaaaa89637da8371362fd1  experiments/ca
 bea24c4a12b9d322dee8973a5c69a731562e6034a64c2143b53edcd471b94a80  experiments/candidates/v29-independent-mutation-audit/worktrees/M5-hive-regexp-extract-default-group/.pre-commit-config.yaml
 dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/M5-hive-regexp-extract-default-group/AGENTS.md
 62f8a061b62921f6bf39314952a3b4100a6eafe3f8d429262773bea219914259  experiments/candidates/v29-independent-mutation-audit/worktrees/M5-hive-regexp-extract-default-group/CHANGELOG.md
-dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/M5-hive-regexp-extract-default-group/CLAUDE.md
 d68f81a1e5e63febdce28b2caadb5c46a6499ac3ae381a00efc9d22e4facd91e  experiments/candidates/v29-independent-mutation-audit/worktrees/M5-hive-regexp-extract-default-group/CONTRIBUTING.md
 b0bf909b472ddf9bd4eab30f6e6fd8b33bf3997ce038b882fe0663f291958d2d  experiments/candidates/v29-independent-mutation-audit/worktrees/M5-hive-regexp-extract-default-group/LICENSE
 22639357775f3d3aceaf23e9f3bce13dea030a2c7cb672f3f3781e46d0d37d45  experiments/candidates/v29-independent-mutation-audit/worktrees/M5-hive-regexp-extract-default-group/MANIFEST.in
@@ -2931,7 +2924,6 @@ b7d0a1594dd5e0c9b76f307097b3f2cad41383ef57eaaaa89637da8371362fd1  experiments/ca
 bea24c4a12b9d322dee8973a5c69a731562e6034a64c2143b53edcd471b94a80  experiments/candidates/v29-independent-mutation-audit/worktrees/M6-starrocks-index-offset/.pre-commit-config.yaml
 dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/M6-starrocks-index-offset/AGENTS.md
 62f8a061b62921f6bf39314952a3b4100a6eafe3f8d429262773bea219914259  experiments/candidates/v29-independent-mutation-audit/worktrees/M6-starrocks-index-offset/CHANGELOG.md
-dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/M6-starrocks-index-offset/CLAUDE.md
 d68f81a1e5e63febdce28b2caadb5c46a6499ac3ae381a00efc9d22e4facd91e  experiments/candidates/v29-independent-mutation-audit/worktrees/M6-starrocks-index-offset/CONTRIBUTING.md
 b0bf909b472ddf9bd4eab30f6e6fd8b33bf3997ce038b882fe0663f291958d2d  experiments/candidates/v29-independent-mutation-audit/worktrees/M6-starrocks-index-offset/LICENSE
 22639357775f3d3aceaf23e9f3bce13dea030a2c7cb672f3f3781e46d0d37d45  experiments/candidates/v29-independent-mutation-audit/worktrees/M6-starrocks-index-offset/MANIFEST.in
@@ -3295,7 +3287,6 @@ b7d0a1594dd5e0c9b76f307097b3f2cad41383ef57eaaaa89637da8371362fd1  experiments/ca
 bea24c4a12b9d322dee8973a5c69a731562e6034a64c2143b53edcd471b94a80  experiments/candidates/v29-independent-mutation-audit/worktrees/N1-bigquery-set-op-distinct-by-default/.pre-commit-config.yaml
 dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/N1-bigquery-set-op-distinct-by-default/AGENTS.md
 62f8a061b62921f6bf39314952a3b4100a6eafe3f8d429262773bea219914259  experiments/candidates/v29-independent-mutation-audit/worktrees/N1-bigquery-set-op-distinct-by-default/CHANGELOG.md
-dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/N1-bigquery-set-op-distinct-by-default/CLAUDE.md
 d68f81a1e5e63febdce28b2caadb5c46a6499ac3ae381a00efc9d22e4facd91e  experiments/candidates/v29-independent-mutation-audit/worktrees/N1-bigquery-set-op-distinct-by-default/CONTRIBUTING.md
 b0bf909b472ddf9bd4eab30f6e6fd8b33bf3997ce038b882fe0663f291958d2d  experiments/candidates/v29-independent-mutation-audit/worktrees/N1-bigquery-set-op-distinct-by-default/LICENSE
 22639357775f3d3aceaf23e9f3bce13dea030a2c7cb672f3f3781e46d0d37d45  experiments/candidates/v29-independent-mutation-audit/worktrees/N1-bigquery-set-op-distinct-by-default/MANIFEST.in
@@ -3659,7 +3650,6 @@ b7d0a1594dd5e0c9b76f307097b3f2cad41383ef57eaaaa89637da8371362fd1  experiments/ca
 bea24c4a12b9d322dee8973a5c69a731562e6034a64c2143b53edcd471b94a80  experiments/candidates/v29-independent-mutation-audit/worktrees/N2-clickhouse-unescaped-sequences/.pre-commit-config.yaml
 dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/N2-clickhouse-unescaped-sequences/AGENTS.md
 62f8a061b62921f6bf39314952a3b4100a6eafe3f8d429262773bea219914259  experiments/candidates/v29-independent-mutation-audit/worktrees/N2-clickhouse-unescaped-sequences/CHANGELOG.md
-dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/N2-clickhouse-unescaped-sequences/CLAUDE.md
 d68f81a1e5e63febdce28b2caadb5c46a6499ac3ae381a00efc9d22e4facd91e  experiments/candidates/v29-independent-mutation-audit/worktrees/N2-clickhouse-unescaped-sequences/CONTRIBUTING.md
 b0bf909b472ddf9bd4eab30f6e6fd8b33bf3997ce038b882fe0663f291958d2d  experiments/candidates/v29-independent-mutation-audit/worktrees/N2-clickhouse-unescaped-sequences/LICENSE
 22639357775f3d3aceaf23e9f3bce13dea030a2c7cb672f3f3781e46d0d37d45  experiments/candidates/v29-independent-mutation-audit/worktrees/N2-clickhouse-unescaped-sequences/MANIFEST.in
@@ -4023,7 +4013,6 @@ b7d0a1594dd5e0c9b76f307097b3f2cad41383ef57eaaaa89637da8371362fd1  experiments/ca
 bea24c4a12b9d322dee8973a5c69a731562e6034a64c2143b53edcd471b94a80  experiments/candidates/v29-independent-mutation-audit/worktrees/baseline/.pre-commit-config.yaml
 dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/baseline/AGENTS.md
 62f8a061b62921f6bf39314952a3b4100a6eafe3f8d429262773bea219914259  experiments/candidates/v29-independent-mutation-audit/worktrees/baseline/CHANGELOG.md
-dace0d5e531bfab8fe7934efb064aa64a383477d45f1e3a752fca7b891ae5aa9  experiments/candidates/v29-independent-mutation-audit/worktrees/baseline/CLAUDE.md
 d68f81a1e5e63febdce28b2caadb5c46a6499ac3ae381a00efc9d22e4facd91e  experiments/candidates/v29-independent-mutation-audit/worktrees/baseline/CONTRIBUTING.md
 b0bf909b472ddf9bd4eab30f6e6fd8b33bf3997ce038b882fe0663f291958d2d  experiments/candidates/v29-independent-mutation-audit/worktrees/baseline/LICENSE
 22639357775f3d3aceaf23e9f3bce13dea030a2c7cb672f3f3781e46d0d37d45  experiments/candidates/v29-independent-mutation-audit/worktrees/baseline/MANIFEST.in

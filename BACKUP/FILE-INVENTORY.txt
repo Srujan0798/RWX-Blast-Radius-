@@ -1,6 +1,7 @@
 # RWX Blast Radius — full file inventory
 # root: /Users/srujansai/Desktop/RWX - Blast Radius
-# files: 11887
+# regular files: 11875
+# symlinks: 11
 # excluded: nested .git directories, __pycache__, .pytest_cache, .ruff_cache
 # columns: bytes<TAB>relative path
 156	.dockerignore
@@ -11,9 +12,7 @@
 170185	.playwright-mcp/console-2026-11-22T14-41-44-613Z.log
 98	.playwright-mcp/page-2026-11-22T14-40-30-333Z.yml
 97740	.playwright-mcp/page-2026-11-22T14-41-45-780Z.yml
-0	BACKUP/FILE-INVENTORY.txt
-4697	BACKUP/RESTORE.md
-2863850	BACKUP/SHA256SUMS.txt
+4707	BACKUP/RESTORE.md
 773	Dockerfile
 6868	HANDOFF.md
 1228	Makefile
@@ -1096,7 +1095,6 @@
 6	experiments/candidates/v29-independent-mutation-audit/evidence/baseline/pytest.exitcode
 1954	experiments/candidates/v29-independent-mutation-audit/evidence/baseline/pytest.log
 8462	experiments/candidates/v29-independent-mutation-audit/scripts/analyze.py
-135696	experiments/candidates/v29-independent-mutation-audit/scripts/bin/python
 3267	experiments/candidates/v29-independent-mutation-audit/scripts/make_mutations.py
 3168	experiments/candidates/v29-independent-mutation-audit/scripts/mutations.json
 1521	experiments/candidates/v29-independent-mutation-audit/scripts/run_suites.sh
@@ -1114,7 +1112,6 @@
 1778	experiments/candidates/v29-independent-mutation-audit/worktrees/M1-postgres-null-ordering/.pre-commit-config.yaml
 17751	experiments/candidates/v29-independent-mutation-audit/worktrees/M1-postgres-null-ordering/AGENTS.md
 2240511	experiments/candidates/v29-independent-mutation-audit/worktrees/M1-postgres-null-ordering/CHANGELOG.md
-17751	experiments/candidates/v29-independent-mutation-audit/worktrees/M1-postgres-null-ordering/CLAUDE.md
 6067	experiments/candidates/v29-independent-mutation-audit/worktrees/M1-postgres-null-ordering/CONTRIBUTING.md
 1065	experiments/candidates/v29-independent-mutation-audit/worktrees/M1-postgres-null-ordering/LICENSE
 70	experiments/candidates/v29-independent-mutation-audit/worktrees/M1-postgres-null-ordering/MANIFEST.in
@@ -1478,7 +1475,6 @@
 1778	experiments/candidates/v29-independent-mutation-audit/worktrees/M2-duckdb-index-offset/.pre-commit-config.yaml
 17751	experiments/candidates/v29-independent-mutation-audit/worktrees/M2-duckdb-index-offset/AGENTS.md
 2240511	experiments/candidates/v29-independent-mutation-audit/worktrees/M2-duckdb-index-offset/CHANGELOG.md
-17751	experiments/candidates/v29-independent-mutation-audit/worktrees/M2-duckdb-index-offset/CLAUDE.md
 6067	experiments/candidates/v29-independent-mutation-audit/worktrees/M2-duckdb-index-offset/CONTRIBUTING.md
 1065	experiments/candidates/v29-independent-mutation-audit/worktrees/M2-duckdb-index-offset/LICENSE
 70	experiments/candidates/v29-independent-mutation-audit/worktrees/M2-duckdb-index-offset/MANIFEST.in
@@ -1842,7 +1838,6 @@
 1778	experiments/candidates/v29-independent-mutation-audit/worktrees/M3-snowflake-try-cast-requires-string/.pre-commit-config.yaml
 17751	experiments/candidates/v29-independent-mutation-audit/worktrees/M3-snowflake-try-cast-requires-string/AGENTS.md
 2240511	experiments/candidates/v29-independent-mutation-audit/worktrees/M3-snowflake-try-cast-requires-string/CHANGELOG.md
-17751	experiments/candidates/v29-independent-mutation-audit/worktrees/M3-snowflake-try-cast-requires-string/CLAUDE.md
 6067	experiments/candidates/v29-independent-mutation-audit/worktrees/M3-snowflake-try-cast-requires-string/CONTRIBUTING.md
 1065	experiments/candidates/v29-independent-mutation-audit/worktrees/M3-snowflake-try-cast-requires-string/LICENSE
 70	experiments/candidates/v29-independent-mutation-audit/worktrees/M3-snowflake-try-cast-requires-string/MANIFEST.in
@@ -2206,7 +2201,6 @@
 1778	experiments/candidates/v29-independent-mutation-audit/worktrees/M4-mysql-dpipe-is-string-concat/.pre-commit-config.yaml
 17751	experiments/candidates/v29-independent-mutation-audit/worktrees/M4-mysql-dpipe-is-string-concat/AGENTS.md
 2240511	experiments/candidates/v29-independent-mutation-audit/worktrees/M4-mysql-dpipe-is-string-concat/CHANGELOG.md
-17751	experiments/candidates/v29-independent-mutation-audit/worktrees/M4-mysql-dpipe-is-string-concat/CLAUDE.md
 6067	experiments/candidates/v29-independent-mutation-audit/worktrees/M4-mysql-dpipe-is-string-concat/CONTRIBUTING.md
 1065	experiments/candidates/v29-independent-mutation-audit/worktrees/M4-mysql-dpipe-is-string-concat/LICENSE
 70	experiments/candidates/v29-independent-mutation-audit/worktrees/M4-mysql-dpipe-is-string-concat/MANIFEST.in
@@ -2570,7 +2564,6 @@
 1778	experiments/candidates/v29-independent-mutation-audit/worktrees/M5-hive-regexp-extract-default-group/.pre-commit-config.yaml
 17751	experiments/candidates/v29-independent-mutation-audit/worktrees/M5-hive-regexp-extract-default-group/AGENTS.md
 2240511	experiments/candidates/v29-independent-mutation-audit/worktrees/M5-hive-regexp-extract-default-group/CHANGELOG.md
-17751	experiments/candidates/v29-independent-mutation-audit/worktrees/M5-hive-regexp-extract-default-group/CLAUDE.md
 6067	experiments/candidates/v29-independent-mutation-audit/worktrees/M5-hive-regexp-extract-default-group/CONTRIBUTING.md
 1065	experiments/candidates/v29-independent-mutation-audit/worktrees/M5-hive-regexp-extract-default-group/LICENSE
 70	experiments/candidates/v29-independent-mutation-audit/worktrees/M5-hive-regexp-extract-default-group/MANIFEST.in
@@ -2934,7 +2927,6 @@
 1778	experiments/candidates/v29-independent-mutation-audit/worktrees/M6-starrocks-index-offset/.pre-commit-config.yaml
 17751	experiments/candidates/v29-independent-mutation-audit/worktrees/M6-starrocks-index-offset/AGENTS.md
 2240511	experiments/candidates/v29-independent-mutation-audit/worktrees/M6-starrocks-index-offset/CHANGELOG.md
-17751	experiments/candidates/v29-independent-mutation-audit/worktrees/M6-starrocks-index-offset/CLAUDE.md
 6067	experiments/candidates/v29-independent-mutation-audit/worktrees/M6-starrocks-index-offset/CONTRIBUTING.md
 1065	experiments/candidates/v29-independent-mutation-audit/worktrees/M6-starrocks-index-offset/LICENSE
 70	experiments/candidates/v29-independent-mutation-audit/worktrees/M6-starrocks-index-offset/MANIFEST.in
@@ -3298,7 +3290,6 @@
 1778	experiments/candidates/v29-independent-mutation-audit/worktrees/N1-bigquery-set-op-distinct-by-default/.pre-commit-config.yaml
 17751	experiments/candidates/v29-independent-mutation-audit/worktrees/N1-bigquery-set-op-distinct-by-default/AGENTS.md
 2240511	experiments/candidates/v29-independent-mutation-audit/worktrees/N1-bigquery-set-op-distinct-by-default/CHANGELOG.md
-17751	experiments/candidates/v29-independent-mutation-audit/worktrees/N1-bigquery-set-op-distinct-by-default/CLAUDE.md
 6067	experiments/candidates/v29-independent-mutation-audit/worktrees/N1-bigquery-set-op-distinct-by-default/CONTRIBUTING.md
 1065	experiments/candidates/v29-independent-mutation-audit/worktrees/N1-bigquery-set-op-distinct-by-default/LICENSE
 70	experiments/candidates/v29-independent-mutation-audit/worktrees/N1-bigquery-set-op-distinct-by-default/MANIFEST.in
@@ -3662,7 +3653,6 @@
 1778	experiments/candidates/v29-independent-mutation-audit/worktrees/N2-clickhouse-unescaped-sequences/.pre-commit-config.yaml
 17751	experiments/candidates/v29-independent-mutation-audit/worktrees/N2-clickhouse-unescaped-sequences/AGENTS.md
 2240511	experiments/candidates/v29-independent-mutation-audit/worktrees/N2-clickhouse-unescaped-sequences/CHANGELOG.md
-17751	experiments/candidates/v29-independent-mutation-audit/worktrees/N2-clickhouse-unescaped-sequences/CLAUDE.md
 6067	experiments/candidates/v29-independent-mutation-audit/worktrees/N2-clickhouse-unescaped-sequences/CONTRIBUTING.md
 1065	experiments/candidates/v29-independent-mutation-audit/worktrees/N2-clickhouse-unescaped-sequences/LICENSE
 70	experiments/candidates/v29-independent-mutation-audit/worktrees/N2-clickhouse-unescaped-sequences/MANIFEST.in
@@ -4026,7 +4016,6 @@
 1778	experiments/candidates/v29-independent-mutation-audit/worktrees/baseline/.pre-commit-config.yaml
 17751	experiments/candidates/v29-independent-mutation-audit/worktrees/baseline/AGENTS.md
 2240511	experiments/candidates/v29-independent-mutation-audit/worktrees/baseline/CHANGELOG.md
-17751	experiments/candidates/v29-independent-mutation-audit/worktrees/baseline/CLAUDE.md
 6067	experiments/candidates/v29-independent-mutation-audit/worktrees/baseline/CONTRIBUTING.md
 1065	experiments/candidates/v29-independent-mutation-audit/worktrees/baseline/LICENSE
 70	experiments/candidates/v29-independent-mutation-audit/worktrees/baseline/MANIFEST.in
@@ -11890,4 +11879,16 @@
 15930	tests/test_coverage_selector.py
 1851	tests/test_patch_parser.py
 6418	tests/test_worker_scheduler.py
-# total bytes: 12323539690
+# symlinks: target<TAB>relative path
+/Users/srujansai/Desktop/RWX - Blast Radius/evaluation/sample	experiments/candidates/v24-m01-fix/evaluation/sample
+/usr/local/bin/python3	experiments/candidates/v29-independent-mutation-audit/scripts/bin/python
+AGENTS.md	experiments/candidates/v29-independent-mutation-audit/worktrees/M1-postgres-null-ordering/CLAUDE.md
+AGENTS.md	experiments/candidates/v29-independent-mutation-audit/worktrees/M2-duckdb-index-offset/CLAUDE.md
+AGENTS.md	experiments/candidates/v29-independent-mutation-audit/worktrees/M3-snowflake-try-cast-requires-string/CLAUDE.md
+AGENTS.md	experiments/candidates/v29-independent-mutation-audit/worktrees/M4-mysql-dpipe-is-string-concat/CLAUDE.md
+AGENTS.md	experiments/candidates/v29-independent-mutation-audit/worktrees/M5-hive-regexp-extract-default-group/CLAUDE.md
+AGENTS.md	experiments/candidates/v29-independent-mutation-audit/worktrees/M6-starrocks-index-offset/CLAUDE.md
+AGENTS.md	experiments/candidates/v29-independent-mutation-audit/worktrees/N1-bigquery-set-op-distinct-by-default/CLAUDE.md
+AGENTS.md	experiments/candidates/v29-independent-mutation-audit/worktrees/N2-clickhouse-unescaped-sequences/CLAUDE.md
+AGENTS.md	experiments/candidates/v29-independent-mutation-audit/worktrees/baseline/CLAUDE.md
+# total bytes (regular files): 12320380395
