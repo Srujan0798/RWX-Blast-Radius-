@@ -15,9 +15,9 @@ git clone https://github.com/Srujan0798/RWX-Blast-Radius-.git
 cd RWX-Blast-Radius-
 ```
 
-This gives you `main` (the full working tree) and its complete history:
-`5f9f247` (backup commit) → `1f79df3` (working-tree push) → `700955a` (final
-verified 99.094s selector) → `aa70ec4` (v26).
+This gives you `main` (the close-out commit with the final README and docs) and its
+complete history: `5f9f247` (backup commit) → `1f79df3` (working-tree push) → `700955a`
+(final verified 99.094 s selector) → `aa70ec4` (v26).
 
 The alternative conservative variant:
 
@@ -46,12 +46,18 @@ tar --zstd -xf SQLGLOT-WORKTREE-PACKS.tar.zst -C /path/to/restore/
 zstd -d -c RWX-Blast-Radius-FULL-BACKUP.tar.zst | tar -xf - -C /path/to/restore/
 ```
 
-Expected asset checksums (`BACKUP/RELEASE-ASSETS.sha256`):
+Expected asset checksums live with the assets themselves: the release page
+(<https://github.com/Srujan0798/RWX-Blast-Radius-/releases/tag/backup-full-2026-11-29>)
+carries them in its release notes, and the release also publishes an
+`ASSET-SHA256SUMS.txt` asset for one-command verification:
 
+```bash
+shasum -a 256 -c ASSET-SHA256SUMS.txt
 ```
-79b334640302b67eeb1ba0178c74a1024cdc8dedfe256f720582607731a61006  RWX-Blast-Radius-FULL-BACKUP.tar.zst
-d5b77b5722f52d903b00b889ad791da4d25fc1d5d6dd675352c9446c98a9a2c2  SQLGLOT-WORKTREE-PACKS.tar.zst
-```
+
+The checksums are deliberately not stored inside this repository: the archive's own hash
+changes whenever the tree changes, so a copy frozen in the repository would be stale by
+construction. The release page is the single source of truth for asset hashes.
 
 ## 3. Verify the restore
 
@@ -60,14 +66,16 @@ shasum -a 256 -c BACKUP/SHA256SUMS.txt
 ```
 
 `BACKUP/SHA256SUMS.txt` holds a SHA-256 for every file in the backup tree
-(14,193 files, 12.40 GB) and `BACKUP/FILE-INVENTORY.txt` lists every path with
-its byte size. Two notes:
+(11,887 files, 12.32 GB) and `BACKUP/FILE-INVENTORY.txt` lists every path with its byte size.
+Three notes:
 
 - `BACKUP/SHA256SUMS.txt` and `BACKUP/FILE-INVENTORY.txt` are not listed inside
   themselves (they are written after the scan).
 - The nested `.git` directories of the mutation-audit worktrees are excluded from
   the checksum list; they ship as the `SQLGLOT-WORKTREE-PACKS.tar.zst` asset and
   are described in `experiments/WORKTREE_MANIFEST.md`.
+- Regenerable caches (`__pycache__/`, `.pytest_cache/`, `.ruff_cache/`) and stray
+  `*.log` files are not part of the archive, so they are not in the list either.
 
 ## 4. What is where
 

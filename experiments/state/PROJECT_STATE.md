@@ -4,7 +4,7 @@
 
 The repository root is the only active product. Official requirements are in `docs/OFFICIAL_CHALLENGE_BRIEF.md`; exact scoring is in root `SCORING.md`. The project repository is https://github.com/Srujan0798/RWX-Blast-Radius-.git.
 
-Build the strongest verified local hybrid under the official rules. The target is 99.9 simulated seconds with zero missed failing commits. **REACHED (2026-11-22): 99.094 s / 0 misses, image `rwx-v25` = `blast-radius-entry`; see `experiments/release-v25/RELEASE_REPORT.md`.** No first-place or prize claim is supported. External push/submission requires separate authorization.
+Build the strongest verified local hybrid under the official rules. The target is 99.9 simulated seconds with zero missed failing commits. **REACHED (2026-11-22): 99.094 s / 0 misses, image `rwx-v25` = `blast-radius-entry`; see `experiments/release-v25/RELEASE_REPORT.md`.** No first-place or prize claim is supported. **CLOSED (2026-11-29): published to `https://github.com/Srujan0798/RWX-Blast-Radius-` (`main`, tag `backup-full-2026-11-29`, release `backup-full-2026-11-29` carrying the full 12.4 GB tree), repository archived read-only, score re-verified from the published tree (`make sample` → 99.094 s / 0 misses). Final board (442 teams, published 22 Nov 2026) is recorded in `docs/BOARD_RESULTS.md`; this team's entry `Sussy's Team` finished 409/442 at 2657.7 s because it was submitted 37 minutes before the cutoff, while the final engine was finished 8 minutes before it.**
 
 ## Ingestion and consolidation
 
@@ -72,9 +72,13 @@ v18 release gates remain verified (see history). v19 supersedes v18 as current a
 
 Sample cost: 171.626 s (v17) → 151.953 s (v19), zero misses.
 
-## Continuation
+## Closeout
 
-Start with `protocols/00_START_HERE.md`; the orchestrator assignment is `protocols/01_MASTER_ORCHESTRATOR.md`. Reusable contracts and negative results are in `docs/RE0_EXECUTION_MEMO.md`. Use disjoint candidate ownership, real Docker scores, independent evidence, and explicit accept/revert decisions.
+The project is closed and published. Start with `README.md` (human-facing) and `HANDOFF.md`
+(operator view). The historical continuation material stays here for the record:
+`protocols/00_START_HERE.md`, `protocols/01_MASTER_ORCHESTRATOR.md`,
+`docs/RE0_EXECUTION_MEMO.md`. Use disjoint candidate ownership, real Docker scores, independent
+evidence, and explicit accept/revert decisions.
 
 ## Compliance boundaries
 

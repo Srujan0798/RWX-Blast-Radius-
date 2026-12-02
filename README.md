@@ -1,89 +1,192 @@
-# RWX Blast Radius hybrid
+# RWX Blast Radius — ātman
 
-This submission combines pinned-source coverage, AST spans, import and fixture dependencies, strict post-image change analysis, conservative fallback, and deterministic adaptive scheduling. It does not contain sample answers or patch-outcome lookup tables.
+> Given a code change to [sqlglot](https://github.com/tobymao/sqlglot), decide which tests can catch it and how to split them across up to 8 workers. Run less and you win; miss a failure and it costs you 300 simulated seconds.
 
-The current local v18.1 candidate scores 167.612 simulated seconds with zero missed sample commits and 90 passing unit tests. Independent mutation gaps remain release-blocking; see the project state. The 99.9-second optimization target has not been reached. External publication and submission are separate steps.
-
-- [Official challenge brief](docs/OFFICIAL_CHALLENGE_BRIEF.md)
-- [Phase-one P01–P11 source protocol](docs/L1-11_combined_phase-1.md)
-- [Combined L01–L08 protocols](docs/L01-L08_COMBINED_PROTOCOLS.md)
-- [Ultimate executable assignment](protocols/ULTIMATE_EXECUTION_PROTOCOL.md)
-- [Executable agent continuation pack](protocols/00_START_HERE.md)
-- [Official track](https://rwx.com/blast-radius)
-- [Project GitHub repository](https://github.com/Srujan0798/RWX-Blast-Radius-.git)
-
-The local release is verified and packaged. Pushing it, choosing a commit, and submitting that commit require separate authorization.
-
-Run the project tests and official sample from this directory:
-
-```sh
-python3 -m unittest discover -s tests -v
-make sample SAMPLE="$PWD/evaluation/sample" IMAGE=rwx-next OUTPUT=/tmp/rwx-next-output.jsonl
-```
-
-## The problem
-
-Your image gets a batch of code changes to [sqlglot](https://github.com/tobymao/sqlglot) at commit `eb11aec4be8cb2122afe713a4816662c3f0fb2fa`. For each change, print which tests to run and how to split them across up to 8 workers.
+**Status: complete · archived 29 Nov 2026 · public repository · full history intact · nothing left running**
 
 | | |
-| --- | --- |
-| `/data/commits/<id>.patch` | One unified diff against the pinned commit. Each stands alone: none builds on another. |
-| `/data/tests.json` | Every test, numbered, with its file and the seconds it took us to run. |
-| stdout | One JSON line a commit: `{"commit": "k7q2", "workers": [[12, 845, 901], [3, 77]]}` |
+|---|---|
+| Official sample (30 commits) | **99.094 s simulated · 0 missed commits** |
+| Oracle floor on the same sample | 94.351 s (4.7 % above the theoretical optimum) |
+| Unit tests | 95 / 95 passing |
+| Determinism | byte-identical output across seeds 1 / 31337 / 90210 |
+| Output hash (30 lines) | `054a8edd58d7c3915187778c9db2d55d48f9446c42a1d7dd0d5bbf2d319ed422` |
+| Official board | 442 teams · final results published 22 Nov 2026 · [full board](docs/BOARD_RESULTS.md) |
 
-Each inner list is one worker's test numbers. `"workers": []` runs nothing, which is the right answer for a change that breaks nothing.
+The number above was **re-measured from this repository on 29 Nov 2026** with the official
+scorer (`make sample`), not copied from an old report: the rebuilt image scored
+`Simulated: 99.094 s / Misses: 0` and emitted the same output hash recorded on 22 Nov 2026.
 
-## Scoring
+---
 
-Lower is better. [SCORING.md](SCORING.md) has the exact rules; in short:
+## 1. The problem
 
-- A commit costs the recorded seconds of its busiest worker, plus 2 seconds for every worker.
-- A commit where you left out a test that fails adds 300 seconds.
-- The CPU seconds your program uses are added. Running sqlglot's tests while you decide is allowed, and you pay for the time.
-- Your image runs 3 times and the middle total counts.
+The scorer hands the container a batch of unified diffs against sqlglot pinned at
+`eb11aec4be8cb2122afe713a4816662c3f0fb2fa`. For each patch the program prints one JSON line:
 
-"Fails" means pytest reports a failure, an error or a timeout for the test, or the test's file cannot be imported. A test with subtests is one test: one failing subtest fails it.
-
-## Try it
-
-You need Docker, make and Python 3.9 or newer. The kit unpacks into the folder you are in, so unpack it into an empty one.
-
-```sh
-make sample   # build, run once on the 30 sample commits under the scorer's limits, and score
-make check    # the output's format only
+```json
+{"commit": "k7q2", "workers": [[12, 845, 901], [3, 77]]}
 ```
 
-`make sample` prints your simulated seconds and misses, which are exact for that output. The board adds the CPU seconds your container used and takes the middle of 3 runs, so expect it a little higher. Your program never sees `sample/answers.json`: only the patches and `tests.json` are mounted.
+Each inner list is one worker's test numbers; `"workers": []` runs nothing, which is the right
+answer for a change that breaks nothing. A commit costs the recorded seconds of its busiest
+worker plus 2 s per worker; a commit where a failing test was left out costs 300 s more; the
+program's own CPU seconds are added. The exact rules are in [SCORING.md](SCORING.md).
 
-`sample/answers.json` lists the tests each sample commit breaks and the kind of change it is. The practice and final commits are hidden, and so is everything your program prints when it runs on them. A rejected submission tells you which rule it broke and nothing more, so reproduce problems here.
+## 2. How it works
 
-## Submit
+The engine never executes sqlglot's tests at decision time. It reasons from **pinned-source
+evidence** — maps built once from the pinned commit, shipped as plain files — and only widens
+to the full suite when a proof cannot be discharged.
 
-Push to a public GitHub repository with the `Dockerfile` at its top, then enter the repository and the commit hash on the track page. The final scores the commit you pick. If you pick none, your best practice submission counts.
+**The evidence base** (`maps/`, built by `build/`):
 
-## Rules
+| Map | What it holds |
+|---|---|
+| `maps/maps.json.z` | per-test coverage of 635 files / 79,190 covered lines, AST spans, reverse imports, fixture traces, source readers, dialect links |
+| `maps/type_index.json.z` | type-index relations used by the equivalence prover |
+| `maps/precomputed.json.z` | dialect reach + versions, class names, escape observers, class-literal read sites |
+| `maps/source_relations.json.z` | source-to-source relations for the call graph |
 
-- Submit your own team's repository. A submission with the same repository, commit or archive as another team's is disqualified, the later one.
-- Your build may download only from public package registries: PyPI, npm, Docker Hub, GitHub releases at a fixed tag, and sqlglot’s own repository at the pinned commit. Nothing from an address your team controls. The final rebuilds every image after the cutoff, so anything else could change a submission after the deadline.
-- No answers worked out ahead of time and looked up by patch: no table from a patch, or from a kind of edit, to the tests it breaks. Maps built from the pinned commit (coverage, imports, fixtures) are allowed. Top entries are read.
-- Only the final counts. The practice board carries no prize.
+**The decision ladder** (`src/`), narrowest first:
 
-## How your image runs
+1. **AST-identical edits** → select nothing (or only source readers, when a test really does
+   read the file's text).
+2. **Proof rules Z1–Z6** (`src/special_rules.py`) → select nothing, or one proven test, when
+   the pinned source discharges the obligation: dead comparison flip, required-arg flag flip,
+   copy-kwarg flip, version-boundary flip, escape-table value flip, class-literal constant flip.
+   Each rule requires a single changed file, a single changed line, no structural change, and a
+   fully discharged proof; any failed guard returns `None` and falls back.
+3. **Statement scope** → only the enclosing statement's coverage for condition flips.
+4. **Call-graph reachability** → the changed function plus its transitive callers for optimizer
+   body edits.
+5. **Dialect-only expansion** → only the changed dialect's test module for structural
+   parser/generator/dialect changes.
+6. **Fixture exactness** → only the tests that consume the changed fixture.
+7. **Conservative fallback** → the full suite for anything unknown, unparseable, structurally
+   odd, or otherwise unproven.
 
-- The build has the network, 4 cores, 8 GB of memory and 10 minutes. It may clone sqlglot at the pinned commit, install it and run its tests to make coverage or import maps.
-- Your repository may hold 20 MB. Git submodules and Git LFS files are not fetched: clone sqlglot in the `Dockerfile` and commit maps as plain files.
-- The run has no network, 2 cores, 4 GB of memory and 3 minutes for the whole batch (4.5 in the final, which has about one and a half times as many commits).
-- The disk is read-only. `/tmp` holds 64 MB and is empty at the start of every run.
-- The container runs as user `nobody`, with `HOME=/tmp` and at most 256 processes.
-- stdout may hold 2 MB. More rejects the run.
+**Scheduling** (`src/worker_scheduler.py`) is deterministic: it prices each candidate worker
+count with the official cost model, picks the cheapest, and fills leftover slack with
+zero-cost tests (free insurance that can only lower the risk of a miss).
 
-## Things that will catch you
+Full description of the six proof rules, their guards and their honest limitations:
+[`experiments/release-v25/RELEASE_REPORT.md`](experiments/release-v25/RELEASE_REPORT.md).
 
-- Logs go to stderr. Any line on stdout that is not an answer rejects the run.
-- `score.py` names a broken rule by its code, as in `Rejected: not_json on line 1`. The table in SCORING.md says what each code means.
-- Files your program needs must be readable by `nobody`. A map written by `root` during the build with mode 600 is not.
-- pytest 9 prints a test as `PASSED` beside `SUBFAILED` lines when one of its subtests fails. That test failed.
-- sqlglot skips its executor tests unless `SKIP_INTEGRATION=0` is set. We labeled with it set, so those tests can fail.
-- `requirements.lock` is every package in the environment we labeled in, on the image the `Dockerfile` starts from. To run sqlglot's tests the way we did, `pip install -r requirements.lock` and put the sqlglot checkout on `PYTHONPATH`; sqlglot's own `pip install -e .[dev]` picks newer versions.
-- The scorer is linux/amd64. On an Apple Silicon Mac, build and run with `--platform linux/amd64`, as the Makefile does, or your timings and wheels will differ.
-- A change that only adds a comment is not promised to be harmless.
+## 3. Verified lineage
+
+Every row was scored with the official `score.py` under the scorer's own limits. Full records:
+[`experiments/EXPERIMENT_LEDGER.csv`](experiments/EXPERIMENT_LEDGER.csv) and
+[`experiments/BENCHMARK_LEDGER.csv`](experiments/BENCHMARK_LEDGER.csv).
+
+| Step | Simulated | Misses | What changed |
+|---|---:|---:|---|
+| Conservative baseline | 763.670 s | 0 | run everything, price it honestly |
+| v19 | 151.953 s | 0 | call-graph + dialect narrowing |
+| v21c | 141.051 s | 0 | AST statement scope, AST-identical → zero tests |
+| v22 | 132.377 s | 0 | identity↔equality equivalence prover |
+| v24 hybrid | 124.459 s | 0 | union of both equivalence provers |
+| **v25 (final, this repo)** | **99.094 s** | **0** | proof rules Z1–Z6 + `maps/precomputed.json.z` |
+| _oracle floor_ | _94.351 s_ | _0_ | _exact failing-test selection, evaluator-only_ |
+
+Rejected along the way, with evidence (never silently dropped): exact-line-only scope
+(missed `rszg`), class-constant dialect scope (missed `6ze8`), AST-inert early return
+(653.099 s), runtime test execution (51–250 s CPU per commit), symbol/name-aware impact
+edges (254.865 s). See `experiments/MUTATION_VALIDATION_REPORT.md` and
+`experiments/ORACLE_FLOOR.md`.
+
+## 4. On the board
+
+The final board was published on 22 Nov 2026 after the 16:00 UTC cutoff: **442 teams**, winner
+`Aqua` at **298.3 s**, baseline to beat **1614.1 s** (316 teams beat it), median 788.8 s.
+Full snapshot: [`docs/BOARD_RESULTS.md`](docs/BOARD_RESULTS.md).
+
+This team's board entry, `Sussy's Team`, finished **409 / 442 at 2657.7 s**. That entry was
+submitted at **15:23 UTC** — 37 minutes before the cutoff — while the final verified selector
+in this repository (99.094 s) was finished at **15:51 UTC**, eight minutes before the cutoff.
+The board therefore scores an earlier state of the engine, not the one archived here. No
+official rank exists for the archived commit.
+
+## 5. Reproduce it
+
+```sh
+git clone https://github.com/Srujan0798/RWX-Blast-Radius-.git
+cd RWX-Blast-Radius-
+
+python3 -m unittest discover -s tests -v   # 95 tests
+make sample                                # build + run + score the official sample
+```
+
+`make sample` prints the simulated seconds and misses, which are exact for the sample set. The
+board additionally adds the container's CPU seconds and takes the middle of three runs. The
+program never sees `sample/answers.json`; only patches and `tests.json` are mounted.
+
+Build-time notes: the image is `linux/amd64`, so on Apple Silicon use `--platform linux/amd64`
+(the Makefile does). The Dockerfile clones sqlglot at the pinned commit, copies `src/` and
+three map files, and precomputes AST metadata during the build.
+
+## 6. Repository map
+
+| Path | What it is |
+|---|---|
+| `src/` | the selector (the product) |
+| `build/` | map generation and the candidate harness |
+| `tests/` | 95 unit tests |
+| `maps/` | pinned-source maps shipped in the image |
+| `docs/` | official brief, protocols, board results, operator directives |
+| `protocols/` | execution protocols and the continuation pack |
+| `experiments/` | every candidate, ledger, mutation audit and report |
+| `evaluation/` | official sample (commits, tests.json, answers.json) |
+| `release/` | packaged submission artifact + staging copies |
+| `research/` | supplied buildathon archives and their safe extractions |
+| `provenance/` | SHA-256 provenance for the supplied archives |
+| `BACKUP/` | full-tree inventory, SHA-256 manifest, restore guide |
+| `HANDOFF.md`, `experiments/state/PROJECT_STATE.md` | the final project state |
+
+## 7. Rules compliance
+
+- **No answer lookup.** No patch-ID, patch-text, edit-kind or sample-outcome table exists in
+  the product. Every rule is derived from the pinned source and its shipped maps, which the
+  rules explicitly allow.
+- **Evaluation data is never read by the product.** `evaluation/sample/answers.json` is
+  evaluation-only; it is not copied into the image and not packaged.
+- **Conservative on the unknown.** Parse failures, unknown files, structural changes and
+  unprovable cases widen to the full suite. The engine fails safe, never quiet.
+- **Public, intact, restorable.** The repository is public and every commit is preserved; the
+  complete tree is also mirrored byte-for-byte in the release assets below.
+- **Submission-size artifact.** The compliant submission artifact is
+  `release/RWX_BLAST_RADIUS_FINAL.zip` (1.5 MB, well under the 20 MB repository limit),
+  SHA-256 `28165a840163d263505f8e00c7927eccccd4fead262930c33a4e12ded3dac3dc`.
+
+## 8. Archive and restore
+
+Everything is on GitHub, including the parts git cannot store (12.4 GB total).
+
+```sh
+git clone https://github.com/Srujan0798/RWX-Blast-Radius-.git
+gh release download backup-full-2026-11-29 --repo Srujan0798/RWX-Blast-Radius-
+tar --zstd -xf RWX-Blast-Radius-FULL-BACKUP.tar.zst -C /path/to/restore/
+shasum -a 256 -c BACKUP/SHA256SUMS.txt
+```
+
+- Release `backup-full-2026-11-29` → [`RWX-Blast-Radius-FULL-BACKUP.tar.zst`](https://github.com/Srujan0798/RWX-Blast-Radius-/releases/tag/backup-full-2026-11-29)
+  (the whole tree, including the two 5 GB observation-evidence files and the 115 MB archive)
+  and `SQLGLOT-WORKTREE-PACKS.tar.zst` (byte-exact upstream git metadata for the nine
+  sqlglot mutation worktrees).
+- `BACKUP/SHA256SUMS.txt` — a SHA-256 for all 11,887 files; `BACKUP/FILE-INVENTORY.txt` —
+  every path with its size; `BACKUP/RESTORE.md` — step-by-step restore.
+- Branch `archive/conservative-277516d` — the conservative selector variant (277516d).
+
+Official documents: [challenge brief](docs/OFFICIAL_CHALLENGE_BRIEF.md) ·
+[scoring rules](SCORING.md) · [official track](https://www.joinbuilders.org/buildathon/tracks/blast-radius) ·
+[phase-one protocol](docs/L1-11_combined_phase-1.md) ·
+[combined protocols](docs/L01-L08_COMBINED_PROTOCOLS.md) ·
+[execution pack](protocols/00_START_HERE.md)
+
+## 9. What this was
+
+A nine-day, multi-agent build against one hard constraint — never miss a failing test — with
+the score as the only honest metric. It started at 763.670 s, reached 99.094 s with zero
+misses, and closed at a measured 4.7 % above the theoretical optimum on the official sample.
+The repository keeps every rejected experiment with its evidence, because the negative results
+are what make the positive ones trustworthy.
