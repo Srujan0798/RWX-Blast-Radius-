@@ -176,6 +176,10 @@ shasum -a 256 -c BACKUP/SHA256SUMS.txt
 - `BACKUP/SHA256SUMS.txt` — a SHA-256 for all 11,887 files; `BACKUP/FILE-INVENTORY.txt` —
   every path with its size; `BACKUP/RESTORE.md` — step-by-step restore.
 - Branch `archive/conservative-277516d` — the conservative selector variant (277516d).
+- `docs/session/` — the full working transcript of the final session (every prompt, every
+  thinking block, every tool call and result) and an index of all eight build sessions;
+  the raw `opencode export` JSONs ship as the `RWX-SESSION-ARCHIVE.tar.gz` release asset
+  and re-import with `opencode import <file>.json`.
 
 Official documents: [challenge brief](docs/OFFICIAL_CHALLENGE_BRIEF.md) ·
 [scoring rules](SCORING.md) · [official track](https://www.joinbuilders.org/buildathon/tracks/blast-radius) ·
